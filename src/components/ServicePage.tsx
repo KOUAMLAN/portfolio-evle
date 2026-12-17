@@ -26,13 +26,13 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             </ul>
             <div className="flex flex-col sm:flex-row gap-3">
               <a
-                href="/?besoin=devis#devis"
+                href="/#devis"
                 className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary"
               >
                 Demander un devis
               </a>
               <a
-                href="/?besoin=audit#devis"
+                href="/#audit"
                 className="inline-flex items-center justify-center px-5 py-3 rounded-full border border-gray-300"
               >
                 Demander un audit

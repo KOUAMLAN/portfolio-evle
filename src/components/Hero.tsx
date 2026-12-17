@@ -118,7 +118,7 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="/?besoin=devis#devis"
+              href="#devis"
               className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md"
             >
               Demander un devis
@@ -127,7 +127,7 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="/?besoin=audit#devis"
+              href="#audit"
               className="inline-flex items-center justify-center px-5 py-3 rounded-full text-secondary bg-white border border-gray-300 hover:bg-gray-50"
             >
               Demander un audit
@@ -135,7 +135,7 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="/?besoin=rappel#devis"
+              href="#appel"
               className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
             >
               <Phone className="mr-2" size={18} aria-hidden="true" />
