@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
             </div>
             <p className="text-slate-400 text-sm font-sans">
               © {new Date().getFullYear()} {PERSONAL_INFO.name}. Tous droits réservés. | 
-              <a href="/" className="hover:text-primary font-semibold ml-1">Portfolio React</a>
+              <a href="/" className="hover:text-primary font-semibold ml-1">EVLE-DEV</a>
             </p>
           </div>
         </div>
