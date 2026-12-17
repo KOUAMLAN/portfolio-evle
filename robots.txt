@@ -1,5 +1,2 @@
 User-agent: *
-
 Allow: /
-
-Sitemap: https://evle-dev.fr/sitemap.xml

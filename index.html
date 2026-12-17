@@ -2,34 +2,67 @@
 <html lang="fr" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
+    <title>EVLE-DEV | Création, reprise et amélioration de sites Internet</title>
+    <meta name="description" content="EVLE-DEV crée et améliore les sites des artisans, commerçants, indépendants et formateurs. Objectif : appels, demandes de devis, réservations et ventes." />
 
-    <title>
-      Développeur Full Stack | Développeur Web Freelance | Développeur React
-    </title>
-
-    <meta
-      name="description"
-      content="Evle-Créations : développeur full stack, développeur web freelance et développeur React expert en création de sites web modernes et performants."
-    />
-
-    <meta name="theme-color" content="#2563EB" />
-
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="https://picsum.photos/32/32"
-    />
-    <script type="module" crossorigin src="/assets/index-DWBzuLvF.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C_gMoIcf.css">
+    <link rel="icon" type="image/png" href="/image/Logo.png" />
+    <link rel="preload" as="image" href="/image/hero-lcp.jpg?v=3" fetchpriority="high" />
+    <style>
+      #lcp-hero.lcp-pending {
+        position: absolute;
+        z-index: 20;
+        top: 8.5rem;
+        left: 50%;
+        width: min(20rem, 90vw);
+        height: 16rem;
+        transform: translateX(-50%);
+        -o-object-fit: cover;
+           object-fit: cover;
+        border-radius: 1.5rem;
+        border: 4px solid #fff;
+        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        box-sizing: border-box;
+        background: #f3f4f6;
+      }
+      @media (max-width: 359px) {
+        #lcp-hero.lcp-pending {
+          width: min(18rem, 90vw);
+          height: 14rem;
+        }
+      }
+      @media (min-width: 640px) {
+        #lcp-hero.lcp-pending {
+          width: min(28rem, 90vw);
+          height: 22rem;
+        }
+      }
+      @media (min-width: 768px) {
+        #lcp-hero.lcp-pending {
+          top: 11rem;
+          left: auto;
+          right: max(1.5rem, calc(50% - 38rem));
+          width: min(32rem, 46vw);
+          height: 26rem;
+          transform: none;
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-D1NDA636.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DunF3NVQ.css">
   </head>
-
   <body>
+    <img
+      id="lcp-hero"
+      class="lcp-pending"
+      src="/image/hero-lcp.jpg?v=3"
+      alt="Site EVLE-DEV sur ordinateur et mobile : bouton Appeler et formulaire de devis"
+      width="700"
+      height="394"
+      fetchpriority="high"
+      decoding="async"
+    />
     <div id="root"></div>
-
   </body>
 </html>
