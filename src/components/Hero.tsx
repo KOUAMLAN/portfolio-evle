@@ -27,13 +27,9 @@ const Hero: React.FC = () => {
         <div className="md:w-1/2 w-full min-w-0 text-center md:text-left space-y-4 sm:space-y-6">
 
 
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-900 text-xs sm:text-sm font-semibold">
-            <span className="w-2 h-2 bg-blue-900 rounded-full" />
-
-            <span>
-              Disponible pour un devis
-            </span>
-          </div>
+          <p className="text-base sm:text-lg font-semibold text-secondary">
+            EVLE-DEV accompagne les TPE, PME, artisans, commerçants et formateurs.
+          </p>
 
 
 
@@ -73,7 +69,7 @@ const Hero: React.FC = () => {
           </ul>
 
           <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
-            Vous avez déjà un site Internet ? Nous pouvons également intervenir pour vérifier son fonctionnement, identifier les problèmes et améliorer sa sécurité et ses performances.
+            Vous avez déjà un site ? EVLE-DEV peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.
           </p>
 
           <p className="text-sm font-semibold text-secondary">
@@ -85,18 +81,23 @@ const Hero: React.FC = () => {
           <div className="flex flex-wrap gap-3 pt-2 justify-center md:justify-start">
 
 
-            <a href="/securite" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
-              Sécurité
+            <a href="/creation" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              Création de sites
             </a>
 
 
-            <a href="/referencement" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
-              SEO
+            <a href="/reprise" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              Reprise de site
             </a>
 
 
             <a href="/maintenance" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
               Maintenance
+            </a>
+
+
+            <a href="/securite" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              Audit et sécurité
             </a>
 
 
@@ -119,7 +120,7 @@ const Hero: React.FC = () => {
 
             <a
               href="#devis"
-              className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md"
+              className="inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md text-base font-bold"
             >
               Demander un devis
               <ArrowRight className="ml-2" size={18}/>

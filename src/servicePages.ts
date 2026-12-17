@@ -9,83 +9,115 @@ export type ServicePage = {
 
 export const SERVICE_PAGES: ServicePage[] = [
   {
-    path: "/securite",
-    title: "Sécurité des sites | EVLE-DEV",
+    path: "/creation",
+    title: "Création site e-commerce TPE | EVLE-DEV",
     description:
-      "Vérification du site, corrections, HTTPS et mises à jour pour les artisans, commerçants et TPE.",
-    heading: "Sécurité du site",
+      "Création de sites vitrines et création site e-commerce TPE pour artisans, commerçants et formateurs.",
+    heading: "Création de sites",
     intro:
-      "EVLE-DEV examine le site déjà en ligne : accès, formulaires, mises à jour et affichage. L’objectif est de corriger ce qui expose le site ou bloque les visiteurs, puis de proposer un suivi.",
+      "EVLE-DEV crée le site des TPE, PME, artisans, commerçants et formateurs. Une vitrine ou une création site e-commerce TPE, avec un parcours clair jusqu’au devis.",
     points: [
-      "Contrôle des pages, des formulaires et des accès d’administration",
-      "Vérification du HTTPS et des liens cassés",
-      "Mises à jour adaptées à la plateforme existante",
-      "Corrections des erreurs qui empêchent un appel ou un devis",
-      "Compte rendu clair, sans promesse de sécurité absolue",
+      "Site vitrine : activité, services, zone et formulaire",
+      "Création site e-commerce TPE : catalogue, fiches et commande ou devis",
+      "Affichage soigné sur téléphone",
+      "Pages prévues pour être trouvées sur Google",
+      "Mise en ligne après validation",
+    ],
+  },
+  {
+    path: "/reprise",
+    title: "Reprise de site WordPress, Wix ou Shopify | EVLE-DEV",
+    description:
+      "Reprise d’un site déjà en ligne : WordPress, Wix, Shopify ou outil d’IA, selon la compatibilité et les accès.",
+    heading: "Reprise de sites existants",
+    intro:
+      "Vous avez déjà un site ? EVLE-DEV peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
+    points: [
+      "Lecture du site actuel et des accès disponibles",
+      "WordPress, Wix, Shopify ou outil d’IA, si la plateforme le permet",
+      "Correction de ce qui bloque les visites, les appels ou les devis",
+      "Amélioration du mobile et des pages importantes",
+      "Si l’accès ou la plateforme ne le permet pas, le devis le dit clairement",
     ],
   },
   {
     path: "/maintenance",
-    title: "Maintenance et abonnements | EVLE-DEV",
+    title: "Maintenance site internet entreprise | EVLE-DEV",
     description:
-      "Abonnements de suivi : corrections, mises à jour et vérification du site après la mise en ligne.",
-    heading: "Maintenance et abonnements",
+      "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME.",
+    heading: "Maintenance site internet entreprise",
     intro:
-      "Après la mise en ligne, le site a besoin d’un suivi. Trois formules, toujours chiffrées sur devis selon la plateforme.",
+      "La maintenance site internet entreprise garde le site utile après la mise en ligne : pages, formulaire, mises à jour et petites modifications.",
     points: [
-      "Essentiel : corrections signalées et vérification mensuelle des pages principales",
-      "Régulier : mises à jour, petites modifications de contenu et contrôle du formulaire",
-      "Prioritaire : intervention plus rapide et bilan des demandes reçues",
-      "Sauvegardes selon ce que l’hébergeur permet réellement",
-      "Aucun abonnement ne remplace un audit quand le site a un problème plus large",
+      "Suivi essentiel : contrôle des pages et corrections signalées",
+      "Suivi régulier : mises à jour et changements de contenu",
+      "Suivi prioritaire : intervention plus rapide et bilan des demandes",
+      "Sauvegardes selon ce que l’hébergeur permet",
+      "Chaque formule est chiffrée sur devis",
+    ],
+  },
+  {
+    path: "/securite",
+    title: "Audit sécurité site WordPress | EVLE-DEV",
+    description:
+      "Audit sécurité site WordPress, Wix, Shopify ou site sur mesure : accès, formulaires, HTTPS et corrections.",
+    heading: "Audit technique et sécurité",
+    intro:
+      "L’audit sécurité site WordPress, ou d’un site Wix, Shopify ou sur mesure, sert à repérer ce qui bloque les visiteurs ou expose le site. L’intervention dépend de la compatibilité et des accès.",
+    points: [
+      "Contrôle des accès, des formulaires et du HTTPS",
+      "Audit sécurité site WordPress lorsque le site est sous WordPress",
+      "Même lecture pour Wix, Shopify ou un site issu d’un outil d’IA, si l’accès est possible",
+      "Liste des corrections, puis devis",
+      "Pas de promesse de sécurité absolue",
     ],
   },
   {
     path: "/ecommerce",
-    title: "Boutique en ligne | EVLE-DEV",
+    title: "Création site e-commerce TPE | Boutique | EVLE-DEV",
     description:
-      "Sites catalogue et boutiques pour commerçants : fiches produits, mobile et demande de commande.",
-    heading: "Sites catalogue et boutiques",
+      "Boutique en ligne pour une TPE : fiches produits, téléphone et demande de commande.",
+    heading: "E-commerce",
     intro:
-      "EVLE-DEV prépare une boutique lisible sur téléphone : fiches produits, catégories et un parcours qui mène à la commande ou à la demande de devis. Le paiement en ligne se décide selon le projet, avec l’outil adapté.",
+      "La création site e-commerce TPE met les produits ou les prestations devant le client, sur téléphone, jusqu’à la commande ou au devis.",
     points: [
-      "Catalogue de produits ou de prestations",
-      "Fiches claires, photos et prix",
-      "Parcours mobile jusqu’à la commande ou au devis",
-      "Paiement en ligne étudié au cas par cas",
-      "Pages prévues pour le référencement des produits",
+      "Catalogue et fiches claires",
+      "Parcours mobile",
+      "Commande ou demande de devis",
+      "Paiement en ligne étudié selon le projet",
+      "Pages produits lisibles pour Google",
     ],
   },
   {
     path: "/formation",
-    title: "Plateforme de formation | EVLE-DEV",
+    title: "Plateforme de formation en ligne | EVLE-DEV",
     description:
-      "Pages de formation en ligne : programmes, inscriptions et contact pour les formateurs.",
-    heading: "Formations en ligne",
+      "Site de formation pour les formateurs : programmes, dates et inscription.",
+    heading: "Plateformes de formation",
     intro:
-      "Pour un formateur ou un organisme, le site présente les formations, les dates et un formulaire d’inscription. L’espace apprenant plus avancé se définit dans le devis.",
+      "EVLE-DEV présente les formations d’un formateur ou d’un organisme : programme, public, dates et inscription.",
     points: [
-      "Présentation des formations et des publics",
-      "Programmes, dates et modalités",
-      "Inscription ou demande de renseignement",
-      "Affichage mobile pour les personnes qui s’inscrivent depuis le téléphone",
-      "Pages prévues pour être trouvées sur Google",
+      "Pages par formation",
+      "Dates, modalités et public",
+      "Formulaire d’inscription",
+      "Lecture facile sur téléphone",
+      "Espace apprenant plus avancé défini dans le devis",
     ],
   },
   {
     path: "/referencement",
-    title: "Référencement naturel SEO | EVLE-DEV",
+    title: "Référencement site TPE | EVLE-DEV",
     description:
-      "Référencement des pages : titres, textes, mobile et visibilité locale pour les TPE.",
-    heading: "Référencement naturel",
+      "Pages rédigées pour les recherches des clients : maintenance site internet entreprise, audit sécurité site WordPress, création site e-commerce TPE.",
+    heading: "Référencement",
     intro:
-      "Le référencement sert à faire arriver les bonnes personnes sur une page qui donne envie d’appeler ou de demander un devis. EVLE-DEV travaille les pages, les titres et le mobile.",
+      "Chaque page vise une recherche réelle : maintenance site internet entreprise, audit sécurité site WordPress, création site e-commerce TPE. Le texte décrit le service, puis mène au devis.",
     points: [
-      "Titres et descriptions compris par Google et par les clients",
-      "Une intention claire par page : création, sécurité, boutique, formation ou suivi",
-      "Textes utiles, sans empilement de mots-clés",
+      "Un sujet par page, avec un titre compréhensible",
+      "Maintenance site internet entreprise sur la page maintenance",
+      "Audit sécurité site WordPress sur la page audit",
+      "Création site e-commerce TPE sur les pages création et boutique",
       "Site rapide et lisible sur téléphone",
-      "Référencement local pour une zone d’intervention",
     ],
   },
 ];

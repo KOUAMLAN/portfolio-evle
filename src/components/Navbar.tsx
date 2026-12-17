@@ -17,14 +17,13 @@ const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: "Accueil", href: "/" },
-    { name: "Sécurité", href: "/securite" },
-    { name: "SEO", href: "/referencement" },
+    { name: "Création", href: "/creation" },
+    { name: "Reprise", href: "/reprise" },
     { name: "Maintenance", href: "/maintenance" },
-    { name: "E-commerce", href: "/ecommerce" },
+    { name: "Audit", href: "/securite" },
+    { name: "Boutique", href: "/ecommerce" },
     { name: "Formation", href: "/formation" },
     { name: "Devis", href: "/#devis" },
-    { name: "Audit", href: "/#audit" },
-    { name: "Appeler", href: "/#appel" },
   ];
 
 
