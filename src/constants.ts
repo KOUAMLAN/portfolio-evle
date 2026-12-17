@@ -602,7 +602,7 @@ title:
 
 
 content:
-"Création, reprise et amélioration de sites pour artisans, commerçants, indépendants et formateurs. Objectif : transformer les visiteurs en contacts.",
+"Création, sécurité et maintenance de plateformes web pour les TPE, PME, artisans, commerçants et formateurs. Un site déjà en ligne peut aussi être repris, réparé, sécurisé et fait évoluer.",
 
 
 link:

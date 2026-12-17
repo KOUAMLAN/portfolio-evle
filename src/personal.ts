@@ -5,7 +5,7 @@ import { Social } from "./types";
 
 export const PERSONAL_INFO = {
   name: "Kouamlan Evle",
-  title: "EVLE-DEV — Création, reprise et amélioration de sites Internet",
+  title: "EVLE-DEV – Création, sécurité et maintenance de plateformes web",
   tagline:
     "Sites professionnels conçus pour faciliter les appels, les demandes de devis et les ventes.",
   email: "evlekouamlanwilliams@yahoo.fr",

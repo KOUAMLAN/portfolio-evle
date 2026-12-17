@@ -68,8 +68,8 @@ const Hero: React.FC = () => {
             <li>Maintenance, sauvegardes et mises à jour.</li>
           </ul>
 
-          <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
-            Vous avez déjà un site ? EVLE-DEV peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.
+          <p className="text-base sm:text-lg font-semibold text-secondary max-w-lg mx-auto md:mx-0 leading-relaxed bg-blue-50 rounded-2xl px-4 py-3">
+            Vous avez déjà un site internet ? Je peux aussi le reprendre, le réparer, le sécuriser et le faire évoluer.
           </p>
 
           <p className="text-sm font-semibold text-secondary">

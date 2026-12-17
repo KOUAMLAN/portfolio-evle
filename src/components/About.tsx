@@ -51,7 +51,7 @@ const About: React.FC = () => {
               <div>
 
                 <h3 className="text-xl font-bold text-primary mb-3 font-heading">
-                  Création, reprise et amélioration de sites
+                  Création, sécurité et maintenance de plateformes web
                 </h3>
 
                 <p className="mb-4 font-medium text-secondary text-lg">

@@ -28,6 +28,18 @@ function servicePages(): Plugin {
             `<meta name="description" content="${page.description}" />`
           )
           .replace(
+            /<meta property="og:title" content="[^"]*"\s*\/?>/,
+            `<meta property="og:title" content="${page.title}" />`
+          )
+          .replace(
+            /<meta property="og:description" content="[^"]*"\s*\/?>/,
+            `<meta property="og:description" content="${page.description}" />`
+          )
+          .replace(
+            /<meta property="og:url" content="[^"]*"\s*\/?>/,
+            `<meta property="og:url" content="https://evle-dev.fr${page.path}/" />`
+          )
+          .replace(
             /<link rel="canonical" href="[^"]*"\s*\/?>/,
             `<link rel="canonical" href="https://evle-dev.fr${page.path}/" />`
           )
