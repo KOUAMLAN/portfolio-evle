@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 const Skills: React.FC = () => {
   return (
-    <section id="skills" className="py-20 bg-white border-y border-gray-100">
+    <section id="skills" className="py-20 bg-[#f7f7f8]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
         <motion.div
@@ -17,7 +17,7 @@ const Skills: React.FC = () => {
         >
 
           <h2 className="text-3xl font-heading font-bold mb-4 text-secondary">
-            Compétences Techniques
+            Compétences mobilisées sur les sites
           </h2>
 
           <div className="w-20 h-1 bg-accent mx-auto mb-12 rounded-full"></div>

@@ -1,11 +1,9 @@
-import {
-  Github,
-  Linkedin,
-  Mail,
-  BookOpen,
-  Users,
-  Code
-} from "lucide-react";
+import BookOpen from "lucide-react/dist/esm/icons/book-open";
+import Users from "lucide-react/dist/esm/icons/users";
+import Code from "lucide-react/dist/esm/icons/code";
+import { PERSONAL_INFO } from "./personal";
+
+export { PERSONAL_INFO };
 
 import {
   Project,
@@ -22,43 +20,6 @@ interface Backlink {
 
 
 
-export const PERSONAL_INFO = {
-
-  name:
-  "Kouamlan Evle",
-
-  title:
-  "Développeur Full Stack JavaScript | React | TypeScript | Node.js",
-
-  tagline:
-  "Création d'applications web modernes, performantes et adaptées aux besoins des entreprises.",
-
-  email:
-  "evlekouamlanwilliams@yahoo.fr",
-
-
-  socials:[
-    {
-      name:"GitHub",
-      url:"https://github.com/KOUAMLAN",
-      icon:Github
-    },
-
-    {
-      name:"LinkedIn",
-      url:"https://www.linkedin.com/in/kouamlan-williams-evle-a107ab180",
-      icon:Linkedin
-    },
-
-    {
-      name:"Email",
-      url:"mailto:evlekouamlanwilliams@yahoo.fr",
-      icon:Mail
-    }
-
-  ] as Social[]
-
-};
 
 
 
@@ -100,40 +61,138 @@ export const ABOUT_DATA = {
 
 act1_identity:
 
-"Développeur Full Stack spécialisé en JavaScript, React, TypeScript et Node.js.",
+"EVLE-DEV accompagne les artisans, commerçants, indépendants, TPE, PME et formateurs dans la création et l'amélioration de leurs sites Internet.",
 
 
 
 act2_journey:
 
-"Je conçois des applications web modernes qui répondent aux besoins des entreprises. J'accorde une attention particulière à la qualité du code, aux performances, à l'accessibilité et à l'expérience utilisateur.",
+"Chaque site est construit autour d'un objectif commercial précis : appels, demandes de devis, réservations, inscriptions ou ventes. Un meilleur référencement ne suffit pas s'il ne produit pas de contacts.",
 
 
 
 act3_stack:
 
-"React, Next.js, TypeScript, JavaScript ES6+, Node.js, Express, MongoDB, PostgreSQL, Firebase, Supabase, Tailwind CSS, Docker, Git, GitHub et API REST.",
+"Vous n'avez pas encore de site ? L'activité et les besoins sont étudiés pour concevoir un site professionnel, lisible sur ordinateur, tablette et smartphone, avec les boutons et formulaires qui facilitent le contact.",
 
 
 
 act4_impact:
 
-"Chaque projet est développé avec une architecture propre, un référencement optimisé et des performances élevées afin de maximiser la satisfaction des utilisateurs.",
+"Vous possédez déjà un site ? Il est examiné pour repérer les problèmes techniques et les possibilités d'amélioration, puis des corrections adaptées à la plateforme existante sont proposées.",
 
 
 
 act5_approach:
 
-"Un bon logiciel est avant tout simple, rapide, maintenable et agréable à utiliser.",
+"L'objectif est un site professionnel, fonctionnel et visible, conçu pour faciliter les contacts avec vos futurs clients.",
 
 
 
 act6_ambition:
 
-"Accompagner les entreprises dans leur transformation digitale grâce à des solutions web modernes."
+"Contactez EVLE-DEV pour étudier votre projet et demander un devis."
 
 
 };
+
+
+
+export const SERVICES = [
+
+"Création et intégration de sites Internet",
+
+"Amélioration de sites existants",
+
+"Développement HTML, CSS, JavaScript et interfaces React selon les besoins",
+
+"Correction des erreurs et tests sur ordinateur, tablette et smartphone",
+
+"Optimisation du référencement naturel",
+
+"Amélioration de la visibilité locale et en ligne",
+
+"Outils d'analyse et de référencement, dont IONOS Gestionnaire de référencement IA",
+
+"Maintenance et assistance technique"
+
+];
+
+
+
+export const OFFERS = [
+
+{
+  id: "creation",
+  title: "Création de site",
+  items: [
+    "Site vitrine pour artisans, entreprises et commerçants",
+    "Site professionnel avec formulaire de contact",
+    "Site catalogue ou boutique en ligne",
+    "Plateforme de présentation de formations",
+    "Interfaces et espaces clients selon le projet"
+  ]
+},
+
+{
+  id: "reprise",
+  title: "Reprise et amélioration",
+  items: [
+    "Reprise de sites WordPress, Wix, Shopify ou développés sur mesure",
+    "Correction des bugs",
+    "Amélioration du design et du mobile",
+    "Ajout de fonctionnalités",
+    "Amélioration des performances"
+  ]
+},
+
+{
+  id: "seo",
+  title: "Référencement et visibilité",
+  items: [
+    "Audit SEO",
+    "Optimisation des pages",
+    "Référencement local",
+    "Gestion des recommandations IONOS",
+    "Pages pensées pour les appels et les demandes de devis"
+  ]
+},
+
+{
+  id: "maintenance",
+  title: "Maintenance et suivi",
+  items: [
+    "Sauvegardes",
+    "Mises à jour",
+    "Surveillance du fonctionnement",
+    "Corrections et assistance",
+    "Suivi SEO et bilan des demandes générées"
+  ]
+}
+
+];
+
+
+
+export const METHOD = [
+
+"Prise de contact : comprendre l'entreprise et son objectif (appels, devis, ventes ou inscriptions).",
+
+"Diagnostic : site existant ou non, et besoins réels.",
+
+"Cahier des charges et devis : pages, fonctionnalités, délais et prix.",
+
+"Création ou reprise en HTML, CSS, JavaScript et React selon le projet.",
+
+"Tests et corrections : débogage, mobile, parcours et contrôles de sécurité adaptés.",
+
+"Référencement : bonnes pratiques SEO et recommandations IONOS pertinentes.",
+
+"Publication ou remise en service : validation client, accès et documents convenus.",
+
+"Maintenance et suivi : appels, formulaires, devis et ventes, puis améliorations."
+
+];
 
 
 
@@ -142,37 +201,29 @@ act6_ambition:
 
 export const SKILLS_LIST = [
 
-"HTML5 & Sémantique",
+"HTML5 sémantique",
 
-"CSS3 / Sass / Tailwind",
+"CSS3 / Sass",
 
-"JavaScript (ES6+)",
+"JavaScript",
 
-"TypeScript",
+"React",
 
-"React.js",
+"Sites vitrines et formulaires de contact",
 
-"Redux Toolkit",
+"Affichage mobile, tablette et ordinateur",
 
-"Accessibilité (WCAG)",
+"Référencement naturel (SEO)",
+
+"Référencement local",
+
+"Accessibilité",
+
+"Performance et images",
 
 "Git & GitHub",
 
-"Intégration Pixel-Perfect",
-
-"Méthode Agile",
-
-"Node.js",
-
-"Express",
-
-"API REST",
-
-"MongoDB / PostgreSQL",
-
-"Swagger / Documentation d'API",
-
-"Tests unitaires (Jest)"
+"Tests d'affichage et corrections"
 
 ];
 
@@ -415,7 +466,7 @@ repoLink:
 
 
 demoLink:
-"https://kouamlan.github.io/Omyfood/",
+"/demos/ohmyfood/index.html",
 
 
 
@@ -547,11 +598,11 @@ liens_promo:{
 
 
 title:
-"Nouveau portfolio React Full Stack 🚀",
+"EVLE-DEV — sites pensés pour les appels et les devis",
 
 
 content:
-"Découvrez Kouamlan Evle : développeur React, TypeScript et Node.js spécialisé dans la création d'applications web modernes et performantes.",
+"Création, reprise et amélioration de sites pour artisans, commerçants, indépendants et formateurs. Objectif : transformer les visiteurs en contacts.",
 
 
 link:
@@ -559,7 +610,7 @@ link:
 
 
 hashtags:
-"#ReactJS #TypeScript #FullStack #WebDevelopment #Freelance",
+"#CreationDeSite #SEO #Artisan #Freelance #EVLEDEV",
 
 
 cta:
@@ -653,7 +704,7 @@ content:
 
 
 hashtags:
-"#ReactDeveloper #FullStack #FreelanceWeb #CaseStudy",
+"#SiteVitrine #Devis #Referencement #FreelanceWeb",
 
 
 

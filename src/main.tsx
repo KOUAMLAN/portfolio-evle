@@ -9,8 +9,4 @@ if (!rootElement) {
   throw new Error("Impossible de trouver l'élément racine 'root'.");
 }
 
-ReactDOM.createRoot(rootElement).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+ReactDOM.createRoot(rootElement).render(<App />);

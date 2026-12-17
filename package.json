@@ -15,6 +15,7 @@
     "@google/genai": "*",
     "framer-motion": "^11.0.8",
     "lucide-react": "^0.344.0",
+    "preact": "^10.29.8",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },

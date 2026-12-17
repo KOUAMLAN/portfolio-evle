@@ -22,6 +22,98 @@ body{
   color:var(--secondary-color);
   overflow-x:hidden;
   width:100%;
+  background:#ffffff;
+}
+
+.evle-stage{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  overflow:hidden;
+  pointer-events:none;
+  background:linear-gradient(165deg,#0b1f5c 0%,#1d4ed8 42%,#12306e 100%);
+}
+
+.evle-orb{
+  position:absolute;
+  border-radius:9999px;
+  filter:blur(46px);
+  will-change:transform;
+}
+
+.evle-orb-a{
+  width:58vw;
+  height:58vw;
+  left:-12%;
+  top:-14%;
+  background:#f59e0b;
+  opacity:0.72;
+  animation:evle-drift-a 16s ease-in-out infinite;
+}
+
+.evle-orb-b{
+  width:48vw;
+  height:48vw;
+  right:-14%;
+  top:8%;
+  background:#7dd3fc;
+  opacity:0.55;
+  animation:evle-drift-b 20s ease-in-out infinite;
+}
+
+.evle-orb-c{
+  width:62vw;
+  height:62vw;
+  left:18%;
+  bottom:-28%;
+  background:#fbbf24;
+  opacity:0.5;
+  animation:evle-drift-c 18s ease-in-out infinite;
+}
+
+.evle-sheen{
+  position:absolute;
+  inset:-20%;
+  background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,0.18) 48%,transparent 62%);
+  animation:evle-sheen 9s ease-in-out infinite;
+}
+
+.evle-call{
+  animation:evle-call 2.2s ease-in-out infinite;
+}
+
+@keyframes evle-drift-a{
+  0%,100%{ transform:translate3d(0,0,0) scale(1); }
+  50%{ transform:translate3d(22vw,28vh,0) scale(1.18); }
+}
+
+@keyframes evle-drift-b{
+  0%,100%{ transform:translate3d(0,0,0) scale(1); }
+  50%{ transform:translate3d(-18vw,24vh,0) scale(1.12); }
+}
+
+@keyframes evle-drift-c{
+  0%,100%{ transform:translate3d(0,0,0) scale(1); }
+  50%{ transform:translate3d(12vw,-22vh,0) scale(1.2); }
+}
+
+@keyframes evle-sheen{
+  0%,100%{ transform:translateX(-12%); }
+  50%{ transform:translateX(12%); }
+}
+
+@keyframes evle-call{
+  0%{ box-shadow:0 10px 30px rgba(15,23,42,0.25),0 0 0 0 rgba(251,191,36,0.7); }
+  70%{ box-shadow:0 10px 30px rgba(15,23,42,0.25),0 0 0 16px rgba(251,191,36,0); }
+  100%{ box-shadow:0 10px 30px rgba(15,23,42,0.25),0 0 0 0 rgba(251,191,36,0); }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .evle-orb,
+  .evle-sheen,
+  .evle-call{
+    animation:none;
+  }
 }
 
 #root{
@@ -40,4 +132,39 @@ img{
 
 h1,h2,h3,h4,h5,h6{
   font-family:'Poppins',sans-serif;
+}
+
+@keyframes oc-rise{
+  from{ transform:translateY(10px); }
+  to{ transform:none; }
+}
+
+@keyframes oc-float{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-8px); }
+}
+
+.oc-rise{
+  animation:oc-rise .55s ease both;
+}
+
+.oc-float,
+.oc-float-late{
+  animation:none;
+}
+
+main > section{
+  animation:none;
+}
+
+#hero{
+  animation:none;
+}
+
+@media (prefers-reduced-motion:reduce){
+  .oc-rise,
+  .oc-float,
+  main > section{
+    animation:none;
+  }
 }

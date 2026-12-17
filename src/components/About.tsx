@@ -1,12 +1,12 @@
 
 import React from 'react';
-import { ABOUT_DATA } from '../constants';
+import { ABOUT_DATA, SERVICES } from '../constants';
 import { BookOpen, Code, Lightbulb, Rocket } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const About: React.FC = () => {
   return (
-    <section id="about" className="py-24 bg-white">
+    <section id="about" className="py-24 bg-[#f7f7f8]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <motion.div
@@ -19,7 +19,7 @@ const About: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
-            À Propos
+            EVLE-DEV
           </h2>
 
           <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
@@ -51,7 +51,7 @@ const About: React.FC = () => {
               <div>
 
                 <h3 className="text-xl font-bold text-primary mb-3 font-heading">
-                  Mon Parcours
+                  Création, reprise et amélioration de sites
                 </h3>
 
                 <p className="mb-4 font-medium text-secondary text-lg">
@@ -91,7 +91,7 @@ const About: React.FC = () => {
                 <Code size={24}/>
 
                 <h3 className="text-lg font-bold text-secondary">
-                  Stack Technique
+                  Pas encore de site
                 </h3>
 
               </div>
@@ -122,7 +122,7 @@ const About: React.FC = () => {
                 <Rocket size={24}/>
 
                 <h3 className="text-lg font-bold text-secondary">
-                  Impact
+                  Site déjà en ligne
                 </h3>
 
               </div>
@@ -183,6 +183,15 @@ const About: React.FC = () => {
                 <p className="font-semibold text-white pt-2">
                   {ABOUT_DATA.act6_ambition}
                 </p>
+
+                <ul className="mt-6 space-y-2 text-sm text-gray-200">
+                  {SERVICES.map((item) => (
+                    <li key={item} className="flex gap-2">
+                      <span className="text-primary" aria-hidden="true">•</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
 
 
               </div>

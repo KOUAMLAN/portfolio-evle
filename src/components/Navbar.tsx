@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import Menu from "lucide-react/dist/esm/icons/menu";
+import X from "lucide-react/dist/esm/icons/x";
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -17,6 +18,7 @@ const Navbar: React.FC = () => {
   const navLinks = [
     { name: "Accueil", href: "#hero" },
     { name: "À propos", href: "#about" },
+    { name: "Prestations", href: "#offers" },
     { name: "Compétences", href: "#skills" },
     { name: "Projets", href: "#projects" },
     { name: "Contact", href: "#contact" },
@@ -41,7 +43,7 @@ const Navbar: React.FC = () => {
           <a
             href="#hero"
             className="flex items-center gap-2 hover:opacity-90 transition-opacity"
-            aria-label="Retour à l'accueil"
+            aria-label="EC, retour à l'accueil"
           >
 
             <span
@@ -52,7 +54,7 @@ const Navbar: React.FC = () => {
                 sm:h-10
                 shrink-0
                 rounded-lg
-                bg-accent
+                bg-primary
                 text-white
                 font-heading
                 font-extrabold

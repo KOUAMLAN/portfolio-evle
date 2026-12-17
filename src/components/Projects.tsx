@@ -57,7 +57,7 @@ const Projects: React.FC = () => {
       className="
         py-16
         sm:py-24
-        bg-gray-50
+        bg-white
         overflow-x-hidden
       "
     >
@@ -93,54 +93,37 @@ const Projects: React.FC = () => {
           }}
 
           className="
+            relative
+            overflow-hidden
             text-center
             mb-16
+            rounded-3xl
+            px-6
+            py-10
+            sm:px-10
+            sm:py-14
+            bg-[#f7f7f8]
+            text-secondary
+            border
+            border-gray-200
           "
 
         >
 
+          <div className="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-white/10" />
+          <div className="absolute -bottom-20 -left-10 w-48 h-48 rounded-full bg-amber-300/30" />
 
-          <h2
-            className="
-              text-3xl
-              font-heading
-              font-bold
-              mb-4
-              text-secondary
-            "
-          >
-            Mes Projets
-          </h2>
+          <div className="relative">
+            <h2 className="text-3xl sm:text-4xl font-heading font-extrabold mb-4">
+              Contacter maintenant
+            </h2>
 
+            <p className="max-w-2xl mx-auto text-base sm:text-lg text-gray-600 leading-relaxed">
+              Parlez de votre activité, de vos services et de votre zone.
+              Le but : des visiteurs qui appellent, demandent un devis ou achètent.
+            </p>
 
-
-          <div
-            className="
-              w-20
-              h-1
-              bg-primary
-              mx-auto
-              rounded-full
-              mb-6
-            "
-          />
-
-
-
-          <p
-            className="
-              mt-4
-              text-gray-600
-              max-w-2xl
-              mx-auto
-            "
-          >
-
-            Projets réalisés durant ma formation et mes missions freelance.
-            Cliquez sur une carte pour consulter la démonstration directement sur le site.
-
-          </p>
-
+          </div>
 
         </motion.div>
 
@@ -228,8 +211,6 @@ const Projects: React.FC = () => {
                   focus-visible:ring-inset
                 "
 
-                aria-label={`Consulter la démonstration de ${project.title}`}
-
               >
 
 
@@ -237,7 +218,7 @@ const Projects: React.FC = () => {
 
                   src={project.image}
 
-                  alt={`Aperçu du projet ${project.title}`}
+                  alt=""
 
                   className="
                     w-full
@@ -254,6 +235,8 @@ const Projects: React.FC = () => {
                   onError={handleImageError}
 
                 />
+
+                <span className="sr-only">{project.title}</span>
 
 
 
@@ -315,7 +298,7 @@ const Projects: React.FC = () => {
                       right-3
                       px-2.5
                       py-1
-                      bg-green-500
+                      bg-green-800
                       text-white
                       text-xs
                       font-bold
@@ -380,7 +363,7 @@ const Projects: React.FC = () => {
                 <p
                   className="
                     text-xs
-                    text-gray-400
+                    text-gray-600
                     mb-3
                   "
                 >
@@ -402,7 +385,7 @@ const Projects: React.FC = () => {
                   "
                 >
 
-                  {project.tags.map((tag)=>(
+                  {project.tags?.map((tag)=>(
 
                     <span
                       key={tag}
@@ -630,6 +613,8 @@ const Projects: React.FC = () => {
                     target="_blank"
 
                     rel="noopener noreferrer"
+
+                    aria-label={`Code source du projet ${project.title}`}
 
                     className="
                       inline-flex

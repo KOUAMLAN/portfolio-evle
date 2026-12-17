@@ -20,8 +20,8 @@ const Contact: React.FC = () => {
       id="contact"
       className="
         py-24
-        bg-secondary
-        text-white
+        bg-[#f7f7f8]
+        text-secondary
         relative
         overflow-hidden
       "
@@ -144,7 +144,7 @@ const Contact: React.FC = () => {
 
         >
 
-          Me Contacter
+          Demander un devis
 
         </motion.h2>
 
@@ -179,7 +179,7 @@ const Contact: React.FC = () => {
 
 
           className="
-            text-gray-300
+            text-gray-600
             mb-12
             max-w-2xl
             mx-auto
@@ -190,9 +190,9 @@ const Contact: React.FC = () => {
 
         >
 
-          Je suis actuellement à l'écoute de nouvelles opportunités.
-          Que vous ayez une question technique, une proposition de mission
-          ou simplement envie de discuter pédagogie et code, n'hésitez pas !
+          Décrivez votre activité et l&apos;objectif du site : appels, devis,
+          réservations, inscriptions ou ventes. EVLE-DEV étudie le projet
+          et vous répond avec une proposition adaptée.
 
         </motion.p>
 
@@ -264,7 +264,10 @@ const Contact: React.FC = () => {
               className="
                 p-4
 
-                bg-white/10
+                bg-white
+                text-secondary
+                border
+                border-gray-200
 
                 rounded-full
 
@@ -296,7 +299,7 @@ const Contact: React.FC = () => {
 
                 size={24}
 
-                className="text-white"
+                className="text-secondary"
 
               />
 
@@ -411,7 +414,7 @@ const Contact: React.FC = () => {
         >
 
 
-          Envoyer un email
+          Écrire pour un devis
 
 
         </motion.a>

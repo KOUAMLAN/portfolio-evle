@@ -4,11 +4,11 @@ import { Star, ExternalLink } from 'lucide-react';
 
 const Footer: React.FC = () => {
   return (
-    <footer className="bg-slate-900 border-t border-slate-800 py-12 text-white">
+    <footer className="bg-[#1a1a1a] border-t border-black py-12 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 mb-8">
           <div className="text-slate-400 text-sm">
-            Développeur Full Stack React - Sites web performants et modernes
+            EVLE-DEV — sites professionnels conçus pour les appels, les devis et les ventes
           </div>
           
           <div className="text-center md:text-right space-y-2">

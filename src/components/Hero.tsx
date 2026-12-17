@@ -1,35 +1,36 @@
-import React from "react";
-import { ArrowRight, Atom } from "lucide-react";
-import { PERSONAL_INFO } from "../constants";
-import { motion } from "framer-motion";
+import React, { useLayoutEffect, useRef } from "react";
+import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
+import Atom from "lucide-react/dist/esm/icons/atom";
+import { PERSONAL_INFO } from "../personal";
 
 const Hero: React.FC = () => {
+  const frameRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const frame = frameRef.current;
+    const img = document.getElementById("lcp-hero");
+    if (!frame || !(img instanceof HTMLImageElement)) return;
+    img.className =
+      "relative w-full h-full object-cover rounded-3xl border-4 border-white shadow-2xl z-10";
+    frame.prepend(img);
+  }, []);
+
   return (
     <section
       id="hero"
-      className="min-h-[100dvh] flex items-center pt-20 bg-gradient-to-br from-blue-50 via-white to-gray-50 relative overflow-hidden w-full max-w-[100vw]"
+      className="min-h-[100dvh] flex items-center pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
     >
-      <div className="absolute top-20 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10 translate-x-1/2 pointer-events-none" />
-
-      <div className="absolute bottom-0 left-0 w-72 h-72 bg-accent/5 rounded-full blur-3xl -z-10 -translate-x-1/2 pointer-events-none" />
-
-
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col-reverse md:flex-row items-center gap-8 sm:gap-12">
 
 
-        <motion.div
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-          className="md:w-1/2 w-full min-w-0 text-center md:text-left space-y-4 sm:space-y-6"
-        >
+        <div className="md:w-1/2 w-full min-w-0 text-center md:text-left space-y-4 sm:space-y-6">
 
 
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-primary text-xs sm:text-sm font-semibold">
-            <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-900 text-xs sm:text-sm font-semibold">
+            <span className="w-2 h-2 bg-blue-900 rounded-full" />
 
             <span>
-              Disponible pour opportunités
+              Disponible pour un devis
             </span>
           </div>
 
@@ -38,12 +39,12 @@ const Hero: React.FC = () => {
           <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center md:text-left break-words text-[1.3rem] sm:text-3xl md:text-5xl">
 
             <span className="block">
-              Développeur Full Stack
+              EVLE-DEV
             </span>
 
 
             <span className="block text-primary mt-2">
-              React · TypeScript · Node.js
+              Sites qui transforment les visites en contacts
             </span>
 
           </h1>
@@ -51,21 +52,21 @@ const Hero: React.FC = () => {
 
 
 
-          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-primary">
-            Applications web modernes et performantes
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            Création, reprise et amélioration de sites
           </h2>
 
 
 
           <h3 className="text-sm sm:text-lg md:text-xl font-semibold text-gray-700">
-            Développeur web freelance spécialisé React & Node.js
+            Artisans, commerçants, indépendants, TPE et formateurs
           </h3>
 
 
 
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
-            Je développe des solutions web rapides, accessibles et évolutives
-            pour accompagner les entreprises dans leurs projets digitaux.
+            {PERSONAL_INFO.tagline} Bouton d&apos;appel, formulaire de devis,
+            fiche services et zone d&apos;intervention : chaque page sert le contact.
           </p>
 
 
@@ -73,28 +74,23 @@ const Hero: React.FC = () => {
           <div className="flex flex-wrap gap-3 pt-6 justify-center md:justify-start">
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-primary font-semibold text-sm">
-              ✓ React
+            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              ✓ Appels et devis
             </span>
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-primary font-semibold text-sm">
-              ✓ TypeScript
+            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              ✓ Site vitrine
             </span>
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-primary font-semibold text-sm">
-              ✓ Node.js
+            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              ✓ Mobile
             </span>
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-primary font-semibold text-sm">
-              ✓ API REST
-            </span>
-
-
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-primary font-semibold text-sm">
-              ✓ Responsive Design
+            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              ✓ Référencement local
             </span>
 
 
@@ -106,19 +102,19 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="#projects"
-              className="inline-flex items-center justify-center px-5 py-3 rounded-lg text-white bg-primary hover:bg-blue-700 transition-all shadow-lg"
+              href="#contact"
+              className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md"
             >
-              Voir mes projets
+              Demander un devis
               <ArrowRight className="ml-2" size={18}/>
             </a>
 
 
             <a
-              href="#contact"
-              className="inline-flex items-center justify-center px-5 py-3 rounded-lg text-secondary bg-white border border-gray-300 hover:bg-gray-50"
+              href="#offers"
+              className="inline-flex items-center justify-center px-5 py-3 rounded-full text-secondary bg-white border border-gray-300 hover:bg-gray-50"
             >
-              Me contacter
+              Voir les prestations
             </a>
 
 
@@ -134,7 +130,8 @@ const Hero: React.FC = () => {
                 href={social.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-primary transition-colors p-2"
+                className="text-gray-500 hover:text-primary transition-colors p-2"
+                aria-label={social.name}
               >
                 <social.icon size={22}/>
               </a>
@@ -143,16 +140,12 @@ const Hero: React.FC = () => {
           </div>
 
 
-        </motion.div>
+        </div>
 
-                <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="md:w-1/2 w-full flex justify-center relative py-6 sm:py-10 md:py-0 overflow-hidden"
-        >
+                <div className="md:w-1/2 w-full flex justify-center relative py-6 sm:py-10 md:py-0 overflow-hidden">
 
           <div
+            ref={frameRef}
             className="
               relative
               w-[18rem]
@@ -168,41 +161,11 @@ const Hero: React.FC = () => {
             "
           >
 
-            {/* halo lumineux */}
-            <div className="absolute inset-0 bg-primary/20 rounded-3xl blur-3xl" />
-
-
-            {/* IMAGE ORDINATEUR */}
-            <img
-              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1000&auto=format&fit=crop"
-              alt="Développement web sur ordinateur"
-              className="
-                relative
-                w-full
-                h-full
-                object-cover
-                rounded-3xl
-                border-4
-                border-white
-                shadow-2xl
-                z-10
-              "
-              loading="eager"
-            />
-
 
 
             {/* Badge React */}
-            <motion.div
-              animate={{
-                y: [0, -8, 0],
-              }}
-              transition={{
-                duration: 4,
-                repeat: Infinity,
-                ease: "easeInOut",
-              }}
-              className="
+            <div
+              className="oc-float
                 absolute
                 top-2
                 left-2
@@ -225,26 +188,17 @@ const Hero: React.FC = () => {
               </div>
 
               <span className="font-bold text-secondary text-xs sm:text-sm">
-                React & TS
+                Appels et devis
               </span>
 
-            </motion.div>
+            </div>
 
 
 
 
             {/* Badge Accessibilité */}
-            <motion.div
-              animate={{
-                y: [0, 8, 0],
-              }}
-              transition={{
-                duration: 5,
-                repeat: Infinity,
-                ease: "easeInOut",
-                delay: 0.5,
-              }}
-              className="
+            <div
+              className="oc-float oc-float-late
                 absolute
                 top-8
                 right-2
@@ -271,29 +225,18 @@ const Hero: React.FC = () => {
 
 
               <span className="font-bold text-secondary text-xs sm:text-sm">
-                Accessibilité
+                Site vitrine
               </span>
 
 
-            </motion.div>
+            </div>
 
 
 
 
 
             {/* Badge expertise */}
-            <motion.div
-              initial={{
-                y:20,
-                opacity:0
-              }}
-              animate={{
-                y:0,
-                opacity:1
-              }}
-              transition={{
-                delay:1
-              }}
+            <div
               className="
                 absolute
                 bottom-2
@@ -326,20 +269,20 @@ const Hero: React.FC = () => {
                 </p>
 
                 <p className="text-sm font-bold text-secondary">
-                  Full Stack
+                  Mobile
                 </p>
 
               </div>
 
 
-            </motion.div>
+            </div>
 
 
 
           </div>
 
 
-        </motion.div>
+        </div>
 
 
       </div>

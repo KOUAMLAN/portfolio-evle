@@ -7,10 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#2563EB", // Bleu confiance
-        secondary: "#1E293B", // Gris sombre pro
-        accent: "#F59E0B", // Orange énergie
-        background: "#F8FAFC", // Gris très clair
+        primary: "#7451FC",
+        secondary: "#1A1A1A",
+        accent: "#7451FC",
+        background: "#FFFFFF",
         "argent-green": "#00bc77",
       },
       fontFamily: {

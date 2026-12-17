@@ -67,12 +67,8 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
 
 
-  // CORRECTION ICI
   const canEmbed =
-    Boolean(
-      project?.embedDemo &&
-      project.demoLink
-    );
+    hasLiveDemo(project?.demoLink);
 
 
 
@@ -87,11 +83,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
 
 
-    setMobileTab(
-      isSmallMobile
-      ? "info"
-      : "demo"
-    );
+    setMobileTab("demo");
 
 
 
@@ -422,7 +414,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
               title={project.title}
 
-              loading="lazy"
+              loading="eager"
 
               className="
                 w-full
