@@ -52,11 +52,6 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
 
 
-  const isSmallMobile =
-    useMediaQuery("(max-width:475px)");
-
-
-
   const [mobileTab,setMobileTab] =
     useState<MobileTab>("info");
 
@@ -135,8 +130,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
   },[
     project,
-    onClose,
-    isSmallMobile
+    onClose
   ]);
 
 
@@ -162,7 +156,6 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
   const showInfo =
     !isMobile ||
-    isSmallMobile ||
     mobileTab==="info";
 
 
@@ -320,8 +313,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
         {
           isMobile &&
-          canEmbed &&
-          !isSmallMobile && (
+          canEmbed && (
 
 
           <div className="

@@ -554,7 +554,7 @@ repoLink:
 
 
 demoLink:
-"https://kouamlan.github.io/nina-carducci-optimise/",
+"/demos/nina/index.html",
 
 
 
