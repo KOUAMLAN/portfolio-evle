@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useRef } from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
+import Phone from "lucide-react/dist/esm/icons/phone";
 import { PERSONAL_INFO } from "../personal";
 
 const Hero: React.FC = () => {
@@ -44,7 +45,7 @@ const Hero: React.FC = () => {
 
 
             <span className="block text-primary mt-2">
-              Sites qui transforment les visites en contacts
+              Création, sécurité et maintenance de plateformes web
             </span>
 
           </h1>
@@ -53,45 +54,60 @@ const Hero: React.FC = () => {
 
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
-            Création, reprise et amélioration de sites
+            Votre partenaire numérique pour les TPE, PME, commerçants, artisans et formateurs
           </h2>
 
 
 
-          <h3 className="text-sm sm:text-lg md:text-xl font-semibold text-gray-700">
-            Artisans, commerçants, indépendants, TPE et formateurs
-          </h3>
-
-
-
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
-            {PERSONAL_INFO.tagline} Bouton d&apos;appel, formulaire de devis,
-            fiche services et zone d&apos;intervention : chaque page sert le contact.
+            Nous créons, reprenons, sécurisons et entretenons vos sites Internet et plateformes professionnelles.
+          </p>
+
+          <ul className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto md:mx-0 space-y-1 text-left">
+            <li>Création de sites vitrines et boutiques e-commerce.</li>
+            <li>Développement de plateformes de formation en ligne.</li>
+            <li>Audit technique et sécurité informatique.</li>
+            <li>Correction des erreurs et optimisation mobile.</li>
+            <li>Référencement naturel SEO.</li>
+            <li>Maintenance, sauvegardes et mises à jour.</li>
+          </ul>
+
+          <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
+            Vous avez déjà un site Internet ? Nous pouvons également intervenir pour vérifier son fonctionnement, identifier les problèmes et améliorer sa sécurité et ses performances.
+          </p>
+
+          <p className="text-sm font-semibold text-secondary">
+            EVLE-DEV : votre plateforme web, suivie par un professionnel.
           </p>
 
 
 
-          <div className="flex flex-wrap gap-3 pt-6 justify-center md:justify-start">
+          <div className="flex flex-wrap gap-3 pt-2 justify-center md:justify-start">
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
-              ✓ Appels et devis
-            </span>
+            <a href="/securite" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              Sécurité
+            </a>
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
-              ✓ Site vitrine
-            </span>
+            <a href="/referencement" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              SEO
+            </a>
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
-              ✓ Mobile
-            </span>
+            <a href="/maintenance" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              Maintenance
+            </a>
 
 
-            <span className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
-              ✓ Référencement local
-            </span>
+            <a href="/ecommerce" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              E-commerce
+            </a>
+
+
+            <a href="/formation" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+              Formation
+            </a>
 
 
           </div>
@@ -102,7 +118,7 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="#contact"
+              href="/?besoin=devis#devis"
               className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md"
             >
               Demander un devis
@@ -111,10 +127,19 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="#offers"
+              href="/?besoin=audit#devis"
               className="inline-flex items-center justify-center px-5 py-3 rounded-full text-secondary bg-white border border-gray-300 hover:bg-gray-50"
             >
-              Voir les prestations
+              Demander un audit
+            </a>
+
+
+            <a
+              href="/?besoin=rappel#devis"
+              className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
+            >
+              <Phone className="mr-2" size={18} aria-hidden="true" />
+              Appeler
             </a>
 
 

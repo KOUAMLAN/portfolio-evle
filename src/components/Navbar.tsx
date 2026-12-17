@@ -16,12 +16,13 @@ const Navbar: React.FC = () => {
 
 
   const navLinks = [
-    { name: "Accueil", href: "#hero" },
-    { name: "À propos", href: "#about" },
-    { name: "Prestations", href: "#offers" },
-    { name: "Compétences", href: "#skills" },
-    { name: "Projets", href: "#projects" },
-    { name: "Contact", href: "#contact" },
+    { name: "Accueil", href: "/" },
+    { name: "Sécurité", href: "/securite" },
+    { name: "SEO", href: "/referencement" },
+    { name: "Maintenance", href: "/maintenance" },
+    { name: "E-commerce", href: "/ecommerce" },
+    { name: "Formation", href: "/formation" },
+    { name: "Contact", href: "/#devis" },
   ];
 
 
@@ -41,7 +42,7 @@ const Navbar: React.FC = () => {
 
           {/* LOGO EC CONSERVÉ */}
           <a
-            href="#hero"
+            href="/"
             className="flex items-center gap-2 hover:opacity-90 transition-opacity"
             aria-label="EC, retour à l'accueil"
           >
@@ -77,7 +78,7 @@ const Navbar: React.FC = () => {
 
 
           {/* MENU DESKTOP */}
-          <div className="hidden md:flex space-x-8 items-center">
+          <div className="hidden lg:flex flex-wrap gap-x-5 gap-y-2 items-center justify-end">
 
             {navLinks.map((link) => (
 
@@ -104,7 +105,7 @@ const Navbar: React.FC = () => {
 
 
           {/* MENU MOBILE */}
-          <div className="md:hidden flex items-center shrink-0">
+          <div className="lg:hidden flex items-center shrink-0">
 
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -146,7 +147,7 @@ const Navbar: React.FC = () => {
 
         <div
           className="
-            md:hidden
+            lg:hidden
             bg-white
             border-t
             border-gray-100

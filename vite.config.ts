@@ -1,12 +1,50 @@
+import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
+import { SERVICE_PAGES } from "./src/servicePages";
+
+function servicePages(): Plugin {
+  return {
+    name: "service-pages",
+    configureServer(server) {
+      server.middlewares.use((req, _res, next) => {
+        const url = req.url?.split("?")[0] ?? "";
+        const match = SERVICE_PAGES.some((page) => url === page.path || url === `${page.path}/`);
+        if (match) req.url = "/";
+        next();
+      });
+    },
+    closeBundle() {
+      const indexPath = path.resolve(rootDir, "dist/index.html");
+      if (!fs.existsSync(indexPath)) return;
+      const index = fs.readFileSync(indexPath, "utf8");
+      for (const page of SERVICE_PAGES) {
+        const html = index
+          .replace(/<title>[\s\S]*?<\/title>/, `<title>${page.title}</title>`)
+          .replace(
+            /<meta name="description" content="[^"]*"\s*\/?>/,
+            `<meta name="description" content="${page.description}" />`
+          )
+          .replace(
+            /<link rel="canonical" href="[^"]*"\s*\/?>/,
+            `<link rel="canonical" href="https://evle-dev.fr${page.path}/" />`
+          )
+          .replace(/<link rel="preload" as="image" href="\/image\/hero-lcp\.jpg\?v=3" fetchpriority="high" \/>\s*/, "")
+          .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "");
+        const folder = path.resolve(rootDir, "dist", page.path.slice(1));
+        fs.mkdirSync(folder, { recursive: true });
+        fs.writeFileSync(path.join(folder, "index.html"), html);
+      }
+    },
+  };
+}
 
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), servicePages()],
   base: "/", // ← RETOUR À "/" pour evle-dev.fr (custom domain)
   resolve: {
     alias: [

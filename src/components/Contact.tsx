@@ -1,5 +1,6 @@
 import React from 'react';
 import { PERSONAL_INFO } from '../constants';
+import QuoteForm from './QuoteForm';
 import { motion } from 'framer-motion';
 
 
@@ -418,6 +419,8 @@ const Contact: React.FC = () => {
 
 
         </motion.a>
+
+        <QuoteForm />
 
 
 
