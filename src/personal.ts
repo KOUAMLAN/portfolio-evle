@@ -8,7 +8,7 @@ export const PERSONAL_INFO = {
   title: "EVLE-Création – Création, sécurité et maintenance de plateformes web",
   tagline:
     "Sites professionnels conçus pour faciliter les appels, les demandes de devis et les ventes.",
-  email: "evlekouamlanwilliams@yahoo.fr",
+  email: "williams@evle-dev.fr",
   socials: [
     {
       name: "GitHub",
@@ -22,7 +22,7 @@ export const PERSONAL_INFO = {
     },
     {
       name: "Email",
-      url: "mailto:evlekouamlanwilliams@yahoo.fr",
+      url: "mailto:williams@evle-dev.fr",
       icon: Mail
     }
   ] as Social[]
