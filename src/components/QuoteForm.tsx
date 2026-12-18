@@ -120,7 +120,8 @@ const QuoteForm: React.FC = () => {
       >
         <h3 className="text-xl font-heading font-bold mb-2">Appeler</h3>
         <p className="text-sm text-white/80 mb-6">
-          Laissez le numéro sur lequel vous voulez être appelé. Ce n’est pas une demande de devis.
+          Appelez le <a href={PERSONAL_INFO.phoneHref} className="underline font-semibold">{PERSONAL_INFO.phone}</a>.
+          Ou laissez le numéro sur lequel vous voulez être rappelé.
         </p>
         <div className="grid gap-4">
           <label className="grid gap-1 text-sm font-semibold">

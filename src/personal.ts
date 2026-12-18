@@ -9,6 +9,8 @@ export const PERSONAL_INFO = {
   tagline:
     "Sites professionnels conçus pour faciliter les appels, les demandes de devis et les ventes.",
   email: "williams@evle-dev.fr",
+  phone: "07 46 19 64 09",
+  phoneHref: "tel:+33746196409",
   socials: [
     {
       name: "GitHub",

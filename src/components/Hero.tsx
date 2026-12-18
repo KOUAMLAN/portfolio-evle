@@ -73,7 +73,7 @@ const Hero: React.FC = () => {
           </p>
 
           <p className="text-sm font-semibold text-secondary">
-            EVLE-Création reprend, répare et sécurise votre site. Appelez pour un devis.
+            EVLE-Création reprend, répare et sécurise votre site. Appelez le {PERSONAL_INFO.phone}.
           </p>
 
 
@@ -136,11 +136,11 @@ const Hero: React.FC = () => {
 
 
             <a
-              href="#appel"
+              href={PERSONAL_INFO.phoneHref}
               className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
             >
               <Phone className="mr-2" size={18} aria-hidden="true" />
-              Appeler
+              Appeler le {PERSONAL_INFO.phone}
             </a>
 
 

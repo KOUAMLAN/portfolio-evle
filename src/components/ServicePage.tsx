@@ -1,5 +1,6 @@
 import React from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
+import { PERSONAL_INFO } from "../personal";
 import Navbar from "./Navbar";
 import Contact from "./Contact";
 import Footer from "./Footer";
@@ -36,6 +37,12 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 className="inline-flex items-center justify-center px-5 py-3 rounded-full border border-gray-300"
               >
                 Demander un audit
+              </a>
+              <a
+                href={PERSONAL_INFO.phoneHref}
+                className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
+              >
+                Appeler le {PERSONAL_INFO.phone}
               </a>
             </div>
           </div>

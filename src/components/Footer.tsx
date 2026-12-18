@@ -24,6 +24,15 @@ const Footer: React.FC = () => {
                 <ExternalLink size={12} className="inline ml-1 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
+            <p className="text-slate-300 text-sm">
+              <a href={PERSONAL_INFO.phoneHref} className="hover:text-white font-semibold">
+                {PERSONAL_INFO.phone}
+              </a>
+              {" · "}
+              <a href={`mailto:${PERSONAL_INFO.email}`} className="hover:text-white">
+                {PERSONAL_INFO.email}
+              </a>
+            </p>
             <p className="text-slate-400 text-sm font-sans">
               © {new Date().getFullYear()} {PERSONAL_INFO.name}. Tous droits réservés. | 
               <a href="/" className="hover:text-primary font-semibold ml-1">EVLE-Création</a>
