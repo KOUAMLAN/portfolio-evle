@@ -10,12 +10,12 @@ export type ServicePage = {
 export const SERVICE_PAGES: ServicePage[] = [
   {
     path: "/creation",
-    title: "Création site e-commerce TPE | EVLE-DEV",
+    title: "Création site e-commerce TPE | EVLE-Création",
     description:
       "Création de sites vitrines et création site e-commerce TPE pour artisans, commerçants et formateurs.",
     heading: "Création de sites",
     intro:
-      "EVLE-DEV crée le site des TPE, PME, artisans, commerçants et formateurs. Une vitrine ou une création site e-commerce TPE, avec un parcours clair jusqu’au devis.",
+      "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Une vitrine ou une création site e-commerce TPE, avec un parcours clair jusqu’au devis.",
     points: [
       "Site vitrine : activité, services, zone et formulaire",
       "Création site e-commerce TPE : catalogue, fiches et commande ou devis",
@@ -26,12 +26,12 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/reprise",
-    title: "Reprise de site WordPress, Wix ou Shopify | EVLE-DEV",
+    title: "Reprise de site WordPress, Wix ou Shopify | EVLE-Création",
     description:
       "Reprise d’un site déjà en ligne : WordPress, Wix, Shopify ou outil d’IA, selon la compatibilité et les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Vous avez déjà un site ? EVLE-DEV peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
+      "Vous avez déjà un site ? EVLE-Création peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
     points: [
       "Lecture du site actuel et des accès disponibles",
       "WordPress, Wix, Shopify ou outil d’IA, si la plateforme le permet",
@@ -42,7 +42,7 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/maintenance",
-    title: "Maintenance site internet entreprise | EVLE-DEV",
+    title: "Maintenance site internet entreprise | EVLE-Création",
     description:
       "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME.",
     heading: "Maintenance site internet entreprise",
@@ -58,7 +58,7 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/securite",
-    title: "Audit sécurité site WordPress | EVLE-DEV",
+    title: "Audit sécurité site WordPress | EVLE-Création",
     description:
       "Audit sécurité site WordPress, Wix, Shopify ou site sur mesure : accès, formulaires, HTTPS et corrections.",
     heading: "Audit technique et sécurité",
@@ -74,7 +74,7 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/ecommerce",
-    title: "Création site e-commerce TPE | Boutique | EVLE-DEV",
+    title: "Création site e-commerce TPE | Boutique | EVLE-Création",
     description:
       "Boutique en ligne pour une TPE : fiches produits, téléphone et demande de commande.",
     heading: "E-commerce",
@@ -90,12 +90,12 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/formation",
-    title: "Plateforme de formation en ligne | EVLE-DEV",
+    title: "Plateforme de formation en ligne | EVLE-Création",
     description:
       "Site de formation pour les formateurs : programmes, dates et inscription.",
     heading: "Plateformes de formation",
     intro:
-      "EVLE-DEV présente les formations d’un formateur ou d’un organisme : programme, public, dates et inscription.",
+      "EVLE-Création présente les formations d’un formateur ou d’un organisme : programme, public, dates et inscription.",
     points: [
       "Pages par formation",
       "Dates, modalités et public",
@@ -106,7 +106,7 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/referencement",
-    title: "Référencement site TPE | EVLE-DEV",
+    title: "Référencement site TPE | EVLE-Création",
     description:
       "Pages rédigées pour les recherches des clients : maintenance site internet entreprise, audit sécurité site WordPress, création site e-commerce TPE.",
     heading: "Référencement",

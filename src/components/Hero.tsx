@@ -28,7 +28,7 @@ const Hero: React.FC = () => {
 
 
           <p className="text-base sm:text-lg font-semibold text-secondary">
-            EVLE-DEV accompagne les TPE, PME, artisans, commerçants et formateurs.
+            EVLE-Création accompagne les TPE, PME, artisans, commerçants et formateurs.
           </p>
 
 
@@ -36,7 +36,7 @@ const Hero: React.FC = () => {
           <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center md:text-left break-words text-[1.3rem] sm:text-3xl md:text-5xl">
 
             <span className="block">
-              EVLE-DEV
+              EVLE-Création
             </span>
 
 
@@ -73,7 +73,7 @@ const Hero: React.FC = () => {
           </p>
 
           <p className="text-sm font-semibold text-secondary">
-            EVLE-DEV : votre plateforme web, suivie par un professionnel.
+            EVLE-Création reprend, répare et sécurise votre site. Appelez pour un devis.
           </p>
 
 

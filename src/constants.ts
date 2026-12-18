@@ -61,7 +61,7 @@ export const ABOUT_DATA = {
 
 act1_identity:
 
-"EVLE-DEV accompagne les artisans, commerçants, indépendants, TPE, PME et formateurs dans la création et l'amélioration de leurs sites Internet.",
+"EVLE-Création accompagne les artisans, commerçants, indépendants, TPE, PME et formateurs dans la création et l'amélioration de leurs sites Internet.",
 
 
 
@@ -91,7 +91,7 @@ act5_approach:
 
 act6_ambition:
 
-"Contactez EVLE-DEV pour étudier votre projet et demander un devis."
+"Contactez EVLE-Création pour étudier votre projet et demander un devis."
 
 
 };
@@ -598,7 +598,7 @@ liens_promo:{
 
 
 title:
-"EVLE-DEV — sites pensés pour les appels et les devis",
+"EVLE-Création — sites pensés pour les appels et les devis",
 
 
 content:

@@ -22,7 +22,7 @@ const QuoteForm: React.FC = () => {
         onSubmit={(event) => {
           event.preventDefault();
           const data = new FormData(event.currentTarget);
-          sendMail("EVLE-DEV — Demande de devis", [
+          sendMail("EVLE-Création — Demande de devis", [
             "Demande : devis",
             `Nom : ${String(data.get("nom") || "")}`,
             `E-mail : ${String(data.get("email") || "")}`,
@@ -66,7 +66,7 @@ const QuoteForm: React.FC = () => {
         onSubmit={(event) => {
           event.preventDefault();
           const data = new FormData(event.currentTarget);
-          sendMail("EVLE-DEV — Demande d'audit", [
+          sendMail("EVLE-Création — Demande d'audit", [
             "Demande : audit",
             `Nom : ${String(data.get("nom") || "")}`,
             `E-mail : ${String(data.get("email") || "")}`,
@@ -110,7 +110,7 @@ const QuoteForm: React.FC = () => {
         onSubmit={(event) => {
           event.preventDefault();
           const data = new FormData(event.currentTarget);
-          sendMail("EVLE-DEV — Demande d'appel", [
+          sendMail("EVLE-Création — Demande d'appel", [
             "Demande : appel",
             `Nom : ${String(data.get("nom") || "")}`,
             `Téléphone à appeler : ${String(data.get("telephone") || "")}`,

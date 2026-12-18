@@ -192,7 +192,7 @@ const Contact: React.FC = () => {
         >
 
           Décrivez votre activité et l&apos;objectif du site : appels, devis,
-          réservations, inscriptions ou ventes. EVLE-DEV étudie le projet
+          réservations, inscriptions ou ventes. EVLE-Création étudie le projet
           et vous répond avec une proposition adaptée.
 
         </motion.p>

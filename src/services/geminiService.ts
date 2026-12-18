@@ -15,7 +15,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 2. Compétences
       if (lower.includes('compétence') || lower.includes('skills') || lower.includes('techno')) {
         resolve(
-          "EVLE-DEV conçoit et reprend des sites en HTML, CSS, JavaScript et React. " +
+          "EVLE-Création conçoit et reprend des sites en HTML, CSS, JavaScript et React. " +
           "Le travail porte sur les pages, le mobile, les formulaires de contact, le référencement et la maintenance. " +
           "Les paiements en ligne, les bases de données, les sauvegardes avancées et la sécurité se traitent au cas par cas, après vérification du besoin."
         );
@@ -36,7 +36,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       if (lower.includes('expérience') || lower.includes('parcours') || lower.includes('histoire')) {
         resolve(
           "Evle a commencé comme formateur de français langue étrangère, puis s'est formé au développement web. " +
-          "EVLE-DEV accompagne aujourd'hui les artisans, commerçants et indépendants pour des sites qui génèrent des appels et des demandes de devis."
+          "EVLE-Création accompagne aujourd'hui les artisans, commerçants et indépendants pour des sites qui génèrent des appels et des demandes de devis."
         );
         return;
       }

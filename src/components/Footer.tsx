@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 mb-8">
           <div className="text-slate-400 text-sm">
-            EVLE-DEV — sites professionnels conçus pour les appels, les devis et les ventes
+            EVLE-Création — sites professionnels conçus pour les appels, les devis et les ventes
           </div>
           
           <div className="text-center md:text-right space-y-2">
@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
             </div>
             <p className="text-slate-400 text-sm font-sans">
               © {new Date().getFullYear()} {PERSONAL_INFO.name}. Tous droits réservés. | 
-              <a href="/" className="hover:text-primary font-semibold ml-1">EVLE-DEV</a>
+              <a href="/" className="hover:text-primary font-semibold ml-1">EVLE-Création</a>
             </p>
           </div>
         </div>

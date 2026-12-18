@@ -11,7 +11,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
       <main>
         <article className="pt-28 pb-16 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
-            <p className="text-sm font-semibold text-primary mb-3">EVLE-DEV</p>
+            <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
             <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-6">
               {page.heading}
             </h1>

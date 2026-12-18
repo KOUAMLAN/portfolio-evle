@@ -54,7 +54,7 @@ const Offers: React.FC = () => {
           className="bg-white border border-gray-100 rounded-2xl p-6 sm:p-8 shadow-sm"
         >
           <h3 className="text-xl font-heading font-bold text-secondary mb-6">
-            Méthode EVLE-DEV
+            Méthode EVLE-Création
           </h3>
           <ol className="grid md:grid-cols-2 gap-4">
             {METHOD.map((step, index) => (

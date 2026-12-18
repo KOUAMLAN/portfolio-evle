@@ -19,7 +19,7 @@ const About: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
-            EVLE-DEV
+            EVLE-Création
           </h2>
 
           <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
