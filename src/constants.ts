@@ -112,7 +112,7 @@ export const SERVICES = [
 
 "Amélioration de la visibilité locale et en ligne",
 
-"Outils d'analyse et de référencement, dont IONOS Gestionnaire de référencement IA",
+"Outils d'analyse et de référencement",
 
 "Maintenance et assistance technique"
 
@@ -153,7 +153,7 @@ export const OFFERS = [
     "Audit SEO",
     "Optimisation des pages",
     "Référencement local",
-    "Gestion des recommandations IONOS",
+    "Suivi des pages qui doivent générer des contacts",
     "Pages pensées pour les appels et les demandes de devis"
   ]
 },
@@ -186,7 +186,7 @@ export const METHOD = [
 
 "Tests et corrections : débogage, mobile, parcours et contrôles de sécurité adaptés.",
 
-"Référencement : bonnes pratiques SEO et recommandations IONOS pertinentes.",
+"Référencement : bonnes pratiques SEO sur les pages qui doivent générer des contacts.",
 
 "Publication ou remise en service : validation client, accès et documents convenus.",
 
