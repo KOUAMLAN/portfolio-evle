@@ -168,11 +168,12 @@ const Hero: React.FC = () => {
 
         </div>
 
-                <div className="md:w-1/2 w-full flex justify-center relative py-6 sm:py-10 md:py-0 overflow-hidden">
+                <div className="md:w-1/2 w-full flex justify-center relative py-6 sm:py-10 md:py-0">
 
           <div
             ref={frameRef}
             className="
+              hero-frame
               relative
               w-[18rem]
               h-[14rem]

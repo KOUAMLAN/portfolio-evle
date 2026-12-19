@@ -155,9 +155,22 @@ h1,h2,h3,h4,h5,h6{
   animation:oc-rise .55s ease both;
 }
 
-.oc-float,
+@keyframes hero-float{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-14px); }
+}
+
+.hero-frame{
+  animation:hero-float 4.5s ease-in-out infinite;
+}
+
+.oc-float{
+  animation:oc-float 3.2s ease-in-out infinite;
+}
+
 .oc-float-late{
-  animation:none;
+  animation:oc-float 3.2s ease-in-out infinite;
+  animation-delay:.7s;
 }
 
 main > section{
@@ -171,6 +184,8 @@ main > section{
 @media (prefers-reduced-motion:reduce){
   .oc-rise,
   .oc-float,
+  .oc-float-late,
+  .hero-frame,
   .oc-card,
   .oc-card:hover,
   main > section{
