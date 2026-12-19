@@ -1,7 +1,7 @@
 import React, { useLayoutEffect, useRef } from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
-import { PERSONAL_INFO, POSITIONING } from "../personal";
+import { PERSONAL_INFO } from "../personal";
 
 const Hero: React.FC = () => {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -50,13 +50,13 @@ const Hero: React.FC = () => {
 
 
             <span className="block text-primary mt-2">
-              grâce à un site adapté au mobile et à tous les écrans
+              grâce à un site adapté à tous les écrans
             </span>
 
           </h1>
 
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            {POSITIONING.draft}
+            EVLE-Création accompagne les commerçants dans la création et l’évolution de sites web pensés pour le mobile. À La Charité-sur-Loire et dans les environs, transformez les visites en appels, demandes de devis et ventes avec un site utile à votre activité.
           </p>
 
           <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
@@ -70,34 +70,36 @@ const Hero: React.FC = () => {
           </div>
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
-            Création, reprise, sécurité et maintenance
+            Création, reprise et maintenance de site web
           </h2>
 
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            {POSITIONING.means} Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.
-          </p>
-          <p className="text-sm sm:text-base font-semibold text-secondary max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise 250 € · Diagnostic ciblé 150 €
-          </p>
-          <p className="text-sm text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. Appelez pour confirmer le périmètre avant de vous engager.
+            Pour présenter votre commerce, vendre en ligne ou améliorer un site existant, profitez d’un accompagnement adapté à vos objectifs. La création de site internet et la création de site web sont pensées pour offrir une navigation claire sur ordinateur, tablette et mobile. Besoin d’une présentation efficace de vos services ? La création de site vitrine met en valeur votre activité et facilite la prise de contact.
           </p>
 
           <ul className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 space-y-1 text-left">
-            <li>Création de sites vitrines et boutiques e-commerce.</li>
-            <li>Développement de plateformes de formation en ligne.</li>
-            <li>Diagnostic ciblé pour voir ce qui bloque les appels.</li>
-            <li>Correction des erreurs et optimisation mobile.</li>
-            <li>Référencement naturel SEO.</li>
+            <li>Sites vitrines et boutiques e-commerce.</li>
+            <li>Reprise, réparation et sécurisation de site.</li>
+            <li>Optimisation mobile et référencement naturel SEO.</li>
             <li>Maintenance, sauvegardes et mises à jour.</li>
+            <li>Diagnostic ciblé pour identifier les obstacles aux appels et aux demandes de devis.</li>
           </ul>
 
-          <p className="text-base sm:text-lg font-semibold text-secondary max-w-lg mx-auto lg:mx-0 leading-relaxed bg-[#f3f0ff] rounded-2xl px-4 py-3">
-            Vous avez déjà un site internet ? Je peux aussi le reprendre, le réparer, le sécuriser et le faire évoluer.
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            Des tarifs transparents
+          </h2>
+          <p className="text-sm sm:text-base font-semibold text-secondary max-w-lg mx-auto lg:mx-0 leading-relaxed">
+            Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise à 250 € · Diagnostic ciblé à 150 €.
+          </p>
+          <p className="text-sm text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+            Chaque tarif précise les prestations incluses. Contactez EVLE-Création pour confirmer le périmètre de votre projet avant de vous engager.
           </p>
 
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            Parlons de votre site
+          </h2>
           <p className="text-sm font-semibold text-secondary">
-            Appelez le {PERSONAL_INFO.phone} maintenant. On parle de votre site tout de suite.
+            Appelez le {PERSONAL_INFO.phone} ou écrivez à {PERSONAL_INFO.email} pour demander un devis ou un diagnostic.
           </p>
 
 
