@@ -31,8 +31,8 @@ export const REALISATIONS: Realisation[] = [
     title: "Un site pour un artisan qui doit être appelé depuis le téléphone",
     audience: "Artisan",
     paragraphs: [
-      "Le client cherche le métier, vérifie la zone, puis appelle ou demande un devis. Le site met ces trois étapes sous les yeux, dès l’ouverture de la page.",
-      "Le site présente le métier et la ville, la liste des prestations, la zone d’intervention, un téléphone cliquable et un formulaire de devis.",
+      "Un artisan a besoin d’être trouvé, puis appelé. Le client lit le métier, vérifie la zone d’intervention, puis appelle ou demande un devis.",
+      "Le site présente le métier, la ville, les prestations et la zone d’intervention. Il comprend un téléphone cliquable et un formulaire de demande de devis. Il s’affiche sur ordinateur, tablette et smartphone.",
     ],
     points: [
       "Métier, ville et zone d’intervention",
@@ -48,8 +48,8 @@ export const REALISATIONS: Realisation[] = [
     title: "Un site pour un commerçant qui veut des demandes et des passages",
     audience: "Commerçant",
     paragraphs: [
-      "Le visiteur voit ce que le commerce propose, où il se trouve, et comment demander un renseignement ou une commande.",
-      "Le site présente le commerce, les produits ou les prestations, les horaires, un téléphone visible, et une demande de devis ou de commande.",
+      "Un commerçant a besoin que le visiteur voie ce que le commerce propose, où il se trouve, et comment demander un renseignement ou une commande.",
+      "Le site présente le commerce, les produits ou les prestations, et les horaires. Il comprend un téléphone visible et une demande de devis ou de commande. Il s’affiche sur ordinateur, tablette et smartphone.",
     ],
     points: [
       "Présentation du commerce",
@@ -57,6 +57,7 @@ export const REALISATIONS: Realisation[] = [
       "Horaires et moyen de venir ou d’appeler",
       "Téléphone visible",
       "Demande de devis ou de commande",
+      "Affichage ordinateur, tablette et smartphone",
       "Boutique à partir de 1 200 € si un catalogue est nécessaire",
     ],
   },
@@ -65,8 +66,8 @@ export const REALISATIONS: Realisation[] = [
     title: "Un site pour un restaurant qui veut des appels et des réservations",
     audience: "Restaurant",
     paragraphs: [
-      "Le client veut voir la carte, les horaires et le moyen de réserver ou d’appeler, surtout depuis un téléphone.",
-      "Le site présente le lieu, la carte ou les formules, les horaires, un téléphone cliquable et une demande de réservation.",
+      "Un restaurant a besoin que le client voie la carte, les horaires, et le moyen de réserver ou d’appeler, surtout depuis un téléphone.",
+      "Le site présente le lieu, la carte ou les formules, et les horaires. Il comprend un téléphone cliquable et une demande de réservation. Il s’affiche sur ordinateur, tablette et smartphone.",
     ],
     points: [
       "Présentation du restaurant",
@@ -82,15 +83,15 @@ export const REALISATIONS: Realisation[] = [
     title: "Un site pour un formateur qui veut des inscriptions",
     audience: "Formateur",
     paragraphs: [
-      "Le visiteur comprend la formation, le public et les dates, puis s’inscrit ou demande un renseignement.",
-      "Le site présente une page par formation, le programme, le public, les dates, un bouton d’inscription et un téléphone pour appeler.",
+      "Un formateur a besoin que le visiteur comprenne la formation, le public et les dates, puis s’inscrive ou demande un renseignement.",
+      "Le site présente une page par formation, avec le programme, le public et les dates. Il comprend un bouton d’inscription et un téléphone pour appeler. Il s’affiche sur ordinateur, tablette et smartphone.",
     ],
     points: [
       "Une page par formation",
       "Programme, public et dates",
       "Inscription ou demande de devis",
       "Téléphone pour appeler",
-      "Lecture claire sur téléphone",
+      "Affichage ordinateur, tablette et smartphone",
       "Plateforme de formation à partir de 1 290 €",
     ],
   },
@@ -99,8 +100,8 @@ export const REALISATIONS: Realisation[] = [
     title: "Un site déjà en ligne qui doit ramener des appels",
     audience: "TPE ou PME avec un site existant",
     paragraphs: [
-      "Le site existe, mais le téléphone est difficile à trouver, le formulaire ne se voit pas, ou la page est peu lisible sur mobile.",
-      "La reprise remet le téléphone et le formulaire en évidence, et améliore les pages importantes sur ordinateur, tablette et smartphone.",
+      "Le site est déjà en ligne, mais le téléphone est difficile à trouver, le formulaire ne se voit pas, ou la page est peu lisible sur mobile.",
+      "La reprise remet le téléphone et le formulaire en évidence. Elle améliore les pages importantes. Le site reste lisible sur ordinateur, tablette et smartphone.",
     ],
     points: [
       "Lecture du site actuel et des accès disponibles",
