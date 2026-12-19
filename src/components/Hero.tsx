@@ -135,6 +135,11 @@ const Hero: React.FC = () => {
             </a>
 
 
+            <a href="#realisations" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
+              Réalisations
+            </a>
+
+
           </div>
 
 

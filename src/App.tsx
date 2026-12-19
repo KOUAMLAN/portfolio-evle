@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import { SERVICE_PAGES } from './servicePages';
 
 const PriceStrip = lazy(() => import('./components/PriceStrip'));
+const Realisations = lazy(() => import('./components/Realisations'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const About = lazy(() => import('./components/About'));
 const Offers = lazy(() => import('./components/Offers'));
@@ -82,6 +83,9 @@ const App: React.FC = () => {
         event.preventDefault();
         setFoldStep(8);
         window.history.pushState({}, "", href);
+        window.requestAnimationFrame(() => {
+          document.querySelector(href)?.scrollIntoView();
+        });
         return;
       }
 
@@ -92,6 +96,7 @@ const App: React.FC = () => {
       window.history.pushState({}, "", `${url.pathname}${url.search}${url.hash}`);
       setPath(readPath());
       if (url.hash) {
+        setFoldStep(8);
         window.requestAnimationFrame(() => {
           document.querySelector(url.hash)?.scrollIntoView();
         });
@@ -142,6 +147,7 @@ const App: React.FC = () => {
             {foldStep >= 1 ? (
               <Suspense fallback={null}>
                 <PriceStrip />
+                <Realisations />
                 <About />
                 {foldStep >= 2 ? <Offers /> : null}
                 {foldStep >= 3 ? <Formateurs /> : null}

@@ -194,7 +194,7 @@ main > section{
   animation:none;
 }
 
-main > section:not(#hero):not(#tarifs-pages):not(#projects){
+main > section:not(#hero):not(#tarifs-pages):not(#realisations):not(#projects){
   content-visibility:auto;
   contain-intrinsic-size:auto 720px;
 }

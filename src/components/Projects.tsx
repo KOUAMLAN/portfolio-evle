@@ -110,11 +110,11 @@ const Projects: React.FC = () => {
 
           <div className="relative">
             <h2 className="text-3xl sm:text-4xl font-heading font-extrabold mb-4">
-              Projets
+              Projets techniques
             </h2>
 
             <p className="max-w-2xl mx-auto text-base sm:text-lg text-gray-600 leading-relaxed">
-              Des sites et applications déjà réalisés, avec une démo à ouvrir.
+              Des applications déjà réalisées, avec une démo à ouvrir.
             </p>
 
           </div>
