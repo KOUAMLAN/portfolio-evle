@@ -78,7 +78,7 @@ const QuoteForm: React.FC = () => {
       >
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un audit</h3>
         <p className="text-sm text-gray-600 mb-6">
-          Indiquez le site à vérifier : fonctionnement, sécurité, mobile et référencement.
+          Indiquez le site à vérifier : fonctionnement, sécurité, mobile et référencement. Le message part vers {PERSONAL_INFO.email}.
         </p>
         <div className="grid gap-4">
           <label className="grid gap-1 text-sm font-semibold text-secondary">

@@ -5,6 +5,7 @@ export type ServicePage = {
   heading: string;
   intro: string;
   points: string[];
+  sections?: { heading: string; text: string }[];
 };
 
 export const SERVICE_PAGES: ServicePage[] = [
@@ -92,16 +93,27 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/formation",
     title: "Plateforme de formation en ligne | EVLE-Création",
     description:
-      "Site de formation pour les formateurs : programmes, dates et inscription.",
-    heading: "Plateformes de formation",
+      "Plateforme de formation en ligne pour formateurs et organismes : programmes, dates, public et inscription.",
+    heading: "Plateforme de formation en ligne",
     intro:
-      "EVLE-Création présente les formations d’un formateur ou d’un organisme : programme, public, dates et inscription.",
+      "EVLE-Création construit la plateforme de formation en ligne d’un formateur indépendant ou d’un organisme. Le visiteur comprend le programme, le public, les dates, puis s’inscrit ou demande un devis.",
     points: [
-      "Pages par formation",
-      "Dates, modalités et public",
-      "Formulaire d’inscription",
-      "Lecture facile sur téléphone",
-      "Espace apprenant plus avancé défini dans le devis",
+      "Une page par formation : titre, programme, public et modalité",
+      "Dates des sessions et nombre de places",
+      "Inscription ou demande de renseignement",
+      "Lecture claire sur téléphone",
+      "Présentation de l’intervenant et de son expérience",
+      "Espace apprenant, paiement ou replay : chiffrés dans le devis, après vérification du besoin",
+    ],
+    sections: [
+      {
+        heading: "Pour qui",
+        text: "Formateurs indépendants, organismes de formation, coaches et enseignants qui vendent une session, un parcours ou une inscription.",
+      },
+      {
+        heading: "Ce que le visiteur fait",
+        text: "Il choisit une formation, lit le programme, vérifie la date, puis appelle, s’inscrit ou demande un devis. Le bouton d’appel reste le 07 46 19 64 09.",
+      },
     ],
   },
   {

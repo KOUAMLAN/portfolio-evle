@@ -174,6 +174,42 @@ export const OFFERS = [
 
 
 
+export const QUOTE_EXAMPLES = [
+  {
+    title: "Site vitrine",
+    from: "790 €",
+    detail: "Pages de l’activité, téléphone, formulaire de devis et affichage mobile.",
+  },
+  {
+    title: "Boutique TPE",
+    from: "1 490 €",
+    detail: "Catalogue, fiches, commande ou demande de devis.",
+  },
+  {
+    title: "Reprise d’un site",
+    from: "390 €",
+    detail: "Lecture d’un site WordPress, Wix, Shopify ou créé avec un outil d’IA, puis corrections convenues.",
+  },
+  {
+    title: "Audit",
+    from: "290 €",
+    detail: "Accès, formulaires, HTTPS et liste des corrections.",
+  },
+  {
+    title: "Maintenance",
+    from: "49 € / mois",
+    detail: "Contrôle des pages, corrections signalées et petites mises à jour.",
+  },
+  {
+    title: "Plateforme de formation en ligne",
+    from: "1 290 €",
+    detail: "Programmes, dates, public et inscription.",
+  },
+];
+
+export const REVIEW_URL =
+  "https://goshort.io/_32a7b1b7934d3b43c831eadc54a3925c";
+
 export const METHOD = [
 
 "Prise de contact : comprendre l'entreprise et son objectif (appels, devis, ventes ou inscriptions).",

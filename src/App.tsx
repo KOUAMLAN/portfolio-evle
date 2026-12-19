@@ -7,7 +7,9 @@ const ServicePage = lazy(() => import('./components/ServicePage'));
 
 const About = lazy(() => import('./components/About'));
 const Offers = lazy(() => import('./components/Offers'));
+const Formateurs = lazy(() => import('./components/Formateurs'));
 const Skills = lazy(() => import('./components/Skills'));
+const Reviews = lazy(() => import('./components/Reviews'));
 const Projects = lazy(() => import('./components/Projects'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
@@ -33,8 +35,10 @@ const App: React.FC = () => {
         <Suspense fallback={null}>
           <About />
           <Offers />
+          <Formateurs />
           <Skills />
           <Projects />
+          <Reviews />
           <Contact />
           <Footer />
           <AIChat />

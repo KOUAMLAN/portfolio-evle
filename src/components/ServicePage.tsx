@@ -17,6 +17,14 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               {page.heading}
             </h1>
             <p className="text-lg text-gray-600 leading-relaxed mb-8">{page.intro}</p>
+            {page.sections?.map((section) => (
+              <section key={section.heading} className="mb-8">
+                <h2 className="text-xl font-heading font-bold text-secondary mb-2">
+                  {section.heading}
+                </h2>
+                <p className="text-gray-600 leading-relaxed">{section.text}</p>
+              </section>
+            ))}
             <ul className="space-y-3 mb-10">
               {page.points.map((point) => (
                 <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">

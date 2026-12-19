@@ -44,9 +44,9 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 5. Tarifs / prix
       if (lower.includes('prix') || lower.includes('tarif') || lower.includes('budget') || lower.includes('combien')) {
         resolve(
-          "Les tarifs dépendent du type de projet, de sa complexité et de la durée de la mission. " +
-          "Evle s'aligne sur les pratiques habituelles des développeurs freelance en France et adapte son prix au besoin réel. " +
-          "Pour un montant précis, il est préférable de le contacter et de lui présenter votre projet."
+          "Des points de départ sont indiqués sur le site, par exemple un site vitrine à partir de 790 €. " +
+          "Le montant exact est écrit dans le devis, après lecture du besoin. " +
+          "Appelez le 07 46 19 64 09 ou écrivez à williams@evle-dev.fr."
         );
         return;
       }

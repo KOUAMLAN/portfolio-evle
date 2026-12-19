@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { OFFERS, METHOD } from "../constants";
+import { OFFERS, METHOD, QUOTE_EXAMPLES } from "../constants";
 
 const Offers: React.FC = () => {
   return (
@@ -45,6 +45,24 @@ const Offers: React.FC = () => {
               </ul>
             </motion.article>
           ))}
+        </div>
+
+        <div id="tarifs" className="scroll-mt-28 mb-16">
+          <h3 className="text-xl font-heading font-bold text-secondary mb-3 text-center">
+            Exemples de devis
+          </h3>
+          <p className="text-gray-600 text-sm text-center max-w-2xl mx-auto mb-8 leading-relaxed">
+            Points de départ. Le devis écrit après l’échange indique le prix exact, les pages et le délai.
+          </p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {QUOTE_EXAMPLES.map((example) => (
+              <article key={example.title} className="border border-gray-100 rounded-2xl p-5 shadow-sm">
+                <h4 className="font-bold text-secondary">{example.title}</h4>
+                <p className="text-primary font-bold text-lg mt-2">À partir de {example.from}</p>
+                <p className="text-sm text-gray-600 mt-2 leading-relaxed">{example.detail}</p>
+              </article>
+            ))}
+          </div>
         </div>
 
         <motion.div
