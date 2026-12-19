@@ -346,7 +346,7 @@ embedDemo:false,
 
 
 image:
-"/image/home-banner.png"
+"/image/projet-kasa.png"
 
 
 },
@@ -428,7 +428,7 @@ embedDemo:false,
 
 
 image:
-"/image/bank-tree.jpeg"
+"/image/projet-argent.png"
 
 
 },
@@ -511,7 +511,7 @@ embedDemo:false,
 
 
 image:
-"/image/image-source-1.png"
+"/image/projet-ohmyfood.png"
 
 
 },
@@ -599,7 +599,7 @@ embedDemo:false,
 
 
 image:
-"/image/_Header.png"
+"/image/projet-nina.png"
 
 
 }
