@@ -18,7 +18,7 @@ const AIChat = lazy(() => import('./components/AIChat'));
 
 const HOME_TITLE = "EVLE-Création | création de site internet, création de site web, création de site vitrine";
 const HOME_DESCRIPTION =
-  "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans. Création, reprise, sécurité et maintenance.";
+  "EVLE-Création : création de site internet, création de site web et création de site vitrine pour plus d’appels et de devis. Appelez le 07 46 19 64 09.";
 
 function readPath() {
   return window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";
@@ -30,6 +30,8 @@ function setMeta(title: string, description: string, path: string) {
   if (descriptionTag) descriptionTag.setAttribute("content", description);
   const ogTitle = document.querySelector('meta[property="og:title"]');
   if (ogTitle) ogTitle.setAttribute("content", title);
+  const ogDescription = document.querySelector('meta[property="og:description"]');
+  if (ogDescription) ogDescription.setAttribute("content", description);
   const canonical = document.querySelector('link[rel="canonical"]');
   const url = path === "/" ? "https://evle-dev.fr/" : `https://evle-dev.fr${path}/`;
   if (canonical) canonical.setAttribute("href", url);
