@@ -1,7 +1,6 @@
 import React, { useLayoutEffect, useRef } from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
-import Phone from "lucide-react/dist/esm/icons/phone";
 import { PERSONAL_INFO } from "../personal";
 
 const Hero: React.FC = () => {
@@ -53,10 +52,6 @@ const Hero: React.FC = () => {
             </a>
             <a href="#audit" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold whitespace-nowrap">
               Demander un audit
-            </a>
-            <a href={PERSONAL_INFO.phoneHref} className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap">
-              <Phone className="mr-2" size={18} aria-hidden="true" />
-              Appeler le {PERSONAL_INFO.phone}
             </a>
           </div>
 
