@@ -16,7 +16,7 @@ const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
 
-const HOME_TITLE = "EVLE-Création – Sites pour plus d’appels, de devis et de ventes sur tous les écrans";
+const HOME_TITLE = "EVLE-Création | création de site internet, création de site web, création de site vitrine";
 const HOME_DESCRIPTION =
   "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans. Création, reprise, sécurité et maintenance.";
 
@@ -28,6 +28,8 @@ function setMeta(title: string, description: string, path: string) {
   document.title = title;
   const descriptionTag = document.querySelector('meta[name="description"]');
   if (descriptionTag) descriptionTag.setAttribute("content", description);
+  const ogTitle = document.querySelector('meta[property="og:title"]');
+  if (ogTitle) ogTitle.setAttribute("content", title);
   const canonical = document.querySelector('link[rel="canonical"]');
   const url = path === "/" ? "https://evle-dev.fr/" : `https://evle-dev.fr${path}/`;
   if (canonical) canonical.setAttribute("href", url);
