@@ -1,7 +1,7 @@
 import React, { useLayoutEffect, useRef } from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
-import { PERSONAL_INFO } from "../personal";
+import { PERSONAL_INFO, POSITIONING } from "../personal";
 
 const Hero: React.FC = () => {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -37,7 +37,7 @@ const Hero: React.FC = () => {
 
 
           <p className="text-base sm:text-lg font-semibold text-secondary">
-            EVLE-Création accompagne les TPE, PME, artisans, commerçants et formateurs.
+            EVLE-Création
           </p>
 
 
@@ -45,15 +45,19 @@ const Hero: React.FC = () => {
           <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center md:text-left break-words text-[1.3rem] sm:text-3xl md:text-5xl">
 
             <span className="block">
-              EVLE-Création
+              Plus d’appels, de devis et de ventes
             </span>
 
 
             <span className="block text-primary mt-2">
-              Création, sécurité et maintenance de plateformes web
+              grâce à un site adapté au mobile
             </span>
 
           </h1>
+
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
+            {POSITIONING.draft}
+          </p>
 
           <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center md:justify-start">
             <a href="#devis" className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] shadow-md text-base font-bold whitespace-nowrap">
@@ -66,14 +70,11 @@ const Hero: React.FC = () => {
           </div>
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
-            Votre partenaire numérique pour les TPE, PME, commerçants, artisans et formateurs
+            Création, reprise, sécurité et maintenance
           </h2>
 
-
-
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
-            Nous créons, reprenons, sécurisons et entretenons vos sites Internet et plateformes professionnelles.
-            Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.
+            {POSITIONING.means} Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.
           </p>
           <p className="text-sm sm:text-base font-semibold text-secondary max-w-lg mx-auto md:mx-0 leading-relaxed">
             Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise 250 € · Diagnostic ciblé 150 €

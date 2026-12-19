@@ -15,9 +15,9 @@ const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
 
-const HOME_TITLE = "EVLE-Création – Création, sécurité et maintenance de plateformes web";
+const HOME_TITLE = "EVLE-Création – Sites mobiles pour plus d’appels, de devis et de ventes";
 const HOME_DESCRIPTION =
-  "Site absent, site qui ne génère pas de contacts, pages lentes ou peu sûres : EVLE-Création crée, reprend, répare, sécurise et fait évoluer le site des TPE, PME, artisans, commerçants et formateurs.";
+  "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile. Création, reprise, sécurité et maintenance.";
 
 function readPath() {
   return window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";

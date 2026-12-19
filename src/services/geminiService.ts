@@ -6,8 +6,8 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 1. Bonjour / accueil
       if (lower === '' || lower === 'bonjour' || lower.includes('salut') || lower.includes('hello')) {
         resolve(
-          "Bonjour et bienvenue sur le portfolio d'Evle Kouamlan. " +
-          "Je peux répondre à vos questions sur ses compétences, ses projets, son expérience et la façon dont il travaille."
+          "Bonjour et bienvenue chez EVLE-Création. " +
+          "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile."
         );
         return;
       }
@@ -55,16 +55,16 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 6. Contact
       if (lower.includes('contact') || lower.includes('email') || lower.includes('mail') || lower.includes('joindre')) {
         resolve(
-          "Pour le contacter, vous pouvez utiliser les liens indiqués sur ce portfolio, " +
-          "par exemple son profil GitHub ou LinkedIn, ou le moyen de contact mentionné dans la section dédiée."
+          "Appelez le 07 46 19 64 09, ou écrivez à williams@evle-dev.fr. " +
+          "On parle de votre site tout de suite."
         );
         return;
       }
 
       // 7. Question générale
       resolve(
-        "Je suis l'assistant d'Evle Kouamlan. Vous pouvez me poser des questions sur ses compétences, ses projets, " +
-        "son parcours ou ses tarifs, et je vous donnerai des informations pour vous aider à mieux le connaître."
+        "Je suis l’assistant d’EVLE-Création. Vous pouvez me poser des questions sur la création, la reprise, " +
+        "la sécurité, la maintenance ou les tarifs. Pour un devis, appelez le 07 46 19 64 09."
       );
     }, 1200); // délai réaliste
   });

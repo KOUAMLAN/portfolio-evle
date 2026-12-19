@@ -59,7 +59,7 @@ export const ABOUT_DATA = {
 
 act1_identity:
 
-"EVLE-Création accompagne les artisans, commerçants, indépendants, TPE, PME et formateurs dans la création et l'amélioration de leurs sites Internet.",
+"J’aide les artisans, commerçants, TPE, PME et formateurs à créer, reprendre et faire évoluer des sites web adaptés au mobile, conçus pour transformer les visites en appels, demandes de devis, inscriptions et ventes. De la création à la maintenance, je garde leur outil numérique fiable et utile à leur activité.",
 
 
 
@@ -83,7 +83,7 @@ act4_impact:
 
 act5_approach:
 
-"L'objectif est un site professionnel, fonctionnel et visible, conçu pour faciliter les contacts avec vos futurs clients.",
+"La création, la reprise, la sécurité et la maintenance sont les moyens d’obtenir plus d’appels, de demandes de devis et de ventes.",
 
 
 
@@ -603,7 +603,7 @@ title:
 
 
 content:
-"Création, sécurité et maintenance de plateformes web pour les TPE, PME, artisans, commerçants et formateurs. Un site déjà en ligne peut aussi être repris, réparé, sécurisé et fait évoluer.",
+"J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile. Création, reprise, sécurité et maintenance.",
 
 
 link:
