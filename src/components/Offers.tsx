@@ -22,7 +22,7 @@ const Offers: React.FC = () => {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6 mb-16">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-10 mb-20">
           {OFFERS.map((offer, index) => (
             <motion.article
               key={offer.id}
@@ -30,7 +30,7 @@ const Offers: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ delay: index * 0.08 }}
-              className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm"
+              className="oc-card bg-white border border-gray-100 rounded-3xl p-8 shadow-sm"
             >
               <h3 className="text-lg font-bold text-secondary mb-4">
                 {offer.title}

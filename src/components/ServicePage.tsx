@@ -10,22 +10,22 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
     <div className="min-h-screen bg-white text-secondary font-sans">
       <Navbar />
       <main>
-        <article className="pt-28 pb-16 px-4 sm:px-6 lg:px-8">
+        <article className="pt-32 pb-24 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
-            <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
-            <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-6">
+            <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
+            <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-8 leading-tight">
               {page.heading}
             </h1>
-            <p className="text-lg text-gray-600 leading-relaxed mb-8">{page.intro}</p>
+            <p className="text-lg text-gray-600 leading-8 mb-12">{page.intro}</p>
             {page.sections?.map((section) => (
-              <section key={section.heading} className="mb-8">
-                <h2 className="text-xl font-heading font-bold text-secondary mb-2">
+              <section key={section.heading} className="mb-12">
+                <h2 className="text-2xl font-heading font-bold text-secondary mb-4">
                   {section.heading}
                 </h2>
-                <p className="text-gray-600 leading-relaxed">{section.text}</p>
+                <p className="text-gray-600 leading-8">{section.text}</p>
               </section>
             ))}
-            <ul className="space-y-3 mb-10">
+            <ul className="space-y-5 mb-14">
               {page.points.map((point) => (
                 <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
                   <span className="text-primary" aria-hidden="true">•</span>
@@ -33,7 +33,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </li>
               ))}
             </ul>
-            <div className="flex flex-col sm:flex-row gap-3">
+            <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="/#devis"
                 className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary"

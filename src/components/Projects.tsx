@@ -135,7 +135,8 @@ const Projects: React.FC = () => {
             grid
             grid-cols-1
             md:grid-cols-2
-            gap-8
+            gap-12
+            lg:gap-16
             w-full
           "
         >
@@ -169,20 +170,20 @@ const Projects: React.FC = () => {
               }}
 
               className="
+                oc-card
                 bg-white
-                rounded-xl
-                overflow-hidden
-                shadow-lg
+                rounded-3xl
+                shadow-md
                 border
                 border-gray-100
-                hover:shadow-2xl
-                transition-all
-                duration-300
                 flex
                 flex-col
                 h-full
                 group
                 min-w-0
+                p-4
+                sm:p-6
+                gap-6
               "
 
             >
@@ -200,6 +201,7 @@ const Projects: React.FC = () => {
                   w-full
                   aspect-video
                   overflow-hidden
+                  rounded-2xl
                   bg-gray-200
                   text-left
                   focus:outline-none
@@ -241,9 +243,11 @@ const Projects: React.FC = () => {
                   className="
                     absolute
                     inset-0
-                    bg-black/40
-                    group-hover:bg-black/50
-                    transition-colors
+                    bg-black/35
+                    opacity-0
+                    group-hover:opacity-100
+                    transition-opacity
+                    duration-300
                     flex
                     items-center
                     justify-center
@@ -311,11 +315,11 @@ const Projects: React.FC = () => {
               </button>
                             <div
                 className="
-                  p-4
-                  sm:p-6
+                  pt-2
                   flex-1
                   flex
                   flex-col
+                  gap-4
                   min-w-0
                 "
               >
@@ -337,9 +341,9 @@ const Projects: React.FC = () => {
 
                   <h3
                     className="
-                      text-xl
+                      text-2xl
                       font-bold
-                      mb-1
+                      leading-snug
                       text-secondary
                       group-hover:text-primary
                       transition-colors
@@ -359,9 +363,9 @@ const Projects: React.FC = () => {
 
                 <p
                   className="
-                    text-xs
+                    text-sm
                     text-gray-600
-                    mb-3
+                    leading-relaxed
                   "
                 >
 
@@ -415,10 +419,9 @@ const Projects: React.FC = () => {
                 <p
                   className="
                     text-gray-600
-                    mb-4
                     flex-grow
-                    text-sm
-                    leading-relaxed
+                    text-base
+                    leading-7
                     break-words
                   "
                 >

@@ -21,7 +21,7 @@ const Hero: React.FC = () => {
       id="hero"
       className="min-h-[100dvh] flex items-center pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col-reverse md:flex-row items-center gap-8 sm:gap-12">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-10 sm:py-16 w-full box-border flex flex-col-reverse md:flex-row items-center gap-14 sm:gap-16 lg:gap-24">
 
 
         <div className="md:w-1/2 w-full min-w-0 text-center md:text-left space-y-4 sm:space-y-6">
