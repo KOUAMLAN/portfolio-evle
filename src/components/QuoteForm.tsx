@@ -1,10 +1,30 @@
 import React, { useState } from "react";
 import { PERSONAL_INFO } from "../personal";
 
-function sendMail(subject: string, lines: string[], markSent: () => void) {
-  const body = encodeURIComponent(lines.join("\n"));
-  window.location.href = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(subject)}&body=${body}`;
-  markSent();
+async function sendMail(subject: string, fields: Record<string, string>) {
+  const response = await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Accept: "application/json",
+    },
+    body: JSON.stringify({
+      _subject: subject,
+      _template: "table",
+      _captcha: "false",
+      ...fields,
+    }),
+  });
+  const data = (await response.json()) as { success?: string | boolean; message?: string };
+  const ok = data.success === true || data.success === "true";
+  if (!response.ok || !ok) {
+    const raw = data.message || "";
+    if (/activat/i.test(raw)) {
+      throw new Error(`Le formulaire doit d’abord être activé. Un e-mail a été envoyé à ${PERSONAL_INFO.email}. Ouvrez-le, cliquez sur Activer, puis renvoyez le formulaire.`);
+    }
+    throw new Error(raw || "Le message n’a pas pu partir.");
+  }
+  return data.message || "";
 }
 
 const fieldClass = "font-normal border border-gray-300 rounded-lg px-3 py-2";
@@ -22,6 +42,9 @@ const QuoteForm: React.FC = () => {
   const [devisErrors, setDevisErrors] = useState<FieldErrors>({});
   const [auditErrors, setAuditErrors] = useState<FieldErrors>({});
   const [callErrors, setCallErrors] = useState<FieldErrors>({});
+  const [devisSendError, setDevisSendError] = useState("");
+  const [auditSendError, setAuditSendError] = useState("");
+  const [callSendError, setCallSendError] = useState("");
 
   return (
     <div className="mt-10 grid gap-8 max-w-xl mx-auto text-left">
@@ -29,9 +52,10 @@ const QuoteForm: React.FC = () => {
         id="devis"
         noValidate
         className="scroll-mt-28 bg-white border border-gray-200 rounded-2xl p-5 sm:p-8 shadow-sm"
-        onSubmit={(event) => {
+        onSubmit={async (event) => {
           event.preventDefault();
-          const data = new FormData(event.currentTarget);
+          const form = event.currentTarget;
+          const data = new FormData(form);
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
             email: requiredMessage(String(data.get("email") || ""), "L’e-mail"),
@@ -43,19 +67,26 @@ const QuoteForm: React.FC = () => {
           }
           setDevisErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
-          sendMail("EVLE-Création — Demande de devis", [
-            "Demande : devis",
-            `Nom : ${String(data.get("nom") || "")}`,
-            `E-mail : ${String(data.get("email") || "")}`,
-            `Activité : ${String(data.get("activite") || "")}`,
-            "",
-            String(data.get("message") || ""),
-          ], () => setDevisSent(true));
+          setDevisSendError("");
+          try {
+            await sendMail("EVLE-Création — Demande de devis", {
+              Demande: "devis",
+              Nom: String(data.get("nom") || ""),
+              Email: String(data.get("email") || ""),
+              Activité: String(data.get("activite") || ""),
+              Projet: String(data.get("message") || ""),
+              _replyto: String(data.get("email") || ""),
+            });
+            setDevisSent(true);
+            form.reset();
+          } catch (error) {
+            setDevisSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
+          }
         }}
       >
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un devis</h3>
         <p className="text-sm text-gray-700 mb-6">
-          Décrivez le site à créer ou à reprendre. Le message part vers {PERSONAL_INFO.email}.
+          Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. Décrivez le projet. Le message part vers {PERSONAL_INFO.email}.
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">
@@ -81,7 +112,8 @@ const QuoteForm: React.FC = () => {
           <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">
             Envoyer le devis
           </button>
-          {devisSent && <p className="text-sm text-gray-700" role="status">Votre messagerie s’ouvre avec la demande de devis.</p>}
+          {devisSent && <p className="text-sm text-gray-700" role="status">La demande de devis est partie vers {PERSONAL_INFO.email}.</p>}
+          {devisSendError && <p className="text-sm text-red-700" role="alert">{devisSendError}</p>}
         </div>
       </form>
 
@@ -89,9 +121,10 @@ const QuoteForm: React.FC = () => {
         id="audit"
         noValidate
         className="scroll-mt-28 bg-white border border-gray-200 rounded-2xl p-5 sm:p-8 shadow-sm"
-        onSubmit={(event) => {
+        onSubmit={async (event) => {
           event.preventDefault();
-          const data = new FormData(event.currentTarget);
+          const form = event.currentTarget;
+          const data = new FormData(form);
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
             email: requiredMessage(String(data.get("email") || ""), "L’e-mail"),
@@ -103,19 +136,30 @@ const QuoteForm: React.FC = () => {
           }
           setAuditErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
-          sendMail("EVLE-Création — Demande d'audit", [
-            "Demande : audit",
-            `Nom : ${String(data.get("nom") || "")}`,
-            `E-mail : ${String(data.get("email") || "")}`,
-            `Adresse du site : ${String(data.get("site") || "")}`,
-            "",
-            String(data.get("probleme") || ""),
-          ], () => setAuditSent(true));
+          setAuditSendError("");
+          try {
+            await sendMail("EVLE-Création — Demande de diagnostic ciblé", {
+              Demande: "diagnostic ciblé",
+              Nom: String(data.get("nom") || ""),
+              Email: String(data.get("email") || ""),
+              Site: String(data.get("site") || ""),
+              Problème: String(data.get("probleme") || ""),
+              _replyto: String(data.get("email") || ""),
+            });
+            setAuditSent(true);
+            form.reset();
+          } catch (error) {
+            setAuditSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
+          }
         }}
       >
-        <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un audit</h3>
+        <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un diagnostic ciblé — 150 €</h3>
         <p className="text-sm text-gray-700 mb-6">
-          Indiquez le site à vérifier : fonctionnement, sécurité, mobile et référencement. Le message part vers {PERSONAL_INFO.email}.
+          Le diagnostic ciblé à 150 € sert à voir pourquoi le site n’attire pas d’appels.
+          Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections.
+          Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.
+          Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.
+          Appelez le {PERSONAL_INFO.phone} tout de suite, ou indiquez le site ci-dessous. Le message part vers {PERSONAL_INFO.email}.
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">
@@ -139,9 +183,10 @@ const QuoteForm: React.FC = () => {
             {auditErrors.probleme && <p id="audit-probleme-erreur" className="font-normal text-red-700">{auditErrors.probleme}</p>}
           </div>
           <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">
-            Envoyer l’audit
+            Envoyer le diagnostic
           </button>
-          {auditSent && <p className="text-sm text-gray-700" role="status">Votre messagerie s’ouvre avec la demande d’audit.</p>}
+          {auditSent && <p className="text-sm text-gray-700" role="status">La demande de diagnostic est partie vers {PERSONAL_INFO.email}.</p>}
+          {auditSendError && <p className="text-sm text-red-700" role="alert">{auditSendError}</p>}
         </div>
       </form>
 
@@ -149,9 +194,10 @@ const QuoteForm: React.FC = () => {
         id="appel"
         noValidate
         className="scroll-mt-28 bg-[#1A1A1A] text-white rounded-2xl p-5 sm:p-8 shadow-sm"
-        onSubmit={(event) => {
+        onSubmit={async (event) => {
           event.preventDefault();
-          const data = new FormData(event.currentTarget);
+          const form = event.currentTarget;
+          const data = new FormData(form);
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
             telephone: requiredMessage(String(data.get("telephone") || ""), "Le numéro à appeler"),
@@ -159,12 +205,19 @@ const QuoteForm: React.FC = () => {
           };
           setCallErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
-          sendMail("EVLE-Création — Demande d'appel", [
-            "Demande : appel",
-            `Nom : ${String(data.get("nom") || "")}`,
-            `Téléphone à appeler : ${String(data.get("telephone") || "")}`,
-            `Moment : ${String(data.get("moment") || "")}`,
-          ], () => setCallSent(true));
+          setCallSendError("");
+          try {
+            await sendMail("EVLE-Création — Demande d'appel", {
+              Demande: "appel",
+              Nom: String(data.get("nom") || ""),
+              Téléphone: String(data.get("telephone") || ""),
+              Moment: String(data.get("moment") || ""),
+            });
+            setCallSent(true);
+            form.reset();
+          } catch (error) {
+            setCallSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
+          }
         }}
       >
         <h3 className="text-xl font-heading font-bold mb-2">Appeler</h3>
@@ -191,7 +244,8 @@ const QuoteForm: React.FC = () => {
           <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-white text-secondary font-semibold">
             Demander l’appel
           </button>
-          {callSent && <p className="text-sm text-white" role="status">Votre messagerie s’ouvre avec la demande d’appel.</p>}
+          {callSent && <p className="text-sm text-white" role="status">La demande d’appel est partie vers {PERSONAL_INFO.email}.</p>}
+          {callSendError && <p className="text-sm text-red-200" role="alert">{callSendError}</p>}
         </div>
       </form>
     </div>

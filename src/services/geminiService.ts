@@ -44,9 +44,10 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 5. Tarifs / prix
       if (lower.includes('prix') || lower.includes('tarif') || lower.includes('budget') || lower.includes('combien')) {
         resolve(
-          "Des points de départ sont indiqués sur le site, par exemple un site vitrine à partir de 790 €. " +
-          "Le montant exact est écrit dans le devis, après lecture du besoin. " +
-          "Appelez le 07 46 19 64 09 ou écrivez à williams@evle-dev.fr."
+          "Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €. " +
+          "Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. " +
+          "Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. " +
+          "Appelez le 07 46 19 64 09 maintenant, ou écrivez à williams@evle-dev.fr."
         );
         return;
       }

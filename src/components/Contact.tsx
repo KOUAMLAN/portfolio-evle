@@ -191,9 +191,9 @@ const Contact: React.FC = () => {
 
         >
 
-          Décrivez votre activité et l&apos;objectif du site : appels, devis,
-          réservations, inscriptions ou ventes. EVLE-Création étudie le projet
-          et vous répond avec une proposition adaptée.
+          Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
+          Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. Appelez-moi maintenant : il vous faut
+          un site qui convertit vos visiteurs en clients. Appelez le {PERSONAL_INFO.phone} maintenant, on en parle tout de suite.
 
         </motion.p>
 

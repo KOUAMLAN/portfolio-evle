@@ -1,7 +1,10 @@
 
 import React from 'react';
 import { ABOUT_DATA, SERVICES } from '../constants';
-import { BookOpen, Code, Lightbulb, Rocket } from 'lucide-react';
+import BookOpen from 'lucide-react/dist/esm/icons/book-open';
+import Code from 'lucide-react/dist/esm/icons/code';
+import Lightbulb from 'lucide-react/dist/esm/icons/lightbulb';
+import Rocket from 'lucide-react/dist/esm/icons/rocket';
 import { motion } from 'framer-motion';
 
 const About: React.FC = () => {

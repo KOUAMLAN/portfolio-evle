@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
-import {
-  ExternalLink,
-  Github,
-  TrendingUp,
-  CheckCircle2,
-  Play
-} from 'lucide-react';
+import ExternalLink from 'lucide-react/dist/esm/icons/external-link';
+import Github from 'lucide-react/dist/esm/icons/github';
+import TrendingUp from 'lucide-react/dist/esm/icons/trending-up';
+import CheckCircle2 from 'lucide-react/dist/esm/icons/check-circle-2';
+import Play from 'lucide-react/dist/esm/icons/play';
 
 import { PROJECTS } from '../constants';
 import { Project, hasLiveDemo } from '../types';
@@ -201,7 +199,7 @@ const Projects: React.FC = () => {
                   aspect-video
                   overflow-hidden
                   rounded-2xl
-                  bg-gray-200
+                  bg-white
                   text-left
                   focus-visible:ring-2
                   focus-visible:ring-primary
@@ -217,6 +215,10 @@ const Projects: React.FC = () => {
 
                   alt=""
 
+                  width={800}
+
+                  height={450}
+
                   className="
                     w-full
                     h-full
@@ -227,7 +229,7 @@ const Projects: React.FC = () => {
                     group-hover:scale-110
                   "
 
-                  loading="lazy"
+                  loading="eager"
 
                   onError={handleImageError}
 

@@ -49,17 +49,30 @@ const Offers: React.FC = () => {
 
         <div id="tarifs" className="scroll-mt-28 mb-16">
           <h3 className="text-xl font-heading font-bold text-secondary mb-3 text-center">
-            Exemples de devis
+            Tarifs
           </h3>
           <p className="text-gray-600 text-sm text-center max-w-2xl mx-auto mb-8 leading-relaxed">
-            Points de départ. Le devis écrit après l’échange indique le prix exact, les pages et le délai.
+            Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
+            Chaque tarif dit ce qui est inclus et ce qui ne l’est pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. Le devis écrit après l’échange confirme les pages et le délai.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {QUOTE_EXAMPLES.map((example) => (
               <article key={example.title} className="border border-gray-100 rounded-2xl p-5 shadow-sm">
                 <h4 className="font-bold text-secondary">{example.title}</h4>
-                <p className="text-primary font-bold text-lg mt-2">À partir de {example.from}</p>
+                <p className="text-primary font-bold text-lg mt-2">{example.price}</p>
                 <p className="text-sm text-gray-600 mt-2 leading-relaxed">{example.detail}</p>
+                <p className="text-sm font-semibold text-secondary mt-4">Inclus</p>
+                <ul className="mt-2 space-y-1 text-sm text-gray-700 leading-relaxed">
+                  {example.included.map((line) => (
+                    <li key={line}>• {line}</li>
+                  ))}
+                </ul>
+                <p className="text-sm font-semibold text-secondary mt-4">Non inclus</p>
+                <ul className="mt-2 space-y-1 text-sm text-gray-600 leading-relaxed">
+                  {example.excluded.map((line) => (
+                    <li key={line}>• {line}</li>
+                  ))}
+                </ul>
               </article>
             ))}
           </div>

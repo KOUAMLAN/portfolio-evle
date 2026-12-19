@@ -1,9 +1,7 @@
-import BookOpen from "lucide-react/dist/esm/icons/book-open";
-import Users from "lucide-react/dist/esm/icons/users";
-import Code from "lucide-react/dist/esm/icons/code";
 import { PERSONAL_INFO } from "./personal";
 
 export { PERSONAL_INFO };
+export { PAGE_PRICES, QUOTE_EXAMPLES } from "./prices";
 
 import {
   Project,
@@ -29,7 +27,7 @@ export const BACKLINKS: Backlink[] = [
 {
   name:"OpenClassrooms",
   url:"https://openclassrooms.com/fr/account",
-  icon:BookOpen,
+  icon:null,
   label:"Mon profil formation"
 },
 
@@ -37,7 +35,7 @@ export const BACKLINKS: Backlink[] = [
 {
   name:"React Lyon",
   url:"https://www.meetup.com/fr-FR/react-lyon/",
-  icon:Users,
+  icon:null,
   label:"Communauté développeurs Lyon"
 },
 
@@ -45,7 +43,7 @@ export const BACKLINKS: Backlink[] = [
 {
   name:"Portail Freelance",
   url:"https://www.portail-autoentrepreneur.fr/",
-  icon:Code,
+  icon:null,
   label:"Ressources freelance"
 }
 
@@ -67,7 +65,7 @@ act1_identity:
 
 act2_journey:
 
-"Chaque site est construit autour d'un objectif commercial précis : appels, demandes de devis, réservations, inscriptions ou ventes. Un meilleur référencement ne suffit pas s'il ne produit pas de contacts.",
+"Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.",
 
 
 
@@ -91,7 +89,7 @@ act5_approach:
 
 act6_ambition:
 
-"Contactez EVLE-Création pour étudier votre projet et demander un devis."
+"Appelez le 07 46 19 64 09 maintenant. On parle de votre site tout de suite, pour que vos visiteurs deviennent des clients plus vite."
 
 
 };
@@ -150,7 +148,7 @@ export const OFFERS = [
   id: "seo",
   title: "Référencement et visibilité",
   items: [
-    "Audit SEO",
+    "Diagnostic des pages qui doivent générer des contacts",
     "Optimisation des pages",
     "Référencement local",
     "Suivi des pages qui doivent générer des contacts",
@@ -173,39 +171,6 @@ export const OFFERS = [
 ];
 
 
-
-export const QUOTE_EXAMPLES = [
-  {
-    title: "Site vitrine",
-    from: "790 €",
-    detail: "Pages de l’activité, téléphone, formulaire de devis et affichage mobile.",
-  },
-  {
-    title: "Boutique TPE",
-    from: "1 490 €",
-    detail: "Catalogue, fiches, commande ou demande de devis.",
-  },
-  {
-    title: "Reprise d’un site",
-    from: "390 €",
-    detail: "Lecture d’un site WordPress, Wix, Shopify ou créé avec un outil d’IA, puis corrections convenues.",
-  },
-  {
-    title: "Audit",
-    from: "290 €",
-    detail: "Accès, formulaires, HTTPS et liste des corrections.",
-  },
-  {
-    title: "Maintenance",
-    from: "49 € / mois",
-    detail: "Contrôle des pages, corrections signalées et petites mises à jour.",
-  },
-  {
-    title: "Plateforme de formation en ligne",
-    from: "1 290 €",
-    detail: "Programmes, dates, public et inscription.",
-  },
-];
 
 export const REVIEW_URL =
   "https://goshort.io/_32a7b1b7934d3b43c831eadc54a3925c";
@@ -346,7 +311,7 @@ embedDemo:false,
 
 
 image:
-"/image/projet-kasa.png"
+"/image/projet-kasa.jpg"
 
 
 },
@@ -428,7 +393,7 @@ embedDemo:false,
 
 
 image:
-"/image/projet-argent.png"
+"/image/projet-argent.jpg?v=2"
 
 
 },
@@ -511,7 +476,7 @@ embedDemo:false,
 
 
 image:
-"/image/projet-ohmyfood.png"
+"/image/projet-ohmyfood.jpg?v=2"
 
 
 },
@@ -599,7 +564,7 @@ embedDemo:false,
 
 
 image:
-"/image/projet-nina.png"
+"/image/projet-nina.jpg"
 
 
 }

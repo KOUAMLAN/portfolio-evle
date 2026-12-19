@@ -1,12 +1,10 @@
 
 import React from 'react';
-import {
-  Gauge,
-  Eye,
-  MousePointerClick,
-  Search,
-  Smartphone
-} from 'lucide-react';
+import Gauge from 'lucide-react/dist/esm/icons/gauge';
+import Eye from 'lucide-react/dist/esm/icons/eye';
+import MousePointerClick from 'lucide-react/dist/esm/icons/mouse-pointer-click';
+import Search from 'lucide-react/dist/esm/icons/search';
+import Smartphone from 'lucide-react/dist/esm/icons/smartphone';
 
 import { ProjectGains as Gains } from '../types';
 

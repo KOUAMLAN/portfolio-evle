@@ -19,7 +19,13 @@ function servicePages(): Plugin {
     closeBundle() {
       const indexPath = path.resolve(rootDir, "dist/index.html");
       if (!fs.existsSync(indexPath)) return;
-      const index = fs.readFileSync(indexPath, "utf8");
+      let index = fs.readFileSync(indexPath, "utf8");
+      const cssMatch = index.match(/<link rel="stylesheet"[^>]*href="\/assets\/([^"]+\.css)"[^>]*>/);
+      if (cssMatch) {
+        const css = fs.readFileSync(path.resolve(rootDir, "dist/assets", cssMatch[1]), "utf8");
+        index = index.replace(cssMatch[0], `<style>${css}</style>`);
+        fs.writeFileSync(indexPath, index);
+      }
       for (const page of SERVICE_PAGES) {
         const html = index
           .replace(/<title>[\s\S]*?<\/title>/, `<title>${page.title}</title>`)
@@ -44,7 +50,8 @@ function servicePages(): Plugin {
             `<link rel="canonical" href="https://evle-dev.fr${page.path}/" />`
           )
           .replace(/<link rel="preload" as="image" href="\/image\/hero-lcp\.jpg\?v=\d+" fetchpriority="high" \/>\s*/, "")
-          .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "");
+          .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "")
+          .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "");
         const folder = path.resolve(rootDir, "dist", page.path.slice(1));
         fs.mkdirSync(folder, { recursive: true });
         fs.writeFileSync(path.join(folder, "index.html"), html);

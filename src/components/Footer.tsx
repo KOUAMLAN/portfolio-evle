@@ -1,6 +1,7 @@
 import React from 'react';
 import { PERSONAL_INFO } from '../constants';
-import { Star, ExternalLink } from 'lucide-react';
+import Star from 'lucide-react/dist/esm/icons/star';
+import ExternalLink from 'lucide-react/dist/esm/icons/external-link';
 
 const Footer: React.FC = () => {
   return (
@@ -9,6 +10,9 @@ const Footer: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-8 mb-8">
             <div className="text-slate-200 text-sm">
             EVLE-Création — sites professionnels conçus pour les appels, les devis et les ventes
+            <p className="mt-2">
+              Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise 250 € · Diagnostic ciblé 150 €
+            </p>
           </div>
           
           <div className="text-center md:text-right space-y-2">

@@ -4,12 +4,10 @@ import React, {
   useState
 } from "react";
 
-import {
-  X,
-  ExternalLink,
-  Github,
-  MonitorPlay
-} from "lucide-react";
+import X from "lucide-react/dist/esm/icons/x";
+import ExternalLink from "lucide-react/dist/esm/icons/external-link";
+import Github from "lucide-react/dist/esm/icons/github";
+import MonitorPlay from "lucide-react/dist/esm/icons/monitor-play";
 
 import {
   motion,

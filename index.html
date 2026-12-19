@@ -12,12 +12,12 @@
     <link rel="canonical" href="https://evle-dev.fr/" />
 
     <link rel="icon" type="image/png" href="/image/Logo.png" />
-    <link rel="preload" as="image" href="/image/hero-lcp.jpg?v=4" fetchpriority="high" />
+    <link rel="preload" as="image" href="/image/hero-lcp.jpg?v=5" fetchpriority="high" />
     <style>
       #lcp-hero.lcp-pending {
         position: absolute;
         z-index: 20;
-        top: 8.5rem;
+        top: 5.5rem;
         left: 50%;
         width: min(20rem, 90vw);
         height: 16rem;
@@ -29,14 +29,24 @@
         box-sizing: border-box;
         background: #f3f4f6;
       }
+      #lcp-copy {
+        max-width: 32rem;
+        margin: 7.5rem auto 0;
+        padding: 0 1rem;
+        text-align: center;
+        color: #4b5563;
+        font: 400 0.95rem/1.6 Avenir, Helvetica, Arial, sans-serif;
+      }
       @media (max-width: 359px) {
         #lcp-hero.lcp-pending {
+          top: 5rem;
           width: min(18rem, 90vw);
           height: 14rem;
         }
       }
       @media (min-width: 640px) {
         #lcp-hero.lcp-pending {
+          top: 6rem;
           width: min(28rem, 90vw);
           height: 22rem;
         }
@@ -58,13 +68,16 @@
     <img
       id="lcp-hero"
       class="lcp-pending"
-      src="/image/hero-lcp.jpg?v=4"
+      src="/image/hero-lcp.jpg?v=5"
       alt="Site EVLE-Création sur ordinateur et mobile, avec un bouton violet pour contacter"
-      width="1200"
-      height="675"
+      width="800"
+      height="450"
       fetchpriority="high"
       decoding="async"
     />
+    <div id="lcp-copy">
+      <p>Nous créons, reprenons, sécurisons et entretenons vos sites Internet et plateformes professionnelles. Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.</p>
+    </div>
     <div id="root"></div>
   </body>
 </html>

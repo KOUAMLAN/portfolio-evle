@@ -9,14 +9,15 @@ const Hero: React.FC = () => {
   useLayoutEffect(() => {
     const frame = frameRef.current;
     if (!frame) return;
+    document.getElementById("lcp-copy")?.remove();
     let img = document.getElementById("lcp-hero");
     if (!(img instanceof HTMLImageElement)) {
       const created = document.createElement("img");
       created.id = "lcp-hero";
-      created.src = "/image/hero-lcp.jpg?v=4";
+      created.src = "/image/hero-lcp.jpg?v=5";
       created.alt = "Site EVLE-Création sur ordinateur et mobile, avec un bouton violet pour contacter";
-      created.width = 1200;
-      created.height = 675;
+      created.width = 800;
+      created.height = 450;
       img = created;
     }
     img.className =
@@ -29,7 +30,7 @@ const Hero: React.FC = () => {
       id="hero"
       className="min-h-[100dvh] flex items-center pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col md:flex-row items-center gap-8 sm:gap-12">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col-reverse md:flex-row items-center gap-8 sm:gap-12">
 
 
         <div className="md:w-1/2 w-full min-w-0 text-center md:text-left space-y-4 sm:space-y-6">
@@ -60,7 +61,7 @@ const Hero: React.FC = () => {
               <ArrowRight className="ml-2" size={18}/>
             </a>
             <a href="#audit" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold whitespace-nowrap">
-              Demander un audit
+              Demander un diagnostic
             </a>
           </div>
 
@@ -72,12 +73,19 @@ const Hero: React.FC = () => {
 
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
             Nous créons, reprenons, sécurisons et entretenons vos sites Internet et plateformes professionnelles.
+            Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.
+          </p>
+          <p className="text-sm sm:text-base font-semibold text-secondary max-w-lg mx-auto md:mx-0 leading-relaxed">
+            Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise 250 € · Diagnostic ciblé 150 €
+          </p>
+          <p className="text-sm text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
+            Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. Appelez pour confirmer le périmètre avant de vous engager.
           </p>
 
           <ul className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto md:mx-0 space-y-1 text-left">
             <li>Création de sites vitrines et boutiques e-commerce.</li>
             <li>Développement de plateformes de formation en ligne.</li>
-            <li>Audit technique et sécurité informatique.</li>
+            <li>Diagnostic ciblé pour voir ce qui bloque les appels.</li>
             <li>Correction des erreurs et optimisation mobile.</li>
             <li>Référencement naturel SEO.</li>
             <li>Maintenance, sauvegardes et mises à jour.</li>
@@ -88,7 +96,7 @@ const Hero: React.FC = () => {
           </p>
 
           <p className="text-sm font-semibold text-secondary">
-            EVLE-Création reprend, répare et sécurise votre site. Appelez le {PERSONAL_INFO.phone}.
+            Appelez le {PERSONAL_INFO.phone} maintenant. On parle de votre site tout de suite.
           </p>
 
 
@@ -112,7 +120,7 @@ const Hero: React.FC = () => {
 
 
             <a href="/securite" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
-              Audit et sécurité
+              Diagnostic ciblé
             </a>
 
 

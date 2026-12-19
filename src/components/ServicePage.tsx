@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { PERSONAL_INFO } from "../personal";
 import Navbar from "./Navbar";
+import PriceStrip from "./PriceStrip";
 import Contact from "./Contact";
 import Footer from "./Footer";
 
@@ -48,7 +49,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 href="#audit"
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full border border-primary text-primary bg-white font-semibold whitespace-nowrap"
               >
-                Demander un audit
+                Demander un diagnostic
               </a>
               <a
                 href={PERSONAL_INFO.phoneHref}
@@ -59,6 +60,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             </div>
           </div>
         </article>
+        <PriceStrip />
         <Contact />
       </main>
       <Footer />

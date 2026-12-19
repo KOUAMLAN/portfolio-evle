@@ -1,9 +1,10 @@
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import ServicePage from './components/ServicePage';
 import { SERVICE_PAGES } from './servicePages';
 
+const PriceStrip = lazy(() => import('./components/PriceStrip'));
+const ServicePage = lazy(() => import('./components/ServicePage'));
 const About = lazy(() => import('./components/About'));
 const Offers = lazy(() => import('./components/Offers'));
 const Formateurs = lazy(() => import('./components/Formateurs'));
@@ -33,7 +34,37 @@ function setMeta(title: string, description: string, path: string) {
 
 const App: React.FC = () => {
   const [path, setPath] = useState(readPath);
+  const [foldStep, setFoldStep] = useState(0);
   const page = SERVICE_PAGES.find((item) => item.path === path);
+
+  useEffect(() => {
+    let timeoutId = 0;
+    const show = () => setFoldStep((step) => (step === 0 ? 1 : step));
+    const start = () => {
+      window.addEventListener("scroll", show, { once: true, passive: true });
+      timeoutId = globalThis.setTimeout(show, 1800);
+    };
+    document.getElementById("lcp-copy")?.remove();
+    if (window.location.hash) {
+      setFoldStep(8);
+      return;
+    }
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => {
+      window.removeEventListener("load", start);
+      window.removeEventListener("scroll", show);
+      if (timeoutId) globalThis.clearTimeout(timeoutId);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (foldStep < 1 || foldStep >= 8) return;
+    const idleId = window.requestIdleCallback(() => {
+      setFoldStep((step) => step + 1);
+    }, { timeout: 400 });
+    return () => window.cancelIdleCallback(idleId);
+  }, [foldStep]);
 
   useEffect(() => {
     const syncPath = () => setPath(readPath());
@@ -47,7 +78,12 @@ const App: React.FC = () => {
       const href = anchor.getAttribute("href");
       if (!href || anchor.target === "_blank" || anchor.hasAttribute("download")) return;
       if (href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("http")) return;
-      if (href.startsWith("#")) return;
+      if (href.startsWith("#")) {
+        event.preventDefault();
+        setFoldStep(8);
+        window.history.pushState({}, "", href);
+        return;
+      }
 
       const url = new URL(href, window.location.origin);
       if (url.origin !== window.location.origin) return;
@@ -80,29 +116,47 @@ const App: React.FC = () => {
     setMeta(HOME_TITLE, HOME_DESCRIPTION, "/");
   }, [page]);
 
+  useEffect(() => {
+    if (foldStep < 8 || page) return;
+    const hash = window.location.hash;
+    if (!hash) return;
+    window.requestAnimationFrame(() => {
+      document.querySelector(hash)?.scrollIntoView();
+    });
+  }, [foldStep, page]);
+
   return (
     <>
       <a href="#contenu" className="skip-link">
         Aller au contenu
       </a>
       {page ? (
-        <ServicePage page={page} />
+        <Suspense fallback={null}>
+          <ServicePage page={page} />
+        </Suspense>
       ) : (
         <div className="min-h-screen bg-transparent text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <Navbar />
           <main id="contenu">
             <Hero />
-            <Suspense fallback={null}>
-              <About />
-              <Offers />
-              <Formateurs />
-              <Skills />
-              <Projects />
-              <Reviews />
-              <Contact />
-              <Footer />
-              <AIChat />
-            </Suspense>
+            {foldStep >= 1 ? (
+              <Suspense fallback={null}>
+                <PriceStrip />
+                <About />
+                {foldStep >= 2 ? <Offers /> : null}
+                {foldStep >= 3 ? <Formateurs /> : null}
+                {foldStep >= 4 ? <Skills /> : null}
+                {foldStep >= 5 ? <Projects /> : null}
+                {foldStep >= 6 ? <Reviews /> : null}
+                {foldStep >= 7 ? <Contact /> : null}
+                {foldStep >= 8 ? (
+                  <>
+                    <Footer />
+                    <AIChat />
+                  </>
+                ) : null}
+              </Suspense>
+            ) : null}
           </main>
         </div>
       )}

@@ -184,21 +184,19 @@ h1,h2,h3,h4,h5,h6{
   50%{ transform:translateY(-14px); }
 }
 
-.hero-frame{
-  animation:hero-float 4.5s ease-in-out infinite;
-}
-
-.oc-float{
-  animation:oc-float 3.2s ease-in-out infinite;
-}
-
+.hero-frame,
+.oc-float,
 .oc-float-late{
-  animation:oc-float 3.2s ease-in-out infinite;
-  animation-delay:.7s;
+  animation:none;
 }
 
 main > section{
   animation:none;
+}
+
+main > section:not(#hero):not(#tarifs-pages):not(#projects){
+  content-visibility:auto;
+  contain-intrinsic-size:auto 720px;
 }
 
 #hero{
