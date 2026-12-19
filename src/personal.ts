@@ -4,11 +4,11 @@ import Mail from "lucide-react/dist/esm/icons/mail";
 import { Social } from "./types";
 
 export const POSITIONING = {
-  title: "EVLE-Création – Sites mobiles pour plus d’appels, de devis et de ventes",
+  title: "EVLE-Création – Sites pour plus d’appels, de devis et de ventes sur tous les écrans",
   promise:
-    "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile.",
+    "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans.",
   draft:
-    "J’aide les artisans, commerçants, TPE, PME et formateurs à créer, reprendre et faire évoluer des sites web adaptés au mobile, conçus pour transformer les visites en appels, demandes de devis, inscriptions et ventes. De la création à la maintenance, je garde leur outil numérique fiable et utile à leur activité.",
+    "J’aide les artisans, commerçants, TPE, PME et formateurs à créer, reprendre et faire évoluer des sites web adaptés au mobile et à tous les écrans, conçus pour transformer les visites en appels, demandes de devis, inscriptions et ventes. De la création à la maintenance, je garde leur outil numérique fiable et utile à leur activité.",
   means:
     "La création, la reprise, la sécurité et la maintenance sont les moyens d’y parvenir.",
 };

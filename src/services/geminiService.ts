@@ -7,7 +7,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       if (lower === '' || lower === 'bonjour' || lower.includes('salut') || lower.includes('hello')) {
         resolve(
           "Bonjour et bienvenue chez EVLE-Création. " +
-          "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile."
+          "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans."
         );
         return;
       }

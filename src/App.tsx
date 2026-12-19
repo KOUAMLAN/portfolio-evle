@@ -16,9 +16,9 @@ const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
 
-const HOME_TITLE = "EVLE-Création – Sites mobiles pour plus d’appels, de devis et de ventes";
+const HOME_TITLE = "EVLE-Création – Sites pour plus d’appels, de devis et de ventes sur tous les écrans";
 const HOME_DESCRIPTION =
-  "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile. Création, reprise, sécurité et maintenance.";
+  "J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans. Création, reprise, sécurité et maintenance.";
 
 function readPath() {
   return window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";

@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>EVLE-Création – Sites mobiles pour plus d’appels, de devis et de ventes</title>
-    <meta name="description" content="J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile. Création, reprise, sécurité et maintenance." />
-    <meta property="og:title" content="EVLE-Création – Sites mobiles pour plus d’appels, de devis et de ventes" />
-    <meta property="og:description" content="J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile." />
+    <title>EVLE-Création – Sites pour plus d’appels, de devis et de ventes sur tous les écrans</title>
+    <meta name="description" content="J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans. Création, reprise, sécurité et maintenance." />
+    <meta property="og:title" content="EVLE-Création – Sites pour plus d’appels, de devis et de ventes sur tous les écrans" />
+    <meta property="og:description" content="J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans." />
     <meta property="og:url" content="https://evle-dev.fr/" />
     <link rel="canonical" href="https://evle-dev.fr/" />
 
@@ -19,10 +19,11 @@
         z-index: 20;
         top: 5.5rem;
         left: 50%;
-        width: min(20rem, 90vw);
-        height: 16rem;
+        width: min(22rem, 90vw);
+        height: auto;
+        aspect-ratio: 16 / 9;
         transform: translateX(-50%);
-        object-fit: cover;
+        object-fit: contain;
         border-radius: 1.5rem;
         border: 4px solid #fff;
         box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
@@ -40,24 +41,24 @@
       @media (max-width: 359px) {
         #lcp-hero.lcp-pending {
           top: 5rem;
-          width: min(18rem, 90vw);
-          height: 14rem;
+          width: min(20rem, 90vw);
+          height: auto;
         }
       }
       @media (min-width: 640px) {
         #lcp-hero.lcp-pending {
           top: 6rem;
           width: min(28rem, 90vw);
-          height: 22rem;
+          height: auto;
         }
       }
-      @media (min-width: 768px) {
+      @media (min-width: 1024px) {
         #lcp-hero.lcp-pending {
           top: 11rem;
           left: auto;
           right: max(1.5rem, calc(50% - 38rem));
           width: min(32rem, 46vw);
-          height: 26rem;
+          height: auto;
           transform: none;
         }
       }
@@ -69,14 +70,14 @@
       id="lcp-hero"
       class="lcp-pending"
       src="/image/hero-lcp.jpg?v=5"
-      alt="Site EVLE-Création sur ordinateur et mobile, avec un bouton violet pour contacter"
+      alt="Site EVLE-Création affiché sur ordinateur et téléphone, avec un bouton violet pour contacter"
       width="800"
       height="450"
       fetchpriority="high"
       decoding="async"
     />
     <div id="lcp-copy">
-      <p>J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile. Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.</p>
+      <p>J’aide les artisans, commerçants, TPE, PME et formateurs à obtenir plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans. Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.</p>
     </div>
     <div id="root"></div>
   </body>
