@@ -43,17 +43,17 @@ const Hero: React.FC = () => {
 
 
           <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.25rem] sm:text-3xl lg:text-5xl">
+            Un site qui transforme vos visites en appels et ventes
+          </h1>
 
+          <p className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.15rem] sm:text-2xl lg:text-4xl">
             <span className="block">
               Plus d’appels, de devis et de ventes
             </span>
-
-
             <span className="block text-primary mt-2">
               grâce à un site adapté à tous les écrans
             </span>
-
-          </h1>
+          </p>
 
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
             EVLE-Création accompagne les commerçants dans la création et l’évolution de sites web pensés pour le mobile. À La Charité-sur-Loire et dans les environs, transformez les visites en appels, demandes de devis et ventes avec un site utile à votre activité.
