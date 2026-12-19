@@ -46,15 +46,15 @@ const Hero: React.FC = () => {
 
           </h1>
 
-          <div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
-            <a href="#devis" className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] shadow-md text-base font-bold">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center md:justify-start">
+            <a href="#devis" className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] shadow-md text-base font-bold whitespace-nowrap">
               Demander un devis
               <ArrowRight className="ml-2" size={18}/>
             </a>
-            <a href="#audit" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold">
+            <a href="#audit" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold whitespace-nowrap">
               Demander un audit
             </a>
-            <a href={PERSONAL_INFO.phoneHref} className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
+            <a href={PERSONAL_INFO.phoneHref} className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap">
               <Phone className="mr-2" size={18} aria-hidden="true" />
               Appeler le {PERSONAL_INFO.phone}
             </a>

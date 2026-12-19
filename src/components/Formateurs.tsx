@@ -28,7 +28,7 @@ const Formateurs: React.FC = () => {
             </li>
           ))}
         </ul>
-        <div className="flex flex-col sm:flex-row gap-3 justify-center">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center">
           <a
             href="/formation"
             className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"

@@ -112,12 +112,11 @@ const Projects: React.FC = () => {
 
           <div className="relative">
             <h2 className="text-3xl sm:text-4xl font-heading font-extrabold mb-4">
-              Contacter maintenant
+              Projets
             </h2>
 
             <p className="max-w-2xl mx-auto text-base sm:text-lg text-gray-600 leading-relaxed">
-              Parlez de votre activité, de vos services et de votre zone.
-              Le but : des visiteurs qui appellent, demandent un devis ou achètent.
+              Des sites et applications déjà réalisés, avec une démo à ouvrir.
             </p>
 
           </div>
@@ -595,8 +594,7 @@ const Projects: React.FC = () => {
                     flex
                     flex-col
                     sm:flex-row
-                    gap-2
-                    sm:gap-3
+                    gap-4
                     mt-auto
                     pt-4
                     border-t
@@ -659,7 +657,7 @@ const Projects: React.FC = () => {
                       rounded-lg
                       text-sm
                       font-semibold
-                      hover:bg-blue-700
+                      hover:bg-[#5b3ad6]
                       transition-colors
                       w-full
                       sm:w-auto

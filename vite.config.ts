@@ -43,7 +43,7 @@ function servicePages(): Plugin {
             /<link rel="canonical" href="[^"]*"\s*\/?>/,
             `<link rel="canonical" href="https://evle-dev.fr${page.path}/" />`
           )
-          .replace(/<link rel="preload" as="image" href="\/image\/hero-lcp\.jpg\?v=3" fetchpriority="high" \/>\s*/, "")
+          .replace(/<link rel="preload" as="image" href="\/image\/hero-lcp\.jpg\?v=\d+" fetchpriority="high" \/>\s*/, "")
           .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "");
         const folder = path.resolve(rootDir, "dist", page.path.slice(1));
         fs.mkdirSync(folder, { recursive: true });

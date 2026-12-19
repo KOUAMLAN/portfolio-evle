@@ -324,20 +324,14 @@ const Contact: React.FC = () => {
 
 
 
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 mb-4">
         <motion.a
-
-
           whileHover={{
             scale:1.05
           }}
-
-
           whileTap={{
             scale:0.95
           }}
-
-
-
           href={mailLink}
 
 
@@ -363,69 +357,18 @@ const Contact: React.FC = () => {
 
 
 
-          className="
-            inline-flex
-
-            items-center
-
-            justify-center
-
-
-            px-8
-
-            py-4
-
-
-            bg-primary
-
-
-            text-white
-
-
-            font-bold
-
-
-            rounded-lg
-
-
-            hover:bg-blue-600
-
-
-            transition-all
-
-
-            shadow-lg
-
-
-            hover:shadow-primary/50
-
-
-            text-lg
-
-
-            focus:outline-none
-
-
-            focus:ring-2
-
-
-            focus:ring-white
-          "
-
+          className="btn-anim inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-bold rounded-full hover:bg-[#5b3ad6] transition-all shadow-lg hover:shadow-primary/50 text-lg focus:outline-none focus:ring-2 focus:ring-white"
         >
-
-
           Écrire pour un devis
-
-
         </motion.a>
 
         <a
           href={PERSONAL_INFO.phoneHref}
-          className="btn-anim btn-call inline-flex items-center justify-center mt-4 px-8 py-4 bg-secondary text-white font-bold rounded-lg text-lg"
+          className="btn-anim btn-call inline-flex items-center justify-center px-8 py-4 bg-secondary text-white font-bold rounded-full text-lg"
         >
           Appeler le {PERSONAL_INFO.phone}
         </a>
+        </div>
 
         <QuoteForm />
 
