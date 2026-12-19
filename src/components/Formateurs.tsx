@@ -31,13 +31,13 @@ const Formateurs: React.FC = () => {
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
           <a
             href="/formation"
-            className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
+            className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
           >
             Voir la plateforme de formation
           </a>
           <a
             href={PERSONAL_INFO.phoneHref}
-            className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
+            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
           >
             Appeler le {PERSONAL_INFO.phone}
           </a>

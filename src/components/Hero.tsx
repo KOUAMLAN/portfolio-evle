@@ -120,7 +120,7 @@ const Hero: React.FC = () => {
 
             <a
               href="#devis"
-              className="inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md text-base font-bold"
+              className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md text-base font-bold"
             >
               Demander un devis
               <ArrowRight className="ml-2" size={18}/>
@@ -129,7 +129,7 @@ const Hero: React.FC = () => {
 
             <a
               href="#audit"
-              className="inline-flex items-center justify-center px-5 py-3 rounded-full text-secondary bg-white border border-gray-300 hover:bg-gray-50"
+              className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-secondary bg-white border border-gray-300 hover:bg-gray-50"
             >
               Demander un audit
             </a>
@@ -137,7 +137,7 @@ const Hero: React.FC = () => {
 
             <a
               href={PERSONAL_INFO.phoneHref}
-              className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
+              className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
             >
               <Phone className="mr-2" size={18} aria-hidden="true" />
               Appeler le {PERSONAL_INFO.phone}

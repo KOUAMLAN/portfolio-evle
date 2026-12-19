@@ -53,7 +53,7 @@ const QuoteForm: React.FC = () => {
             Le projet
             <textarea name="message" required rows={5} className={fieldClass} />
           </label>
-          <button type="submit" className="px-5 py-3 rounded-full bg-primary text-white font-semibold">
+          <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">
             Envoyer le devis
           </button>
           {devisSent && <p className="text-sm text-gray-600">Votre messagerie s’ouvre avec la demande de devis.</p>}
@@ -97,7 +97,7 @@ const QuoteForm: React.FC = () => {
             Ce qu’il faut vérifier
             <textarea name="probleme" required rows={4} className={fieldClass} />
           </label>
-          <button type="submit" className="px-5 py-3 rounded-full bg-primary text-white font-semibold">
+          <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">
             Envoyer l’audit
           </button>
           {auditSent && <p className="text-sm text-gray-600">Votre messagerie s’ouvre avec la demande d’audit.</p>}
@@ -136,7 +136,7 @@ const QuoteForm: React.FC = () => {
             Moment pour l’appel
             <input name="moment" required placeholder="Aujourd’hui, en fin de journée" className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2" />
           </label>
-          <button type="submit" className="px-5 py-3 rounded-full bg-white text-secondary font-semibold">
+          <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-white text-secondary font-semibold">
             Demander l’appel
           </button>
           {callSent && <p className="text-sm text-white/80">Votre messagerie s’ouvre avec la demande d’appel.</p>}

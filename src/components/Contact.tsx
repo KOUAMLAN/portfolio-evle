@@ -422,7 +422,7 @@ const Contact: React.FC = () => {
 
         <a
           href={PERSONAL_INFO.phoneHref}
-          className="inline-flex items-center justify-center mt-4 px-8 py-4 bg-secondary text-white font-bold rounded-lg text-lg"
+          className="btn-anim btn-call inline-flex items-center justify-center mt-4 px-8 py-4 bg-secondary text-white font-bold rounded-lg text-lg"
         >
           Appeler le {PERSONAL_INFO.phone}
         </a>

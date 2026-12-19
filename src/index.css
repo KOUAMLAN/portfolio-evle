@@ -181,11 +181,34 @@ main > section{
   animation:none;
 }
 
+.btn-anim{
+  transition:transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+.btn-anim:hover,
+.btn-anim:focus-visible{
+  transform:translateY(-3px);
+  box-shadow:0 12px 28px rgba(116,81,252,.28);
+}
+@keyframes btn-call{
+  0%,100%{ box-shadow:0 0 0 0 rgba(116,81,252,.4); }
+  50%{ box-shadow:0 0 0 12px rgba(116,81,252,0); }
+}
+.btn-call{
+  animation:btn-call 2.4s ease-in-out infinite;
+}
+.page-enter{
+  animation:oc-rise .55s ease both;
+}
+
 @media (prefers-reduced-motion:reduce){
   .oc-rise,
   .oc-float,
   .oc-float-late,
   .hero-frame,
+  .btn-call,
+  .btn-anim,
+  .btn-anim:hover,
+  .page-enter,
   .oc-card,
   .oc-card:hover,
   main > section{
