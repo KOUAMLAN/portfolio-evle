@@ -1,4 +1,4 @@
-import React, { lazy, Suspense, useEffect, useState } from 'react';
+import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import { SERVICE_PAGES } from './servicePages';
@@ -41,6 +41,7 @@ const App: React.FC = () => {
   const [path, setPath] = useState(readPath);
   const [foldStep, setFoldStep] = useState(0);
   const page = SERVICE_PAGES.find((item) => item.path === path);
+  const skipFirstPageView = useRef(true);
 
   useEffect(() => {
     let timeoutId = 0;
@@ -120,9 +121,22 @@ const App: React.FC = () => {
   useEffect(() => {
     if (page) {
       setMeta(page.title, page.description, page.path);
+    } else {
+      setMeta(HOME_TITLE, HOME_DESCRIPTION, "/");
+    }
+
+    if (skipFirstPageView.current) {
+      skipFirstPageView.current = false;
       return;
     }
-    setMeta(HOME_TITLE, HOME_DESCRIPTION, "/");
+    const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+    if (!gtag) return;
+    const pagePath = page ? `${page.path}/` : "/";
+    gtag("event", "page_view", {
+      page_title: document.title,
+      page_location: `https://evle-dev.fr${pagePath === "/" ? "/" : pagePath}`,
+      page_path: pagePath,
+    });
   }, [page]);
 
   useEffect(() => {
