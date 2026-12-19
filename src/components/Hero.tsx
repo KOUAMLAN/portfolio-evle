@@ -21,7 +21,7 @@ const Hero: React.FC = () => {
       id="hero"
       className="min-h-[100dvh] flex items-center pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-10 sm:py-16 w-full box-border flex flex-col-reverse md:flex-row items-center gap-14 sm:gap-16 lg:gap-24">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col md:flex-row items-center gap-8 sm:gap-12">
 
 
         <div className="md:w-1/2 w-full min-w-0 text-center md:text-left space-y-4 sm:space-y-6">
@@ -46,8 +46,19 @@ const Hero: React.FC = () => {
 
           </h1>
 
-
-
+          <div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+            <a href="#devis" className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] shadow-md text-base font-bold">
+              Demander un devis
+              <ArrowRight className="ml-2" size={18}/>
+            </a>
+            <a href="#audit" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold">
+              Demander un audit
+            </a>
+            <a href={PERSONAL_INFO.phoneHref} className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
+              <Phone className="mr-2" size={18} aria-hidden="true" />
+              Appeler le {PERSONAL_INFO.phone}
+            </a>
+          </div>
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             Votre partenaire numérique pour les TPE, PME, commerçants, artisans et formateurs
@@ -68,7 +79,7 @@ const Hero: React.FC = () => {
             <li>Maintenance, sauvegardes et mises à jour.</li>
           </ul>
 
-          <p className="text-base sm:text-lg font-semibold text-secondary max-w-lg mx-auto md:mx-0 leading-relaxed bg-blue-50 rounded-2xl px-4 py-3">
+          <p className="text-base sm:text-lg font-semibold text-secondary max-w-lg mx-auto md:mx-0 leading-relaxed bg-[#f3f0ff] rounded-2xl px-4 py-3">
             Vous avez déjà un site internet ? Je peux aussi le reprendre, le réparer, le sécuriser et le faire évoluer.
           </p>
 
@@ -81,32 +92,32 @@ const Hero: React.FC = () => {
           <div className="flex flex-wrap gap-3 pt-2 justify-center md:justify-start">
 
 
-            <a href="/creation" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+            <a href="/creation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
               Création de sites
             </a>
 
 
-            <a href="/reprise" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+            <a href="/reprise" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
               Reprise de site
             </a>
 
 
-            <a href="/maintenance" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+            <a href="/maintenance" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
               Maintenance
             </a>
 
 
-            <a href="/securite" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+            <a href="/securite" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
               Audit et sécurité
             </a>
 
 
-            <a href="/ecommerce" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+            <a href="/ecommerce" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
               E-commerce
             </a>
 
 
-            <a href="/formation" className="px-4 py-2 rounded-full bg-blue-50 text-blue-900 font-semibold text-sm">
+            <a href="/formation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
               Formation
             </a>
 
@@ -115,36 +126,6 @@ const Hero: React.FC = () => {
 
 
 
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center md:justify-start pt-2 sm:pt-4">
-
-
-            <a
-              href="#devis"
-              className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] transition-all shadow-md text-base font-bold"
-            >
-              Demander un devis
-              <ArrowRight className="ml-2" size={18}/>
-            </a>
-
-
-            <a
-              href="#audit"
-              className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-secondary bg-white border border-gray-300 hover:bg-gray-50"
-            >
-              Demander un audit
-            </a>
-
-
-            <a
-              href={PERSONAL_INFO.phoneHref}
-              className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary"
-            >
-              <Phone className="mr-2" size={18} aria-hidden="true" />
-              Appeler le {PERSONAL_INFO.phone}
-            </a>
-
-
-          </div>
 
 
 
@@ -210,7 +191,7 @@ const Hero: React.FC = () => {
               "
             >
 
-              <div className="text-blue-500 bg-blue-50 p-2 rounded-lg">
+              <div className="text-primary bg-[#f3f0ff] p-2 rounded-lg">
                 <Atom size={18}/>
               </div>
 

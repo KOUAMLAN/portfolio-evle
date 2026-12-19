@@ -7,7 +7,7 @@ import Footer from "./Footer";
 
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   return (
-    <div className="min-h-screen bg-[#f7f6ff] text-secondary font-sans">
+    <div className="min-h-screen bg-white text-secondary font-sans">
       <Navbar />
       <main>
         <article className="page-enter pt-32 pb-16 px-4 sm:px-6 lg:px-8">
