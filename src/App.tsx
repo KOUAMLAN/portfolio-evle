@@ -129,12 +129,20 @@ const App: React.FC = () => {
       skipFirstPageView.current = false;
       return;
     }
+    const pagePath = page ? `${page.path}/` : "/";
+    const pageLocation = `https://evle-dev.fr${pagePath === "/" ? "/" : pagePath}`;
+    const dataLayer = (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer;
+    dataLayer?.push({
+      event: "page_view",
+      page_title: document.title,
+      page_location: pageLocation,
+      page_path: pagePath,
+    });
     const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
     if (!gtag) return;
-    const pagePath = page ? `${page.path}/` : "/";
     gtag("event", "page_view", {
       page_title: document.title,
-      page_location: `https://evle-dev.fr${pagePath === "/" ? "/" : pagePath}`,
+      page_location: pageLocation,
       page_path: pagePath,
     });
   }, [page]);
