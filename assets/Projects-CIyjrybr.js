@@ -1,4 +1,4 @@
-import{c as s,u as n,d as m,h as x,A as M,X as z,G as b}from"./index-R_QMCG2B.js";import{P as C}from"./constants-BO5zgq35.js";import{m as h,A as L}from"./motion-shim-WBuecuuq.js";import{E as g}from"./external-link-CyLi-Jem.js";const f=s("CheckCircle2",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m9 12 2 2 4-4",key:"dzmm74"}]]);const E=s("Eye",[["path",{d:"M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z",key:"rwhkz3"}],["circle",{cx:"12",cy:"12",r:"3",key:"1v7zrd"}]]);const P=s("Gauge",[["path",{d:"m12 14 4-4",key:"9kzdfg"}],["path",{d:"M3.34 19a10 10 0 1 1 17.32 0",key:"19p75a"}]]);const I=s("MonitorPlay",[["path",{d:"m10 7 5 3-5 3Z",key:"29ljg6"}],["rect",{width:"20",height:"14",x:"2",y:"3",rx:"2",key:"48i651"}],["path",{d:"M12 17v4",key:"1riwvh"}],["path",{d:"M8 21h8",key:"1ev6f3"}]]);const A=s("MousePointerClick",[["path",{d:"m9 9 5 12 1.8-5.2L21 14Z",key:"1b76lo"}],["path",{d:"M7.2 2.2 8 5.1",key:"1cfko1"}],["path",{d:"m5.1 8-2.9-.8",key:"1go3kf"}],["path",{d:"M14 4.1 12 6",key:"ita8i4"}],["path",{d:"m6 12-1.9 2",key:"mnht97"}]]);const D=s("Play",[["polygon",{points:"5 3 19 12 5 21 5 3",key:"191637"}]]);const G=s("Search",[["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}],["path",{d:"m21 21-4.3-4.3",key:"1qie3q"}]]);const R=s("Smartphone",[["rect",{width:"14",height:"20",x:"5",y:"2",rx:"2",ry:"2",key:"1yt0o3"}],["path",{d:"M12 18h.01",key:"mhygvu"}]]);const T=s("TrendingUp",[["polyline",{points:"22 7 13.5 15.5 8.5 10.5 2 17",key:"126l90"}],["polyline",{points:"16 7 22 7 22 13",key:"kwv8wd"}]]);function c(r){if(!r)return!1;const t=r.trim();return t?!!(/^\/[^/]/.test(t)||/^https?:\/\//i.test(t)||t.includes("github.io")||t.includes("vercel.app")||t.includes("netlify.app")):!1}const O=[{key:"speed",label:"Rapidité",icon:P,color:"text-blue-600 bg-blue-50 border-blue-100"},{key:"visibility",label:"Visibilité",icon:E,color:"text-purple-600 bg-purple-50 border-purple-100"},{key:"ergonomics",label:"Ergonomie",icon:A,color:"text-green-600 bg-green-50 border-green-100"},{key:"seo",label:"Référencement",icon:G,color:"text-amber-600 bg-amber-50 border-amber-100"},{key:"mobile",label:"Mobile",icon:R,color:"text-rose-600 bg-rose-50 border-rose-100"}],y=({gains:r})=>{const t=O.filter(({key:i})=>r[i]);return t.length===0?null:n("div",{className:"space-y-2",children:[n("p",{className:`\r
+import{c as s,u as n,d as m,h as x,A as M,X as C,G as b}from"./index-UPT9NZqC.js";import{P as E}from"./constants-BO5zgq35.js";import{m as h,A as L}from"./motion-shim-DI5nQ9v2.js";import{E as g}from"./external-link-BIILorJ2.js";const f=s("CheckCircle2",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m9 12 2 2 4-4",key:"dzmm74"}]]);const z=s("Eye",[["path",{d:"M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z",key:"rwhkz3"}],["circle",{cx:"12",cy:"12",r:"3",key:"1v7zrd"}]]);const P=s("Gauge",[["path",{d:"m12 14 4-4",key:"9kzdfg"}],["path",{d:"M3.34 19a10 10 0 1 1 17.32 0",key:"19p75a"}]]);const I=s("MonitorPlay",[["path",{d:"m10 7 5 3-5 3Z",key:"29ljg6"}],["rect",{width:"20",height:"14",x:"2",y:"3",rx:"2",key:"48i651"}],["path",{d:"M12 17v4",key:"1riwvh"}],["path",{d:"M8 21h8",key:"1ev6f3"}]]);const D=s("MousePointerClick",[["path",{d:"m9 9 5 12 1.8-5.2L21 14Z",key:"1b76lo"}],["path",{d:"M7.2 2.2 8 5.1",key:"1cfko1"}],["path",{d:"m5.1 8-2.9-.8",key:"1go3kf"}],["path",{d:"M14 4.1 12 6",key:"ita8i4"}],["path",{d:"m6 12-1.9 2",key:"mnht97"}]]);const A=s("Play",[["polygon",{points:"5 3 19 12 5 21 5 3",key:"191637"}]]);const G=s("Search",[["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}],["path",{d:"m21 21-4.3-4.3",key:"1qie3q"}]]);const R=s("Smartphone",[["rect",{width:"14",height:"20",x:"5",y:"2",rx:"2",ry:"2",key:"1yt0o3"}],["path",{d:"M12 18h.01",key:"mhygvu"}]]);const T=s("TrendingUp",[["polyline",{points:"22 7 13.5 15.5 8.5 10.5 2 17",key:"126l90"}],["polyline",{points:"16 7 22 7 22 13",key:"kwv8wd"}]]);function c(r){if(!r)return!1;const t=r.trim();return t?!!(/^\/[^/]/.test(t)||/^https?:\/\//i.test(t)||t.includes("github.io")||t.includes("vercel.app")||t.includes("netlify.app")):!1}const O=[{key:"speed",label:"Rapidité",icon:P,color:"text-blue-600 bg-blue-50 border-blue-100"},{key:"visibility",label:"Visibilité",icon:z,color:"text-purple-600 bg-purple-50 border-purple-100"},{key:"ergonomics",label:"Ergonomie",icon:D,color:"text-green-600 bg-green-50 border-green-100"},{key:"seo",label:"Référencement",icon:G,color:"text-amber-600 bg-amber-50 border-amber-100"},{key:"mobile",label:"Mobile",icon:R,color:"text-rose-600 bg-rose-50 border-rose-100"}],y=({gains:r})=>{const t=O.filter(({key:i})=>r[i]);return t.length===0?null:n("div",{className:"space-y-2",children:[n("p",{className:`\r
 text-xs\r
 font-bold\r
 uppercase\r
@@ -57,7 +57,7 @@ ${e}
               p-2\r
               rounded-lg\r
               hover:bg-gray-200\r
-            `,children:n(z,{size:22})})]}),a&&p&&n("div",{className:`\r
+            `,children:n(C,{size:22})})]}),a&&p&&n("div",{className:`\r
             flex\r
             border-b\r
           `,children:[n("button",{onClick:()=>e("demo"),className:`\r
@@ -117,7 +117,7 @@ ${e}
                 border\r
                 rounded-lg\r
                 p-3\r
-              `,children:[n(b,{size:18}),"Code source"]})]})]})]})]})},_="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",Q=()=>{const[r,t]=m(null),i=e=>{t(e)},a=()=>{t(null)},l=e=>{e.currentTarget.src=_};return n("section",{id:"projects",className:`
+              `,children:[n(b,{size:18}),"Code source"]})]})]})]})]})},_="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",U=()=>{const[r,t]=m(null),i=e=>{t(e)},a=()=>{t(null)},l=e=>{e.currentTarget.src=_};return n("section",{id:"projects",className:`
         py-16
         sm:py-24
         bg-white
@@ -142,14 +142,14 @@ ${e}
             text-secondary
             border
             border-gray-200
-          `,children:n("div",{className:"relative",children:[n("h2",{className:"text-3xl sm:text-4xl font-heading font-extrabold mb-4",children:"Contacter maintenant"}),n("p",{className:"max-w-2xl mx-auto text-base sm:text-lg text-gray-600 leading-relaxed",children:"Parlez de votre activité, de vos services et de votre zone. Le but : des visiteurs qui appellent, demandent un devis ou achètent."})]})}),n("div",{className:`
+          `,children:n("div",{className:"relative",children:[n("h2",{className:"text-3xl sm:text-4xl font-heading font-extrabold mb-4",children:"Projets"}),n("p",{className:"max-w-2xl mx-auto text-base sm:text-lg text-gray-600 leading-relaxed",children:"Des sites et applications déjà réalisés, avec une démo à ouvrir."})]})}),n("div",{className:`
             grid
             grid-cols-1
             md:grid-cols-2
             gap-12
             lg:gap-16
             w-full
-          `,children:C.map((e,d)=>n(h.article,{initial:{opacity:0,y:30},whileInView:{opacity:1,y:0},viewport:{once:!0,amount:.2},transition:{delay:d*.1},className:`
+          `,children:E.map((e,d)=>n(h.article,{initial:{opacity:0,y:30},whileInView:{opacity:1,y:0},viewport:{once:!0,amount:.2},transition:{delay:d*.1},className:`
                 oc-card
                 bg-white
                 rounded-3xl
@@ -210,7 +210,7 @@ ${e}
                       transform
                       group-hover:scale-105
                       transition-transform
-                    `,children:[n(D,{size:18,className:"text-primary fill-primary"}),c(e.demoLink)?"Voir la démo":"Consulter le projet"]})}),c(e.demoLink)&&n("span",{className:`
+                    `,children:[n(A,{size:18,className:"text-primary fill-primary"}),c(e.demoLink)?"Voir la démo":"Consulter le projet"]})}),c(e.demoLink)&&n("span",{className:`
                       absolute
                       top-3
                       right-3
@@ -309,8 +309,7 @@ ${e}
                     flex
                     flex-col
                     sm:flex-row
-                    gap-2
-                    sm:gap-3
+                    gap-4
                     mt-auto
                     pt-4
                     border-t
@@ -337,10 +336,10 @@ ${e}
                       rounded-lg
                       text-sm
                       font-semibold
-                      hover:bg-blue-700
+                      hover:bg-[#5b3ad6]
                       transition-colors
                       w-full
                       sm:w-auto
                       sm:ml-auto
-                    `,children:[c(e.demoLink)?"Démo interactive":"Voir le projet",n(g,{size:16,className:"ml-2"})]})]})]})]},e.id))})]}),n(V,{project:r,onClose:a})]})};export{Q as default};
-//# sourceMappingURL=Projects-Cf2-OkWA.js.map
+                    `,children:[c(e.demoLink)?"Démo interactive":"Voir le projet",n(g,{size:16,className:"ml-2"})]})]})]})]},e.id))})]}),n(V,{project:r,onClose:a})]})};export{U as default};
+//# sourceMappingURL=Projects-CIyjrybr.js.map
