@@ -70,6 +70,15 @@ const Hero: React.FC = () => {
           </div>
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            création de site internet
+          </h2>
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            création de site web
+          </h2>
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            création de site vitrine
+          </h2>
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             Création, reprise et maintenance de site web
           </h2>
 
