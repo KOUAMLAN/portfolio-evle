@@ -203,7 +203,6 @@ const Projects: React.FC = () => {
                   rounded-2xl
                   bg-gray-200
                   text-left
-                  focus:outline-none
                   focus-visible:ring-2
                   focus-visible:ring-primary
                   focus-visible:ring-inset
@@ -332,7 +331,6 @@ const Projects: React.FC = () => {
 
                   className="
                     text-left
-                    focus:outline-none
                     focus-visible:underline
                   "
 

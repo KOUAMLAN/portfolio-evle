@@ -8,11 +8,20 @@ const Navbar: React.FC = () => {
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
+    const handleKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsOpen(false);
+    };
 
     window.addEventListener("scroll", handleScroll);
+    window.addEventListener("keydown", handleKey);
 
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("keydown", handleKey);
+    };
   }, []);
+
+  const currentPath = window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";
 
 
   const navLinks = [
@@ -36,7 +45,7 @@ const Navbar: React.FC = () => {
       }`}
     >
 
-      <nav className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 w-full box-border">
+      <nav className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 w-full box-border" aria-label="Navigation principale">
 
         <div className="flex justify-between items-center gap-2 min-w-0">
 
@@ -86,6 +95,7 @@ const Navbar: React.FC = () => {
               <a
                 key={link.name}
                 href={link.href}
+                aria-current={link.href === currentPath ? "page" : undefined}
                 className="
                   text-secondary
                   hover:text-primary
@@ -109,7 +119,10 @@ const Navbar: React.FC = () => {
           <div className="lg:hidden flex items-center shrink-0">
 
             <button
+              type="button"
               onClick={() => setIsOpen(!isOpen)}
+              aria-expanded={isOpen}
+              aria-controls="menu-mobile"
               className="
                 text-secondary
                 hover:text-primary
@@ -147,6 +160,7 @@ const Navbar: React.FC = () => {
       {isOpen && (
 
         <div
+          id="menu-mobile"
           className="
             lg:hidden
             bg-white

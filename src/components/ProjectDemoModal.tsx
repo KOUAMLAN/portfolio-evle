@@ -208,6 +208,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
         role="dialog"
 
         aria-modal="true"
+        aria-labelledby="demo-title"
 
 
         className="
@@ -268,7 +269,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
 
           <h2
-
+            id="demo-title"
             className="
               text-sm
               sm:text-lg
@@ -290,6 +291,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
             ref={closeButtonRef}
 
             onClick={onClose}
+            aria-label="Fermer la démonstration"
 
             className="
               p-2
@@ -299,7 +301,7 @@ const ProjectDemoModal: React.FC<ProjectDemoModalProps> = ({
 
           >
 
-            <X size={22}/>
+            <X size={22} aria-hidden="true"/>
 
           </button>
 

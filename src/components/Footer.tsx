@@ -7,7 +7,7 @@ const Footer: React.FC = () => {
     <footer className="bg-[#1a1a1a] border-t border-black py-12 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 mb-8">
-          <div className="text-slate-400 text-sm">
+            <div className="text-slate-200 text-sm">
             EVLE-Création — sites professionnels conçus pour les appels, les devis et les ventes
           </div>
           
@@ -33,7 +33,7 @@ const Footer: React.FC = () => {
                 {PERSONAL_INFO.email}
               </a>
             </p>
-            <p className="text-slate-400 text-sm font-sans">
+            <p className="text-slate-200 text-sm font-sans">
               © {new Date().getFullYear()} {PERSONAL_INFO.name}. Tous droits réservés. | 
               <a href="/" className="hover:text-primary font-semibold ml-1">EVLE-Création</a>
             </p>
@@ -47,7 +47,7 @@ const Footer: React.FC = () => {
               href={social.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-slate-400 hover:text-white transition-colors p-2 hover:bg-white/10 rounded-lg group"
+              className="text-slate-200 hover:text-white transition-colors p-2 hover:bg-white/10 rounded-lg group"
               aria-label={`Visiter mon profil ${social.name}`}
             >
               <social.icon size={20} className="group-hover:scale-110 transition-transform" />

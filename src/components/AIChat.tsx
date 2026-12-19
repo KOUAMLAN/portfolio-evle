@@ -157,14 +157,16 @@ const AIChat: React.FC = () => {
                   className="border-t border-gray-200 px-3 py-2 bg-white rounded-b-3xl"
                 >
                   <div className="flex items-center gap-2">
+                    <label htmlFor="chat-question" className="sr-only">Votre question</label>
                     <input
+                      id="chat-question"
                       ref={inputRef}
                       type="text"
                       value={inputValue}
                       onChange={e => setInputValue(e.target.value)}
                       onKeyDown={handleKeyDown}
                       placeholder="Tapez votre question..."
-                      className="flex-1 px-3 py-2 text-sm border border-gray-300 rounded-2xl focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-300"
+                      className="flex-1 px-3 py-2 text-sm border border-gray-300 rounded-2xl"
                       disabled={isLoading}
                     />
                     <button

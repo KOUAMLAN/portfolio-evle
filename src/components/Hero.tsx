@@ -8,8 +8,17 @@ const Hero: React.FC = () => {
 
   useLayoutEffect(() => {
     const frame = frameRef.current;
-    const img = document.getElementById("lcp-hero");
-    if (!frame || !(img instanceof HTMLImageElement)) return;
+    if (!frame) return;
+    let img = document.getElementById("lcp-hero");
+    if (!(img instanceof HTMLImageElement)) {
+      const created = document.createElement("img");
+      created.id = "lcp-hero";
+      created.src = "/image/hero-lcp.jpg?v=4";
+      created.alt = "Site EVLE-Création sur ordinateur et mobile, avec un bouton violet pour contacter";
+      created.width = 1200;
+      created.height = 675;
+      img = created;
+    }
     img.className =
       "relative w-full h-full object-cover rounded-3xl border-4 border-white shadow-2xl z-10";
     frame.prepend(img);
@@ -87,32 +96,32 @@ const Hero: React.FC = () => {
           <div className="flex flex-wrap gap-3 pt-2 justify-center md:justify-start">
 
 
-            <a href="/creation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
+            <a href="/creation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
               Création de sites
             </a>
 
 
-            <a href="/reprise" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
+            <a href="/reprise" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
               Reprise de site
             </a>
 
 
-            <a href="/maintenance" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
+            <a href="/maintenance" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
               Maintenance
             </a>
 
 
-            <a href="/securite" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
+            <a href="/securite" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
               Audit et sécurité
             </a>
 
 
-            <a href="/ecommerce" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
+            <a href="/ecommerce" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
               E-commerce
             </a>
 
 
-            <a href="/formation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-primary font-semibold text-sm">
+            <a href="/formation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
               Formation
             </a>
 
@@ -132,7 +141,7 @@ const Hero: React.FC = () => {
                 href={social.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-500 hover:text-primary transition-colors p-2"
+                className="text-gray-700 hover:text-primary transition-colors p-2"
                 aria-label={social.name}
               >
                 <social.icon size={22}/>
@@ -267,7 +276,7 @@ const Hero: React.FC = () => {
 
               <div>
 
-                <p className="text-xs text-gray-500 font-bold uppercase">
+                <p className="text-xs text-gray-700 font-bold uppercase">
                   Expertise
                 </p>
 

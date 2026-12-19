@@ -13,7 +13,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   return (
     <div className="min-h-screen bg-white text-secondary font-sans">
       <Navbar />
-      <main>
+      <main id="contenu">
         <article className="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
             <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
