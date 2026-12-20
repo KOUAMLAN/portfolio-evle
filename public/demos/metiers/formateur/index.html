@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophie Bluel - Trouver sa formation</title>
+  <meta name="description" content="Plateforme de formation avec orientation, programme, inscription et téléphone.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Sophie Bluel</a>
+    <nav>
+      <a href="#innovation">Orientation</a>
+      <a href="#formations">Formations</a>
+      <a href="./inscription.html">Inscription</a>
+      <a href="./page_connexion.html">Connexion</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="kicker">Formateur</p>
+        <h1>Trouver la formation. Puis s’inscrire ou appeler.</h1>
+        <p>Le visiteur répond à deux questions. Le site lui montre la formation adaptée.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="./assets/images/sophie-bluel.png" alt="Portrait de Sophie Bluel, formatrice">
+      </div>
+    </section>
+
+    <section class="innovation" id="innovation">
+      <p class="kicker">Innovation avant le cahier des charges</p>
+      <h2>Deux questions avant le programme.</h2>
+      <p>Un cahier des charges demande souvent une liste de formations. Ici, le visiteur dit d’abord ce qu’il veut présenter, et s’il préfère le présentiel ou la distance.</p>
+      <div class="choix">
+        <button type="button" data-public="objet">Un objet ou un produit</button>
+        <button type="button" data-public="lieu">Un appartement ou un local</button>
+        <button type="button" data-public="accueil">Un hôtel ou un restaurant</button>
+      </div>
+      <div class="choix">
+        <button type="button" data-format="en présentiel">Présentiel</button>
+        <button type="button" data-format="à distance">À distance</button>
+      </div>
+      <p class="resultat" id="finder-resultat">Répondez aux deux questions pour voir la formation conseillée.</p>
+      <p><a class="btn btn-plein" id="finder-lien" href="./formation-objets.html" hidden>Voir le programme</a></p>
+    </section>
+
+    <section class="bloc" id="formations">
+      <h2>Les formations</h2>
+      <div class="grille">
+        <article class="carte formation-carte"><img src="./assets/images/abajour-tahina.png" alt="Formation Objets"><div><h3>Formation Objets</h3><p>Dates et places : sur demande.</p><p><a href="./formation-objets.html">Voir le programme</a></p></div></article>
+        <article class="carte formation-carte"><img src="./assets/images/appartement-paris-v.png" alt="Formation Appartements"><div><h3>Formation Appartements</h3><p>Dates et places : sur demande.</p><p><a href="./formation-appartements.html">Voir le programme</a></p></div></article>
+        <article class="carte formation-carte"><img src="./assets/images/restaurant-sushisen-londres.png" alt="Formation hôtels"><div><h3>Formation Hotels et restaurants</h3><p>Dates et places : sur demande.</p><p><a href="./formation-hotels.html">Voir le programme</a></p></div></article>
+      </div>
+      <p>Espace apprenant, paiement en ligne et replay : sur devis, non inclus dans la plateforme de base.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p><a href="./espace.html">Espace apprenant : sur devis</a> · <a href="tel:+33746196409">07 46 19 64 09</a></p>
+  </footer>
+  <script src="./script.js"></script>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>

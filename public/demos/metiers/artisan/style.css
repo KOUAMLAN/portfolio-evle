@@ -1,0 +1,16 @@
+@import url("./innovation.css");
+:root {
+  --bg: #161311;
+  --ink: #f6efe6;
+  --muted: #cbbba8;
+  --card: #221c18;
+  --accent: #d08a4c;
+  --accent-ink: #1b120c;
+  --line: rgba(246, 239, 230, 0.14);
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.choix button, .puce, .btn, .formulaire input, .formulaire textarea, .formulaire select {
+  background: #2b241f;
+  color: var(--ink);
+}
+.tel-lien { background: var(--accent); color: #1b120c !important; }

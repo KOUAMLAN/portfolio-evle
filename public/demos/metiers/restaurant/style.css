@@ -1,0 +1,11 @@
+@import url("./innovation.css");
+:root {
+  --bg: #f7f1e8;
+  --ink: #2a1812;
+  --muted: #6d5348;
+  --card: #fffaf4;
+  --accent: #9d2b2b;
+  --accent-ink: #fff;
+}
+.plat { cursor: pointer; }
+.plat.actif { outline: 3px solid var(--accent); }

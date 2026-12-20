@@ -30,10 +30,16 @@ const Formateurs: React.FC = () => {
         </ul>
         <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center">
           <a
-            href="/formation"
+            href="/demos/metiers/formateur/index.html"
             className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
           >
             Voir la plateforme de formation
+          </a>
+          <a
+            href="/formation"
+            className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
+          >
+            Lire l’offre formation
           </a>
           <a
             href={PERSONAL_INFO.phoneHref}

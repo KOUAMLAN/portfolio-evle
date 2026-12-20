@@ -1,0 +1,214 @@
+.appel-sticky {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border-radius: 999px;
+  background: var(--accent, #111);
+  color: var(--accent-ink, #fff) !important;
+  text-decoration: none !important;
+  font: 800 16px/1.2 Arial, sans-serif;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  animation: appel-pulse 1.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.appel-sticky:hover,
+.appel-sticky:focus {
+  transform: translateY(-2px) scale(1.04);
+}
+
+.appel-hero,
+.appel-bandeau a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: var(--accent, #111);
+  color: var(--accent-ink, #fff) !important;
+  text-decoration: none !important;
+  font: 800 16px/1.2 Arial, sans-serif;
+  animation: appel-pulse 1.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.appel-bandeau {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto 12px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.appel-bandeau p {
+  margin: 0;
+  font: 700 15px/1.4 Arial, sans-serif;
+}
+
+.appel-bandeau a {
+  margin-top: 0;
+  background: #7451FC;
+}
+
+.appel-marquee {
+  overflow: hidden;
+  border-block: 1px solid rgba(27, 27, 27, 0.12);
+  background: var(--card, #fff);
+  color: var(--ink, #1b1b1b);
+  margin: 0 0 18px;
+}
+
+.appel-marquee-piste {
+  display: flex;
+  gap: 28px;
+  width: max-content;
+  padding: 10px 0;
+  animation: appel-defile 18s linear infinite;
+  font: 800 13px/1 Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+body {
+  padding-bottom: 96px;
+}
+
+.reveal-ready .reveal-item {
+  opacity: 0;
+  transform: translateY(42px);
+}
+
+.reveal-ready .reveal-item.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.hero-photo {
+  overflow: hidden;
+}
+
+.hero-photo img {
+  transform-origin: center;
+  will-change: transform, clip-path;
+}
+
+.appel-voile {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--bg, #111);
+  pointer-events: none;
+  clip-path: inset(0 0 0 0);
+}
+
+.carte,
+.card,
+article,
+.formation-carte,
+.fiche {
+  transition: box-shadow 0.35s ease;
+  transform-style: preserve-3d;
+}
+
+.carte img,
+.formation-carte img,
+.fiche img {
+  transition: transform 0.55s ease;
+}
+
+.carte:hover,
+.card:hover,
+article:hover,
+.formation-carte:hover,
+.fiche:hover {
+  box-shadow: 0 22px 40px rgba(27, 27, 27, 0.16);
+}
+
+.carte:hover img,
+.formation-carte:hover img,
+.fiche:hover img {
+  transform: scale(1.08);
+}
+
+.choix button,
+.puce,
+.btn,
+.plat,
+.fiche {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.choix button:active,
+.puce:active,
+.btn:active,
+.plat:active {
+  transform: scale(0.96);
+}
+
+.resultat.is-live {
+  animation: appel-pop 0.45s ease;
+}
+
+@keyframes appel-pop {
+  from { transform: translateY(10px) scale(0.98); opacity: 0.2; }
+  to { transform: none; opacity: 1; }
+}
+
+.SliderContainer .reveal-item,
+.carousel .reveal-item,
+.SlideCard.reveal-item,
+#banner .reveal-item {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes appel-pulse {
+  0%, 100% { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25), 0 0 0 0 rgba(116, 81, 252, 0.55); }
+  50% { box-shadow: 0 10px 34px rgba(116, 81, 252, 0.45), 0 0 0 14px rgba(116, 81, 252, 0); }
+}
+
+@keyframes appel-defile {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 700px) {
+  .appel-sticky {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appel-sticky,
+  .appel-hero,
+  .appel-bandeau a,
+  .appel-marquee-piste,
+  .reveal-ready .reveal-item,
+  .carte,
+  .card,
+  article,
+  .formation-carte,
+  .fiche,
+  .appel-voile,
+  .resultat.is-live {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

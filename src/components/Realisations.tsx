@@ -1,71 +1,91 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { PERSONAL_INFO } from "../personal";
 import { REALISATIONS } from "../realisations";
+import { playSiteMotion } from "../motion";
 
 const Realisations: React.FC = () => {
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      playSiteMotion();
+    }, 60);
+    return () => window.clearTimeout(timer);
+  }, []);
+
   return (
     <section
       id="realisations"
       aria-labelledby="realisations-title"
       className="scroll-mt-28 py-16 sm:py-24 bg-white"
     >
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
           id="realisations-title"
           className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-4"
         >
           Réalisations
         </h2>
-        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-10">
+        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
           Un site utile présente l’activité et donne envie d’appeler.
-          Voici des réalisations concrètes, métier par métier.
+          Cliquez une carte pour ouvrir le site du métier, avec ses animations.
+        </p>
+        <p className="text-center mb-10">
+          <a
+            href="/demos/index.html"
+            className="inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
+          >
+            Ouvrir l’index des sites TPE et de la plateforme formateur
+          </a>
         </p>
 
-        {REALISATIONS.map((item, index) => (
-          <article
-            key={item.id}
-            className={
-              index === 0
-                ? "bg-[#f7f7f8] border border-gray-200 rounded-3xl p-6 sm:p-10 mb-8"
-                : "bg-white border border-gray-100 rounded-3xl p-6 sm:p-8 shadow-sm mb-6"
-            }
-          >
-            <p className="text-sm font-semibold text-primary mb-3">{item.audience}</p>
-            <h3 className="text-2xl font-heading font-bold text-secondary mb-4 leading-snug">
-              {item.title}
-            </h3>
-            {item.paragraphs.map((paragraph) => (
-              <p key={paragraph} className="text-gray-700 leading-relaxed mb-4">
-                {paragraph}
-              </p>
-            ))}
-            <ul className="grid sm:grid-cols-2 gap-2 mb-6">
-              {item.points.map((point) => (
-                <li key={point} className="flex gap-2 text-gray-700">
-                  <span className="text-primary" aria-hidden="true">•</span>
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-            {item.result ? (
-              <p className="text-lg font-semibold text-secondary leading-relaxed mb-6">
-                {item.result}
-              </p>
-            ) : null}
-            <p className="text-gray-700 leading-relaxed mb-6">
-              Besoin d’un site pour présenter votre activité et recevoir des demandes ?
-              Appelez-moi.
-            </p>
-            <a
-              href={PERSONAL_INFO.phoneHref}
-              className="btn-anim btn-call inline-flex items-center justify-center px-6 py-3 rounded-full text-white bg-secondary font-semibold"
+        <div className="grid md:grid-cols-2 gap-6">
+          {REALISATIONS.map((item) => (
+            <article
+              key={item.id}
+              className="carte-realisation bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm flex flex-col"
             >
-              Appeler le {PERSONAL_INFO.phone}
-            </a>
-          </article>
-        ))}
+              {item.demoHref ? (
+                <a href={item.demoHref} className="carte-realisation-lien block">
+                  {item.image ? (
+                    <span className="carte-realisation-photo block overflow-hidden aspect-[16/10] bg-[#f7f7f8]">
+                      <img
+                        src={item.image}
+                        alt=""
+                        className="w-full h-full object-cover"
+                      />
+                    </span>
+                  ) : null}
+                  <span className="block p-6 pb-3">
+                    <span className="block text-sm font-semibold text-primary mb-2">{item.audience}</span>
+                    <span className="block text-2xl font-heading font-bold text-secondary leading-snug mb-3">
+                      {item.title}
+                    </span>
+                    <span className="block text-gray-700 leading-relaxed">
+                      {item.paragraphs[0]}
+                    </span>
+                    {item.result ? (
+                      <span className="block text-base font-semibold text-secondary leading-relaxed mt-3">
+                        {item.result}
+                      </span>
+                    ) : null}
+                    <span className="inline-flex mt-4 text-primary font-semibold">
+                      {item.demoLabel || "Ouvrir le site"}
+                    </span>
+                  </span>
+                </a>
+              ) : null}
+              <div className="px-6 pb-6 mt-auto">
+                <a
+                  href={PERSONAL_INFO.phoneHref}
+                  className="btn-anim btn-call inline-flex items-center justify-center px-6 py-3 rounded-full text-white bg-secondary font-semibold"
+                >
+                  Appeler le {PERSONAL_INFO.phone}
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
 
-        <div className="text-center mt-4">
+        <div className="text-center mt-10">
           <p className="text-gray-700 leading-relaxed mb-4">
             Besoin d’un site pour présenter votre activité et recevoir des demandes ?
             Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.

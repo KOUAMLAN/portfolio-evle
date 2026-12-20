@@ -28,9 +28,9 @@ const Hero: React.FC = () => {
   return (
     <section
       id="hero"
-      className="min-h-[100dvh] flex items-center pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
+      className="min-h-[100dvh] flex items-start pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col-reverse lg:flex-row items-center gap-8 sm:gap-12">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border flex flex-col-reverse lg:flex-row items-center lg:items-start gap-8 sm:gap-12">
 
 
         <div className="lg:w-1/2 w-full min-w-0 text-center lg:text-left space-y-4 sm:space-y-6">
@@ -43,24 +43,22 @@ const Hero: React.FC = () => {
 
 
           <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.25rem] sm:text-3xl lg:text-5xl">
-            Un site qui transforme vos visites en appels et ventes
+            Un site qui transforme vos visites en appels et en ventes
           </h1>
 
           <p className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.15rem] sm:text-2xl lg:text-4xl">
-            <span className="block">
-              Plus d’appels, de devis et de ventes
-            </span>
-            <span className="block text-primary mt-2">
-              grâce à un site adapté à tous les écrans
-            </span>
+            Plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans.
           </p>
 
           <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            EVLE-Création accompagne les commerçants dans la création et l’évolution de sites web pensés pour le mobile. À La Charité-sur-Loire et dans les environs, transformez les visites en appels, demandes de devis et ventes avec un site utile à votre activité.
+            EVLE-Création accompagne les commerçants à La Charité-sur-Loire et partout en France avec des sites conçus pour soutenir leur activité.
           </p>
 
           <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
-            <a href="#devis" className="btn-anim inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-primary hover:bg-[#5b3ad6] shadow-md text-base font-bold whitespace-nowrap">
+            <a href={PERSONAL_INFO.phoneHref} className="btn-anim btn-call inline-flex items-center justify-center px-6 py-4 rounded-full text-white bg-secondary shadow-md text-base font-bold whitespace-nowrap">
+              Appeler le {PERSONAL_INFO.phone}
+            </a>
+            <a href="#devis" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold whitespace-nowrap">
               Demander un devis
               <ArrowRight className="ml-2" size={18}/>
             </a>
@@ -72,43 +70,55 @@ const Hero: React.FC = () => {
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             création de site internet
           </h2>
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+            La création de site internet vous aide à présenter votre commerce, attirer des clients et faciliter la prise de contact.
+          </p>
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             création de site web
           </h2>
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+            La création de site web s’adapte à vos objectifs, avec une navigation claire sur ordinateur, tablette et mobile.
+          </p>
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             création de site vitrine
           </h2>
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+            La création de site vitrine met en valeur vos services et vos informations essentielles pour encourager les appels et les demandes de devis.
+          </p>
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
-            Création, reprise et maintenance de site web
+            création de site e-commerce
+          </h2>
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+            Développez vos ventes en ligne avec une boutique pensée pour vos produits et vos clients.
+          </p>
+          <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
+            Création, reprise et maintenance
           </h2>
 
-          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            Pour présenter votre commerce, vendre en ligne ou améliorer un site existant, profitez d’un accompagnement adapté à vos objectifs. La création de site internet et la création de site web sont pensées pour offrir une navigation claire sur ordinateur, tablette et mobile. Besoin d’une présentation efficace de vos services ? La création de site vitrine met en valeur votre activité et facilite la prise de contact.
-          </p>
-
           <ul className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 space-y-1 text-left">
-            <li>Sites vitrines et boutiques e-commerce.</li>
-            <li>Reprise, réparation et sécurisation de site.</li>
+            <li>Création de sites vitrines et de boutiques en ligne.</li>
+            <li>Reprise, réparation et sécurisation de sites.</li>
             <li>Optimisation mobile et référencement naturel SEO.</li>
             <li>Maintenance, sauvegardes et mises à jour.</li>
-            <li>Diagnostic ciblé pour identifier les obstacles aux appels et aux demandes de devis.</li>
+            <li>Diagnostic pour repérer les obstacles aux appels et aux ventes.</li>
           </ul>
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             Des tarifs transparents
           </h2>
           <p className="text-sm sm:text-base font-semibold text-secondary max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise à 250 € · Diagnostic ciblé à 150 €.
-          </p>
-          <p className="text-sm text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-            Chaque tarif précise les prestations incluses. Contactez EVLE-Création pour confirmer le périmètre de votre projet avant de vous engager.
+            Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise à 250 € · Diagnostic ciblé à 150 €. Les prestations incluses sont précisées avant le lancement du projet.
           </p>
 
           <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
             Parlons de votre site
           </h2>
           <p className="text-sm font-semibold text-secondary">
-            Appelez le {PERSONAL_INFO.phone} ou écrivez à {PERSONAL_INFO.email} pour demander un devis ou un diagnostic.
+            Appelez le {PERSONAL_INFO.phone} ou écrivez à{" "}
+            <a href={`mailto:${PERSONAL_INFO.email}`} className="underline">
+              {PERSONAL_INFO.email}
+            </a>{" "}
+            pour demander un devis ou un diagnostic.
           </p>
 
 

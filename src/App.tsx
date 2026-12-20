@@ -1,7 +1,9 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import CallBar from './components/CallBar';
 import { SERVICE_PAGES } from './servicePages';
+import { playSiteMotion } from './motion';
 
 const PriceStrip = lazy(() => import('./components/PriceStrip'));
 const Realisations = lazy(() => import('./components/Realisations'));
@@ -96,6 +98,7 @@ const App: React.FC = () => {
 
       const url = new URL(href, window.location.origin);
       if (url.origin !== window.location.origin) return;
+      if (url.pathname.startsWith("/demos/")) return;
 
       event.preventDefault();
       window.history.pushState({}, "", `${url.pathname}${url.search}${url.hash}`);
@@ -156,11 +159,19 @@ const App: React.FC = () => {
     });
   }, [foldStep, page]);
 
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      playSiteMotion();
+    }, 80);
+    return () => window.clearTimeout(timer);
+  }, [foldStep, page]);
+
   return (
     <>
       <a href="#contenu" className="skip-link">
         Aller au contenu
       </a>
+      <CallBar />
       {page ? (
         <Suspense fallback={null}>
           <ServicePage page={page} />

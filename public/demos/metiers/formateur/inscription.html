@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - Sophie Bluel</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Sophie Bluel</a>
+    <nav>
+      <a href="./index.html">Formations</a>
+      <a href="./inscription.html">Inscription</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="bloc" id="contact">
+      <h1>Inscription</h1>
+      <p>Choisissez une formation, puis inscrivez-vous ou appelez le <a href="tel:+33746196409">07 46 19 64 09</a>.</p>
+      <form class="formulaire" action="mailto:williams@evle-dev.fr" method="post" enctype="text/plain">
+        <label>Nom <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Formation <input type="text" name="formation" required></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <button class="btn btn-plein" type="submit">Envoyer l’inscription</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p><a href="./espace.html">Espace apprenant : sur devis</a></p></footer>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>

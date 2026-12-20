@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion formateur</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Sophie Bluel</a>
+    <nav>
+      <a href="./index.html">Formations</a>
+      <a href="./inscription.html">Inscription</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="bloc connexion">
+      <h1>Connexion formateur</h1>
+      <p>Cette page sert au formateur. Le mot de passe est remis à la livraison. Il n’est pas écrit ici.</p>
+      <form class="formulaire" name="loginform">
+        <label>E-mail <input id="signin-email" type="email" name="email"></label>
+        <label>Mot de passe <input id="signin-password" type="password" name="password"></label>
+        <p id="login-error" hidden></p>
+        <button class="btn btn-plein" id="login-submit" type="submit">Se connecter</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Connexion ouverte à la livraison.</p></footer>
+  <script src="./login.js"></script>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>
