@@ -17,11 +17,10 @@ const PriceStrip: React.FC = () => {
           Tarifs
         </h2>
         <p className="text-gray-700 text-center max-w-2xl mx-auto leading-relaxed mb-8">
-          Un beau site et un bon référencement ne suffisent pas. Appelez-moi
-          maintenant : il vous faut un site qui convertit vos visiteurs en clients.
-          Chaque prix indique ce qui est inclus et ce qui ne l’est pas.
+          Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
+          Le détail de chaque offre est plus bas, dans la section Tarifs.
         </p>
-        <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
           {PAGE_PRICES.map((item) => (
             <li
               key={item.title}
@@ -30,27 +29,16 @@ const PriceStrip: React.FC = () => {
               <p className="font-semibold text-secondary">{item.title}</p>
               <p className="text-primary font-bold text-lg mt-2">{item.price}</p>
               <p className="text-sm text-gray-600 mt-2 leading-relaxed">{item.detail}</p>
-              <p className="text-sm font-semibold text-secondary mt-4">Inclus</p>
-              <ul className="mt-2 space-y-1 text-sm text-gray-700 leading-relaxed">
-                {item.included.map((line) => (
-                  <li key={line}>• {line}</li>
-                ))}
-              </ul>
-              <p className="text-sm font-semibold text-secondary mt-4">Non inclus</p>
-              <ul className="mt-2 space-y-1 text-sm text-gray-600 leading-relaxed">
-                {item.excluded.map((line) => (
-                  <li key={line}>• {line}</li>
-                ))}
-              </ul>
             </li>
           ))}
         </ul>
-        <p className="text-gray-700 text-center max-w-2xl mx-auto leading-relaxed mb-6">
-          Le diagnostic ciblé à 150 € sert à voir ce qui bloque les appels et les devis.
-          Appelez maintenant le {PERSONAL_INFO.phone} : on confirme le périmètre tout de
-          suite, pour corriger ce qui empêche vos visiteurs de devenir clients.
-        </p>
-        <div className="flex justify-center">
+        <div className="flex flex-col sm:flex-row gap-3 justify-center">
+          <a
+            href="#tarifs"
+            className="btn-anim inline-flex items-center justify-center px-6 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
+          >
+            Voir le détail des tarifs
+          </a>
           <a
             href={PERSONAL_INFO.phoneHref}
             className="btn-anim btn-call inline-flex items-center justify-center px-6 py-3 rounded-full text-white bg-secondary font-semibold"

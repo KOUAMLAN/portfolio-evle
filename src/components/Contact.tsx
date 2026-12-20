@@ -4,7 +4,7 @@ import QuoteForm from './QuoteForm';
 import { motion } from 'framer-motion';
 
 
-const Contact: React.FC = () => {
+const Contact: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
 
 
   const email = PERSONAL_INFO.email?.trim() || '';
@@ -191,9 +191,9 @@ const Contact: React.FC = () => {
 
         >
 
-          Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
-          Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. Appelez-moi maintenant : il vous faut
-          un site qui convertit vos visiteurs en clients. Appelez le {PERSONAL_INFO.phone} maintenant, on en parle tout de suite.
+          {compact
+            ? `Décrivez le projet, ou appelez le ${PERSONAL_INFO.phone}.`
+            : `Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €. Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. Appelez le ${PERSONAL_INFO.phone} pour en parler.`}
 
         </motion.p>
 
@@ -370,7 +370,7 @@ const Contact: React.FC = () => {
         </a>
         </div>
 
-        <QuoteForm />
+        <QuoteForm compact={compact} />
 
 
 

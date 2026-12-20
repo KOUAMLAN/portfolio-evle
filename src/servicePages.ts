@@ -8,20 +8,29 @@ export type ServicePage = {
   sections?: { heading: string; text: string }[];
   image?: string;
   imageAlt?: string;
+  offerTitle?: string;
+  offerPrice?: string;
+  delay?: string;
+  delivered?: string;
+  extra?: string;
 };
 
 export const SERVICE_PAGES: ServicePage[] = [
   {
     path: "/creation",
-    title: "Création site e-commerce TPE | EVLE-Création",
+    title: "Création de site internet | EVLE-Création",
     description:
-      "Site vitrine à partir de 500 € et boutique à partir de 1 200 € pour artisans, commerçants et formateurs.",
+      "Création de site internet pour artisans, commerçants, TPE et formateurs. Site vitrine à partir de 500 €.",
     heading: "Création de sites",
     intro:
-      "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Le site vitrine est à partir de 500 €. La boutique est à partir de 1 200 €. Un beau site ne suffit pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.",
+      "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Cette page présente la création. La boutique, la reprise et le diagnostic ont chacun leur page.",
+    offerTitle: "Site vitrine",
+    offerPrice: "À partir de 500 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
+    delivered: "Remis au client : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
+    extra: "Supplément possible : pages en plus, textes à rédiger, ou contenus non fournis.",
     points: [
       "Site vitrine à partir de 500 € : activité, services, zone et formulaire",
-      "Boutique à partir de 1 200 € : catalogue, fiches et commande ou devis",
       "Affichage soigné sur téléphone",
       "Pages prévues pour être trouvées sur Google",
       "Mise en ligne après validation",
@@ -34,24 +43,33 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Reprise d’un site à 250 € : WordPress, Wix, Shopify ou outil d’IA, selon la compatibilité et les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Vous avez déjà un site ? La reprise est à 250 €. EVLE-Création peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès. L’objectif : que le site convertisse plus vite.",
+      "Vous avez déjà un site ? La reprise est à 250 €. EVLE-Création peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
+    offerTitle: "Reprise",
+    offerPrice: "250 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des accès disponibles.",
+    delivered: "Remis au client : le site corrigé sur le périmètre convenu, avec le téléphone et le formulaire plus visibles.",
+    extra: "Supplément possible : nouvelles fonctions hors du périmètre, ou intervention impossible faute d’accès.",
     points: [
       "Reprise à 250 €",
       "Lecture du site actuel et des accès disponibles",
       "WordPress, Wix, Shopify ou outil d’IA, si la plateforme le permet",
       "Correction de ce qui bloque les visites, les appels ou les devis",
       "Amélioration du mobile et des pages importantes",
-      "Si l’accès ou la plateforme ne le permet pas, le devis le dit clairement",
     ],
   },
   {
     path: "/maintenance",
     title: "Maintenance site internet entreprise | EVLE-Création",
     description:
-      "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME. Site vitrine à partir de 500 €, reprise 250 €, diagnostic ciblé 150 €.",
+      "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME. À partir de 49 € par mois.",
     heading: "Maintenance site internet entreprise",
     intro:
-      "La maintenance site internet entreprise garde le site utile après la mise en ligne : pages, formulaire, mises à jour et petites modifications. Un site entretenu doit continuer à convertir les visiteurs en clients.",
+      "La maintenance site internet entreprise garde le site utile après la mise en ligne : pages, formulaire, mises à jour et petites modifications.",
+    offerTitle: "Maintenance",
+    offerPrice: "À partir de 49 € / mois",
+    delay: "Délai indicatif : selon la formule choisie dans le devis.",
+    delivered: "Remis au client : le suivi des pages, les corrections signalées et les petites mises à jour prévues.",
+    extra: "Supplément possible : nouvelles pages hors formule, ou intervention hors suivi.",
     points: [
       "Suivi essentiel : contrôle des pages et corrections signalées",
       "Suivi régulier : mises à jour et changements de contenu",
@@ -67,57 +85,120 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Diagnostic ciblé à 150 € : voir pourquoi le site n’attire pas d’appels, avec la liste de ce qui est inclus et exclu.",
     heading: "Diagnostic ciblé — 150 €",
     intro:
-      "Le diagnostic ciblé coûte 150 €. Il sert à voir ce qui bloque les appels et les devis. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. Le 07 46 19 64 09, on en parle tout de suite.",
+      "Le diagnostic ciblé coûte 150 €. Il sert à voir ce qui bloque les appels et les devis. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.",
+    offerTitle: "Diagnostic ciblé",
+    offerPrice: "150 €",
+    delay: "Délai indicatif : indiqué après réception de l’adresse du site et des accès utiles.",
+    delivered: "Remis au client : la liste des corrections, puis un échange pour ouvrir le contact.",
+    extra: "Supplément possible : les corrections elles-mêmes, chiffrées ensuite dans un devis séparé.",
     points: [
       "Diagnostic ciblé à 150 €, pour ouvrir le contact",
       "Inclus : contrôle des accès, des formulaires et du HTTPS",
       "Inclus : lecture du parcours appel, devis, réservation ou vente",
-      "Même lecture pour WordPress, Wix, Shopify ou un site issu d’un outil d’IA, si l’accès est possible",
       "Inclus : liste des corrections, puis devis",
       "Non inclus : les corrections, la refonte et toute promesse de sécurité absolue",
     ],
   },
   {
     path: "/ecommerce",
-    title: "Création site e-commerce TPE | Boutique | EVLE-Création",
+    title: "création de site e-commerce | EVLE-Création",
     description:
-      "Boutique en ligne à partir de 1 200 € pour une TPE : fiches produits, téléphone et demande de commande.",
-    heading: "E-commerce",
+      "création de site e-commerce pour une TPE : boutique à partir de 1 200 €, fiches produits, téléphone et demande de commande. Le paiement en ligne n’est pas inclus sauf s’il figure au devis.",
+    heading: "création de site e-commerce",
     intro:
-      "La boutique est à partir de 1 200 €. Elle met les produits ou les prestations devant le client, sur téléphone, jusqu’à la commande ou au devis. Un beau catalogue ne suffit pas : la boutique doit convertir rapidement.",
+      "La création de site e-commerce met les produits ou les prestations devant le client, sur téléphone, jusqu’à la commande ou au devis. La boutique est à partir de 1 200 €. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+    image: "/image/accueil-ecommerce.jpg",
+    imageAlt: "Commerçante préparant un colis de produits",
+    offerTitle: "Boutique",
+    offerPrice: "À partir de 1 200 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des fiches, des photos et des accès.",
+    delivered: "Remis au client : le catalogue en ligne, les fiches convenues, le téléphone et la demande de commande ou de devis.",
+    extra: "Supplément possible : fiches en plus, photos produits, stock avancé. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
     points: [
       "Boutique à partir de 1 200 €",
       "Catalogue et fiches claires",
       "Parcours mobile",
       "Commande ou demande de devis",
-      "Paiement en ligne étudié selon le projet",
+      "Paiement en ligne non inclus, sauf s’il figure au devis",
       "Pages produits lisibles pour Google",
+    ],
+  },
+  {
+    path: "/site-internet-artisan",
+    title: "site internet artisan | EVLE-Création",
+    description:
+      "site internet artisan : présenter le métier, la zone et le téléphone, pour être appelé depuis le mobile. Site vitrine à partir de 500 €.",
+    heading: "site internet artisan",
+    intro:
+      "Un site internet artisan sert à être trouvé, puis appelé. Le visiteur voit le métier, la ville, les prestations et la zone, puis appelle ou demande un devis. Le site vitrine est à partir de 500 €.",
+    image: "/image/carte-artisan-reel.jpg",
+    imageAlt: "Plombier en intervention sous un évier",
+    offerTitle: "Site vitrine artisan",
+    offerPrice: "À partir de 500 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
+    delivered: "Remis au client : le site en ligne, les pages du métier, le téléphone cliquable et le formulaire de devis.",
+    extra: "Supplément possible : pages en plus, photos professionnelles, ou contenus non fournis.",
+    points: [
+      "Métier, ville et zone d’intervention",
+      "Prestations lisibles sur téléphone",
+      "Téléphone cliquable en haut de page",
+      "Formulaire de demande de devis",
+      "Site vitrine à partir de 500 €",
+    ],
+    sections: [
+      {
+        heading: "Ce que le visiteur doit pouvoir faire",
+        text: "Il comprend le métier, voit la zone, puis appelle. Le numéro reste visible sur ordinateur et sur mobile.",
+      },
+    ],
+  },
+  {
+    path: "/refonte-de-site-internet",
+    title: "refonte de site internet | EVLE-Création",
+    description:
+      "refonte de site internet : reprendre un site existant pour remettre l’activité, le téléphone et le formulaire en évidence. Le périmètre est précisé dans le devis.",
+    heading: "refonte de site internet",
+    intro:
+      "La refonte de site internet sert quand le site actuel ne présente plus clairement l’activité, ou quand le téléphone et le formulaire sont difficiles à trouver. La reprise à 250 € corrige ce qui bloque. Une refonte plus large est chiffrée dans le devis, après lecture du site et des accès.",
+    image: "/image/carte-reprise-reel.jpg",
+    imageAlt: "Commerçante regardant son téléphone au comptoir",
+    offerTitle: "Reprise ou refonte",
+    offerPrice: "Reprise 250 € · refonte sur devis",
+    delay: "Délai indicatif : indiqué dans le devis, après lecture du site actuel et des accès.",
+    delivered: "Remis au client : le site repris ou refondu selon le périmètre écrit dans le devis.",
+    extra: "Supplément possible : nouvelles pages, boutique, ou contenus à créer. Si l’accès n’est pas possible, le devis le dit.",
+    points: [
+      "Lecture du site actuel",
+      "Téléphone et formulaire remis en évidence",
+      "Pages importantes lisibles sur mobile",
+      "Reprise à 250 € si le périmètre le permet",
+      "Refonte plus large chiffrée dans le devis",
     ],
   },
   {
     path: "/formation",
     title: "Plateforme de formation en ligne | EVLE-Création",
     description:
-      "Plateforme de formation en ligne pour formateurs et organismes : programmes, dates, public et inscription.",
+      "Plateforme de formation en ligne pour formateurs et organismes : programmes, dates, public et inscription. À partir de 1 290 €.",
     heading: "Plateforme de formation en ligne",
     intro:
-      "EVLE-Création construit la plateforme de formation en ligne d’un formateur indépendant ou d’un organisme. Le visiteur comprend le programme, le public, les dates, puis s’inscrit ou demande un devis. Un beau site ne suffit pas : la page doit convertir rapidement.",
+      "EVLE-Création construit la plateforme de formation en ligne d’un formateur indépendant ou d’un organisme. Le visiteur comprend le programme, le public et les dates, puis s’inscrit ou demande un devis.",
+    offerTitle: "Plateforme de formation",
+    offerPrice: "À partir de 1 290 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des programmes et des dates.",
+    delivered: "Remis au client : les pages de formation, le public, les dates prévues et l’inscription ou la demande de devis.",
+    extra: "Supplément possible : espace apprenant, paiement en ligne ou replay, seulement s’ils figurent au devis.",
     points: [
       "Une page par formation : titre, programme, public et modalité",
-      "Dates des sessions et nombre de places",
+      "Dates des sessions et nombre de places, selon le projet",
       "Inscription ou demande de renseignement",
       "Lecture claire sur téléphone",
-      "Présentation de l’intervenant et de son expérience",
-      "Espace apprenant, paiement ou replay : chiffrés dans le devis, après vérification du besoin",
+      "Espace apprenant, paiement ou replay : chiffrés dans le devis",
     ],
     sections: [
       {
         heading: "Pour qui",
         text: "Formateurs indépendants, organismes de formation, coaches et enseignants qui vendent une session, un parcours ou une inscription.",
-      },
-      {
-        heading: "Ce que le visiteur fait",
-        text: "Il choisit une formation, lit le programme, vérifie la date, puis appelle, s’inscrit ou demande un devis. Le bouton d’appel reste le 07 46 19 64 09.",
       },
     ],
   },
@@ -128,12 +209,9 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Le référencement aide à être trouvé. Il ne suffit pas : le site doit convertir rapidement un visiteur en client.",
     heading: "Référencement",
     intro:
-      "Chaque page vise une recherche réelle. Être trouvé sur Google ne suffit pas. Un beau site et un bon référencement doivent mener à un appel, un devis ou une vente. Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.",
+      "Chaque page vise une recherche réelle. Être trouvé sur Google doit mener à un appel, un devis ou une vente.",
     points: [
       "Un sujet par page, avec un titre compréhensible",
-      "Maintenance site internet entreprise sur la page maintenance",
-      "Diagnostic ciblé à 150 € sur la page diagnostic",
-      "Création site e-commerce TPE sur les pages création et boutique",
       "Site rapide et lisible sur téléphone",
       "Parcours clair jusqu’à l’appel ou au devis",
     ],
@@ -142,28 +220,21 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/webdesigner",
     title: "Webdesigner | création de site internet | EVLE-Création",
     description:
-      "Webdesigner EVLE-Création : création de site internet, création de site web et création de site vitrine pour artisans, commerçants, TPE et PME. Appelez le 07 46 19 64 09.",
+      "Webdesigner EVLE-Création : création de site internet, création de site web et création de site vitrine pour artisans, commerçants, TPE et PME.",
     heading: "Webdesigner",
     intro:
-      "EVLE-Création est le webdesigner qui crée le site des artisans, commerçants, TPE, PME et formateurs. La création de site internet, la création de site web et la création de site vitrine servent à présenter l’activité et à faire appeler. Un beau site ne suffit pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.",
+      "EVLE-Création est le webdesigner qui crée le site des artisans, commerçants, TPE, PME et formateurs. La création de site internet, la création de site web et la création de site vitrine servent à présenter l’activité et à faire appeler.",
     image: "/image/accueil-site-web.jpg",
     imageAlt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
+    offerTitle: "Site vitrine",
+    offerPrice: "À partir de 500 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
+    delivered: "Remis au client : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
+    extra: "Supplément possible : pages en plus, boutique, ou contenus non fournis.",
     points: [
       "Création de site internet pour présenter le commerce et faciliter le contact",
       "Création de site web lisible sur ordinateur, tablette et mobile",
       "Création de site vitrine à partir de 500 €",
-      "Boutique à partir de 1 200 € si un catalogue est nécessaire",
-      "Téléphone visible : 07 46 19 64 09",
-    ],
-    sections: [
-      {
-        heading: "Ce que fait le webdesigner",
-        text: "Le webdesigner prépare les pages, les textes utiles, le téléphone cliquable et le formulaire. Le visiteur comprend l’activité, puis appelle ou demande un devis.",
-      },
-      {
-        heading: "Pour qui",
-        text: "Artisans, commerçants, restaurants, entreprises de nettoyage, photographes, TPE, PME et formateurs, à La Charité-sur-Loire et partout en France.",
-      },
     ],
   },
 ];

@@ -77,7 +77,7 @@ const Hero: React.FC = () => {
             </p>
 
             <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              EVLE-Création accompagne les commerçants à La Charité-sur-Loire et partout en France avec des sites conçus pour soutenir leur activité.
+              Un site clair, pensé pour vos clients et vos demandes de contact. EVLE-Création conçoit et reprend des sites pour les artisans, commerçants, petites entreprises et formateurs. Présentez votre activité, vos services et vos réalisations dans un site adapté au mobile. Site vitrine à partir de 500 €. Boutique à partir de 1 200 €.
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
@@ -249,7 +249,13 @@ const Hero: React.FC = () => {
             Diagnostic ciblé
           </a>
           <a href="/ecommerce" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
-            E-commerce
+            création de site e-commerce
+          </a>
+          <a href="/site-internet-artisan" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
+            site internet artisan
+          </a>
+          <a href="/refonte-de-site-internet" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
+            refonte de site internet
           </a>
           <a href="/formation" className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
             Formation

@@ -51,7 +51,13 @@ function servicePages(): Plugin {
           )
           .replace(/<link rel="preload" as="image" href="\/image\/hero-lcp\.jpg\?v=\d+" fetchpriority="high" \/>\s*/, "")
           .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "")
-          .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "");
+          .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
+          .replace(
+            /<div id="root"><\/div>/,
+            `<div id="root"><main><h1>${page.heading}</h1><p>${page.intro}</p>${
+              page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""}</p>` : ""
+            }<p>Appelez le 07 46 19 64 09.</p></main></div>`
+          );
         const folder = path.resolve(rootDir, "dist", page.path.slice(1));
         fs.mkdirSync(folder, { recursive: true });
         fs.writeFileSync(path.join(folder, "index.html"), html);

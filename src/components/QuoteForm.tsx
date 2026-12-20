@@ -35,7 +35,7 @@ function requiredMessage(value: string, label: string) {
   return value.trim() ? "" : `${label} est obligatoire.`;
 }
 
-const QuoteForm: React.FC = () => {
+const QuoteForm: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   const [devisSent, setDevisSent] = useState(false);
   const [auditSent, setAuditSent] = useState(false);
   const [callSent, setCallSent] = useState(false);
@@ -86,7 +86,9 @@ const QuoteForm: React.FC = () => {
       >
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un devis</h3>
         <p className="text-sm text-gray-700 mb-6">
-          Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. Décrivez le projet. Le message part vers {PERSONAL_INFO.email}.
+          {compact
+            ? `Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`
+            : `Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €. Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">
@@ -158,8 +160,9 @@ const QuoteForm: React.FC = () => {
           Le diagnostic ciblé à 150 € sert à voir pourquoi le site n’attire pas d’appels.
           Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections.
           Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.
-          Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.
-          Appelez le {PERSONAL_INFO.phone} tout de suite, ou indiquez le site ci-dessous. Le message part vers {PERSONAL_INFO.email}.
+          {compact
+            ? `Indiquez le site ci-dessous, ou appelez le ${PERSONAL_INFO.phone}. Le message part vers ${PERSONAL_INFO.email}.`
+            : `Appelez le ${PERSONAL_INFO.phone}, ou indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">

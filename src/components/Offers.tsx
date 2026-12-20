@@ -53,7 +53,7 @@ const Offers: React.FC = () => {
           </h3>
           <p className="text-gray-600 text-sm text-center max-w-2xl mx-auto mb-8 leading-relaxed">
             Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
-            Chaque tarif dit ce qui est inclus et ce qui ne l’est pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. Le devis écrit après l’échange confirme les pages et le délai.
+            Chaque tarif indique le délai indicatif, ce qui est remis, et ce qui peut entraîner un supplément. Le paiement en ligne d’une boutique n’est pas inclus, sauf s’il figure au devis.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {QUOTE_EXAMPLES.map((example) => (
@@ -61,6 +61,9 @@ const Offers: React.FC = () => {
                 <h4 className="font-bold text-secondary">{example.title}</h4>
                 <p className="text-primary font-bold text-lg mt-2">{example.price}</p>
                 <p className="text-sm text-gray-600 mt-2 leading-relaxed">{example.detail}</p>
+                <p className="text-sm text-gray-700 mt-3 leading-relaxed">{example.delay}</p>
+                <p className="text-sm text-gray-700 mt-2 leading-relaxed">{example.delivered}</p>
+                <p className="text-sm text-gray-700 mt-2 leading-relaxed">{example.extra}</p>
                 <p className="text-sm font-semibold text-secondary mt-4">Inclus</p>
                 <ul className="mt-2 space-y-1 text-sm text-gray-700 leading-relaxed">
                   {example.included.map((line) => (

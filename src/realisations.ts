@@ -98,13 +98,13 @@ export const REALISATIONS: Realisation[] = [
     audience: "Formateur",
     paragraphs: [
       "Un formateur a besoin que le visiteur comprenne la formation, le public et les dates, puis s’inscrive ou demande un renseignement.",
-      "Le visiteur répond à deux questions. La plateforme lui montre la formation adaptée, le programme, les dates, l’inscription et l’espace de connexion. Elle s’affiche sur ordinateur, tablette et smartphone.",
+      "Le visiteur répond à deux questions. La plateforme lui montre la formation adaptée, le programme et le moyen d’appeler. Les inscriptions, l’espace apprenant, le paiement et les replays dépendent du projet. Elle s’affiche sur ordinateur, tablette et smartphone.",
     ],
     points: [
       "Orientation en deux questions",
       "Une page par formation",
       "Programme, public et dates",
-      "Inscription et connexion",
+      "Inscription et espace apprenant selon le projet",
       "Téléphone pour appeler",
       "Plateforme de formation à partir de 1 290 €",
     ],

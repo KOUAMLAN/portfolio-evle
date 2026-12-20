@@ -18,7 +18,7 @@
       page = "./formation-hotels.html";
       nom = "Formation Hotels et restaurants";
     }
-    sortie.textContent = "Formation conseillée : " + nom + ", " + format + ". Dates et places : sur demande.";
+    sortie.textContent = "Formation conseillée : " + nom + ", " + format + ". Dates et places : définies avec le formateur, selon le projet.";
     lien.href = page;
     lien.hidden = false;
   }

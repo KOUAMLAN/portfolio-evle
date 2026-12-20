@@ -2,7 +2,6 @@ import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { PERSONAL_INFO } from "../personal";
 import Navbar from "./Navbar";
-import PriceStrip from "./PriceStrip";
 import Contact from "./Contact";
 import Footer from "./Footer";
 
@@ -39,7 +38,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <p className="text-gray-600 leading-8">{section.text}</p>
               </section>
             ))}
-            <ul className="space-y-5 mb-14">
+            <ul className="space-y-5 mb-10">
               {page.points.map((point) => (
                 <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
                   <span className="text-primary" aria-hidden="true">•</span>
@@ -47,6 +46,22 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </li>
               ))}
             </ul>
+            {page.offerPrice ? (
+              <section className="mb-10 rounded-3xl border border-gray-100 bg-[#f7f7f8] p-6">
+                <h2 className="text-xl font-heading font-bold text-secondary mb-2">
+                  {page.offerTitle || "Cette offre"}
+                </h2>
+                <p className="text-primary font-bold text-lg mb-3">{page.offerPrice}</p>
+                {page.delay ? <p className="text-gray-700 leading-relaxed mb-2">{page.delay}</p> : null}
+                {page.delivered ? <p className="text-gray-700 leading-relaxed mb-2">{page.delivered}</p> : null}
+                {page.extra ? <p className="text-gray-700 leading-relaxed">{page.extra}</p> : null}
+                <p className="mt-4">
+                  <a href="/#tarifs" className="text-primary font-semibold underline">
+                    Voir le détail des tarifs
+                  </a>
+                </p>
+              </section>
+            ) : null}
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
               <a
                 href={PERSONAL_INFO.phoneHref}
@@ -60,17 +75,10 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               >
                 Demander un devis
               </a>
-              <a
-                href="#audit"
-                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full border border-primary text-primary bg-white font-semibold whitespace-nowrap"
-              >
-                Demander un diagnostic
-              </a>
             </div>
           </div>
         </article>
-        <PriceStrip />
-        <Contact />
+        <Contact compact />
       </main>
       <Footer />
     </div>
