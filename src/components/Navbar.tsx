@@ -1,15 +1,36 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Menu from "lucide-react/dist/esm/icons/menu";
 import X from "lucide-react/dist/esm/icons/x";
 import { PERSONAL_INFO } from "../personal";
 
+const MOBILE_QUERY = "(max-width: 639px)";
+
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [isMobile, setIsMobile] = useState(
+    typeof window !== "undefined" ? window.matchMedia(MOBILE_QUERY).matches : false
+  );
+  const headerRef = useRef<HTMLElement>(null);
+  const [menuTop, setMenuTop] = useState(64);
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20);
+    const media = window.matchMedia(MOBILE_QUERY);
+    const syncMobile = () => {
+      setIsMobile(media.matches);
+      if (!media.matches) setIsOpen(false);
+    };
+    syncMobile();
+    media.addEventListener("change", syncMobile);
+    return () => media.removeEventListener("change", syncMobile);
+  }, []);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+      setIsOpen(false);
+    };
     const handleKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") setIsOpen(false);
     };
@@ -24,11 +45,10 @@ const Navbar: React.FC = () => {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = isOpen ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [isOpen]);
+    if (!isOpen) return;
+    const header = headerRef.current;
+    if (header) setMenuTop(Math.round(header.getBoundingClientRect().bottom));
+  }, [isOpen, scrolled]);
 
   const currentPath = window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";
 
@@ -46,13 +66,14 @@ const Navbar: React.FC = () => {
 
   return (
     <header
+      ref={headerRef}
       className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 ${
         scrolled
           ? "bg-white/95 backdrop-blur-md shadow-sm py-2 sm:py-3"
           : "bg-white/80 backdrop-blur-sm py-3 sm:py-4"
       }`}
     >
-      <nav className="w-full px-3 sm:px-5 lg:px-6 box-border" aria-label="Navigation principale">
+      <nav className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 w-full box-border" aria-label="Navigation principale">
         <div className="flex justify-between items-center gap-2 min-w-0">
           <a
             href="/"
@@ -83,6 +104,29 @@ const Navbar: React.FC = () => {
             </span>
           </a>
 
+          <div className="hidden sm:flex flex-wrap gap-x-3 lg:gap-x-5 gap-y-2 items-center justify-end min-w-0">
+            {navLinks.map((link) => (
+              <a
+                key={link.name}
+                href={link.href}
+                aria-current={link.href === currentPath ? "page" : undefined}
+                className="
+                  text-secondary
+                  hover:text-primary
+                  font-medium
+                  text-xs
+                  lg:text-sm
+                  uppercase
+                  tracking-wide
+                  transition-colors
+                  whitespace-nowrap
+                "
+              >
+                {link.name}
+              </a>
+            ))}
+          </div>
+
           <div className="flex items-center shrink-0 gap-2">
             <a
               href={PERSONAL_INFO.phoneHref}
@@ -95,8 +139,10 @@ const Navbar: React.FC = () => {
               type="button"
               onClick={() => setIsOpen((open) => !open)}
               aria-expanded={isOpen}
-              aria-controls="menu-modale"
+              aria-controls="menu-deroulant"
+              aria-haspopup="true"
               className="
+                sm:hidden
                 text-secondary
                 hover:text-primary
                 p-2
@@ -118,26 +164,23 @@ const Navbar: React.FC = () => {
         </div>
       </nav>
 
-      {isOpen
+      {isOpen && isMobile
         ? createPortal(
-            <div
-              className="fixed inset-0 z-[70] flex justify-end"
-              role="presentation"
-            >
+            <div className="fixed inset-0 z-[70] sm:hidden" role="presentation">
               <button
                 type="button"
-                className="absolute inset-0 bg-black/40"
+                className="absolute inset-0 bg-black/30"
                 aria-label="Fermer le menu"
                 onClick={() => setIsOpen(false)}
               />
               <div
-                id="menu-modale"
-                role="dialog"
-                aria-modal="true"
+                id="menu-deroulant"
+                role="menu"
                 aria-label="Menu de navigation"
-                className="relative z-[71] h-full w-[min(22rem,88vw)] bg-white shadow-2xl flex flex-col"
+                className="absolute right-3 left-3 bg-white rounded-2xl shadow-2xl border border-gray-100 overflow-hidden"
+                style={{ top: menuTop + 8 }}
               >
-                <div className="flex items-center justify-between px-4 py-4 border-b border-gray-100">
+                <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100">
                   <p className="font-heading font-bold text-secondary">Menu</p>
                   <button
                     type="button"
@@ -148,11 +191,12 @@ const Navbar: React.FC = () => {
                     <X size={24} />
                   </button>
                 </div>
-                <div className="px-3 py-3 space-y-1 flex flex-col overflow-y-auto">
+                <div className="px-2 py-2 max-h-[min(70vh,28rem)] overflow-y-auto">
                   {navLinks.map((link) => (
                     <a
                       key={link.name}
                       href={link.href}
+                      role="menuitem"
                       aria-current={link.href === currentPath ? "page" : undefined}
                       onClick={() => setIsOpen(false)}
                       className="
