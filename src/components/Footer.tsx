@@ -3,16 +3,18 @@ import { PERSONAL_INFO } from '../constants';
 import Star from 'lucide-react/dist/esm/icons/star';
 import ExternalLink from 'lucide-react/dist/esm/icons/external-link';
 
-const Footer: React.FC = () => {
+const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   return (
     <footer className="bg-[#1a1a1a] border-t border-black py-12 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 mb-8">
             <div className="text-slate-200 text-sm">
             EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans
+            {compact ? null : (
             <p className="mt-2">
               Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise 250 € · Diagnostic ciblé 150 €
             </p>
+            )}
           </div>
           
           <div className="text-center md:text-right space-y-2">

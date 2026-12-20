@@ -4,7 +4,10 @@ import QuoteForm from './QuoteForm';
 import { motion } from 'framer-motion';
 
 
-const Contact: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
+const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
+  compact = false,
+  showDiagnostic = true,
+}) => {
 
 
   const email = PERSONAL_INFO.email?.trim() || '';
@@ -324,6 +327,7 @@ const Contact: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
 
 
 
+        {compact ? null : (
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 mb-4">
         <motion.a
           whileHover={{
@@ -369,8 +373,9 @@ const Contact: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
           Appeler le {PERSONAL_INFO.phone}
         </a>
         </div>
+        )}
 
-        <QuoteForm compact={compact} />
+        <QuoteForm compact={compact} showDiagnostic={showDiagnostic} />
 
 
 

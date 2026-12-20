@@ -21,7 +21,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     title: "Création de site internet | EVLE-Création",
     description:
       "Création de site internet pour artisans, commerçants, TPE et formateurs. Site vitrine à partir de 500 €.",
-    heading: "Création de sites",
+    heading: "Création de site internet",
     intro:
       "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Cette page présente la création. La boutique, la reprise et le diagnostic ont chacun leur page.",
     offerTitle: "Site vitrine",

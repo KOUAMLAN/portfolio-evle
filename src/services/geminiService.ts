@@ -46,8 +46,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
         resolve(
           "Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €. " +
           "Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. " +
-          "Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients. " +
-          "Appelez le 07 46 19 64 09 maintenant, ou écrivez à williams@evle-dev.fr."
+          "Appelez le 07 46 19 64 09, ou écrivez à williams@evle-dev.fr."
         );
         return;
       }

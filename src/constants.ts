@@ -65,7 +65,7 @@ act1_identity:
 
 act2_journey:
 
-"Un beau site et un bon référencement ne suffisent pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.",
+"Un site clair aide le visiteur à comprendre l’activité, puis à appeler ou à demander un devis.",
 
 
 

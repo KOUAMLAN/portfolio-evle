@@ -35,7 +35,10 @@ function requiredMessage(value: string, label: string) {
   return value.trim() ? "" : `${label} est obligatoire.`;
 }
 
-const QuoteForm: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
+const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
+  compact = false,
+  showDiagnostic = true,
+}) => {
   const [devisSent, setDevisSent] = useState(false);
   const [auditSent, setAuditSent] = useState(false);
   const [callSent, setCallSent] = useState(false);
@@ -119,6 +122,7 @@ const QuoteForm: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
         </div>
       </form>
 
+      {showDiagnostic ? (
       <form
         id="audit"
         noValidate
@@ -192,7 +196,9 @@ const QuoteForm: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
           {auditSendError && <p className="text-sm text-red-700" role="alert">{auditSendError}</p>}
         </div>
       </form>
+      ) : null}
 
+      {compact ? null : (
       <form
         id="appel"
         noValidate
@@ -251,6 +257,7 @@ const QuoteForm: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
           {callSendError && <p className="text-sm text-red-200" role="alert">{callSendError}</p>}
         </div>
       </form>
+      )}
     </div>
   );
 };
