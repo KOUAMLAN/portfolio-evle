@@ -21,9 +21,9 @@
   <main>
     <section class="hero">
       <div>
-        <p class="kicker">Photographe</p>
+        <p class="kicker">Photographe · Bordeaux</p>
         <h1>Le brief se prépare avant la séance.</h1>
-        <p>Le visiteur choisit le type de photo et la lumière, regarde la galerie, puis appelle.</p>
+        <p>Le visiteur choisit le type de photo et la lumière, regarde la galerie, puis appelle. Aucune adresse de rue n’est publiée.</p>
       </div>
       <div class="hero-photo">
         <img src="./images/photo-reelle.jpg" alt="Photographe réglant son appareil">
@@ -61,13 +61,24 @@
     </section>
 
     <section class="bloc" id="contact">
-      <h2>Contact</h2>
+      <h2>Contact et diagnostic</h2>
+      <p>Photographe à Bordeaux. Aucune adresse de rue n’est publiée.</p>
       <p>Pour un site comme celui-ci, appelez EVLE-Création au <a href="tel:+33746196409">07 46 19 64 09</a></p>
       <p>Diagnostic ciblé du site : 150 €, si vous voulez d’abord voir ce qui bloque.</p>
+      <p>Inclus : lecture du parcours appel, devis, réservation ou vente ; contrôle des accès, des formulaires et du HTTPS ; liste claire des corrections ; échange pour ouvrir le contact.</p>
+      <p>Non inclus : les corrections elles-mêmes, la refonte, toute promesse de sécurité absolue.</p>
+      <form class="formulaire" id="formulaire-devis">
+        <label>Nom <input name="nom" required></label>
+        <label>Téléphone <input name="telephone" required></label>
+        <label>Votre demande <textarea name="message" required></textarea></label>
+        <button class="btn btn-plein" type="submit">Envoyer la demande de devis</button>
+      </form>
+      <p id="form-ok" class="resultat" hidden>Demande prête. Appelez EVLE-Création au 07 46 19 64 09 pour la confirmer.</p>
     </section>
   </main>
   <footer class="site-footer">
-    <p>Studio Cadre · <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p>Studio Cadre · Bordeaux · <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p>Diagnostic ciblé 150 €. Les corrections se chiffrent ensuite.</p>
   </footer>
   <script src="./script.js"></script>
   <script src="./animations/appel.js"></script>

@@ -39,4 +39,12 @@
         : "Touchez deux fiches pour les comparer.";
     });
   });
+
+  var form = document.getElementById("formulaire-devis");
+  if (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("form-ok").hidden = false;
+    });
+  }
 })();

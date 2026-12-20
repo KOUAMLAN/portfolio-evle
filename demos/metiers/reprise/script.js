@@ -12,4 +12,12 @@
         : "Avant : le téléphone est difficile à trouver. Le visiteur part sans appeler.";
     });
   });
+
+  var form = document.getElementById("formulaire-reprise");
+  if (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("form-ok").hidden = false;
+    });
+  }
 })();
