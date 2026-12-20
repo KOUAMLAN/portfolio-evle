@@ -102,7 +102,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
         </article>
         <Contact compact showDiagnostic={page.path === "/securite"} />
       </main>
-      <Footer compact />
+      <Footer />
     </div>
   );
 };
