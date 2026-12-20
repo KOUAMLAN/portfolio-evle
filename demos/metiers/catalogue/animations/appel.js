@@ -13,6 +13,45 @@
     document.body.appendChild(link);
   }
 
+  function demoBackHref() {
+    var path = location.pathname.replace(/\\/g, "/");
+    if (/\/demos\/?(index\.html)?$/.test(path)) return "/";
+    var metierHome = path.match(/^(.*\/demos\/metiers\/[^/]+\/)/);
+    if (metierHome && path !== metierHome[1] && path !== metierHome[1] + "index.html") {
+      return metierHome[1] + "index.html";
+    }
+    return "/demos/index.html";
+  }
+
+  function addTopReturn() {
+    if (document.querySelector(".demo-retour")) return;
+    var wrap = document.createElement("nav");
+    wrap.className = "demo-retour";
+    wrap.setAttribute("aria-label", "Retour");
+    var back = document.createElement("a");
+    back.className = "demo-retour-lien";
+    back.href = demoBackHref();
+    back.textContent = "Retour";
+    back.addEventListener("click", function (event) {
+      try {
+        var ref = document.referrer ? new URL(document.referrer) : null;
+        if (ref && ref.origin === location.origin && window.history.length > 1) {
+          event.preventDefault();
+          history.back();
+        }
+      } catch (err) {}
+    });
+    var home = document.createElement("a");
+    home.className = "demo-retour-lien demo-retour-accueil";
+    home.href = "/";
+    home.textContent = "Accueil";
+    wrap.appendChild(back);
+    wrap.appendChild(home);
+    var header = document.querySelector(".site-header, header");
+    if (header) header.insertBefore(wrap, header.firstChild);
+    else document.body.insertBefore(wrap, document.body.firstChild);
+  }
+
   function addHeroCall() {
     var hero = document.querySelector(".hero > div");
     if (!hero || hero.querySelector(".appel-hero")) return;
@@ -332,6 +371,7 @@
     if (started) return;
     started = true;
     addCallButton();
+    addTopReturn();
     addHeroCall();
     addMarquee();
     addSourceBanner();
