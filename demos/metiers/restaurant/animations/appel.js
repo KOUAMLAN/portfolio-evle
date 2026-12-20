@@ -23,19 +23,50 @@
     hero.appendChild(link);
   }
 
+  function isFormateurDemo() {
+    return /\/formateur\//.test(location.pathname);
+  }
+
   function addMarquee() {
-    if (document.querySelector(".appel-marquee")) return;
+    if (document.querySelector(".appel-marquee") || document.querySelector(".demo-avis")) return;
     var band = document.createElement("div");
     band.className = "appel-marquee";
-    band.setAttribute("aria-hidden", "true");
     var piste = document.createElement("div");
     piste.className = "appel-marquee-piste";
-    var texte = "Site d’exemple · Appeler EVLE-Création · " + phone + " · ";
-    piste.textContent = texte + texte + texte + texte;
+    piste.textContent = isFormateurDemo()
+      ? "Démonstration EVLE-Création · Appeler " + phone
+      : "Site d’exemple · Appeler EVLE-Création · " + phone;
     band.appendChild(piste);
     var header = document.querySelector(".site-header, header");
     if (header && header.parentNode) header.parentNode.insertBefore(band, header.nextSibling);
     else document.body.insertBefore(band, document.body.firstChild);
+  }
+
+  function keepCallReachable() {
+    var btn = document.querySelector(".appel-sticky");
+    if (!btn) return;
+    function overlaps(a, b) {
+      return !(a.right < b.left || a.left > b.right || a.bottom < b.top || a.top > b.bottom);
+    }
+    function check() {
+      if (window.innerWidth > 700) {
+        btn.classList.remove("appel-sticky-cache");
+        return;
+      }
+      var box = btn.getBoundingClientRect();
+      var hide = false;
+      document.querySelectorAll("button, .choix, .carte, .formation-carte, .btn, .fiche, input, select, textarea, a.btn-plein").forEach(function (item) {
+        if (item === btn || btn.contains(item) || item.closest(".appel-sticky")) return;
+        var other = item.getBoundingClientRect();
+        if (other.width < 8 || other.height < 8) return;
+        if (overlaps(box, other)) hide = true;
+      });
+      btn.classList.toggle("appel-sticky-cache", hide);
+    }
+    window.addEventListener("scroll", check, { passive: true });
+    window.addEventListener("resize", check);
+    check();
+    window.setTimeout(check, 400);
   }
 
   function fromSearchOrSocial() {
@@ -306,6 +337,7 @@
     addSourceBanner();
     addJsonLd();
     bindClicks();
+    keepCallReachable();
     var items = collectItems();
     if (reduceMotion || items.length === 0) {
       showAll(items);
