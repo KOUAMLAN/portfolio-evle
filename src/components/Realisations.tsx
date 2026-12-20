@@ -1,5 +1,4 @@
 import React, { useEffect } from "react";
-import { PERSONAL_INFO } from "../personal";
 import { REALISATIONS } from "../realisations";
 import { playSiteMotion } from "../motion";
 
@@ -7,26 +6,36 @@ const CAS = [
   {
     id: "cas-nettoyage",
     titre: "Entreprise de nettoyage",
-    besoin: "Besoin du client : présenter l’activité, les services et la zone, puis recevoir des appels et des demandes de devis.",
-    realise: "Réalisé : un site clair, avec téléphone cliquable, formulaire de devis, et affichage ordinateur, tablette et smartphone.",
-    resultat: "Résultat : depuis la mise en ligne, le site lui a apporté des appels.",
+    besoin:
+      "L’entreprise n’avait pas encore de site. Elle devait présenter son activité, ses services et sa zone d’intervention, puis recevoir des appels et des demandes de devis.",
+    travail:
+      "Création d’un site clair, avec téléphone cliquable, formulaire de devis, et affichage sur ordinateur, tablette et smartphone.",
+    resultat:
+      "Depuis la mise en ligne, le site lui a apporté des appels. L’adresse du site client n’est pas publiée sur cette page. La démonstration ci-dessous montre le même type de pages : téléphone, devis et affichage mobile.",
+    verifiable: "À vérifier ici : la démonstration de nettoyage, avec téléphone cliquable et formulaire de devis.",
     capture: "/image/realisation-nettoyage.jpg",
     captureAlt: "Capture de l’exemple de site de nettoyage",
     lien: "/demos/metiers/nettoyage/index.html",
-    lienLabel: "Voir l’exemple de site de nettoyage",
+    lienLabel: "Ouvrir la démonstration de nettoyage",
   },
   {
     id: "cas-evle",
     titre: "Site EVLE-Création",
-    besoin: "Besoin : présenter la création, la reprise et les tarifs, puis permettre d’appeler ou de demander un devis.",
-    realise: "Réalisé : le site public evle-dev.fr, avec les pages de services, le téléphone visible et le formulaire de devis.",
-    resultat: "Ce site est le site commercial d’EVLE-Création.",
+    besoin:
+      "Présenter la création, la reprise et les tarifs, puis permettre d’appeler ou de demander un devis.",
+    travail:
+      "Mise en ligne du site public evle-dev.fr, avec les pages de services, le téléphone visible et le formulaire de devis.",
+    resultat:
+      "Le site commercial d’EVLE-Création est en ligne. Chaque visiteur peut ouvrir les pages, appeler et envoyer une demande de devis.",
+    verifiable: "À vérifier ici : ouvrez evle-dev.fr, les pages de services, le téléphone et le formulaire de devis.",
     capture: "/image/realisation-evle.jpg",
     captureAlt: "Capture de l’accueil du site EVLE-Création",
     lien: "/",
-    lienLabel: "Voir le site EVLE-Création",
+    lienLabel: "Ouvrir le site EVLE-Création",
   },
 ];
+
+const DEMOS = REALISATIONS.filter((item) => item.id !== "nettoyage");
 
 const Realisations: React.FC = () => {
   useEffect(() => {
@@ -40,7 +49,7 @@ const Realisations: React.FC = () => {
     <section
       id="realisations"
       aria-labelledby="realisations-title"
-      className="scroll-mt-28 py-16 sm:py-24 bg-white"
+      className="scroll-mt-28 py-12 sm:py-16 bg-[#f7f7f8]"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
@@ -50,7 +59,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-10">
-          Deux travaux réels sont détaillés ci-dessous. Les cartes suivantes sont des démonstrations de métier, pas des sites clients.
+          Deux travaux réels sont détaillés ci-dessous, avec le besoin, le travail effectué et ce qui peut être vérifié. Les cartes suivantes sont des démonstrations de métier, pas des sites clients.
         </p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-12">
@@ -62,10 +71,15 @@ const Realisations: React.FC = () => {
                 className="w-full aspect-[16/10] object-cover"
               />
               <div className="p-6">
-                <h3 className="text-2xl font-heading font-bold text-secondary mb-3">{item.titre}</h3>
-                <p className="text-gray-700 leading-relaxed mb-2">{item.besoin}</p>
-                <p className="text-gray-700 leading-relaxed mb-2">{item.realise}</p>
-                <p className="text-secondary font-semibold leading-relaxed mb-4">{item.resultat}</p>
+                <p className="text-sm font-semibold text-primary mb-2">Travail réel</p>
+                <h3 className="text-2xl font-heading font-bold text-secondary mb-4">{item.titre}</h3>
+                <p className="text-sm font-semibold text-secondary mb-1">Besoin du client</p>
+                <p className="text-gray-700 leading-relaxed mb-3">{item.besoin}</p>
+                <p className="text-sm font-semibold text-secondary mb-1">Travail effectué</p>
+                <p className="text-gray-700 leading-relaxed mb-3">{item.travail}</p>
+                <p className="text-sm font-semibold text-secondary mb-1">Résultat</p>
+                <p className="text-gray-700 leading-relaxed mb-3">{item.resultat}</p>
+                <p className="text-secondary font-semibold leading-relaxed mb-4">{item.verifiable}</p>
                 <a href={item.lien} className="text-primary font-semibold">
                   {item.lienLabel}
                 </a>
@@ -73,6 +87,13 @@ const Realisations: React.FC = () => {
             </article>
           ))}
         </div>
+
+        <h3 className="text-2xl font-heading font-bold text-secondary text-center mb-3">
+          Démonstrations de métier
+        </h3>
+        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-8">
+          Ces pages montrent une structure possible pour chaque métier. Elles ne sont pas des sites clients livrés.
+        </p>
 
         <p className="text-center mb-10">
           <a
@@ -84,7 +105,7 @@ const Realisations: React.FC = () => {
         </p>
 
         <div className="grid md:grid-cols-2 gap-6">
-          {REALISATIONS.map((item) => (
+          {DEMOS.map((item) => (
             <article
               key={item.id}
               className="carte-realisation bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm flex flex-col"
@@ -100,9 +121,9 @@ const Realisations: React.FC = () => {
                       />
                     </span>
                   ) : null}
-                  <span className="block p-6 pb-3">
+                  <span className="block p-6">
                     <span className="block text-sm font-semibold text-primary mb-2">
-                      {item.id === "nettoyage" ? item.audience : `Démonstration · ${item.audience}`}
+                      Démonstration · {item.audience}
                     </span>
                     <span className="block text-2xl font-heading font-bold text-secondary leading-snug mb-3">
                       {item.title}
@@ -110,47 +131,14 @@ const Realisations: React.FC = () => {
                     <span className="block text-gray-700 leading-relaxed">
                       {item.paragraphs[0]}
                     </span>
-                    {item.result ? (
-                      <span className="block text-base font-semibold text-secondary leading-relaxed mt-3">
-                        {item.result}
-                      </span>
-                    ) : null}
                     <span className="inline-flex mt-4 text-primary font-semibold">
                       {item.demoLabel || "Ouvrir le site"}
                     </span>
                   </span>
                 </a>
               ) : null}
-              <div className="px-6 pb-6 mt-auto">
-                <a
-                  href={PERSONAL_INFO.phoneHref}
-                  className="btn-anim btn-call inline-flex items-center justify-center px-6 py-3 rounded-full text-white bg-secondary font-semibold"
-                >
-                  Appeler le {PERSONAL_INFO.phone}
-                </a>
-              </div>
             </article>
           ))}
-        </div>
-
-        <div className="text-center mt-10">
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Besoin d’un site pour présenter votre activité et recevoir des demandes ?
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a
-              href={PERSONAL_INFO.phoneHref}
-              className="btn-anim btn-call inline-flex items-center justify-center px-6 py-3 rounded-full text-white bg-secondary font-semibold"
-            >
-              Appeler le {PERSONAL_INFO.phone}
-            </a>
-            <a
-              href="#devis"
-              className="btn-anim inline-flex items-center justify-center px-6 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
-            >
-              Demander un devis
-            </a>
-          </div>
         </div>
       </div>
     </section>

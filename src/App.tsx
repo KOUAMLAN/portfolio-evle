@@ -1,18 +1,19 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Realisations from './components/Realisations';
+import Reviews from './components/Reviews';
 import CallBar from './components/CallBar';
 import { SERVICE_PAGES } from './servicePages';
 import { playSiteMotion } from './motion';
 
 const PriceStrip = lazy(() => import('./components/PriceStrip'));
-const Realisations = lazy(() => import('./components/Realisations'));
+const HomeServices = lazy(() => import('./components/HomeServices'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const About = lazy(() => import('./components/About'));
 const Offers = lazy(() => import('./components/Offers'));
 const Formateurs = lazy(() => import('./components/Formateurs'));
 const Skills = lazy(() => import('./components/Skills'));
-const Reviews = lazy(() => import('./components/Reviews'));
 const Projects = lazy(() => import('./components/Projects'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
@@ -24,6 +25,19 @@ const HOME_DESCRIPTION =
 
 function readPath() {
   return window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";
+}
+
+function scrollToHash(hash: string) {
+  let tries = 0;
+  const attempt = () => {
+    const target = document.querySelector(hash);
+    if (target) {
+      target.scrollIntoView();
+      return;
+    }
+    if (tries++ < 30) window.setTimeout(attempt, 50);
+  };
+  window.requestAnimationFrame(attempt);
 }
 
 function setMeta(title: string, description: string, path: string) {
@@ -94,9 +108,7 @@ const App: React.FC = () => {
         event.preventDefault();
         setFoldStep(8);
         window.history.pushState({}, "", href);
-        window.requestAnimationFrame(() => {
-          document.querySelector(href)?.scrollIntoView();
-        });
+        scrollToHash(href);
         return;
       }
 
@@ -109,9 +121,7 @@ const App: React.FC = () => {
       setPath(readPath());
       if (url.hash) {
         setFoldStep(8);
-        window.requestAnimationFrame(() => {
-          document.querySelector(url.hash)?.scrollIntoView();
-        });
+        scrollToHash(url.hash);
       } else {
         window.scrollTo(0, 0);
       }
@@ -158,9 +168,7 @@ const App: React.FC = () => {
     if (foldStep < 8 || page) return;
     const hash = window.location.hash;
     if (!hash) return;
-    window.requestAnimationFrame(() => {
-      document.querySelector(hash)?.scrollIntoView();
-    });
+    scrollToHash(hash);
   }, [foldStep, page]);
 
   useEffect(() => {
@@ -175,7 +183,7 @@ const App: React.FC = () => {
       <a href="#contenu" className="skip-link">
         Aller au contenu
       </a>
-      <CallBar />
+      {page ? <CallBar /> : null}
       {page ? (
         <Suspense fallback={null}>
           <ServicePage page={page} />
@@ -185,17 +193,18 @@ const App: React.FC = () => {
           <Navbar />
           <main id="contenu">
             <Hero />
+            <Realisations />
+            <Reviews />
             {foldStep >= 1 ? (
               <Suspense fallback={null}>
                 <PriceStrip />
-                <Realisations />
+                <HomeServices />
                 <About />
                 {foldStep >= 2 ? <Offers /> : null}
                 {foldStep >= 3 ? <Formateurs /> : null}
                 {foldStep >= 4 ? <Skills /> : null}
                 {foldStep >= 5 ? <Projects /> : null}
-                {foldStep >= 6 ? <Reviews /> : null}
-                {foldStep >= 7 ? <Contact /> : null}
+                {foldStep >= 6 ? <Contact /> : null}
                 {foldStep >= 8 ? (
                   <>
                     <Footer />

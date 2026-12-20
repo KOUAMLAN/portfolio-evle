@@ -1,5 +1,4 @@
 import React from "react";
-import { PERSONAL_INFO } from "../personal";
 
 const PriceStrip: React.FC = () => {
   return (
@@ -19,20 +18,12 @@ const PriceStrip: React.FC = () => {
           Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
           Le détail de chaque offre est dans la section Tarifs plus bas.
         </p>
-        <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <a
-            href="#tarifs"
-            className="btn-anim inline-flex items-center justify-center px-6 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
-          >
-            Voir le détail des tarifs
-          </a>
-          <a
-            href={PERSONAL_INFO.phoneHref}
-            className="btn-anim btn-call inline-flex items-center justify-center px-6 py-3 rounded-full text-white bg-secondary font-semibold"
-          >
-            Appeler le {PERSONAL_INFO.phone}
-          </a>
-        </div>
+        <a
+          href="#tarifs"
+          className="btn-anim inline-flex items-center justify-center px-6 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
+        >
+          Voir le détail des tarifs
+        </a>
       </div>
     </section>
   );
