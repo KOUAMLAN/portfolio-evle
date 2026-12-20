@@ -89,7 +89,7 @@ act5_approach:
 
 act6_ambition:
 
-"Appelez le 07 46 19 64 09 maintenant. On parle de votre site tout de suite, pour que vos visiteurs deviennent des clients plus vite."
+"Le numéro 07 46 19 64 09 reste visible pour parler du site."
 
 
 };

@@ -148,7 +148,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
 
         >
 
-          Demander un devis
+          {compact ? "Contact" : "Demander un devis"}
 
         </motion.h2>
 
@@ -195,8 +195,8 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
         >
 
           {compact
-            ? `Décrivez le projet, ou appelez le ${PERSONAL_INFO.phone}.`
-            : `Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €. Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. Appelez le ${PERSONAL_INFO.phone} pour en parler.`}
+            ? "Décrivez le projet."
+            : "Décrivez le projet, ou utilisez le numéro affiché en haut de page."}
 
         </motion.p>
 

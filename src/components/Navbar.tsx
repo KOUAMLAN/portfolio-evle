@@ -124,6 +124,14 @@ const Navbar: React.FC = () => {
 
           {/* MENU MOBILE */}
           <div className="lg:hidden flex items-center shrink-0 gap-2">
+            {currentPath !== "/" ? (
+              <a
+                href="/"
+                className="inline-flex items-center justify-center px-3 py-2 rounded-full text-secondary bg-white border border-secondary font-semibold text-xs whitespace-nowrap"
+              >
+                Accueil
+              </a>
+            ) : null}
             <a
               href={PERSONAL_INFO.phoneHref}
               className="btn-call sm:hidden inline-flex items-center justify-center px-3 py-2 rounded-full text-white bg-secondary font-semibold text-xs whitespace-nowrap"

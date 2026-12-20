@@ -12,7 +12,9 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
             EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans
             {compact ? null : (
             <p className="mt-2">
-              Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise 250 € · Diagnostic ciblé 150 €
+              <a href="/#tarifs" className="underline hover:text-white">
+                Voir le détail des tarifs
+              </a>
             </p>
             )}
           </div>
@@ -41,7 +43,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
             </p>
             <p className="text-slate-200 text-sm font-sans">
               © {new Date().getFullYear()} {PERSONAL_INFO.name}. Tous droits réservés. | 
-              <a href="/" className="hover:text-primary font-semibold ml-1">EVLE-Création</a>
+              <a href="/" className="hover:text-primary font-semibold ml-1">Retour à l’accueil</a>
             </p>
           </div>
         </div>

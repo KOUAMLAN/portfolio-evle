@@ -23,14 +23,14 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Création de site internet pour artisans, commerçants, TPE et formateurs. Site vitrine à partir de 500 €.",
     heading: "Création de site internet",
     intro:
-      "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Cette page présente la création. La boutique, la reprise et le diagnostic ont chacun leur page.",
+      "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Cette page présente la création d’un site vitrine.",
     offerTitle: "Site vitrine",
     offerPrice: "À partir de 500 €",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
     delivered: "Remis au client : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
     extra: "Supplément possible : pages en plus, textes à rédiger, ou contenus non fournis.",
     points: [
-      "Site vitrine à partir de 500 € : activité, services, zone et formulaire",
+      "Activité, services, zone et formulaire",
       "Affichage soigné sur téléphone",
       "Pages prévues pour être trouvées sur Google",
       "Mise en ligne après validation",
@@ -43,14 +43,13 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Reprise d’un site à 250 € : WordPress, Wix, Shopify ou outil d’IA, selon la compatibilité et les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Vous avez déjà un site ? La reprise est à 250 €. EVLE-Création peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
+      "Vous avez déjà un site ? EVLE-Création peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
     offerTitle: "Reprise",
     offerPrice: "250 €",
     delay: "Délai indicatif : indiqué dans le devis, après réception des accès disponibles.",
     delivered: "Remis au client : le site corrigé sur le périmètre convenu, avec le téléphone et le formulaire plus visibles.",
     extra: "Supplément possible : nouvelles fonctions hors du périmètre, ou intervention impossible faute d’accès.",
     points: [
-      "Reprise à 250 €",
       "Lecture du site actuel et des accès disponibles",
       "WordPress, Wix, Shopify ou outil d’IA, si la plateforme le permet",
       "Correction de ce qui bloque les visites, les appels ou les devis",
@@ -83,16 +82,16 @@ export const SERVICE_PAGES: ServicePage[] = [
     title: "Diagnostic ciblé 150 € | EVLE-Création",
     description:
       "Diagnostic ciblé à 150 € : voir pourquoi le site n’attire pas d’appels, avec la liste de ce qui est inclus et exclu.",
-    heading: "Diagnostic ciblé — 150 €",
+    heading: "Diagnostic ciblé",
     intro:
-      "Le diagnostic ciblé coûte 150 €. Il sert à voir ce qui bloque les appels et les devis. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.",
+      "Le diagnostic ciblé sert à voir ce qui bloque les appels et les devis. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.",
     offerTitle: "Diagnostic ciblé",
     offerPrice: "150 €",
     delay: "Délai indicatif : indiqué après réception de l’adresse du site et des accès utiles.",
     delivered: "Remis au client : la liste des corrections, puis un échange pour ouvrir le contact.",
     extra: "Supplément possible : les corrections elles-mêmes, chiffrées ensuite dans un devis séparé.",
     points: [
-      "Diagnostic ciblé à 150 €, pour ouvrir le contact",
+      "Lecture du site pour ouvrir le contact",
       "Inclus : contrôle des accès, des formulaires et du HTTPS",
       "Inclus : lecture du parcours appel, devis, réservation ou vente",
       "Inclus : liste des corrections, puis devis",
@@ -106,7 +105,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "création de site e-commerce pour une TPE : boutique à partir de 1 200 €, fiches produits, téléphone et demande de commande. Le paiement en ligne n’est pas inclus sauf s’il figure au devis.",
     heading: "création de site e-commerce",
     intro:
-      "La création de site e-commerce met les produits ou les prestations devant le client, sur téléphone, jusqu’à la commande ou au devis. La boutique est à partir de 1 200 €. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+      "La création de site e-commerce met les produits ou les prestations devant le client, sur téléphone, jusqu’à la commande ou au devis. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
     image: "/image/accueil-ecommerce.jpg",
     imageAlt: "Commerçante préparant un colis de produits",
     offerTitle: "Boutique",
@@ -115,7 +114,6 @@ export const SERVICE_PAGES: ServicePage[] = [
     delivered: "Remis au client : le catalogue en ligne, les fiches convenues, le téléphone et la demande de commande ou de devis.",
     extra: "Supplément possible : fiches en plus, photos produits, stock avancé. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
     points: [
-      "Boutique à partir de 1 200 €",
       "Catalogue et fiches claires",
       "Parcours mobile",
       "Commande ou demande de devis",

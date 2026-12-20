@@ -42,6 +42,14 @@ function servicePages(): Plugin {
             `<meta property="og:description" content="${page.description}" />`
           )
           .replace(
+            /<meta name="twitter:title" content="[^"]*"\s*\/?>/,
+            `<meta name="twitter:title" content="${page.title}" />`
+          )
+          .replace(
+            /<meta name="twitter:description" content="[^"]*"\s*\/?>/,
+            `<meta name="twitter:description" content="${page.description}" />`
+          )
+          .replace(
             /<meta property="og:url" content="[^"]*"\s*\/?>/,
             `<meta property="og:url" content="https://evle-dev.fr${page.path}/" />`
           )
@@ -56,7 +64,7 @@ function servicePages(): Plugin {
             /<div id="root"><\/div>/,
             `<div id="root"><main><h1>${page.heading}</h1><p>${page.intro}</p>${
               page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""}</p>` : ""
-            }<p>Appelez le 07 46 19 64 09.</p></main></div>`
+            }<p><a href="/">Retour à l’accueil</a></p><p><a href="tel:+33746196409">07 46 19 64 09</a></p></main></div>`
           );
         const folder = path.resolve(rootDir, "dist", page.path.slice(1));
         fs.mkdirSync(folder, { recursive: true });

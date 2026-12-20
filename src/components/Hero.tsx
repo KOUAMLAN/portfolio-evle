@@ -77,7 +77,7 @@ const Hero: React.FC = () => {
             </p>
 
             <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Un site clair, pensé pour vos clients et vos demandes de contact. EVLE-Création conçoit et reprend des sites pour les artisans, commerçants, petites entreprises et formateurs. Présentez votre activité, vos services et vos réalisations dans un site adapté au mobile. Site vitrine à partir de 500 €. Boutique à partir de 1 200 €.
+              Un site clair, pensé pour vos clients et vos demandes de contact. EVLE-Création conçoit et reprend des sites pour les artisans, commerçants, petites entreprises et formateurs. Présentez votre activité, vos services et vos réalisations dans un site adapté au mobile.
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
@@ -195,8 +195,12 @@ const Hero: React.FC = () => {
               <h2 className="text-sm sm:text-xl md:text-2xl font-heading font-bold text-secondary">
                 Des tarifs transparents
               </h2>
-              <p className="mt-3 text-sm sm:text-base font-semibold text-secondary leading-relaxed">
-                Site vitrine à partir de 500 € · Boutique à partir de 1 200 € · Reprise à 250 € · Diagnostic ciblé à 150 €. Les prestations incluses sont précisées avant le lancement du projet.
+              <p className="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                Les tarifs et le détail de chaque offre sont dans la section{" "}
+                <a href="#tarifs" className="text-primary font-semibold underline">
+                  Tarifs
+                </a>
+                . Les prestations incluses sont précisées avant le lancement du projet.
               </p>
             </div>
             <img

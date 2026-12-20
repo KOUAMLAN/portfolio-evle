@@ -1,6 +1,5 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
-import { PERSONAL_INFO } from "../personal";
 import Navbar from "./Navbar";
 import Contact from "./Contact";
 import Footer from "./Footer";
@@ -16,6 +15,11 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
       <main id="contenu">
         <article className="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
+            <p className="mb-4">
+              <a href="/" className="text-primary font-semibold underline">
+                Retour à l’accueil
+              </a>
+            </p>
             <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-8 leading-tight">
               {page.heading}
@@ -64,16 +68,10 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             ) : null}
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
               <a
-                href={PERSONAL_INFO.phoneHref}
-                className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
-              >
-                Appeler le {PERSONAL_INFO.phone}
-              </a>
-              <a
                 href="#devis"
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold whitespace-nowrap"
               >
-                Demander un devis
+                Écrire le projet
               </a>
             </div>
           </div>

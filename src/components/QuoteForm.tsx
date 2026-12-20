@@ -87,11 +87,11 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
           }
         }}
       >
-        <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un devis</h3>
+        <h3 className="text-xl font-heading font-bold text-secondary mb-2">
+          {compact ? "Votre message" : "Demander un devis"}
+        </h3>
         <p className="text-sm text-gray-700 mb-6">
-          {compact
-            ? `Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`
-            : `Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €. Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}
+          {`Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">
@@ -159,14 +159,13 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
           }
         }}
       >
-        <h3 className="text-xl font-heading font-bold text-secondary mb-2">Demander un diagnostic ciblé — 150 €</h3>
+        <h3 className="text-xl font-heading font-bold text-secondary mb-2">
+          {compact ? "Demander un diagnostic ciblé" : "Demander un diagnostic ciblé — 150 €"}
+        </h3>
         <p className="text-sm text-gray-700 mb-6">
-          Le diagnostic ciblé à 150 € sert à voir pourquoi le site n’attire pas d’appels.
-          Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections.
-          Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.
           {compact
-            ? `Indiquez le site ci-dessous, ou appelez le ${PERSONAL_INFO.phone}. Le message part vers ${PERSONAL_INFO.email}.`
-            : `Appelez le ${PERSONAL_INFO.phone}, ou indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
+            ? `Indiquez le site. Le message part vers ${PERSONAL_INFO.email}.`
+            : `Le diagnostic ciblé à 150 € sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">

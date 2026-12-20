@@ -34,6 +34,10 @@ function setMeta(title: string, description: string, path: string) {
   if (ogTitle) ogTitle.setAttribute("content", title);
   const ogDescription = document.querySelector('meta[property="og:description"]');
   if (ogDescription) ogDescription.setAttribute("content", description);
+  const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+  if (twitterTitle) twitterTitle.setAttribute("content", title);
+  const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+  if (twitterDescription) twitterDescription.setAttribute("content", description);
   const canonical = document.querySelector('link[rel="canonical"]');
   const url = path === "/" ? "https://evle-dev.fr/" : `https://evle-dev.fr${path}/`;
   if (canonical) canonical.setAttribute("href", url);
