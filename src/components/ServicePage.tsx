@@ -21,6 +21,15 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-8 leading-tight">
               {page.heading}
             </h1>
+            {page.image ? (
+              <img
+                src={page.image}
+                alt={page.imageAlt || page.heading}
+                width={800}
+                height={450}
+                className="w-full aspect-[16/9] object-cover rounded-3xl border-4 border-white shadow-xl mb-8"
+              />
+            ) : null}
             <p className="text-lg text-gray-600 leading-8 mb-12">{page.intro}</p>
             {page.sections?.map((section) => (
               <section key={section.heading} className="mb-12">

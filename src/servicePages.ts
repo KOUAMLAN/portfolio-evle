@@ -6,6 +6,8 @@ export type ServicePage = {
   intro: string;
   points: string[];
   sections?: { heading: string; text: string }[];
+  image?: string;
+  imageAlt?: string;
 };
 
 export const SERVICE_PAGES: ServicePage[] = [
@@ -134,6 +136,34 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Création site e-commerce TPE sur les pages création et boutique",
       "Site rapide et lisible sur téléphone",
       "Parcours clair jusqu’à l’appel ou au devis",
+    ],
+  },
+  {
+    path: "/webdesigner",
+    title: "Webdesigner | création de site internet | EVLE-Création",
+    description:
+      "Webdesigner EVLE-Création : création de site internet, création de site web et création de site vitrine pour artisans, commerçants, TPE et PME. Appelez le 07 46 19 64 09.",
+    heading: "Webdesigner",
+    intro:
+      "EVLE-Création est le webdesigner qui crée le site des artisans, commerçants, TPE, PME et formateurs. La création de site internet, la création de site web et la création de site vitrine servent à présenter l’activité et à faire appeler. Un beau site ne suffit pas. Appelez-moi maintenant : il vous faut un site qui convertit vos visiteurs en clients.",
+    image: "/image/accueil-site-web.jpg",
+    imageAlt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
+    points: [
+      "Création de site internet pour présenter le commerce et faciliter le contact",
+      "Création de site web lisible sur ordinateur, tablette et mobile",
+      "Création de site vitrine à partir de 500 €",
+      "Boutique à partir de 1 200 € si un catalogue est nécessaire",
+      "Téléphone visible : 07 46 19 64 09",
+    ],
+    sections: [
+      {
+        heading: "Ce que fait le webdesigner",
+        text: "Le webdesigner prépare les pages, les textes utiles, le téléphone cliquable et le formulaire. Le visiteur comprend l’activité, puis appelle ou demande un devis.",
+      },
+      {
+        heading: "Pour qui",
+        text: "Artisans, commerçants, restaurants, entreprises de nettoyage, photographes, TPE, PME et formateurs, à La Charité-sur-Loire et partout en France.",
+      },
     ],
   },
 ];

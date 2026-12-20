@@ -30,7 +30,7 @@ export const REALISATIONS: Realisation[] = [
     result: "Résultat : depuis la mise en ligne, le site lui a apporté des appels.",
     demoHref: "/demos/metiers/nettoyage/index.html",
     demoLabel: "Voir un exemple de site de nettoyage",
-    image: "/demos/metiers/nettoyage/images/hebergements/reisetopia.jpg",
+    image: "/image/carte-nettoyage-reel.jpg",
   },
   {
     id: "artisan",
@@ -50,7 +50,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/artisan/index.html",
     demoLabel: "Voir un exemple de site artisan",
-    image: "/demos/metiers/artisan/images/hebergements/fred-kleber.jpg",
+    image: "/image/carte-artisan-reel.jpg",
   },
   {
     id: "commerce",
@@ -70,7 +70,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/commercant/index.html",
     demoLabel: "Voir un exemple de site commerçant",
-    image: "/demos/metiers/commercant/assets/images/slideshow/slide1.jpg",
+    image: "/image/carte-commercant-reel.jpg",
   },
   {
     id: "restaurant",
@@ -90,7 +90,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/restaurant/index.html",
     demoLabel: "Voir un exemple de site restaurant",
-    image: "/demos/metiers/restaurant/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+    image: "/image/carte-restaurant-reel.jpg",
   },
   {
     id: "formateur",
@@ -110,7 +110,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/formateur/index.html",
     demoLabel: "Voir la plateforme de formation",
-    image: "/demos/metiers/formateur/assets/images/sophie-bluel.png",
+    image: "/image/carte-formateur-reel.jpg",
   },
   {
     id: "photographe",
@@ -129,7 +129,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/photographe/index.html",
     demoLabel: "Voir un exemple de site photographe",
-    image: "/demos/metiers/photographe/images/nina.png",
+    image: "/image/carte-photographe-reel.jpg",
   },
   {
     id: "catalogue",
@@ -148,7 +148,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/catalogue/index.html",
     demoLabel: "Voir un exemple de catalogue",
-    image: "/demos/metiers/catalogue/images/home-banner.webp",
+    image: "/image/carte-catalogue-reel.jpg",
   },
   {
     id: "reprise",
@@ -167,6 +167,6 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/reprise/index.html",
     demoLabel: "Voir un exemple de reprise de site",
-    image: "/demos/metiers/reprise/images/hall-expo.png",
+    image: "/image/carte-reprise-reel.jpg",
   },
 ];
