@@ -62,11 +62,13 @@ function servicePages(): Plugin {
           .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
           .replace(
             /<div id="root"><\/div>/,
-            `<div id="root"><main><p><a href="/">Retour à l’accueil</a></p><h1>${page.heading}</h1><p>${page.intro}</p>${
+            `<div id="root"><main><p><a href="/">Retour à l’accueil</a></p><h1>${page.heading}</h1>${
+              page.intro ? `<p>${page.intro}</p>` : ""
+            }${
               (page.sections || [])
                 .map((section) => `<h2>${section.heading}</h2><p>${section.text}</p>`)
                 .join("")
-            }<ul>${page.points.map((point) => `<li>${point}</li>`).join("")}</ul>${
+            }${page.points.length ? `<ul>${page.points.map((point) => `<li>${point}</li>`).join("")}</ul>` : ""}${
               (page.closingSections || [])
                 .map((section) =>
                   section.heading === "Parlons de votre projet"

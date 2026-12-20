@@ -3,7 +3,7 @@ export type ServicePage = {
   title: string;
   description: string;
   heading: string;
-  intro: string;
+  intro?: string;
   points: string[];
   sections?: { heading: string; text: string }[];
   closingSections?: { heading: string; text: string }[];
@@ -292,6 +292,84 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         heading: "Parlons de votre projet",
         text: "Contactez EVLE-Création pour échanger sur votre site internet.",
+      },
+    ],
+  },
+  {
+    path: "/creation-de-site-internet-pour-artisans",
+    title: "Création de site internet pour artisans",
+    description:
+      "Votre savoir-faire mérite d’être facile à trouver et à comprendre. EVLE-Création conçoit des sites adaptés au mobile et à tous les écrans, pour présenter votre activité et guider vos visiteurs vers une demande de devis ou un appel.",
+    heading: "Création de site internet pour artisans",
+    points: [],
+    sections: [
+      {
+        heading: "Un site web qui aide vos clients à vous contacter",
+        text: "Votre savoir-faire mérite d’être facile à trouver et à comprendre. EVLE-Création conçoit des sites adaptés au mobile et à tous les écrans, pour présenter votre activité et guider vos visiteurs vers une demande de devis ou un appel.",
+      },
+      {
+        heading: "Un site à l’image de votre métier",
+        text: "Présentez vos services, vos réalisations et votre façon de travailler avec des pages claires. Vos clients peuvent parcourir votre site sur téléphone, tablette ou ordinateur.",
+      },
+      {
+        heading: "De la création à la maintenance",
+        text: "Que vous partiez de zéro ou que votre site ait besoin d’être repris, EVLE-Création vous accompagne de la création à la maintenance pour garder un outil numérique fiable et utile à votre activité.",
+      },
+      {
+        heading: "Parlons de votre projet",
+        text: "Vous souhaitez créer ou faire évoluer votre site internet ? Contactez EVLE-Création pour présenter votre activité et vos besoins.",
+      },
+    ],
+  },
+  {
+    path: "/creation-de-site-internet-pour-commercants",
+    title: "Création de site internet pour commerçants",
+    description:
+      "Un site clair permet à vos clients de découvrir votre commerce et vos services, même lorsqu’ils consultent depuis leur téléphone. EVLE-Création crée des sites web adaptés au mobile et à tous les écrans, conçus pour transformer les visites en appels, demandes de devis et ventes.",
+    heading: "Création de site internet pour commerçants",
+    points: [],
+    sections: [
+      {
+        heading: "Présentez votre commerce en ligne, sur tous les écrans",
+        text: "Un site clair permet à vos clients de découvrir votre commerce et vos services, même lorsqu’ils consultent depuis leur téléphone. EVLE-Création crée des sites web adaptés au mobile et à tous les écrans, conçus pour transformer les visites en appels, demandes de devis et ventes.",
+      },
+      {
+        heading: "Une présentation claire de votre activité",
+        text: "Mettez en avant ce que vous proposez et aidez vos visiteurs à trouver rapidement les informations utiles. Le site est pensé pour rendre le parcours simple, du premier regard jusqu’à la prise de contact.",
+      },
+      {
+        heading: "Un site qui évolue avec votre commerce",
+        text: "Création, reprise ou évolution : EVLE-Création vous accompagne pour garder un site fiable et adapté à votre activité.",
+      },
+      {
+        heading: "Échangeons sur votre site",
+        text: "Vous voulez créer un site vitrine ou faire évoluer votre site actuel ? Contactez EVLE-Création pour parler de votre projet.",
+      },
+    ],
+  },
+  {
+    path: "/creation-de-site-internet-pour-formateurs",
+    title: "Création de site internet pour formateurs",
+    description:
+      "Un site web adapté au mobile et à tous les écrans aide vos futurs participants à découvrir vos formations et à vous contacter. EVLE-Création conçoit des sites qui présentent clairement votre activité et facilitent les demandes d’inscription ou de renseignements.",
+    heading: "Création de site internet pour formateurs",
+    points: [],
+    sections: [
+      {
+        heading: "Présentez vos formations avec un site simple à parcourir",
+        text: "Un site web adapté au mobile et à tous les écrans aide vos futurs participants à découvrir vos formations et à vous contacter. EVLE-Création conçoit des sites qui présentent clairement votre activité et facilitent les demandes d’inscription ou de renseignements.",
+      },
+      {
+        heading: "Des informations faciles à trouver",
+        text: "Organisez vos contenus pour que vos visiteurs comprennent votre offre et sachent comment vous contacter. Votre site reste lisible sur téléphone, tablette et ordinateur.",
+      },
+      {
+        heading: "Un outil numérique suivi dans le temps",
+        text: "EVLE-Création vous accompagne de la création à la maintenance afin que votre site reste fiable et utile à votre activité.",
+      },
+      {
+        heading: "Parlons de vos formations",
+        text: "Vous souhaitez créer ou reprendre le site de votre activité de formation ? Contactez EVLE-Création pour présenter vos besoins.",
       },
     ],
   },

@@ -52,6 +52,9 @@ const LIENS = [
   { href: "/securite", label: "Diagnostic ciblé" },
   { href: "/ecommerce", label: "Boutique en ligne" },
   { href: "/formation", label: "Formation" },
+  { href: "/creation-de-site-internet-pour-artisans", label: "Création de site internet pour artisans" },
+  { href: "/creation-de-site-internet-pour-commercants", label: "Création de site internet pour commerçants" },
+  { href: "/creation-de-site-internet-pour-formateurs", label: "Création de site internet pour formateurs" },
 ];
 
 const HomeServices: React.FC = () => {
