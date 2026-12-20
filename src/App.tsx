@@ -184,13 +184,13 @@ const App: React.FC = () => {
         Aller au contenu
       </a>
       {page ? <CallBar /> : null}
+      <Navbar />
       {page ? (
         <Suspense fallback={null}>
           <ServicePage page={page} />
         </Suspense>
       ) : (
         <div className="min-h-screen bg-transparent text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
-          <Navbar />
           <main id="contenu">
             <Hero />
             <Realisations />

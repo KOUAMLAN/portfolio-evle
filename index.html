@@ -99,6 +99,55 @@
           transform: none;
         }
       }
+      #static-mobile-nav {
+        display: none;
+      }
+      @media (max-width: 639px) {
+        #static-mobile-nav {
+          display: flex;
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          z-index: 60;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 10px 12px;
+          background: rgba(255, 255, 255, 0.95);
+          box-sizing: border-box;
+        }
+        #static-mobile-nav a,
+        #static-mobile-nav button {
+          font: 700 13px/1.2 Avenir, Helvetica, Arial, sans-serif;
+        }
+        #static-mobile-nav .static-logo {
+          width: 36px;
+          height: 36px;
+          border-radius: 8px;
+          background: #7451FC;
+          color: #fff;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          text-decoration: none;
+        }
+        #static-mobile-nav .static-phone {
+          margin-left: auto;
+          background: #1A1A1A;
+          color: #fff;
+          text-decoration: none;
+          border-radius: 999px;
+          padding: 10px 12px;
+        }
+        #static-mobile-nav button {
+          min-width: 44px;
+          min-height: 44px;
+          border: 1px solid #e5e7eb;
+          border-radius: 8px;
+          background: #fff;
+        }
+      }
     </style>
     <script type="module" src="/src/main.tsx"></script>
   </head>
@@ -132,6 +181,37 @@
       <h2>création de site e-commerce</h2>
       <p>Développez vos ventes en ligne avec une boutique pensée pour vos produits et vos clients.</p>
     </div>
+    <div id="static-mobile-nav">
+      <a class="static-logo" href="/" aria-label="EC, retour à l'accueil">EC</a>
+      <a class="static-phone" href="tel:+33746196409">07 46 19 64 09</a>
+      <button type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="static-mobile-menu">☰</button>
+      <div id="static-mobile-menu" hidden style="position:absolute;top:64px;left:12px;right:12px;background:#fff;border:1px solid #eee;border-radius:16px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.16);">
+        <a href="/" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Accueil</a>
+        <a href="/creation" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Création</a>
+        <a href="/reprise" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Reprise</a>
+        <a href="/maintenance" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Maintenance</a>
+        <a href="/securite" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Diagnostic</a>
+        <a href="/ecommerce" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Boutique</a>
+        <a href="/formation" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Formation</a>
+        <a href="/#realisations" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Réalisations</a>
+        <a href="#devis" style="display:block;padding:12px;color:#1A1A1A;text-decoration:none;">Devis</a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var root = document.getElementById("static-mobile-nav");
+        if (!root) return;
+        var button = root.querySelector("button");
+        var menu = document.getElementById("static-mobile-menu");
+        if (!button || !menu) return;
+        button.addEventListener("click", function () {
+          var open = menu.hasAttribute("hidden");
+          if (open) menu.removeAttribute("hidden");
+          else menu.setAttribute("hidden", "");
+          button.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      })();
+    </script>
     <div id="root"></div>
   </body>
 </html>

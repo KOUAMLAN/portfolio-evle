@@ -23,6 +23,127 @@
     return "/demos/index.html";
   }
 
+  function injectChromeStyles() {
+    if (document.getElementById("evle-demo-chrome-css")) return;
+    var style = document.createElement("style");
+    style.id = "evle-demo-chrome-css";
+    style.textContent =
+      ".demo-menu-btn{display:none}" +
+      ".demo-menu-panel{display:none}" +
+      ".evle-pied{background:#1a1a1a;color:#fff;padding:32px 20px 40px;margin:32px 0 0;font:400 15px/1.55 Arial,Helvetica,sans-serif}" +
+      ".evle-pied p{margin:0 0 12px;color:#e5e7eb}" +
+      ".evle-pied a{color:#fff;font-weight:700}" +
+      "@media (max-width:700px){" +
+      "body{padding-top:58px}" +
+      ".demo-menu-btn{display:flex;position:fixed;top:10px;right:10px;z-index:10050;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;color:#1a1a1a;font:700 22px/1 Arial,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.16)}" +
+      ".demo-menu-panel{position:fixed;top:62px;left:12px;right:12px;z-index:10050;background:#fff;border:1px solid #ececec;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18);padding:8px;max-height:min(70vh,28rem);overflow:auto}" +
+      ".demo-menu-panel.is-open{display:block}" +
+      ".demo-menu-panel a{display:block;padding:12px 14px;color:#1a1a1a;text-decoration:none;font:600 16px/1.3 Arial,sans-serif;border-radius:10px}" +
+      ".demo-menu-voile{position:fixed;inset:0;z-index:10040;background:rgba(0,0,0,.28)}" +
+      "}";
+    document.head.appendChild(style);
+  }
+
+  function collectDemoLinks() {
+    var items = [];
+    var seen = {};
+    function add(label, href) {
+      if (!label || !href) return;
+      var key = label + "|" + href;
+      if (seen[key]) return;
+      seen[key] = true;
+      items.push({ label: label, href: href });
+    }
+    add("Retour", demoBackHref());
+    add("Accueil", "/");
+    document.querySelectorAll("header a[href], .site-header a[href], nav a[href]").forEach(function (link) {
+      var href = link.getAttribute("href") || "";
+      var label = (link.textContent || "").replace(/\s+/g, " ").trim();
+      if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
+      if (!label) return;
+      if (/retour à l['’]accueil/i.test(label)) return;
+      add(label, href);
+    });
+    add("Appeler " + phone, tel);
+    add("Tarifs", "https://evle-dev.fr/#tarifs");
+    return items;
+  }
+
+  function closeDemoMenu() {
+    var panel = document.getElementById("demo-menu-panel");
+    var button = document.querySelector(".demo-menu-btn");
+    var voile = document.querySelector(".demo-menu-voile");
+    if (panel) panel.classList.remove("is-open");
+    if (button) button.setAttribute("aria-expanded", "false");
+    if (voile) voile.remove();
+  }
+
+  function openDemoMenu() {
+    var panel = document.getElementById("demo-menu-panel");
+    var button = document.querySelector(".demo-menu-btn");
+    if (!panel || !button) return;
+    panel.classList.add("is-open");
+    button.setAttribute("aria-expanded", "true");
+    if (!document.querySelector(".demo-menu-voile")) {
+      var voile = document.createElement("button");
+      voile.type = "button";
+      voile.className = "demo-menu-voile";
+      voile.setAttribute("aria-label", "Fermer le menu");
+      voile.addEventListener("click", closeDemoMenu);
+      document.body.appendChild(voile);
+    }
+  }
+
+  function addMobileMenu() {
+    if (document.querySelector(".demo-menu-btn")) return;
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "demo-menu-btn";
+    button.setAttribute("aria-label", "Ouvrir le menu");
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-controls", "demo-menu-panel");
+    button.textContent = "☰";
+    var panel = document.createElement("nav");
+    panel.id = "demo-menu-panel";
+    panel.className = "demo-menu-panel";
+    panel.setAttribute("aria-label", "Menu de navigation");
+    collectDemoLinks().forEach(function (item) {
+      var link = document.createElement("a");
+      link.href = item.href;
+      link.textContent = item.label;
+      link.addEventListener("click", closeDemoMenu);
+      panel.appendChild(link);
+    });
+    button.addEventListener("click", function () {
+      if (panel.classList.contains("is-open")) closeDemoMenu();
+      else openDemoMenu();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeDemoMenu();
+    });
+    document.body.appendChild(button);
+    document.body.appendChild(panel);
+  }
+
+  function addEvleFooter() {
+    if (document.querySelector(".evle-pied")) return;
+    var footer = document.createElement("footer");
+    footer.className = "evle-pied";
+    footer.innerHTML =
+      "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
+      "<p><a href=\"https://evle-dev.fr/#tarifs\">Voir le détail des tarifs</a></p>" +
+      "<p><a href=\"" + tel + "\">" + phone + "</a> · <a href=\"mailto:williams@evle-dev.fr\">williams@evle-dev.fr</a></p>";
+    document.body.appendChild(footer);
+  }
+
+  function startChrome() {
+    if (window.__evleDemoChrome) return;
+    window.__evleDemoChrome = true;
+    injectChromeStyles();
+    addMobileMenu();
+    addEvleFooter();
+  }
+
   function addTopReturn() {
     if (document.querySelector(".demo-retour")) return;
     var wrap = document.createElement("nav");
@@ -145,6 +266,7 @@
       document.querySelectorAll("section, article, .carte, .card, .formation-carte, .innovation, .fiche, header, footer, form")
     ).filter(function (item) {
       if (item.classList.contains("appel-sticky") || item.closest(".appel-sticky")) return false;
+      if (item.classList.contains("evle-pied") || item.closest(".evle-pied, .demo-menu-panel, .demo-menu-btn")) return false;
       if (item.closest(".SliderContainer, .carousel, .SlideCard, #banner, .appel-marquee, .appel-bandeau, .appel-voile")) return false;
       if (item.classList.contains("SlideCard") || item.classList.contains("carousel-item")) return false;
       if (item.tagName === "HEADER" || item.classList.contains("hero") || item.classList.contains("site-header")) return false;
@@ -418,6 +540,9 @@
   function start() {
     waitForContent(runAnimations);
   }
+
+  if (document.body) startChrome();
+  else document.addEventListener("DOMContentLoaded", startChrome);
 
   if (document.readyState === "complete") {
     start();

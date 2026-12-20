@@ -16,6 +16,7 @@ const Navbar: React.FC = () => {
   const [menuTop, setMenuTop] = useState(64);
 
   useEffect(() => {
+    document.getElementById("static-mobile-nav")?.remove();
     const media = window.matchMedia(MOBILE_QUERY);
     const syncMobile = () => {
       setIsMobile(media.matches);
