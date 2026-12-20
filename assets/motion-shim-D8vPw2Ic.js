@@ -1,2 +1,0 @@
-import{g as o,u as s,S as u}from"./index-BDsm_Hn0.js";const l=new Set(["initial","animate","exit","transition","whileInView","whileHover","whileTap","whileFocus","viewport","variants","layout","layoutId"]);function t(e){return o.forwardRef(function(a,r){const n={ref:r};for(const[i,c]of Object.entries(a))l.has(i)||(n[i]=c);return o.createElement(e,n)})}const m={a:t("a"),article:t("article"),button:t("button"),div:t("div"),h2:t("h2"),p:t("p")};function w({children:e}){return s(u,{children:e})}export{w as A,m};
-//# sourceMappingURL=motion-shim-D8vPw2Ic.js.map
