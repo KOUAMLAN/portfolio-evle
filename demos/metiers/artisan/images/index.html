@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booki - Trouvez votre hébergement pour des vacances de rêve</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="images/logo/Booki.png" alt="Logo Booki" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#hebergements">Hébergements</a></li>
+                    <li><a href="#activites">Activités</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <h1>Trouvez votre hébergement pour des vacances de rêve</h1>
+                <p>En plein centre-ville ou en pleine nature</p>
+                <form class="search-form">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="Marseille, France">
+                    <button type="submit">Rechercher</button>
+                </form>
+            </section>
+
+            <section class="filters">
+                <h2>Filtres</h2>
+                <div class="filter-buttons">
+                    <button><i class="fas fa-money-bill-wave"></i>Économique</button>
+                    <button><i class="fas fa-child"></i>Familial</button>
+                    <button><i class="fas fa-heart"></i>Romantique</button>
+                    <button><i class="fas fa-dog"></i>Animaux autorisés</button>
+                </div>
+            </section>
+
+            <p class="info"><i class="fas fa-info"></i>Plus de 500 logements sont disponibles dans cette ville</p>
+
+            <div class="hebergements-and-populaires">
+                <section id="hebergements">
+                    <h2>Hébergements à Marseille</h2>
+                    <div class="hebergements-grid">
+                        <div class="hebergement-card">
+                            <img src="images/hebergements/fred-kleber.jpg" alt="Hôtel du port">
+                            <div class="card-content">
+                              <h3>Hôtel du port</h3>
+                              <p>Nuit à partir de 52<span class="euro">€</span></p>
+                              <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star grey"></i>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="hebergement-card">
+                            <img src="images/hebergements/febrian-zakaria.jpg" alt="Hôtel chez Amina">
+                            <div class="card-content">
+                              <h3>Hôtel chez Amina</h3>
+                              <p>Nuit à partir de 96<span class="euro">€</span></p>
+                              <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star grey"></i>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="hebergement-card">
+                            <img src="images/hebergements/reisetopia.jpg" alt="Hôtel Les mouettes">
+                            <div class="card-content">
+                              <h3>Hôtel Les mouettes</h3>
+                              <p>Nuit à partir de è 76<span class="euro">€</span></p>
+                              <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star grey"></i>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="hebergement-card">
+                            <img src="images/hebergements/annie-spratt.jpg" alt="Hôtel de la mer">
+                            <div class="card-content">
+                              <h3>Hôtel de la mer</h3>
+                              <p>Nuit à partir de è 46<span class="euro">€</span></p>
+                              <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star grey"></i>
+                              </div>
+                            </div>
+                          </div>
+                        <!-- Ajouter ici les cartes d'hébergements -->
+                    </div>
+                    <a href="#" class="show-more">Afficher plus</a>
+                </section>
+
+                <section class="populaires">
+                    <h2>Les plus populaires <i class="fas fa-chart-line"></i></h2>
+                    <div class="populaires-grid">
+                        <!-- Ajouter ici les cartes populaires -->
+                    </div>
+                </section>
+            </div>
+
+            <section id="activites">
+                <h2>Activités à Marseille</h2>
+                <div class="activites-grid">
+                    <!-- Ajouter ici les cartes d'activités -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-column">
+                <h3>À propos</h3>
+                <ul>
+                    <li><a href="#">Fonctionnement du site</a></li>
+                    <li><a href="#">Conditions générales</a></li>
+                    <li><a href="#">Données et confidentialité</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Nos hébergements</h3>
+                <ul>
+                    <li><a href="#">Charte qualité</a></li>
+                    <li><a href="#">Proposer votre hôtel</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Assistance</h3>
+                <ul>
+                    <li><a href="#">Centre d'aide</a></li>
+                    <li><a href="#">Nous contacter</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

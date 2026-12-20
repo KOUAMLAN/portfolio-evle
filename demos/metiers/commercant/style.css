@@ -1,0 +1,9 @@
+@import url("./innovation.css");
+:root {
+  --bg: #f3f6fb;
+  --ink: #122033;
+  --muted: #4d5d73;
+  --card: #ffffff;
+  --accent: #1f6feb;
+  --accent-ink: #fff;
+}

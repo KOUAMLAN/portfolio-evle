@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index des sites TPE et plateforme formateur | EVLE-Création</title>
+  <meta name="description" content="Index des sites métier EVLE-Création : TPE, artisans, commerçants, restaurant, nettoyage, photographe, catalogue, reprise et plateforme de formation. Appelez le 07 46 19 64 09.">
+  <meta property="og:title" content="Index des sites TPE et plateforme formateur | EVLE-Création">
+  <meta property="og:description" content="Ouvrez un site TPE ou la plateforme formateur, puis appelez le 07 46 19 64 09.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="./metiers/animations/appel.css">
+  <style>
+    :root {
+      --violet: #7451FC;
+      --encre: #1A1A1A;
+      --fond: #f7f7f8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--encre);
+      background: #fff;
+      line-height: 1.55;
+    }
+    header, main, footer {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      border-bottom: 1px solid #ececec;
+    }
+    .marque {
+      font-weight: 800;
+      color: var(--encre);
+      text-decoration: none;
+    }
+    .tel-lien, .btn, .btn-clair {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .tel-lien {
+      background: var(--encre);
+      color: #fff;
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; }
+    .intro { color: #4b5563; max-width: 42rem; }
+    .grille {
+      display: grid;
+      gap: 16px;
+      margin: 28px 0;
+    }
+    @media (min-width: 720px) {
+      .grille { grid-template-columns: 1fr 1fr; }
+    }
+    article {
+      background: var(--fond);
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      padding: 0 0 20px;
+      overflow: hidden;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    article:hover,
+    article:focus-within {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(26, 26, 26, 0.12);
+    }
+    .carte-photo {
+      display: block;
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    article .metier,
+    article h2,
+    article p,
+    article .actions,
+    article .btn {
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+    article .metier { margin-top: 16px; }
+    .metier {
+      color: var(--violet);
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin: 0 0 8px;
+    }
+    h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    article p { margin: 0 0 16px; color: #374151; }
+    .btn {
+      background: var(--violet);
+      color: #fff;
+    }
+    .btn-clair {
+      background: #fff;
+      color: var(--violet);
+      border: 1px solid var(--violet);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    footer { color: #4b5563; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="marque" href="/">EVLE-Création</a>
+    <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+  </header>
+  <main>
+    <p class="metier">Index des sites</p>
+    <h1>Les sites TPE et la plateforme des formateurs</h1>
+    <p class="intro">Chaque site présente un métier, montre une action utile, puis laisse le téléphone visible. Ouvrez la plateforme de formation ou un site TPE.</p>
+
+    <section class="grille" aria-label="Sites métier">
+      <article>
+        <a href="./metiers/formateur/index.html"><img class="carte-photo" src="./metiers/formateur/assets/images/sophie-bluel.png" alt=""></a>
+        <p class="metier">Formateur</p>
+        <h2>Plateforme Sophie Bluel</h2>
+        <p>Deux questions orientent le visiteur. Il lit le programme, s’inscrit, se connecte ou appelle.</p>
+        <div class="actions">
+          <a class="btn" href="./metiers/formateur/index.html">Ouvrir la plateforme</a>
+          <a class="btn-clair" href="./metiers/formateur/inscription.html">Inscription</a>
+          <a class="btn-clair" href="./metiers/formateur/espace.html">Espace</a>
+        </div>
+      </article>
+      <article>
+        <a href="./metiers/artisan/index.html"><img class="carte-photo" src="./metiers/artisan/images/hebergements/fred-kleber.jpg" alt=""></a>
+        <p class="metier">Artisan</p>
+        <h2>Artisan Rive</h2>
+        <p>Le visiteur dit son besoin, voit l’avant / après, puis appelle ou demande un devis.</p>
+        <a class="btn" href="./metiers/artisan/index.html">Ouvrir le site artisan</a>
+      </article>
+      <article>
+        <a href="./metiers/restaurant/index.html"><img class="carte-photo" src="./metiers/restaurant/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg" alt=""></a>
+        <p class="metier">Restaurant</p>
+        <h2>Table des Halles</h2>
+        <p>Le client compose le repas, lit la carte, puis réserve par téléphone.</p>
+        <a class="btn" href="./metiers/restaurant/index.html">Ouvrir le site restaurant</a>
+      </article>
+      <article>
+        <a href="./metiers/commercant/index.html"><img class="carte-photo" src="./metiers/commercant/assets/images/slideshow/slide1.jpg" alt=""></a>
+        <p class="metier">Commerçant</p>
+        <h2>Imprimerie Ligne</h2>
+        <p>Le client configure l’impression, puis appelle pour le devis.</p>
+        <a class="btn" href="./metiers/commercant/index.html">Ouvrir le site commerçant</a>
+      </article>
+      <article>
+        <a href="./metiers/nettoyage/index.html"><img class="carte-photo" src="./metiers/nettoyage/images/hebergements/reisetopia.jpg" alt=""></a>
+        <p class="metier">Nettoyage</p>
+        <h2>Nettoyage Clair</h2>
+        <p>Le visiteur indique le lieu et la surface, puis demande un devis ou appelle.</p>
+        <a class="btn" href="./metiers/nettoyage/index.html">Ouvrir le site de nettoyage</a>
+      </article>
+      <article>
+        <a href="./metiers/photographe/index.html"><img class="carte-photo" src="./metiers/photographe/images/nina.png" alt=""></a>
+        <p class="metier">Photographe</p>
+        <h2>Studio Cadre</h2>
+        <p>Le visiteur prépare le brief de séance, voit la galerie, puis appelle.</p>
+        <a class="btn" href="./metiers/photographe/index.html">Ouvrir le site photographe</a>
+      </article>
+      <article>
+        <a href="./metiers/catalogue/index.html"><img class="carte-photo" src="./metiers/catalogue/images/home-banner.webp" alt=""></a>
+        <p class="metier">Catalogue TPE</p>
+        <h2>Catalogue Habitat</h2>
+        <p>Le visiteur filtre les fiches, compare deux choix, puis appelle.</p>
+        <a class="btn" href="./metiers/catalogue/index.html">Ouvrir le catalogue</a>
+      </article>
+      <article>
+        <a href="./metiers/reprise/index.html"><img class="carte-photo" src="./metiers/reprise/images/hall-expo.png" alt=""></a>
+        <p class="metier">Reprise TPE / PME</p>
+        <h2>Reprise de site</h2>
+        <p>L’avant / après montre le téléphone remis en évidence pour ramener des appels.</p>
+        <a class="btn" href="./metiers/reprise/index.html">Ouvrir la reprise de site</a>
+      </article>
+    </section>
+
+    <p class="actions">
+      <a class="btn" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
+      <a class="btn-clair" href="/">Retour à l’accueil EVLE-Création</a>
+    </p>
+  </main>
+  <footer>
+    EVLE-Création · création de site internet, création de site web, création de site vitrine · <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a>
+  </footer>
+  <script src="./metiers/animations/appel.js"></script>
+</body>
+</html>

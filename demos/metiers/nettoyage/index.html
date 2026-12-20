@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nettoyage Clair - Locaux, surface et devis</title>
+  <meta name="description" content="Site de nettoyage avec estimation de surface, services, zone et téléphone.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Nettoyage Clair</a>
+    <nav>
+      <a href="#innovation">Surface</a>
+      <a href="#services">Services</a>
+      <a href="#devis">Devis</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="kicker">Entreprise de nettoyage</p>
+        <h1>La surface d’abord. Le devis ensuite.</h1>
+        <p>Le visiteur indique le lieu et la surface, puis appelle. Le site a déjà apporté des appels.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="./images/hebergements/reisetopia.jpg" alt="Local prêt à être nettoyé">
+      </div>
+    </section>
+
+    <section class="innovation" id="innovation">
+      <p class="kicker">Innovation avant le cahier des charges</p>
+      <h2>Préparer la demande avec la surface.</h2>
+      <p>Un cahier des charges demande souvent une liste de services. Ici, le visiteur précise le type de local et la surface. Le site prépare l’appel, sans inventer de prix.</p>
+      <form class="formulaire" onsubmit="return false;">
+        <label>Type de local
+          <select id="type-lieu">
+            <option>bureaux</option>
+            <option>commerce</option>
+            <option>parties communes</option>
+            <option>fin de chantier</option>
+          </select>
+        </label>
+        <label>Surface approximative : <span id="surface-valeur">80</span> m²
+          <input id="surface" type="range" min="20" max="400" value="80">
+        </label>
+      </form>
+      <p class="resultat" id="surface-resultat"></p>
+      <p><a class="btn btn-plein" href="tel:+33746196409">Appeler pour le devis</a></p>
+    </section>
+
+    <section class="bloc" id="services">
+      <h2>Services</h2>
+      <div class="grille">
+        <article class="carte"><img src="./images/hebergements/nicate-lee.jpg" alt="Bureaux"><div><h3>Bureaux</h3><p>Entretien régulier. Devis sur demande.</p></div></article>
+        <article class="carte"><img src="./images/hebergements/marcus-loke.jpg" alt="Commerce"><div><h3>Commerces</h3><p>Nettoyage avant ou après ouverture.</p></div></article>
+        <article class="carte"><img src="./images/activites/florian-wehde.jpg" alt="Fin de chantier"><div><h3>Fin de chantier</h3><p>Remise en état après travaux.</p></div></article>
+      </div>
+    </section>
+
+    <section class="bloc" id="devis">
+      <h2>Zone et contact</h2>
+      <p>Nevers et les communes autour. Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Nettoyage Clair · depuis la mise en ligne, le site lui a apporté des appels.</p>
+  </footer>
+  <script>
+    document.getElementById("surface").addEventListener("input", function () {
+      document.getElementById("surface-valeur").textContent = this.value;
+    });
+  </script>
+  <script src="./script.js"></script>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>

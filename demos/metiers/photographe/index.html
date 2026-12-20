@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Cadre - Séance photo et brief</title>
+  <meta name="description" content="Site de photographe avec brief de séance, galerie, téléphone et demande de diagnostic.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Studio Cadre</a>
+    <nav>
+      <a href="#innovation">Brief</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="kicker">Photographe</p>
+        <h1>Le brief se prépare avant la séance.</h1>
+        <p>Le visiteur choisit le type de photo et la lumière, regarde la galerie, puis appelle.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="./images/nina.png" alt="Portrait en lumière naturelle">
+      </div>
+    </section>
+
+    <section class="innovation" id="innovation">
+      <p class="kicker">Innovation avant le cahier des charges</p>
+      <h2>Composer le brief en deux choix.</h2>
+      <p>Un cahier des charges demande souvent une galerie et un formulaire. Ici, le visiteur prépare sa séance avant d’appeler.</p>
+      <div class="choix">
+        <button type="button" data-type="portrait">Portrait</button>
+        <button type="button" data-type="mariage">Mariage</button>
+        <button type="button" data-type="entreprise">Entreprise</button>
+      </div>
+      <div class="choix">
+        <button type="button" data-lumiere="naturelle">Lumière naturelle</button>
+        <button type="button" data-lumiere="studio">Studio</button>
+        <button type="button" data-lumiere="soir">Soir</button>
+      </div>
+      <p class="resultat" id="brief-resultat"></p>
+      <p><a class="btn btn-plein" href="tel:+33746196409">Appeler pour la séance</a></p>
+    </section>
+
+    <section class="bloc" id="galerie">
+      <h2>Galerie</h2>
+      <div class="galerie">
+        <img src="./images/aaron-paul-wnX-fXzB6Cw-unsplash.jpg" alt="Portrait">
+        <img src="./images/hannah-busing-RvF2R_qMpRk-unsplash.jpg" alt="Mariage">
+        <img src="./images/jason-goodman-tHO1_OuKbg0-unsplash.jpg" alt="Entreprise">
+        <img src="./images/ade-tunji-rVkhWWZFAtQ-unsplash.jpg" alt="Portrait en ville">
+        <img src="./images/mateus-campos-felipe-Fsgzm8N0hIY-unsplash.jpg" alt="Séance en extérieur">
+        <img src="./images/ali-morshedlou-WMD64tMfc4k-unsplash.jpg" alt="Lumière de studio">
+      </div>
+    </section>
+
+    <section class="bloc" id="contact">
+      <h2>Contact</h2>
+      <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
+      <p>Diagnostic ciblé du site : 150 €, si vous voulez d’abord voir ce qui bloque.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Studio Cadre · <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+  </footer>
+  <script src="./script.js"></script>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>
