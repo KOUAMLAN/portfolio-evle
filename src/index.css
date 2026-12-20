@@ -243,11 +243,8 @@ h1,h2,h3,h4,h5,h6{
 
 main > section{
   animation:none;
-}
-
-main > section:not(#hero):not(#tarifs-pages):not(#realisations):not(#projects){
-  content-visibility:auto;
-  contain-intrinsic-size:auto 720px;
+  content-visibility:visible;
+  contain-intrinsic-size:none;
 }
 
 #hero{
