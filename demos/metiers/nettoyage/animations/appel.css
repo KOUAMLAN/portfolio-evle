@@ -5,24 +5,6 @@
   background: var(--bg, #fff);
 }
 
-.retour-accueil {
-  position: fixed;
-  left: 18px;
-  bottom: 18px;
-  z-index: 9999;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px 20px;
-  border-radius: 999px;
-  background: #fff;
-  color: #1A1A1A !important;
-  border: 1px solid #1A1A1A;
-  text-decoration: none !important;
-  font: 800 16px/1.2 Arial, sans-serif;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
-}
-
 .appel-sticky {
   position: fixed;
   right: 18px;
@@ -223,15 +205,6 @@ article:hover,
 }
 
 @media (max-width: 700px) {
-  .retour-accueil {
-    left: 12px;
-    right: 12px;
-    bottom: 72px;
-    width: calc(100% - 24px);
-    padding: 12px 16px;
-    font-size: 14px;
-  }
-
   .appel-sticky {
     left: auto;
     right: 12px;
@@ -242,7 +215,7 @@ article:hover,
   }
 
   body {
-    padding-bottom: 140px;
+    padding-bottom: 88px;
   }
 }
 

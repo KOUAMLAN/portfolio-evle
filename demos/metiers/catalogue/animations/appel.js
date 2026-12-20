@@ -13,15 +13,6 @@
     document.body.appendChild(link);
   }
 
-  function addHomeReturn() {
-    if (document.querySelector(".retour-accueil")) return;
-    var link = document.createElement("a");
-    link.className = "retour-accueil";
-    link.href = "/";
-    link.textContent = "Retour à l’accueil";
-    document.body.appendChild(link);
-  }
-
   function addHeroCall() {
     var hero = document.querySelector(".hero > div");
     if (!hero || hero.querySelector(".appel-hero")) return;
@@ -341,7 +332,6 @@
     if (started) return;
     started = true;
     addCallButton();
-    addHomeReturn();
     addHeroCall();
     addMarquee();
     addSourceBanner();
