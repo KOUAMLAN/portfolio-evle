@@ -74,16 +74,11 @@ body{
 }
 
 @media (max-width:640px){
+  body{
+    padding-bottom:24px;
+  }
   .appel-barre{
-    left:10px;
-    right:10px;
-    bottom:10px;
-  }
-  .appel-barre-source{
     display:none;
-  }
-  .appel-barre-lien{
-    width:100%;
   }
 }
 

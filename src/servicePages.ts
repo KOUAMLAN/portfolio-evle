@@ -228,15 +228,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Un site pensé pour votre commerce",
-        text: "Besoin d’un site vitrine ou d’une boutique en ligne ? Votre projet est réalisé selon vos objectifs, vos services et votre clientèle. Une navigation claire et un affichage soigné aident vos visiteurs à trouver les informations essentielles et à passer à l’action. Le paiement en ligne d’une boutique n’est pas inclus, sauf s’il figure au devis.",
+        text: "Besoin d’un site vitrine ou d’une boutique en ligne ? Votre projet est réalisé selon vos objectifs, vos services et votre clientèle. Une navigation claire et un affichage soigné aident vos visiteurs à trouver les informations essentielles et à passer à l’action.",
       },
       {
         heading: "Création ou refonte de site web",
         text: "EVLE-Création vous conseille pour créer ou faire évoluer votre présence en ligne, avec une solution adaptée à votre activité et à votre budget.",
-      },
-      {
-        heading: "Un site web adapté au mobile et à tous les écrans",
-        text: "Le site reste lisible sur téléphone, tablette et ordinateur.",
       },
     ],
     points: ["Site vitrine à partir de 500 €"],
