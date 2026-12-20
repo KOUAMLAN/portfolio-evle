@@ -2,28 +2,46 @@ import React from "react";
 
 const BLOCS = [
   {
-    titre: "Création de site vitrine",
+    titre: "création de site internet",
     texte:
       "Un site clair pour présenter l’activité, les services et la zone, puis faciliter l’appel ou la demande de devis.",
     href: "/creation",
+    heading: "h2" as const,
+  },
+  {
+    titre: "création de site web",
+    texte:
+      "Un site lisible sur ordinateur, tablette et mobile, pensé pour les appels et les demandes de devis.",
+    href: "/creation",
+    heading: "h2" as const,
+  },
+  {
+    titre: "création de site vitrine",
+    texte:
+      "Les services et les informations essentielles restent visibles pour encourager l’appel ou le devis.",
+    href: "/creation",
+    heading: "h2" as const,
   },
   {
     titre: "Boutique en ligne",
     texte:
       "Un catalogue lisible jusqu’à la commande ou au devis, pensé pour le téléphone.",
     href: "/ecommerce",
+    heading: "h3" as const,
   },
   {
     titre: "Reprise de site",
     texte:
       "Un site déjà en ligne est relu pour les appels, le mobile, le formulaire, le HTTPS et les accès. Le détail est sur la page Reprise.",
     href: "/reprise",
+    heading: "h3" as const,
   },
   {
     titre: "Maintenance et diagnostic",
     texte:
       "Le site reste suivi après la mise en ligne. Un diagnostic ciblé montre d’abord ce qui bloque les appels.",
     href: "/maintenance",
+    heading: "h3" as const,
   },
 ];
 
@@ -50,7 +68,11 @@ const HomeServices: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-6 mb-10">
           {BLOCS.map((bloc) => (
             <article key={bloc.titre} className="bg-[#f7f7f8] rounded-3xl p-6">
-              <h3 className="text-xl font-heading font-bold text-secondary mb-3">{bloc.titre}</h3>
+              {bloc.heading === "h2" ? (
+                <h2 className="text-xl font-heading font-bold text-secondary mb-3">{bloc.titre}</h2>
+              ) : (
+                <h3 className="text-xl font-heading font-bold text-secondary mb-3">{bloc.titre}</h3>
+              )}
               <p className="text-gray-700 leading-relaxed mb-4">{bloc.texte}</p>
               <a href={bloc.href} className="text-primary font-semibold">
                 Voir cette prestation

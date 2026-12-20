@@ -6,7 +6,6 @@ import CallBar from './components/CallBar';
 import { SERVICE_PAGES } from './servicePages';
 import { playSiteMotion } from './motion';
 
-const PriceStrip = lazy(() => import('./components/PriceStrip'));
 const HomeServices = lazy(() => import('./components/HomeServices'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const Offers = lazy(() => import('./components/Offers'));
@@ -191,7 +190,6 @@ const App: React.FC = () => {
             <Realisations />
             <Suspense fallback={null}>
               <HomeServices />
-              <PriceStrip />
               <Offers />
               <Contact />
               <Footer />
