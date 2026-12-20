@@ -97,40 +97,19 @@ export function playSiteMotion() {
     if (!(item instanceof HTMLElement) || item.dataset.motion === "1") return;
     if (item.id === "hero") return;
     item.dataset.motion = "1";
-    gsap.from(item, {
-      y: 48,
-      opacity: 0,
-      duration: 0.75,
-      ease: "power3.out",
-      scrollTrigger: {
-        trigger: item,
-        start: "top 88%",
-        toggleActions: "play none none none",
-      },
-    });
+    item.style.opacity = "1";
+    item.style.visibility = "visible";
   });
 
-  document.querySelectorAll(".carte-realisation").forEach((card, index) => {
+  document.querySelectorAll(".carte-realisation").forEach((card) => {
     if (!(card instanceof HTMLElement)) return;
     bindTilt(card);
     const photo = card.querySelector(".carte-realisation-photo img");
     if (photo instanceof HTMLElement && photo.dataset.motion !== "1") {
       photo.dataset.motion = "1";
-      gsap.fromTo(
-        photo,
-        { scale: 1.16, clipPath: "inset(10% 10% 10% 10%)" },
-        {
-          scale: 1,
-          clipPath: "inset(0% 0% 0% 0%)",
-          duration: 0.9,
-          delay: index * 0.05,
-          ease: "power3.out",
-          scrollTrigger: {
-            trigger: card,
-            start: "top 90%",
-          },
-        }
-      );
+      photo.style.opacity = "1";
+      photo.style.clipPath = "none";
+      photo.style.transform = "none";
     }
   });
 

@@ -10,7 +10,6 @@ import { Project, hasLiveDemo } from '../types';
 
 import { motion } from 'framer-motion';
 
-import ProjectGains from './ProjectGains';
 import ProjectDemoModal from './ProjectDemoModal';
 
 
@@ -53,8 +52,8 @@ const Projects: React.FC = () => {
     <section
       id="projects"
       className="
-        py-16
-        sm:py-24
+        py-10
+        sm:py-12
         bg-white
         overflow-x-hidden
       "
@@ -76,7 +75,7 @@ const Projects: React.FC = () => {
         <motion.div
 
           initial={{
-            opacity:0,
+            opacity:1,
             y:20
           }}
 
@@ -94,7 +93,7 @@ const Projects: React.FC = () => {
             relative
             overflow-hidden
             text-center
-            mb-16
+            mb-8
             rounded-3xl
             px-6
             py-10
@@ -110,11 +109,11 @@ const Projects: React.FC = () => {
 
           <div className="relative">
             <h2 className="text-3xl sm:text-4xl font-heading font-extrabold mb-4">
-              Projets techniques
+              Projets d’exemple
             </h2>
 
             <p className="max-w-2xl mx-auto text-base sm:text-lg text-gray-600 leading-relaxed">
-              Des applications déjà réalisées, avec une démo à ouvrir.
+              Applications de formation ou d’exemple, avec une démo à ouvrir. Ce ne sont pas des commandes clients, et les résultats indiqués ne sont pas des performances commerciales.
             </p>
 
           </div>
@@ -132,8 +131,8 @@ const Projects: React.FC = () => {
             grid
             grid-cols-1
             md:grid-cols-2
-            gap-12
-            lg:gap-16
+            gap-6
+            lg:gap-8
             w-full
           "
         >
@@ -148,7 +147,7 @@ const Projects: React.FC = () => {
               key={project.id}
 
               initial={{
-                opacity:0,
+                opacity:1,
                 y:30
               }}
 
@@ -306,7 +305,7 @@ const Projects: React.FC = () => {
                       rounded-full
                     "
                   >
-                    Démo live
+                    Projet d’exemple
                   </span>
 
                 )}
@@ -434,21 +433,9 @@ const Projects: React.FC = () => {
 
 
 
-                {project.gains && (
-
-                  <div
-                    className="
-                      mb-4
-                      hidden
-                      md:block
-                    "
-                  >
-
-                    <ProjectGains gains={project.gains}/>
-
-                  </div>
-
-                )}
+                <p className="text-sm font-semibold text-secondary">
+                  Statut : projet d’exemple, pas une commande client.
+                </p>
 
 
 
@@ -517,7 +504,7 @@ const Projects: React.FC = () => {
                     <p>
 
                       <span className="font-bold text-secondary">
-                        Résultat :
+                        Résultat de l’exemple :
                       </span>{' '}
 
                       {project.results}

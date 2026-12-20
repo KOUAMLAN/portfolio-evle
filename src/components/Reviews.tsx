@@ -15,7 +15,7 @@ const QUESTIONS = [
 
 const Reviews: React.FC = () => {
   return (
-    <section id="avis" className="py-16 sm:py-20 bg-white">
+    <section id="avis" className="py-10 sm:py-12 bg-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
           Ce qui peut être vérifié

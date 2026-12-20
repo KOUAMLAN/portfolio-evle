@@ -23,7 +23,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
     <section
       id="contact"
       className="
-        py-24
+        py-12
         bg-[#f7f7f8]
         text-secondary
         relative
@@ -122,7 +122,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
 
 
           initial={{
-            opacity:0,
+            opacity:1,
             y:20
           }}
 
@@ -162,7 +162,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
 
 
           initial={{
-            opacity:0
+            opacity:1
           }}
 
 
@@ -212,7 +212,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
 
 
           initial={{
-            opacity:0,
+            opacity:1,
             scale:0.9
           }}
 

@@ -4,11 +4,11 @@ import { motion } from 'framer-motion';
 
 const Skills: React.FC = () => {
   return (
-    <section id="skills" className="py-20 bg-[#f7f7f8]">
+    <section id="skills" className="py-10 sm:py-12 bg-[#f7f7f8]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{
             once: true,
@@ -20,7 +20,7 @@ const Skills: React.FC = () => {
             Compétences mobilisées sur les sites
           </h2>
 
-          <div className="w-20 h-1 bg-accent mx-auto mb-12 rounded-full"></div>
+          <div className="w-20 h-1 bg-accent mx-auto mb-8 rounded-full"></div>
 
         </motion.div>
 
@@ -34,7 +34,7 @@ const Skills: React.FC = () => {
               key={index}
 
               initial={{
-                opacity: 0,
+                opacity: 1,
                 scale: 0.9
               }}
 

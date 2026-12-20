@@ -41,7 +41,7 @@ const LIENS = [
 
 const HomeServices: React.FC = () => {
   return (
-    <section id="services" aria-labelledby="services-title" className="scroll-mt-28 py-16 sm:py-20 bg-white">
+    <section id="services" aria-labelledby="services-title" className="scroll-mt-28 py-10 sm:py-12 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 id="services-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-4">
           Services

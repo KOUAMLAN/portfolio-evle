@@ -10,7 +10,7 @@ const POINTS = [
 
 const Formateurs: React.FC = () => {
   return (
-    <section id="formateurs" className="py-24 bg-[#f7f7f8]">
+    <section id="formateurs" className="py-10 sm:py-12 bg-[#f7f7f8]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl font-heading font-bold text-secondary mb-4 text-center">
           Formateurs

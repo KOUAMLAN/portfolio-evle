@@ -4,13 +4,13 @@ import { OFFERS, METHOD, QUOTE_EXAMPLES } from "../constants";
 
 const Offers: React.FC = () => {
   return (
-    <section id="offers" className="py-24 bg-white">
+    <section id="offers" className="py-10 sm:py-12 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          className="text-center mb-14"
+          className="text-center mb-8"
         >
           <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
             Prestations
@@ -22,11 +22,11 @@ const Offers: React.FC = () => {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-10 mb-20">
+        <div className="grid md:grid-cols-2 gap-6 mb-10">
           {OFFERS.map((offer, index) => (
             <motion.article
               key={offer.id}
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ opacity: 1, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ delay: index * 0.08 }}
@@ -47,7 +47,7 @@ const Offers: React.FC = () => {
           ))}
         </div>
 
-        <div id="tarifs" className="scroll-mt-28 mb-16">
+        <div id="tarifs" className="scroll-mt-28 mb-10">
           <h3 className="text-xl font-heading font-bold text-secondary mb-3 text-center">
             Tarifs
           </h3>
@@ -82,7 +82,7 @@ const Offers: React.FC = () => {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ opacity: 1, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           className="bg-white border border-gray-100 rounded-2xl p-6 sm:p-8 shadow-sm"

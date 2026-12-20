@@ -5,7 +5,7 @@ const PriceStrip: React.FC = () => {
     <section
       id="tarifs-pages"
       aria-labelledby="tarifs-pages-title"
-      className="scroll-mt-28 py-12 bg-[#f7f7f8]"
+      className="scroll-mt-28 py-8 sm:py-10 bg-[#f7f7f8]"
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2
@@ -14,9 +14,9 @@ const PriceStrip: React.FC = () => {
         >
           Tarifs
         </h2>
-        <p className="text-gray-700 max-w-2xl mx-auto leading-relaxed mb-8">
+        <p className="text-gray-700 max-w-2xl mx-auto leading-relaxed mb-6">
           Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
-          Le détail de chaque offre est dans la section Tarifs plus bas.
+          Ces tarifs correspondent aux services ci-dessus. Le détail de chaque offre est plus bas.
         </p>
         <a
           href="#tarifs"

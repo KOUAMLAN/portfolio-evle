@@ -195,24 +195,18 @@ const App: React.FC = () => {
             <Hero />
             <Realisations />
             <Reviews />
-            {foldStep >= 1 ? (
-              <Suspense fallback={null}>
-                <PriceStrip />
-                <HomeServices />
-                <About />
-                {foldStep >= 2 ? <Offers /> : null}
-                {foldStep >= 3 ? <Formateurs /> : null}
-                {foldStep >= 4 ? <Skills /> : null}
-                {foldStep >= 5 ? <Projects /> : null}
-                {foldStep >= 6 ? <Contact /> : null}
-                {foldStep >= 8 ? (
-                  <>
-                    <Footer />
-                    <AIChat />
-                  </>
-                ) : null}
-              </Suspense>
-            ) : null}
+            <Suspense fallback={null}>
+              <HomeServices />
+              <PriceStrip />
+              <About />
+              <Offers />
+              <Formateurs />
+              <Skills />
+              <Projects />
+              <Contact />
+              <Footer />
+              <AIChat />
+            </Suspense>
           </main>
         </div>
       )}

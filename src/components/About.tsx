@@ -9,17 +9,17 @@ import { motion } from 'framer-motion';
 
 const About: React.FC = () => {
   return (
-    <section id="about" className="py-24 bg-[#f7f7f8]">
+    <section id="about" className="py-10 sm:py-12 bg-[#f7f7f8]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{
             once: true,
             amount: 0.2
           }}
-          className="text-center mb-16"
+          className="text-center mb-8"
         >
           <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
             EVLE-Création
@@ -34,7 +34,7 @@ const About: React.FC = () => {
 
 
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{
               once: true,
@@ -79,7 +79,7 @@ const About: React.FC = () => {
 
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{
                 once: true,
@@ -110,7 +110,7 @@ const About: React.FC = () => {
 
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{
                 once: true,
@@ -147,7 +147,7 @@ const About: React.FC = () => {
 
 
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{
               once: true,

@@ -259,7 +259,7 @@ tags:[
 
 
 context:
-"Projet académique de fin de parcours Front-End.",
+"Projet d’exemple académique de location immobilière, pas une commande client.",
 
 
 
@@ -341,7 +341,7 @@ tags:[
 
 
 context:
-"Développement front-end d'une application bancaire sécurisée.",
+"Projet d’exemple de tableau de bord bancaire, pas une commande client.",
 
 
 
@@ -421,7 +421,7 @@ tags:[
 
 
 context:
-"Intégration d'une maquette dynamique en approche Mobile First.",
+"Projet d’exemple d’intégration mobile first, pas une commande client.",
 
 
 
@@ -509,7 +509,7 @@ tags:[
 
 
 context:
-"Projet d'optimisation comprenant audit, corrections et mesures des gains.",
+"Projet d’exemple d’optimisation d’un site de photographe, pas une commande client.",
 
 
 
