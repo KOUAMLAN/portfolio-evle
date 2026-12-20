@@ -6,6 +6,7 @@ export type ServicePage = {
   intro: string;
   points: string[];
   sections?: { heading: string; text: string }[];
+  closingSections?: { heading: string; text: string }[];
   image?: string;
   imageAlt?: string;
   offerTitle?: string;
@@ -216,23 +217,31 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/webdesigner",
-    title: "Webdesigner | création de site internet | EVLE-Création",
+    title: "développement de site internet | EVLE-Création",
     description:
-      "Webdesigner EVLE-Création : création de site internet, création de site web et création de site vitrine pour artisans, commerçants, TPE et PME.",
-    heading: "Webdesigner",
+      "EVLE-Création, webdesigner à La Charité-sur-Loire : création de site vitrine et développement de site internet pour commerçants. Gagnez des appels et des devis!",
+    heading: "Webdesigner pour commerçants",
     intro:
-      "EVLE-Création est le webdesigner qui crée le site des artisans, commerçants, TPE, PME et formateurs. La création de site internet, la création de site web et la création de site vitrine servent à présenter l’activité et à faire appeler.",
+      "EVLE-Création accompagne les commerçants dans la création de site internet pour présenter leur activité, faciliter les prises de contact et contribuer à générer plus d’appels, de devis et de ventes.",
     image: "/image/accueil-site-web.jpg",
     imageAlt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
-    offerTitle: "Site vitrine",
-    offerPrice: "À partir de 500 €",
-    delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
-    delivered: "Remis au client : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
-    extra: "Supplément possible : pages en plus, boutique, ou contenus non fournis.",
+    sections: [
+      {
+        heading: "Un site adapté à votre commerce",
+        text: "Votre site web est conçu pour être lisible sur ordinateur, tablette et mobile. Selon votre projet, EVLE-Création réalise un site vitrine ou une boutique en ligne, avec les pages et les fonctionnalités définies ensemble.",
+      },
+    ],
     points: [
-      "Création de site internet pour présenter le commerce et faciliter le contact",
-      "Création de site web lisible sur ordinateur, tablette et mobile",
       "Création de site vitrine à partir de 500 €",
+      "Développement de site internet adapté à votre activité",
+      "Téléphone cliquable et formulaire de contact selon le devis",
+      "Pages supplémentaires, boutique ou contenus non fournis : supplément possible",
+    ],
+    closingSections: [
+      {
+        heading: "Votre projet, étape par étape",
+        text: "Le délai est précisé dans le devis après réception des textes, des photos et des accès nécessaires. Le devis détaille les prestations prévues et les éventuels suppléments.",
+      },
     ],
   },
 ];

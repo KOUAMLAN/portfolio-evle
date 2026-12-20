@@ -50,6 +50,14 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </li>
               ))}
             </ul>
+            {page.closingSections?.map((section) => (
+              <section key={section.heading} className="mb-12">
+                <h2 className="text-2xl font-heading font-bold text-secondary mb-4">
+                  {section.heading}
+                </h2>
+                <p className="text-gray-600 leading-8">{section.text}</p>
+              </section>
+            ))}
             {page.offerPrice ? (
               <section className="mb-10 rounded-3xl border border-gray-100 bg-[#f7f7f8] p-6">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-2">
