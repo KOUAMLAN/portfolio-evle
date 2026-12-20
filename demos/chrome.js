@@ -20,8 +20,10 @@
       ".evle-pied a{color:#fff;font-weight:700}" +
       "@media (max-width:700px){" +
       "body{padding-top:58px}" +
+      ".demo-retour,header,.site-header,.header,.top-header,header nav,header .tel-lien{display:none!important}" +
       ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:8px;padding:8px 12px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
-      ".demo-mobile-tel{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:999px;background:#1a1a1a;color:#fff;text-decoration:none;font:700 13px/1.2 Arial,sans-serif;white-space:nowrap}" +
+      ".demo-mobile-marque{margin-right:auto;flex:1 1 auto;min-width:0;max-width:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#1a1a1a!important;text-decoration:none!important;font:800 14px/1.2 Arial,sans-serif}" +
+      ".demo-mobile-tel{margin-left:0;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:999px;background:#1a1a1a;color:#fff!important;text-decoration:none;font:700 13px/1.2 Arial,sans-serif;white-space:nowrap}" +
       ".demo-menu-btn{display:flex;position:relative;top:auto;right:auto;left:auto;z-index:10051;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;color:#1a1a1a;font:700 22px/1 Arial,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.16)}" +
       ".demo-menu-panel{position:fixed;top:62px;left:12px;right:12px;z-index:10050;background:#fff;border:1px solid #ececec;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18);padding:8px;max-height:min(70vh,28rem);overflow:auto}" +
       ".demo-menu-panel.is-open{display:block}" +
@@ -62,6 +64,7 @@
       if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
       if (!label) return;
       if (/retour à l['’]accueil/i.test(label)) return;
+      if (/07\s*46\s*19\s*64\s*09/.test(label)) return;
       add(label, href);
     });
     add("Appeler " + phone, tel);
@@ -121,12 +124,19 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") closeMenu();
     });
+    window.addEventListener("scroll", closeMenu, { passive: true });
     var bar = document.createElement("div");
     bar.className = "demo-mobile-bar";
+    var marque = document.querySelector(".marque, header h1, .header__logo-txt, .name");
+    var brand = document.createElement("a");
+    brand.className = "demo-mobile-marque";
+    brand.href = (marque && marque.getAttribute("href")) || location.pathname;
+    brand.textContent = ((marque && (marque.textContent || "").replace(/\s+/g, " ").trim()) || (document.title || "EVLE").split(" - ")[0].split("|")[0]).trim();
     var call = document.createElement("a");
     call.className = "demo-mobile-tel";
     call.href = tel;
     call.textContent = phone;
+    bar.appendChild(brand);
     bar.appendChild(call);
     bar.appendChild(button);
     document.body.appendChild(bar);
