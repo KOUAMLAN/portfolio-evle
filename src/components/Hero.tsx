@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useRef } from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
+import { PERSONAL_INFO } from "../personal";
 
 const Hero: React.FC = () => {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -49,12 +50,12 @@ const Hero: React.FC = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
+              <a href={PERSONAL_INFO.phoneHref} className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap">
+                Appeler le {PERSONAL_INFO.phone}
+              </a>
               <a href="#devis" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold whitespace-nowrap">
                 Demander un devis
                 <ArrowRight className="ml-2" size={18}/>
-              </a>
-              <a href="#realisations" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold whitespace-nowrap">
-                Voir les réalisations
               </a>
             </div>
           </div>

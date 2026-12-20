@@ -80,6 +80,9 @@ body{
   .appel-barre{
     display:none;
   }
+  main{
+    padding-bottom:4.5rem;
+  }
 }
 
 .appel-barre-lien{

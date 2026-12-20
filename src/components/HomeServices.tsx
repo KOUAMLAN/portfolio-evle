@@ -46,12 +46,6 @@ const BLOCS = [
 ];
 
 const LIENS = [
-  { href: "/creation", label: "Création de sites" },
-  { href: "/reprise", label: "Reprise de site" },
-  { href: "/maintenance", label: "Maintenance" },
-  { href: "/securite", label: "Diagnostic ciblé" },
-  { href: "/ecommerce", label: "Boutique en ligne" },
-  { href: "/formation", label: "Formation" },
   { href: "/creation-de-site-internet-pour-artisans", label: "Création de site internet pour artisans" },
   { href: "/creation-de-site-internet-pour-commercants", label: "Création de site internet pour commerçants" },
   { href: "/creation-de-site-internet-pour-formateurs", label: "Création de site internet pour formateurs" },
@@ -64,19 +58,19 @@ const HomeServices: React.FC = () => {
         <h2 id="services-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-4">
           Services
         </h2>
-        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-10">
+        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-8">
           Création, reprise et maintenance, pour un site lisible sur ordinateur, tablette et mobile.
         </p>
 
-        <div className="grid md:grid-cols-2 gap-6 mb-10">
+        <div className="grid md:grid-cols-2 gap-3 mb-6">
           {BLOCS.map((bloc) => (
-            <article key={bloc.titre} className="bg-[#f7f7f8] rounded-3xl p-6">
+            <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4">
               {bloc.heading === "h2" ? (
-                <h2 className="text-xl font-heading font-bold text-secondary mb-3">{bloc.titre}</h2>
+                <h2 className="text-lg font-heading font-bold text-secondary mb-1">{bloc.titre}</h2>
               ) : (
-                <h3 className="text-xl font-heading font-bold text-secondary mb-3">{bloc.titre}</h3>
+                <h3 className="text-lg font-heading font-bold text-secondary mb-1">{bloc.titre}</h3>
               )}
-              <p className="text-gray-700 leading-relaxed mb-4">{bloc.texte}</p>
+              <p className="text-gray-700 leading-snug mb-2">{bloc.texte}</p>
               <a href={bloc.href} className="text-primary font-semibold">
                 Voir cette prestation
               </a>

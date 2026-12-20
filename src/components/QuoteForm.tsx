@@ -35,9 +35,10 @@ function requiredMessage(value: string, label: string) {
   return value.trim() ? "" : `${label} est obligatoire.`;
 }
 
-const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
+const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
   compact = false,
   showDiagnostic = true,
+  showCallback = true,
 }) => {
   const [devisSent, setDevisSent] = useState(false);
   const [auditSent, setAuditSent] = useState(false);
@@ -197,7 +198,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
       </form>
       ) : null}
 
-      {compact ? null : (
+      {compact || !showCallback ? null : (
       <form
         id="appel"
         noValidate

@@ -191,7 +191,7 @@ const App: React.FC = () => {
             <Suspense fallback={null}>
               <HomeServices />
               <Offers />
-              <Contact />
+              <Contact showDiagnostic={false} showCallback={false} />
               <Footer />
               <AIChat />
             </Suspense>

@@ -57,7 +57,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
-          D’abord les travaux réels, puis des démonstrations pour les métiers visés. Une démonstration n’est pas une commande client.
+          Deux travaux réels, puis des démonstrations de métier. Une démonstration n’est pas une commande client.
         </p>
 
         <div className="grid md:grid-cols-2 gap-5 mb-8">
@@ -71,18 +71,7 @@ const Realisations: React.FC = () => {
               <div className="p-5">
                 <p className="text-sm font-semibold text-primary mb-1">{item.statut}</p>
                 <h3 className="text-xl font-heading font-bold text-secondary mb-3">{item.titre}</h3>
-                <p className="text-gray-700 leading-relaxed mb-2">
-                  <span className="font-semibold text-secondary">Besoin : </span>
-                  {item.besoin}
-                </p>
-                <p className="text-gray-700 leading-relaxed mb-2">
-                  <span className="font-semibold text-secondary">Réalisé : </span>
-                  {item.travail}
-                </p>
-                <p className="text-gray-700 leading-relaxed mb-3">
-                  <span className="font-semibold text-secondary">Résultat : </span>
-                  {item.resultat}
-                </p>
+                <p className="text-gray-700 leading-relaxed mb-3">{item.besoin}</p>
                 <a href={item.lien} className="text-primary font-semibold">
                   {item.lienLabel}
                 </a>
@@ -95,39 +84,27 @@ const Realisations: React.FC = () => {
           Démonstrations de métier
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-5">
-          Exemples de structure pour artisans, commerçants, restaurants, formateurs et TPE. Ce ne sont pas des sites clients livrés.
+          Exemples pour artisans, commerçants, restaurants, formateurs et TPE.
         </p>
 
-        <p className="text-center mb-6">
+        <div className="flex flex-wrap gap-2 justify-center">
           <a
             href="/demos/index.html"
-            className="inline-flex items-center justify-center px-5 py-3 rounded-full text-primary bg-white border border-primary font-semibold"
+            className="px-4 py-2 rounded-full bg-white border border-primary text-primary font-semibold text-sm"
           >
-            Ouvrir l’index des démonstrations
+            Toutes les démonstrations
           </a>
-        </p>
-
-        <div className="grid sm:grid-cols-2 gap-3">
-          {DEMOS.map((item) => (
-            <article
-              key={item.id}
-              className="carte-realisation bg-white border border-gray-100 rounded-2xl shadow-sm"
-            >
-              {item.demoHref ? (
-                <a href={item.demoHref} className="carte-realisation-lien block p-4">
-                  <span className="block text-sm font-semibold text-primary mb-1">
-                    Démonstration · {item.audience}
-                  </span>
-                  <span className="block text-base font-heading font-bold text-secondary leading-snug mb-2">
-                    {item.title}
-                  </span>
-                  <span className="inline-flex text-primary font-semibold">
-                    {item.demoLabel || "Ouvrir la démonstration"}
-                  </span>
-                </a>
-              ) : null}
-            </article>
-          ))}
+          {DEMOS.map((item) =>
+            item.demoHref ? (
+              <a
+                key={item.id}
+                href={item.demoHref}
+                className="px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm"
+              >
+                {item.audience}
+              </a>
+            ) : null
+          )}
         </div>
       </div>
     </section>

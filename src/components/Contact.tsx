@@ -4,9 +4,10 @@ import QuoteForm from './QuoteForm';
 import { motion } from 'framer-motion';
 
 
-const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
+const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
   compact = false,
   showDiagnostic = true,
+  showCallback = true,
 }) => {
 
 
@@ -375,7 +376,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean }> = ({
         </div>
         )}
 
-        <QuoteForm compact={compact} showDiagnostic={showDiagnostic} />
+        <QuoteForm compact={compact} showDiagnostic={showDiagnostic} showCallback={showCallback} />
 
 
 
