@@ -9,7 +9,7 @@
     var link = document.createElement("a");
     link.className = "appel-sticky";
     link.href = tel;
-    link.textContent = "Appel direct " + phone;
+    link.textContent = "Appeler EVLE-Création " + phone;
     document.body.appendChild(link);
   }
 
@@ -19,7 +19,7 @@
     var link = document.createElement("a");
     link.className = "appel-hero";
     link.href = tel;
-    link.textContent = "Appeler maintenant " + phone;
+    link.textContent = "Appeler EVLE-Création " + phone;
     hero.appendChild(link);
   }
 
@@ -30,7 +30,7 @@
     band.setAttribute("aria-hidden", "true");
     var piste = document.createElement("div");
     piste.className = "appel-marquee-piste";
-    var texte = "Appel direct · " + phone + " · Devis · Réservation · Inscription · ";
+    var texte = "Site d’exemple · Appeler EVLE-Création · " + phone + " · ";
     piste.textContent = texte + texte + texte + texte;
     band.appendChild(piste);
     var header = document.querySelector(".site-header, header");
@@ -49,7 +49,7 @@
     if (!fromSearchOrSocial() || document.querySelector(".appel-bandeau")) return;
     var band = document.createElement("div");
     band.className = "appel-bandeau";
-    band.innerHTML = "<p>Vous arrivez de Google ou d’un réseau. Appelez directement.</p><a href=\"" + tel + "\">Appeler " + phone + "</a>";
+    band.innerHTML = "<p>Vous arrivez de Google ou d’un réseau. Ce site d’exemple montre un métier. L’appel arrive chez EVLE-Création.</p><a href=\"" + tel + "\">Appeler EVLE-Création " + phone + "</a>";
     var header = document.querySelector(".site-header, header");
     if (header && header.parentNode) header.parentNode.insertBefore(band, header.nextSibling);
     else document.body.insertBefore(band, document.body.firstChild);
@@ -60,7 +60,7 @@
     var data = {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      name: document.title,
+      name: "EVLE-Création — " + document.title,
       telephone: "+33746196409",
       description: (document.querySelector('meta[name="description"]') || {}).content || document.title
     };
