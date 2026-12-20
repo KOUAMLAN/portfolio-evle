@@ -42,20 +42,36 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <p className="text-gray-600 leading-8">{section.text}</p>
               </section>
             ))}
-            <ul className="space-y-5 mb-10">
-              {page.points.map((point) => (
-                <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
-                  <span className="text-primary" aria-hidden="true">•</span>
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
+            {page.points.length ? (
+              <ul className="space-y-5 mb-10">
+                {page.points.map((point) => (
+                  <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
+                    <span className="text-primary" aria-hidden="true">•</span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
             {page.closingSections?.map((section) => (
               <section key={section.heading} className="mb-12">
                 <h2 className="text-2xl font-heading font-bold text-secondary mb-4">
                   {section.heading}
                 </h2>
-                <p className="text-gray-600 leading-8">{section.text}</p>
+                {section.heading === "Parlons de votre projet" ? (
+                  <p className="text-gray-600 leading-8">
+                    Contactez EVLE-Création pour échanger sur votre site internet :{" "}
+                    <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold underline">
+                      williams@evle-dev.fr
+                    </a>
+                    {" · "}
+                    <a href="tel:+33746196409" className="text-primary font-semibold underline">
+                      07 46 19 64 09
+                    </a>
+                    .
+                  </p>
+                ) : (
+                  <p className="text-gray-600 leading-8">{section.text}</p>
+                )}
               </section>
             ))}
             {page.offerPrice ? (

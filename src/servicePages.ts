@@ -217,30 +217,33 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/webdesigner",
-    title: "développement de site internet | EVLE-Création",
+    title: "développement de site internet pour votre commerce | EVLE-Création Pro",
     description:
-      "EVLE-Création, webdesigner à La Charité-sur-Loire : création de site vitrine et développement de site internet pour commerçants. Gagnez des appels et des devis!",
-    heading: "Webdesigner pour commerçants",
+      "EVLE-Création, webdesigner à La Charité-sur-Loire : création de site internet et développement de site internet pour commerçants.",
+    heading: "Webdesigner pour commerçants : un site qui donne envie de vous contacter",
     intro:
-      "EVLE-Création accompagne les commerçants dans la création de site internet pour présenter leur activité, faciliter les prises de contact et contribuer à générer plus d’appels, de devis et de ventes.",
+      "EVLE-Création accompagne les commerçants dans la création de site internet et le développement de site internet. Depuis La Charité-sur-Loire, nous réalisons des sites adaptés aux mobiles et à tous les écrans, conçus pour présenter votre activité et encourager les demandes de devis, les appels et les ventes.",
     image: "/image/accueil-site-web.jpg",
     imageAlt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
     sections: [
       {
-        heading: "Un site adapté à votre commerce",
-        text: "Votre site web est conçu pour être lisible sur ordinateur, tablette et mobile. Selon votre projet, EVLE-Création réalise un site vitrine ou une boutique en ligne, avec les pages et les fonctionnalités définies ensemble.",
+        heading: "Un site pensé pour votre commerce",
+        text: "Besoin d’un site vitrine ou d’une boutique en ligne ? Votre projet est réalisé selon vos objectifs, vos services et votre clientèle. Une navigation claire et un affichage soigné aident vos visiteurs à trouver les informations essentielles et à passer à l’action. Le paiement en ligne d’une boutique n’est pas inclus, sauf s’il figure au devis.",
+      },
+      {
+        heading: "Création ou refonte de site web",
+        text: "EVLE-Création vous conseille pour créer ou faire évoluer votre présence en ligne, avec une solution adaptée à votre activité et à votre budget.",
+      },
+      {
+        heading: "Un site web adapté au mobile et à tous les écrans",
+        text: "Le site reste lisible sur téléphone, tablette et ordinateur.",
       },
     ],
-    points: [
-      "Création de site vitrine à partir de 500 €",
-      "Développement de site internet adapté à votre activité",
-      "Téléphone cliquable et formulaire de contact selon le devis",
-      "Pages supplémentaires, boutique ou contenus non fournis : supplément possible",
-    ],
+    points: ["Site vitrine à partir de 500 €"],
     closingSections: [
       {
-        heading: "Votre projet, étape par étape",
-        text: "Le délai est précisé dans le devis après réception des textes, des photos et des accès nécessaires. Le devis détaille les prestations prévues et les éventuels suppléments.",
+        heading: "Parlons de votre projet",
+        text: "Contactez EVLE-Création pour échanger sur votre site internet : williams@evle-dev.fr · 07 46 19 64 09.",
       },
     ],
   },

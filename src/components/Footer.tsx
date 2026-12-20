@@ -42,8 +42,9 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
               </a>
             </p>
             <p className="text-slate-200 text-sm font-sans">
-              © {new Date().getFullYear()} {PERSONAL_INFO.name}. Tous droits réservés. | 
-              <a href="/" className="hover:text-primary font-semibold ml-1">Retour à l’accueil</a>
+              © {new Date().getFullYear()}{" "}
+              <a href="/" className="hover:text-primary font-semibold">EVLE-Création</a>
+              . Tous droits réservés.
             </p>
           </div>
         </div>

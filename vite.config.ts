@@ -62,17 +62,21 @@ function servicePages(): Plugin {
           .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
           .replace(
             /<div id="root"><\/div>/,
-            `<div id="root"><main><h1>${page.heading}</h1><p>${page.intro}</p>${
+            `<div id="root"><main><p><a href="/">Retour à l’accueil</a></p><h1>${page.heading}</h1><p>${page.intro}</p>${
               (page.sections || [])
                 .map((section) => `<h2>${section.heading}</h2><p>${section.text}</p>`)
                 .join("")
             }<ul>${page.points.map((point) => `<li>${point}</li>`).join("")}</ul>${
               (page.closingSections || [])
-                .map((section) => `<h2>${section.heading}</h2><p>${section.text}</p>`)
+                .map((section) =>
+                  section.heading === "Parlons de votre projet"
+                    ? `<h2>${section.heading}</h2><p>Contactez EVLE-Création pour échanger sur votre site internet : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a> · <a href="tel:+33746196409">07 46 19 64 09</a>.</p>`
+                    : `<h2>${section.heading}</h2><p>${section.text}</p>`
+                )
                 .join("")
             }${
               page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""}</p>` : ""
-            }<p><a href="/">Retour à l’accueil</a></p><p><a href="tel:+33746196409">07 46 19 64 09</a></p></main></div>`
+            }<p><a href="tel:+33746196409">07 46 19 64 09</a></p></main></div>`
           );
         const folder = path.resolve(rootDir, "dist", page.path.slice(1));
         fs.mkdirSync(folder, { recursive: true });
