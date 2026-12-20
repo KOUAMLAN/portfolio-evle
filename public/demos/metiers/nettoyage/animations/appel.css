@@ -90,6 +90,7 @@ html {
   color: var(--accent-ink, #fff) !important;
   text-decoration: none !important;
   font: 800 16px/1.2 Arial, sans-serif;
+  white-space: nowrap;
   animation: appel-pulse 1.6s ease-in-out infinite;
   will-change: transform;
 }
@@ -268,6 +269,17 @@ article:hover,
     padding-top: 58px;
   }
 
+  .demo-retour,
+  header,
+  .site-header,
+  .header,
+  .top-header,
+  body > header,
+  header nav,
+  header .tel-lien {
+    display: none !important;
+  }
+
   .demo-mobile-bar {
     display: flex;
     position: fixed;
@@ -283,8 +295,21 @@ article:hover,
     box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
   }
 
+  .demo-mobile-marque {
+    margin-right: auto;
+    min-width: 0;
+    max-width: none;
+    flex: 1 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #1a1a1a !important;
+    text-decoration: none !important;
+    font: 800 14px/1.2 Arial, sans-serif;
+  }
+
   .demo-mobile-tel {
-    margin-left: auto;
+    margin-left: 0;
     display: inline-flex;
     align-items: center;
     justify-content: center;
