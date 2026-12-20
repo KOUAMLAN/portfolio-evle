@@ -1,5 +1,4 @@
 import React from "react";
-import { REVIEW_URL } from "../constants";
 
 const PREUVES = [
   "Le site EVLE-Création est public : pages, téléphone et formulaire de devis peuvent être ouverts.",
@@ -34,7 +33,8 @@ const Reviews: React.FC = () => {
         </h3>
         <p className="text-gray-600 leading-relaxed mb-8">
           Seuls les avis laissés par des clients sont publiés. EVLE-Création n’écrit pas
-          de témoignages à leur place. Après une mission, le client peut répondre à trois questions.
+          de témoignages à leur place. Aucune page d’avis publique, ouvrable sans connexion, n’est proposée ici.
+          Pour un retour après une mission, le client peut appeler ou écrire.
         </p>
         <ul className="text-left max-w-md mx-auto space-y-3 mb-8">
           {QUESTIONS.map((question) => (
@@ -43,14 +43,6 @@ const Reviews: React.FC = () => {
             </li>
           ))}
         </ul>
-        <a
-          href={REVIEW_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
-        >
-          Laisser un avis
-        </a>
       </div>
     </section>
   );

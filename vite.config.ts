@@ -70,7 +70,7 @@ function servicePages(): Plugin {
               (page.closingSections || [])
                 .map((section) =>
                   section.heading === "Parlons de votre projet"
-                    ? `<h2>${section.heading}</h2><p>Contactez EVLE-Création pour échanger sur votre site internet : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a> · <a href="tel:+33746196409">07 46 19 64 09</a>.</p>`
+                    ? `<h2>${section.heading}</h2><p>${section.text} <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a> · <a href="tel:+33746196409">07 46 19 64 09</a>.</p>`
                     : `<h2>${section.heading}</h2><p>${section.text}</p>`
                 )
                 .join("")

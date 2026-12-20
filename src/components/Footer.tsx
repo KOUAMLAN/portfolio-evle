@@ -1,7 +1,5 @@
 import React from 'react';
 import { PERSONAL_INFO } from '../constants';
-import Star from 'lucide-react/dist/esm/icons/star';
-import ExternalLink from 'lucide-react/dist/esm/icons/external-link';
 
 const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   return (
@@ -20,18 +18,6 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
           </div>
           
           <div className="text-center md:text-right space-y-2">
-            <div className="flex items-center justify-end gap-2 text-xs bg-green-500/20 p-3 rounded-lg border border-green-500/30">
-              <Star size={16} className="text-yellow-400 animate-pulse" />
-              <a 
-                href="https://goshort.io/_32a7b1b7934d3b43c831eadc54a3925c"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold hover:text-yellow-300 transition-colors group"
-              >
-                ⭐ Évaluer mon service
-                <ExternalLink size={12} className="inline ml-1 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </div>
             <p className="text-slate-300 text-sm">
               <a href={PERSONAL_INFO.phoneHref} className="hover:text-white font-semibold">
                 {PERSONAL_INFO.phone}

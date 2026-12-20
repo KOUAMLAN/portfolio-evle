@@ -17,4 +17,12 @@
         : "Choisissez des plats. La sélection prépare l’appel de réservation.";
     });
   });
+
+  var form = document.getElementById("formulaire-reservation");
+  if (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("form-ok").hidden = false;
+    });
+  }
 })();

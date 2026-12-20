@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { ABOUT_DATA, SERVICES } from '../constants';
+import { ABOUT_DATA } from '../constants';
 import BookOpen from 'lucide-react/dist/esm/icons/book-open';
 import Code from 'lucide-react/dist/esm/icons/code';
 import Lightbulb from 'lucide-react/dist/esm/icons/lightbulb';
@@ -186,15 +186,6 @@ const About: React.FC = () => {
                 <p className="font-semibold text-white pt-2">
                   {ABOUT_DATA.act6_ambition}
                 </p>
-
-                <ul className="mt-6 space-y-2 text-sm text-gray-200">
-                  {SERVICES.map((item) => (
-                    <li key={item} className="flex gap-2">
-                      <span className="text-primary" aria-hidden="true">•</span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
 
 
               </div>

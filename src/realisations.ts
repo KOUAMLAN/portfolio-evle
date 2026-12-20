@@ -155,8 +155,8 @@ export const REALISATIONS: Realisation[] = [
     title: "Un site déjà en ligne qui doit ramener des appels",
     audience: "TPE ou PME avec un site existant",
     paragraphs: [
-      "Le site est déjà en ligne, mais le téléphone est difficile à trouver, le formulaire ne se voit pas, ou la page est peu lisible sur mobile.",
-      "La reprise remet le téléphone et le formulaire en évidence. Elle améliore les pages importantes. Le site reste lisible sur ordinateur, tablette et smartphone.",
+      "Le site est déjà en ligne, mais il n’apporte plus d’appels : téléphone caché, mobile cassé, formulaire muet, HTTPS incomplet, accès perdus ou pages altérées.",
+      "La reprise relit le site public et les accès disponibles, puis corrige ce qui bloque le contact, dans la limite de la plateforme.",
     ],
     points: [
       "Avant / après de la visibilité du téléphone",

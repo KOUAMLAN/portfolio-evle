@@ -107,41 +107,22 @@ const Realisations: React.FC = () => {
           </a>
         </p>
 
-        <div className="grid md:grid-cols-2 gap-5">
+        <div className="grid sm:grid-cols-2 gap-3">
           {DEMOS.map((item) => (
             <article
               key={item.id}
-              className="carte-realisation bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm flex flex-col"
+              className="carte-realisation bg-white border border-gray-100 rounded-2xl shadow-sm"
             >
               {item.demoHref ? (
-                <a href={item.demoHref} className="carte-realisation-lien block">
-                  {item.image ? (
-                    <span className="carte-realisation-photo block overflow-hidden aspect-[16/9] bg-[#f7f7f8]">
-                      <img
-                        src={item.image}
-                        alt=""
-                        className="w-full h-full object-cover"
-                      />
-                    </span>
-                  ) : null}
-                  <span className="block p-5">
-                    <span className="block text-sm font-semibold text-primary mb-1">
-                      Démonstration · {item.audience}
-                    </span>
-                    <span className="block text-xl font-heading font-bold text-secondary leading-snug mb-2">
-                      {item.title}
-                    </span>
-                    <span className="block text-gray-700 leading-relaxed mb-2">
-                      <span className="font-semibold text-secondary">Besoin : </span>
-                      {item.paragraphs[0]}
-                    </span>
-                    <span className="block text-gray-700 leading-relaxed mb-3">
-                      <span className="font-semibold text-secondary">Réalisé : </span>
-                      {item.paragraphs[1]}
-                    </span>
-                    <span className="inline-flex text-primary font-semibold">
-                      {item.demoLabel || "Ouvrir la démonstration"}
-                    </span>
+                <a href={item.demoHref} className="carte-realisation-lien block p-4">
+                  <span className="block text-sm font-semibold text-primary mb-1">
+                    Démonstration · {item.audience}
+                  </span>
+                  <span className="block text-base font-heading font-bold text-secondary leading-snug mb-2">
+                    {item.title}
+                  </span>
+                  <span className="inline-flex text-primary font-semibold">
+                    {item.demoLabel || "Ouvrir la démonstration"}
                   </span>
                 </a>
               ) : null}

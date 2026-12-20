@@ -62,6 +62,8 @@ const Navbar: React.FC = () => {
     { name: "Boutique", href: "/ecommerce" },
     { name: "Formation", href: "/formation" },
     { name: "Réalisations", href: "/#realisations" },
+    { name: "Tarifs", href: "/#tarifs" },
+    { name: "Contact", href: "/#contact" },
     { name: "Devis", href: "#devis" },
   ];
 

@@ -1,56 +1,15 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { OFFERS, METHOD, QUOTE_EXAMPLES } from "../constants";
+import { METHOD, QUOTE_EXAMPLES } from "../constants";
 
 const Offers: React.FC = () => {
   return (
     <section id="offers" className="py-10 sm:py-12 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 1, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          className="text-center mb-8"
-        >
-          <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
-            Prestations
-          </h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full mb-6" />
-          <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            Quatre offres, toujours au service du même résultat : des visiteurs
-            qui appellent, demandent un devis, réservent ou achètent.
-          </p>
-        </motion.div>
-
-        <div className="grid md:grid-cols-2 gap-6 mb-10">
-          {OFFERS.map((offer, index) => (
-            <motion.article
-              key={offer.id}
-              initial={{ opacity: 1, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ delay: index * 0.08 }}
-              className="oc-card bg-white border border-gray-100 rounded-3xl p-8 shadow-sm"
-            >
-              <h3 className="text-lg font-bold text-secondary mb-4">
-                {offer.title}
-              </h3>
-              <ul className="space-y-2 text-gray-600 text-sm leading-relaxed">
-                {offer.items.map((item) => (
-                  <li key={item} className="flex gap-2">
-                    <span className="text-primary" aria-hidden="true">•</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.article>
-          ))}
-        </div>
-
         <div id="tarifs" className="scroll-mt-28 mb-10">
-          <h3 className="text-xl font-heading font-bold text-secondary mb-3 text-center">
+          <h2 className="text-3xl font-heading font-bold text-secondary mb-3 text-center">
             Tarifs
-          </h3>
+          </h2>
           <p className="text-gray-600 text-sm text-center max-w-2xl mx-auto mb-8 leading-relaxed">
             Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €.
             Chaque tarif indique le délai indicatif, ce qui est remis, et ce qui peut entraîner un supplément. Le paiement en ligne d’une boutique n’est pas inclus, sauf s’il figure au devis.

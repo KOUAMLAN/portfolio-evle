@@ -41,20 +41,68 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/reprise",
     title: "Reprise de site WordPress, Wix ou Shopify | EVLE-Création",
     description:
-      "Reprise d’un site à 250 € : WordPress, Wix, Shopify ou outil d’IA, selon la compatibilité et les accès.",
+      "Reprise de site à 250 € pour une TPE : appels, mobile, formulaire, HTTPS, accès, pages altérées. WordPress, Wix ou Shopify, selon les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Vous avez déjà un site ? EVLE-Création peut intervenir sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès.",
+      "Un site déjà en ligne peut rester ouvert tout en cessant d’apporter des appels. Le visiteur ne trouve pas le numéro, le mobile casse la lecture, le formulaire ne part pas, le navigateur signale une page non sécurisée, ou l’accès d’administration a été perdu. EVLE-Création reprend le site existant pour traiter ces blocages, sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès. La reprise est à 250 €. Un diagnostic ciblé à 150 € permet d’abord de lister ce qui bloque.",
     offerTitle: "Reprise",
     offerPrice: "250 €",
-    delay: "Délai indicatif : indiqué dans le devis, après réception des accès disponibles.",
-    delivered: "Remis au client : le site corrigé sur le périmètre convenu, avec le téléphone et le formulaire plus visibles.",
-    extra: "Supplément possible : nouvelles fonctions hors du périmètre, ou intervention impossible faute d’accès.",
+    delay: "Délai indicatif : indiqué dans le devis, après lecture du site et réception des accès disponibles.",
+    delivered: "Remis au client : le site corrigé sur le périmètre convenu, avec le téléphone, le formulaire et les pages importantes plus utilisables.",
+    extra: "Supplément possible : refonte complète, nouvelles fonctions hors périmètre, ou intervention impossible faute d’accès.",
     points: [
-      "Lecture du site actuel et des accès disponibles",
-      "WordPress, Wix, Shopify ou outil d’IA, si la plateforme le permet",
-      "Correction de ce qui bloque les visites, les appels ou les devis",
-      "Amélioration du mobile et des pages importantes",
+      "Lecture du site actuel, du parcours d’appel et des accès disponibles",
+      "WordPress, Wix, Shopify ou outil d’IA, seulement si la plateforme le permet",
+      "Correction de ce qui empêche d’appeler, d’écrire ou de lire le site sur mobile",
+      "Contrôle du HTTPS, du contenu mixte et des pages visiblement altérées, selon les accès",
+    ],
+    sections: [
+      {
+        heading: "Le site est en ligne, mais il n’apporte plus d’appels",
+        text: "Le problème le plus tenace n’est pas toujours une page « moche ». Souvent, le visiteur arrive, ne comprend pas l’activité en quelques secondes, ne voit pas le téléphone, et repart. Un menu trop long, un numéro relégué en bas de page, un bouton Contact sans numéro cliquable, ou des horaires absents suffisent à perdre l’appel. EVLE-Création relit le parcours réel : ce que voit une personne pressée sur téléphone, puis ce qui l’empêche d’appeler ou de demander un devis. La reprise remet l’activité, la zone et le moyen de contact là où ils se voient.",
+      },
+      {
+        heading: "Téléphone difficile à trouver",
+        text: "Si le numéro n’est pas visible en haut de page, beaucoup de visiteurs n’iront pas le chercher. Sur mobile, un numéro non cliquable oblige à le recopier. La reprise peut rendre le téléphone visible et cliquable, et vérifier que le lien d’appel correspond bien au numéro affiché. Cela dépend de l’accès au thème, à l’éditeur ou au code du site.",
+      },
+      {
+        heading: "Affichage cassé sur mobile",
+        text: "Un site lisible sur ordinateur peut devenir inutilisable sur smartphone : texte trop petit, boutons hors écran, menu qui recouvre le contenu, images trop lourdes, formulaire impossible à remplir. La reprise contrôle les pages importantes sur téléphone, tablette et ordinateur, puis corrige ce qui bloque la lecture et le contact, dans la limite de ce que la plateforme permet de modifier.",
+      },
+      {
+        heading: "Formulaire qui ne part pas",
+        text: "Un formulaire peut sembler fonctionner alors que le message n’arrive jamais : champ obligatoire mal réglé, envoi vers une ancienne adresse, message d’erreur absent, ou service d’envoi désactivé. EVLE-Création peut tester le parcours visible, vérifier la destination indiquée et corriger le formulaire lorsque l’accès le permet. La réception dans une boîte mail précise ne peut être confirmée qu’avec l’accès à cette boîte ou un retour du destinataire.",
+      },
+      {
+        heading: "HTTPS, contenu mixte et avertissement du navigateur",
+        text: "Un cadenas absent, une page encore en HTTP, ou des images et scripts chargés en HTTP sur une page HTTPS déclenchent un avertissement ou un affichage incomplet. Le visiteur hésite alors à appeler ou à écrire. La reprise peut contrôler l’adresse publique, le certificat visible et le contenu mixte. L’activation réelle du HTTPS dépend de l’hébergeur, du nom de domaine et des droits sur la plateforme. Aucune intervention ne constitue une garantie de sécurité absolue.",
+      },
+      {
+        heading: "WordPress, Wix ou Shopify laissés sans suivi",
+        text: "Un thème ancien, des extensions inutilisées, une boutique dont les fiches ne s’ouvrent plus, ou un éditeur Wix dont une page a été déplacée créent des pannes discrètes. EVLE-Création peut relire l’état visible du site, repérer les pages cassées et proposer les corrections possibles. Les mises à jour, la boutique et les réglages internes ne se font que si un accès administrateur est fourni. Le paiement en ligne, le stock et la base de données restent du ressort de la plateforme et du client, sauf mention contraire dans le devis.",
+      },
+      {
+        heading: "Accès perdus",
+        text: "Il arrive que le prestataire précédent ne réponde plus, que l’e-mail d’administration soit inaccessible, ou que personne ne sache où le nom de domaine est géré. Sans accès, certaines corrections sont impossibles. La reprise commence donc par inventorier ce qui est disponible : hébergeur, CMS, registrar, boîte mail liée au site. EVLE-Création indique clairement ce qui peut être fait avec les accès fournis, et ce qui doit d’abord être récupéré par le titulaire du compte.",
+      },
+      {
+        heading: "Pages piratées, défigurées ou saturées de spam",
+        text: "Une page d’accueil remplacée, des liens inconnus, des commentaires automatiques, des redirections vers un autre site, ou des messages indésirables dans le formulaire sont des signaux sérieux. La reprise peut constater ce qui est visible publiquement, retirer le contenu injecté lorsque l’accès le permet, et rétablir les pages convenues. Un nettoyage utile demande souvent l’accès à l’administration, à l’hébergement et aux comptes liés. Aucune promesse n’est faite d’immunité définitive, ni de maîtrise complète des sauvegardes, des paiements ou des bases de données.",
+      },
+      {
+        heading: "Pages lentes",
+        text: "Des images trop lourdes, trop de scripts, ou une page d’accueil surchargée font attendre le visiteur, surtout en 4G. La reprise peut alléger les pages importantes et vérifier que le téléphone et le formulaire restent utilisables pendant le chargement. Le gain dépend de l’hébergement et de ce que la plateforme autorise.",
+      },
+      {
+        heading: "Ce qui peut être vérifié, et ce qui dépend des accès",
+        text: "Sans identifiant, EVLE-Création peut déjà lire le site public : mobile, téléphone, formulaire visible, HTTPS, pages d’erreur, lenteur apparente, contenu suspect. Avec les accès, il devient possible de corriger le thème, les pages, le formulaire, certains réglages HTTPS et le contenu altéré. Restent hors de cette offre, sauf devis distinct : la refonte complète, la récupération d’un compte dont le titulaire n’a plus la preuve d’identité, le paiement en ligne, l’administration avancée d’une base de données, et toute garantie de position dans Google.",
+      },
+    ],
+    closingSections: [
+      {
+        heading: "Parlons de votre projet",
+        text: "Pour faire relire un site qui n’apporte plus d’appels, appelez EVLE-Création au 07 46 19 64 09, ou décrivez le site dans le formulaire de devis ci-dessous. Indiquez l’adresse du site et, si vous les avez, les accès disponibles.",
+      },
     ],
   },
   {
@@ -243,7 +291,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     closingSections: [
       {
         heading: "Parlons de votre projet",
-        text: "Contactez EVLE-Création pour échanger sur votre site internet : williams@evle-dev.fr · 07 46 19 64 09.",
+        text: "Contactez EVLE-Création pour échanger sur votre site internet.",
       },
     ],
   },

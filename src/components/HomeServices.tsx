@@ -2,28 +2,28 @@ import React from "react";
 
 const BLOCS = [
   {
-    titre: "création de site internet",
+    titre: "Création de site vitrine",
     texte:
-      "La création de site internet vous aide à présenter votre commerce, attirer des clients et faciliter la prise de contact.",
+      "Un site clair pour présenter l’activité, les services et la zone, puis faciliter l’appel ou la demande de devis.",
     href: "/creation",
   },
   {
-    titre: "création de site web",
+    titre: "Boutique en ligne",
     texte:
-      "La création de site web s’adapte à vos objectifs, avec une navigation claire sur ordinateur, tablette et mobile.",
-    href: "/creation",
-  },
-  {
-    titre: "création de site vitrine",
-    texte:
-      "La création de site vitrine met en valeur vos services et vos informations essentielles pour encourager les appels et les demandes de devis.",
-    href: "/creation",
-  },
-  {
-    titre: "création de site e-commerce",
-    texte:
-      "Développez vos ventes en ligne avec une boutique pensée pour vos produits et vos clients.",
+      "Un catalogue lisible jusqu’à la commande ou au devis, pensé pour le téléphone.",
     href: "/ecommerce",
+  },
+  {
+    titre: "Reprise de site",
+    texte:
+      "Un site déjà en ligne est relu pour les appels, le mobile, le formulaire, le HTTPS et les accès. Le détail est sur la page Reprise.",
+    href: "/reprise",
+  },
+  {
+    titre: "Maintenance et diagnostic",
+    texte:
+      "Le site reste suivi après la mise en ligne. Un diagnostic ciblé montre d’abord ce qui bloque les appels.",
+    href: "/maintenance",
   },
 ];
 
@@ -32,11 +32,8 @@ const LIENS = [
   { href: "/reprise", label: "Reprise de site" },
   { href: "/maintenance", label: "Maintenance" },
   { href: "/securite", label: "Diagnostic ciblé" },
-  { href: "/ecommerce", label: "création de site e-commerce" },
-  { href: "/site-internet-artisan", label: "site internet artisan" },
-  { href: "/refonte-de-site-internet", label: "refonte de site internet" },
+  { href: "/ecommerce", label: "Boutique en ligne" },
   { href: "/formation", label: "Formation" },
-  { href: "/webdesigner", label: "Webdesigner" },
 ];
 
 const HomeServices: React.FC = () => {
@@ -61,14 +58,6 @@ const HomeServices: React.FC = () => {
             </article>
           ))}
         </div>
-
-        <ul className="max-w-3xl mx-auto text-gray-700 space-y-2 mb-10">
-          <li>Création de sites vitrines et de boutiques en ligne.</li>
-          <li>Reprise, réparation et sécurisation de sites.</li>
-          <li>Optimisation mobile et référencement naturel SEO.</li>
-          <li>Maintenance, sauvegardes et mises à jour.</li>
-          <li>Diagnostic pour repérer les obstacles aux appels et aux ventes.</li>
-        </ul>
 
         <div className="flex flex-wrap gap-3 justify-center">
           {LIENS.map((lien) => (

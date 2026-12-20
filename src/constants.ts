@@ -172,9 +172,6 @@ export const OFFERS = [
 
 
 
-export const REVIEW_URL =
-  "https://goshort.io/_32a7b1b7934d3b43c831eadc54a3925c";
-
 export const METHOD = [
 
 "Prise de contact : comprendre l'entreprise et son objectif (appels, devis, ventes ou inscriptions).",

@@ -57,7 +57,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </h2>
                 {section.heading === "Parlons de votre projet" ? (
                   <p className="text-gray-600 leading-8">
-                    Contactez EVLE-Création pour échanger sur votre site internet :{" "}
+                    {section.text}{" "}
                     <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold underline">
                       williams@evle-dev.fr
                     </a>

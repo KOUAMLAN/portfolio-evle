@@ -2,7 +2,6 @@ import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Realisations from './components/Realisations';
-import Reviews from './components/Reviews';
 import CallBar from './components/CallBar';
 import { SERVICE_PAGES } from './servicePages';
 import { playSiteMotion } from './motion';
@@ -10,11 +9,7 @@ import { playSiteMotion } from './motion';
 const PriceStrip = lazy(() => import('./components/PriceStrip'));
 const HomeServices = lazy(() => import('./components/HomeServices'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
-const About = lazy(() => import('./components/About'));
 const Offers = lazy(() => import('./components/Offers'));
-const Formateurs = lazy(() => import('./components/Formateurs'));
-const Skills = lazy(() => import('./components/Skills'));
-const Projects = lazy(() => import('./components/Projects'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
@@ -194,15 +189,10 @@ const App: React.FC = () => {
           <main id="contenu" className="flex-1">
             <Hero />
             <Realisations />
-            <Reviews />
             <Suspense fallback={null}>
               <HomeServices />
               <PriceStrip />
-              <About />
               <Offers />
-              <Formateurs />
-              <Skills />
-              <Projects />
               <Contact />
               <Footer />
               <AIChat />
