@@ -9,8 +9,8 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white text-secondary font-sans">
-      <main id="contenu">
+    <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
+      <main id="contenu" className="flex-1">
         <article className="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
             <p className="mb-4">

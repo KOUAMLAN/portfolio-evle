@@ -190,8 +190,8 @@ const App: React.FC = () => {
           <ServicePage page={page} />
         </Suspense>
       ) : (
-        <div className="min-h-screen bg-transparent text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
-          <main id="contenu">
+        <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
+          <main id="contenu" className="flex-1">
             <Hero />
             <Realisations />
             <Reviews />

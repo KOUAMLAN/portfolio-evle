@@ -44,7 +44,7 @@ body{
   overflow-x:hidden;
   width:100%;
   background:#ffffff;
-  padding-bottom:104px;
+  padding-bottom:0;
 }
 
 .appel-barre{
@@ -75,7 +75,7 @@ body{
 
 @media (max-width:640px){
   body{
-    padding-bottom:24px;
+    padding-bottom:0;
   }
   .appel-barre{
     display:none;

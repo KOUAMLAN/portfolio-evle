@@ -1,3 +1,7 @@
+html {
+  background: var(--bg, #fff);
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -26,7 +30,8 @@
 }
 
 .demo-menu-btn,
-.demo-menu-panel {
+.demo-menu-panel,
+.demo-mobile-bar {
   display: none;
 }
 
@@ -139,8 +144,14 @@
   font: 700 15px/1.4 Arial, sans-serif;
 }
 
+html,
 body {
-  padding-bottom: 112px;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.evle-pied {
+  margin-bottom: 0;
 }
 
 .appel-sticky-cache {
@@ -253,20 +264,51 @@ article:hover,
   }
 
   body {
-    padding-bottom: 24px;
+    padding-bottom: 0;
     padding-top: 58px;
+  }
+
+  .demo-mobile-bar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10050;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+  }
+
+  .demo-mobile-tel {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border-radius: 999px;
+    background: #1a1a1a;
+    color: #fff !important;
+    text-decoration: none !important;
+    font: 700 13px/1.2 Arial, sans-serif;
+    white-space: nowrap;
   }
 
   .demo-menu-btn {
     display: flex;
-    position: fixed;
-    top: 10px;
-    right: 10px;
-    z-index: 10050;
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    z-index: 10051;
     align-items: center;
     justify-content: center;
     width: 44px;
     height: 44px;
+    min-width: 44px;
     border: 1px solid #e5e7eb;
     border-radius: 10px;
     background: #fff;

@@ -30,12 +30,16 @@
     style.textContent =
       ".demo-menu-btn{display:none}" +
       ".demo-menu-panel{display:none}" +
+      ".demo-mobile-bar{display:none}" +
+      "html,body{padding-bottom:0;margin-bottom:0}" +
       ".evle-pied{background:#1a1a1a;color:#fff;padding:32px 20px 40px;margin:32px 0 0;font:400 15px/1.55 Arial,Helvetica,sans-serif}" +
       ".evle-pied p{margin:0 0 12px;color:#e5e7eb}" +
       ".evle-pied a{color:#fff;font-weight:700}" +
       "@media (max-width:700px){" +
       "body{padding-top:58px}" +
-      ".demo-menu-btn{display:flex;position:fixed;top:10px;right:10px;z-index:10050;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;color:#1a1a1a;font:700 22px/1 Arial,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.16)}" +
+      ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:8px;padding:8px 12px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
+      ".demo-mobile-tel{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:999px;background:#1a1a1a;color:#fff;text-decoration:none;font:700 13px/1.2 Arial,sans-serif;white-space:nowrap}" +
+      ".demo-menu-btn{display:flex;position:relative;top:auto;right:auto;left:auto;z-index:10051;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;color:#1a1a1a;font:700 22px/1 Arial,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.16)}" +
       ".demo-menu-panel{position:fixed;top:62px;left:12px;right:12px;z-index:10050;background:#fff;border:1px solid #ececec;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18);padding:8px;max-height:min(70vh,28rem);overflow:auto}" +
       ".demo-menu-panel.is-open{display:block}" +
       ".demo-menu-panel a{display:block;padding:12px 14px;color:#1a1a1a;text-decoration:none;font:600 16px/1.3 Arial,sans-serif;border-radius:10px}" +
@@ -121,7 +125,15 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") closeDemoMenu();
     });
-    document.body.appendChild(button);
+    var bar = document.createElement("div");
+    bar.className = "demo-mobile-bar";
+    var call = document.createElement("a");
+    call.className = "demo-mobile-tel";
+    call.href = tel;
+    call.textContent = phone;
+    bar.appendChild(call);
+    bar.appendChild(button);
+    document.body.appendChild(bar);
     document.body.appendChild(panel);
   }
 
@@ -266,7 +278,7 @@
       document.querySelectorAll("section, article, .carte, .card, .formation-carte, .innovation, .fiche, header, footer, form")
     ).filter(function (item) {
       if (item.classList.contains("appel-sticky") || item.closest(".appel-sticky")) return false;
-      if (item.classList.contains("evle-pied") || item.closest(".evle-pied, .demo-menu-panel, .demo-menu-btn")) return false;
+      if (item.classList.contains("evle-pied") || item.closest(".evle-pied, .demo-menu-panel, .demo-menu-btn, .demo-mobile-bar")) return false;
       if (item.closest(".SliderContainer, .carousel, .SlideCard, #banner, .appel-marquee, .appel-bandeau, .appel-voile")) return false;
       if (item.classList.contains("SlideCard") || item.classList.contains("carousel-item")) return false;
       if (item.tagName === "HEADER" || item.classList.contains("hero") || item.classList.contains("site-header")) return false;
