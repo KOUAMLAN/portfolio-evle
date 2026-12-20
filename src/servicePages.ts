@@ -227,6 +227,10 @@ export const SERVICE_PAGES: ServicePage[] = [
     imageAlt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
     sections: [
       {
+        heading: "Création de site internet adaptée à votre activité",
+        text: "Le site présente votre métier, vos services et la façon dont vos clients vous contactent. Chaque page suit votre activité, pour que le visiteur comprenne l’offre puis appelle ou demande un devis.",
+      },
+      {
         heading: "Un site pensé pour votre commerce",
         text: "Besoin d’un site vitrine ou d’une boutique en ligne ? Votre projet est réalisé selon vos objectifs, vos services et votre clientèle. Une navigation claire et un affichage soigné aident vos visiteurs à trouver les informations essentielles et à passer à l’action.",
       },
