@@ -64,7 +64,7 @@ function servicePages(): Plugin {
             /<div id="root"><\/div>/,
             `<div id="root"><main><p><a href="/">Retour à l’accueil</a></p>${
               page.path === "/creation-de-site-internet-pour-commercants"
-                ? `<p>Démonstration / exemple — pas un site client livré</p><p>Restauration africaine</p>`
+                ? `<p>Démonstration / exemple — pas un site client livré</p><p>Plats faits maison</p>`
                 : ""
             }<h1>${page.heading}</h1>${
               page.intro ? `<p>${page.intro}</p>` : ""
