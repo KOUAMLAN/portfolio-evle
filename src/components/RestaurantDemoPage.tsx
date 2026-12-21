@@ -8,6 +8,29 @@ const TEL_HREF = PERSONAL_INFO.phoneHref;
 const TEL_LABEL = PERSONAL_INFO.phone;
 const EMAIL = PERSONAL_INFO.email;
 
+const EXAMPLE_PHOTOS = [
+  {
+    src: "/demos/ohmyfood/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+    alt: "Photo d’exemple : assiette servie à table",
+  },
+  {
+    src: "/demos/ohmyfood/assets/images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg",
+    alt: "Photo d’exemple : toast et œufs",
+  },
+  {
+    src: "/demos/ohmyfood/assets/images/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg",
+    alt: "Photo d’exemple : table de restaurant vue du dessus",
+  },
+  {
+    src: "/demos/ohmyfood/assets/images/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg",
+    alt: "Photo d’exemple : plat allongé en sauce",
+  },
+  {
+    src: "/image/carte-restaurant-reel.jpg",
+    alt: "Photo d’exemple : poisson et lentilles",
+  },
+];
+
 type FieldErrors = Record<string, string>;
 
 function prefersReducedMotion() {
@@ -55,6 +78,15 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   const [ideaSent, setIdeaSent] = useState(false);
   const [ideaSendError, setIdeaSendError] = useState("");
   const [ideaSending, setIdeaSending] = useState(false);
+  const [galleryIndex, setGalleryIndex] = useState<number | null>(null);
+
+  const closeGallery = () => setGalleryIndex(null);
+  const showGalleryPhoto = (delta: number) => {
+    setGalleryIndex((current) => {
+      if (current === null) return current;
+      return (current + delta + EXAMPLE_PHOTOS.length) % EXAMPLE_PHOTOS.length;
+    });
+  };
 
   useEffect(() => {
     document.body.classList.add("pa-order-page");
@@ -79,6 +111,24 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
     nodes.forEach((node) => observer.observe(node));
     return () => observer.disconnect();
   }, []);
+
+  useEffect(() => {
+    if (galleryIndex === null) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.body.classList.add("pa-lightbox-open");
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") closeGallery();
+      if (event.key === "ArrowRight") showGalleryPhoto(1);
+      if (event.key === "ArrowLeft") showGalleryPhoto(-1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.body.classList.remove("pa-lightbox-open");
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [galleryIndex]);
 
   const now = new Date();
   const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
@@ -121,6 +171,28 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 pour un repas en famille, un repas en groupe, ou simplement pour goûter. La zone de
                 livraison est la Nièvre. Vous pouvez aussi retirer votre commande.
               </p>
+            </section>
+
+            <section className="pa-section pa-reveal" id="galerie" aria-labelledby="galerie-titre">
+              <h2 id="galerie-titre">Photos d’exemple</h2>
+              <p>
+                Ces photos d’exemple montrent des assiettes de restaurant. Elles ne sont pas les plats
+                préparés ici. Touchez une photo pour l’agrandir.
+              </p>
+              <ul className="pa-galerie">
+                {EXAMPLE_PHOTOS.map((photo, index) => (
+                  <li key={photo.src}>
+                    <button
+                      type="button"
+                      className="pa-galerie__item"
+                      onClick={() => setGalleryIndex(index)}
+                      aria-label={`Agrandir la photo d’exemple ${index + 1}`}
+                    >
+                      <img src={photo.src} alt={photo.alt} width={800} height={560} loading="lazy" />
+                    </button>
+                  </li>
+                ))}
+              </ul>
             </section>
 
             <section className="pa-section pa-reveal" aria-labelledby="etapes-titre">
@@ -442,6 +514,37 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
           </div>
         </div>
       </main>
+
+      {galleryIndex !== null ? (
+        <div
+          className="pa-lightbox"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="galerie-lightbox-titre"
+          onClick={closeGallery}
+        >
+          <div className="pa-lightbox__panel" onClick={(event) => event.stopPropagation()}>
+            <p id="galerie-lightbox-titre" className="pa-lightbox__label">
+              Photo d’exemple {galleryIndex + 1} / {EXAMPLE_PHOTOS.length}
+            </p>
+            <img
+              src={EXAMPLE_PHOTOS[galleryIndex].src}
+              alt={EXAMPLE_PHOTOS[galleryIndex].alt}
+            />
+            <div className="pa-lightbox__nav">
+              <button type="button" onClick={() => showGalleryPhoto(-1)}>
+                Précédente
+              </button>
+              <button type="button" onClick={closeGallery}>
+                Fermer
+              </button>
+              <button type="button" onClick={() => showGalleryPhoto(1)}>
+                Suivante
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
 
       <a className="pa-appel-sticky" href={TEL_HREF}>
         <span>Appeler</span>
