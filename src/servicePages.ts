@@ -323,79 +323,44 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/creation-de-site-internet-pour-commercants",
-    title: "Plats faits maison | démonstration traiteur à domicile EVLE-Création",
+    title: "Commandez vos plats africains dans la Nièvre",
     description:
-      "Démonstration EVLE-Création : site pour des plats faits maison et un traiteur à domicile. Cartes d’exemple, galerie, commande et paiement d’exemple. Ce n’est pas un site client livré.",
-    heading: "Plats faits maison",
+      "Plats africains préparés sur commande, pour vos repas en famille ou en groupe. Préparation à domicile, retrait ou livraison dans la Nièvre. Commandez au 07 46 19 64 09 ou par e-mail.",
+    heading: "Commandez vos plats africains dans la Nièvre",
     intro:
-      "Démonstration / exemple, pas un site client livré. EVLE-Création présente ici un site pour une activité de plats faits maison, préparés à domicile, pour tous. Le nom de l’activité, l’adresse, le téléphone et les horaires restent à renseigner. Aucune adresse de domicile n’est publiée.",
-    image: "/demos/ohmyfood/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg",
-    imageAlt: "Plat servi, illustration de la démonstration plats faits maison",
+      "Plats africains préparés sur commande, pour vos repas en famille ou en groupe. Un auto-entrepreneur prépare ces plats à domicile, pour tous. Retrait ou livraison dans la Nièvre. Commande au 07 46 19 64 09 ou à williams@evle-dev.fr.",
     points: [
-      "Offre claire : plats faits maison, préparation à domicile, pour tous",
-      "Choix des plats par clic, puis ajout ou retrait des ingrédients d’exemple",
-      "Cartes d’exemple et plats du moment",
-      "Bannière photo pour choisir une carte",
-      "Galerie photo avec filtres et agrandissement",
-      "Retrait et livraison indiqués « à préciser » tant qu’ils ne sont pas fournis",
-      "Coordonnées remplaçables : nom, adresse, téléphone, horaires et GPS à renseigner",
-      "Commande d’exemple et paiement d’exemple, sans débit réel",
-      "Contact EVLE-Création distinct : 07 46 19 64 09 ou williams@evle-dev.fr",
+      "Plats africains préparés sur commande",
+      "Préparation à domicile, pour tous",
+      "Retrait ou livraison dans la Nièvre",
+      "Commande par formulaire, téléphone 07 46 19 64 09 ou e-mail williams@evle-dev.fr",
     ],
     sections: [
       {
-        heading: "Plats faits maison et préparation à domicile",
-        text: "La page présente une activité d’auto-entrepreneur qui cuisine à domicile et prépare des plats pour tous. Les cartes Assiettes du jour, Plats à partager, Douceurs maison et Menus de fête sont des exemples. Les plats et prix réels seront mis à jour lorsque l’activité les fournira.",
+        heading: "Des plats africains, préparés pour vous",
+        text: "Un auto-entrepreneur prépare ces plats africains à domicile, pour tous. Vous commandez pour un repas en famille, un repas en groupe, ou simplement pour goûter.",
       },
       {
         heading: "Comment commander",
-        text: "Le visiteur clique un plat, le voit sélectionné, puis ajoute ou retire les ingrédients d’exemple. Le récapitulatif se met à jour tout de suite. Pour confirmer, il appelle EVLE-Création. Le retrait et la livraison restent à préciser. Aucune zone de livraison n’est inventée.",
+        text: "Indiquez les plats et les quantités, choisissez la date, puis le retrait ou la livraison dans la Nièvre. Envoyez la commande par le formulaire, ou appelez le 07 46 19 64 09.",
       },
       {
-        heading: "Galerie photo",
-        text: "La galerie présente des photos de plats. Le visiteur filtre par type de carte, puis agrandit une photo.",
+        heading: "Retrait et livraison",
+        text: "La livraison se fait dans la Nièvre. Vous pouvez aussi choisir le retrait.",
       },
       {
-        heading: "Bannière photo",
-        text: "Une bannière photo défile pour présenter les cartes. Le visiteur peut choisir une carte depuis la bannière, sur ordinateur comme sur téléphone.",
-      },
-      {
-        heading: "Allergènes",
-        text: "Les allergènes seront indiqués plat par plat lorsque la carte réelle sera fournie. Aucune liste d’allergènes n’est inventée sur cette démonstration.",
-      },
-      {
-        heading: "Coordonnées de l’activité",
-        text: "Bloc remplaçable. Nom de l’activité : à renseigner. Préparation : à domicile, plats faits maison. Adresse : à renseigner. Téléphone de l’activité : à renseigner. Horaires : à renseigner. Coordonnées GPS : à renseigner. Instagram : à renseigner. YouTube : à renseigner. Aucune adresse de domicile n’est publiée. Le contact EVLE-Création reste distinct : 07 46 19 64 09 ou williams@evle-dev.fr.",
-      },
-      {
-        heading: "Commande d’exemple",
-        text: "Le formulaire d’exemple demande la date, l’heure, le nombre de parts, le nom et le téléphone. Démonstration uniquement : ce formulaire n’enregistre aucune commande réelle. Pour confirmer, le visiteur appelle EVLE-Création au 07 46 19 64 09.",
-      },
-      {
-        heading: "Paiement en ligne d’exemple",
-        text: "La zone de paiement est un exemple visuel. Le titulaire de l’activité crée lui-même le compte de paiement. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+        heading: "Proposez le prochain plat",
+        text: "Vous pouvez proposer un plat par le formulaire de la page, par téléphone au 07 46 19 64 09, ou par e-mail à williams@evle-dev.fr.",
       },
       {
         heading: "Commander ou appeler",
-        text: "Pour commander ou appeler dans cette démonstration, utilisez le contact EVLE-Création : 07 46 19 64 09 ou williams@evle-dev.fr. Ce numéro et cet e-mail sont ceux d’EVLE-Création. Ils ne sont pas le numéro privé de l’activité.",
-      },
-      {
-        heading: "Lecture sur mobile",
-        text: "Le visiteur ouvre la page sur téléphone, clique un plat, ajoute ou retire les ingrédients, parcourt la bannière, la galerie et les coordonnées à renseigner, puis appelle EVLE-Création. Le menu mobile reste accessible, et le numéro EVLE-Création reste visible pendant le défilement.",
-      },
-      {
-        heading: "Accès et mots de passe",
-        text: "Le propriétaire garde les mots de passe et les accès. EVLE-Création ne les publie pas.",
-      },
-      {
-        heading: "Création de site internet pour des plats faits maison",
-        text: "Cette page est une offre de démonstration EVLE-Création, liée à la création de site internet pour commerçants. Elle montre un site pour des plats faits maison préparés à domicile. Pour un vrai projet, EVLE-Création crée le site, les cartes, la galerie, le bloc de coordonnées et le moyen d’appeler ou de commander. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis. Un site clair aide à être trouvé, sans garantir une place précise dans les résultats de recherche.",
+        text: "Pour commander, appelez le 07 46 19 64 09 ou écrivez à williams@evle-dev.fr.",
       },
     ],
     closingSections: [
       {
-        heading: "Parlons de votre projet",
-        text: "Pour un site réel de plats faits maison, contactez EVLE-Création.",
+        heading: "Passer commande",
+        text: "Commandez vos plats africains dans la Nièvre au 07 46 19 64 09 ou à williams@evle-dev.fr.",
       },
     ],
   },
