@@ -293,6 +293,48 @@ main > section{
 .btn-call{
   animation:btn-call 2.4s ease-in-out infinite;
 }
+.resto-defile{
+  overflow:hidden;
+  background:#1a1a1a;
+  color:#fff;
+  padding:.75rem 0;
+}
+.resto-defile-piste{
+  display:flex;
+  width:max-content;
+  gap:.75rem;
+  animation:resto-defile 28s linear infinite;
+}
+.resto-defile:hover .resto-defile-piste,
+.resto-defile:focus-within .resto-defile-piste{
+  animation-play-state:paused;
+}
+.resto-defile-choix{
+  flex:0 0 auto;
+  border:1px solid rgba(255,255,255,.25);
+  background:transparent;
+  color:#fff;
+  border-radius:999px;
+  padding:.65rem 1rem;
+  font-weight:600;
+  min-height:44px;
+  white-space:nowrap;
+}
+.resto-defile-choix:hover,
+.resto-defile-choix:focus-visible{
+  background:#7451FC;
+  border-color:#7451FC;
+}
+@keyframes resto-defile{
+  from{ transform:translateX(0); }
+  to{ transform:translateX(-50%); }
+}
+@media (max-width:639px){
+  .resto-defile{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+}
 @media (prefers-reduced-motion:reduce){
   .oc-rise,
   .oc-float,
@@ -303,7 +345,8 @@ main > section{
   .btn-anim:hover,
   .oc-card,
   .oc-card:hover,
-  main > section{
+  main > section,
+  .resto-defile-piste{
     animation:none;
     transform:none;
   }

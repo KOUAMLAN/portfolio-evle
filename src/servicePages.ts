@@ -323,27 +323,74 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/creation-de-site-internet-pour-commercants",
-    title: "Création de site internet pour commerçants",
+    title: "Saveurs d’Afrique | démonstration restauration africaine EVLE-Création",
     description:
-      "Un site clair permet à vos clients de découvrir votre commerce et vos services, même lorsqu’ils consultent depuis leur téléphone. EVLE-Création crée des sites web adaptés au mobile et à tous les écrans, conçus pour transformer les visites en appels, demandes de devis et ventes.",
-    heading: "Création de site internet pour commerçants",
-    points: [],
+      "Démonstration EVLE-Création : exemple de site pour Saveurs d’Afrique, restauration africaine. Carte, galerie photo, vidéos, réservation et paiement d’exemple. Ce n’est pas un site client livré.",
+    heading: "Saveurs d’Afrique",
+    intro:
+      "Démonstration / exemple, pas un site client livré. EVLE-Création présente ici un site de restauration africaine. Saveurs d’Afrique est un nom d’exemple, choisi pour montrer comment un restaurant de cuisine africaine peut présenter sa carte, ses photos et ses vidéos. Aucune adresse de rue, aucun avis inventé et aucune immatriculation ne sont publiés.",
+    image: "/image/carte-restaurant-reel.jpg",
+    imageAlt: "Plat servi, illustration de la démonstration Saveurs d’Afrique, restauration africaine",
+    points: [
+      "Carte d’exemple de restauration africaine",
+      "Galerie photo où placer les images du restaurant",
+      "Espace vidéos avec liens Instagram et YouTube du restaurant",
+      "Bannière défilante pour choisir un plat ou une section",
+      "Horaires d’exemple visibles sur téléphone",
+      "Formulaire de réservation d’exemple : date, heure, personnes, nom, téléphone",
+      "Zone de paiement d’exemple : le propriétaire crée lui-même le compte",
+      "Appel ou réservation via le contact EVLE-Création",
+    ],
     sections: [
       {
-        heading: "Présentez votre commerce en ligne, sur tous les écrans",
-        text: "Un site clair permet à vos clients de découvrir votre commerce et vos services, même lorsqu’ils consultent depuis leur téléphone. EVLE-Création crée des sites web adaptés au mobile et à tous les écrans, conçus pour transformer les visites en appels, demandes de devis et ventes.",
+        heading: "Carte d’exemple",
+        text: "La carte d’exemple de Saveurs d’Afrique présente une restauration africaine : thiéboudienne, mafé, yassa au poulet, alloco, pastels et jus de bissap. Ces plats servent uniquement à montrer comment un restaurant peut afficher son menu. Ils ne correspondent pas à une carte réelle.",
       },
       {
-        heading: "Une présentation claire de votre activité",
-        text: "Mettez en avant ce que vous proposez et aidez vos visiteurs à trouver rapidement les informations utiles. Le site est pensé pour rendre le parcours simple, du premier regard jusqu’à la prise de contact.",
+        heading: "Galerie photo",
+        text: "La galerie montre où placer les photos du restaurant : plats, salle et service. Les images de cette démonstration sont des illustrations déjà présentes dans le projet. Elles ne sont pas les photos d’un restaurant client.",
       },
       {
-        heading: "Un site qui évolue avec votre commerce",
-        text: "Création, reprise ou évolution : EVLE-Création vous accompagne pour garder un site fiable et adapté à votre activité.",
+        heading: "Vidéos Instagram et YouTube",
+        text: "L’espace vidéos prévoit des liens Instagram et YouTube. Aucun compte de restaurant n’est inventé ici. Sur un vrai site, les boutons Instagram et YouTube ouvriront les comptes du restaurant.",
       },
       {
-        heading: "Échangeons sur votre site",
-        text: "Vous voulez créer un site vitrine ou faire évoluer votre site actuel ? Contactez EVLE-Création pour parler de votre projet.",
+        heading: "Bannière défilante",
+        text: "Une bannière défile pour présenter les plats et les sections. Le visiteur peut choisir un plat ou une rubrique, sur ordinateur comme sur téléphone.",
+      },
+      {
+        heading: "Horaires d’exemple",
+        text: "Horaires d’exemple : mardi à samedi, 12 h–14 h et 19 h–22 h ; dimanche, 12 h–15 h ; lundi, fermé. Ces horaires illustrent l’affichage. Ils ne sont pas ceux d’un restaurant ouvert au public. Aucune adresse de rue n’est indiquée.",
+      },
+      {
+        heading: "Réservation d’exemple",
+        text: "Le formulaire d’exemple demande la date, l’heure, le nombre de personnes, le nom et le téléphone. Démonstration uniquement : ce formulaire ne réserve aucune table dans un restaurant réel. Pour confirmer, le visiteur appelle EVLE-Création au 07 46 19 64 09. Une vraie réservation de restaurant se met en place dans le devis.",
+      },
+      {
+        heading: "Paiement en ligne d’exemple",
+        text: "La zone de paiement est un exemple visuel. Le propriétaire du restaurant crée lui-même le compte de paiement. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+      },
+      {
+        heading: "Réserver ou appeler",
+        text: "Pour réserver ou appeler dans cette démonstration, utilisez le contact EVLE-Création : 07 46 19 64 09 ou williams@evle-dev.fr. Ce numéro et cet e-mail sont ceux d’EVLE-Création. Ils ne sont pas le numéro privé d’un restaurant réel.",
+      },
+      {
+        heading: "Lecture sur mobile",
+        text: "Le visiteur ouvre la page sur téléphone, parcourt la bannière, la galerie, la carte et les horaires, puis appelle ou demande une réservation. Le menu mobile reste accessible, et le numéro EVLE-Création reste cliquable.",
+      },
+      {
+        heading: "Accès et mots de passe",
+        text: "Le propriétaire garde les mots de passe et les accès. EVLE-Création ne les publie pas.",
+      },
+      {
+        heading: "Création de site internet pour un restaurant",
+        text: "Cette page est une offre de démonstration EVLE-Création, liée à la création de site internet pour commerçants. Elle montre un site de restauration africaine. Pour un vrai projet, EVLE-Création crée le site, la carte, la galerie, les vidéos, les horaires et le moyen d’appeler ou de réserver. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+      },
+    ],
+    closingSections: [
+      {
+        heading: "Parlons de votre projet",
+        text: "Pour un site restaurant réel, contactez EVLE-Création.",
       },
     ],
   },

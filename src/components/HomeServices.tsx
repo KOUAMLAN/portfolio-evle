@@ -47,7 +47,7 @@ const BLOCS = [
 
 const LIENS = [
   { href: "/creation-de-site-internet-pour-artisans", label: "Création de site internet pour artisans" },
-  { href: "/creation-de-site-internet-pour-commercants", label: "Création de site internet pour commerçants" },
+  { href: "/creation-de-site-internet-pour-commercants", label: "Démonstration restaurant : Saveurs d’Afrique" },
   { href: "/creation-de-site-internet-pour-formateurs", label: "Création de site internet pour formateurs" },
 ];
 

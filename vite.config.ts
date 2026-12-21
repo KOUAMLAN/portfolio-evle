@@ -62,7 +62,11 @@ function servicePages(): Plugin {
           .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
           .replace(
             /<div id="root"><\/div>/,
-            `<div id="root"><main><p><a href="/">Retour à l’accueil</a></p><h1>${page.heading}</h1>${
+            `<div id="root"><main><p><a href="/">Retour à l’accueil</a></p>${
+              page.path === "/creation-de-site-internet-pour-commercants"
+                ? `<p>Démonstration / exemple — pas un site client livré</p><p>Restauration africaine</p>`
+                : ""
+            }<h1>${page.heading}</h1>${
               page.intro ? `<p>${page.intro}</p>` : ""
             }${
               (page.sections || [])

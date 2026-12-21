@@ -8,6 +8,7 @@ import { playSiteMotion } from './motion';
 
 const HomeServices = lazy(() => import('./components/HomeServices'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
+const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
 const Offers = lazy(() => import('./components/Offers'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
@@ -181,7 +182,11 @@ const App: React.FC = () => {
       <Navbar />
       {page ? (
         <Suspense fallback={null}>
-          <ServicePage page={page} />
+          {page.path === "/creation-de-site-internet-pour-commercants" ? (
+            <RestaurantDemoPage page={page} />
+          ) : (
+            <ServicePage page={page} />
+          )}
         </Suspense>
       ) : (
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
