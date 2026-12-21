@@ -79,6 +79,8 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   const [ideaSendError, setIdeaSendError] = useState("");
   const [ideaSending, setIdeaSending] = useState(false);
   const [galleryIndex, setGalleryIndex] = useState<number | null>(null);
+  const [bannerIndex, setBannerIndex] = useState(0);
+  const [pauseBanner, setPauseBanner] = useState(false);
 
   const closeGallery = () => setGalleryIndex(null);
   const showGalleryPhoto = (delta: number) => {
@@ -130,6 +132,14 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
     };
   }, [galleryIndex]);
 
+  useEffect(() => {
+    if (pauseBanner || prefersReducedMotion()) return;
+    const timer = window.setInterval(() => {
+      setBannerIndex((current) => (current + 1) % EXAMPLE_PHOTOS.length);
+    }, 4500);
+    return () => window.clearInterval(timer);
+  }, [pauseBanner]);
+
   const now = new Date();
   const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 
@@ -161,6 +171,64 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </a>
               </div>
             </div>
+          </section>
+
+          <section className="pa-banniere" aria-roledescription="carrousel" aria-label="Bannière de photos d’exemple">
+            <div className="pa-banniere__viewport">
+              {EXAMPLE_PHOTOS.map((photo, index) => (
+                <button
+                  key={photo.src}
+                  type="button"
+                  className={`pa-banniere__slide${index === bannerIndex ? " is-active" : ""}`}
+                  onClick={() => setGalleryIndex(index)}
+                  aria-hidden={index !== bannerIndex}
+                  tabIndex={index === bannerIndex ? 0 : -1}
+                  aria-label={`Agrandir la photo d’exemple ${index + 1} de la bannière`}
+                >
+                  <img src={photo.src} alt={photo.alt} width={1600} height={740} />
+                </button>
+              ))}
+              <button
+                type="button"
+                className="pa-banniere__ctrl pa-banniere__ctrl--prev"
+                aria-label="Photo précédente de la bannière"
+                onClick={() => {
+                  setPauseBanner(true);
+                  setBannerIndex((current) => (current - 1 + EXAMPLE_PHOTOS.length) % EXAMPLE_PHOTOS.length);
+                }}
+              >
+                ‹
+              </button>
+              <button
+                type="button"
+                className="pa-banniere__ctrl pa-banniere__ctrl--next"
+                aria-label="Photo suivante de la bannière"
+                onClick={() => {
+                  setPauseBanner(true);
+                  setBannerIndex((current) => (current + 1) % EXAMPLE_PHOTOS.length);
+                }}
+              >
+                ›
+              </button>
+              <div className="pa-banniere__dots">
+                {EXAMPLE_PHOTOS.map((photo, index) => (
+                  <button
+                    key={photo.src}
+                    type="button"
+                    className={index === bannerIndex ? "is-active" : ""}
+                    aria-label={`Afficher la photo d’exemple ${index + 1}`}
+                    aria-current={index === bannerIndex ? "true" : undefined}
+                    onClick={() => {
+                      setPauseBanner(true);
+                      setBannerIndex(index);
+                    }}
+                  />
+                ))}
+              </div>
+            </div>
+            <p className="pa-banniere__status">
+              Photos d’exemple {bannerIndex + 1} / {EXAMPLE_PHOTOS.length}. Elles ne sont pas les plats préparés ici.
+            </p>
           </section>
 
           <div className="pa-wrap">

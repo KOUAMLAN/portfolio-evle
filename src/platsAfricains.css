@@ -185,6 +185,101 @@ body.pa-order-page {
   box-shadow: 0 12px 24px rgba(196, 81, 44, 0.28);
 }
 
+.pa-banniere {
+  background: #1c120c;
+  color: #fff8ee;
+}
+
+.pa-banniere__viewport {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  height: min(52vw, 420px);
+  overflow: hidden;
+}
+
+.pa-banniere__slide {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: #1c120c;
+  cursor: pointer;
+  transition: opacity 0.6s ease;
+}
+
+.pa-banniere__slide.is-active {
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.pa-banniere__slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pa-banniere__ctrl {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(28, 18, 12, 0.78);
+  color: #fff8ee;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.pa-banniere__ctrl--prev {
+  left: 12px;
+}
+
+.pa-banniere__ctrl--next {
+  right: 12px;
+}
+
+.pa-banniere__dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pa-banniere__dots button {
+  width: 28px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 248, 238, 0.45);
+  cursor: pointer;
+}
+
+.pa-banniere__dots button.is-active {
+  background: #e0a106;
+}
+
+.pa-banniere__status {
+  margin: 0;
+  padding: 10px 16px 12px;
+  text-align: center;
+  font: 500 14px/1.4 "Outfit", sans-serif;
+  color: #ffe8c8;
+}
+
 .pa-wrap {
   max-width: 980px;
   margin: 0 auto;
@@ -581,6 +676,15 @@ body.pa-lightbox-open .pa-appel-sticky {
     padding: 36px 16px 44px;
   }
 
+  .pa-banniere__viewport {
+    height: 240px;
+  }
+
+  .pa-banniere__ctrl {
+    width: 44px;
+    height: 44px;
+  }
+
   .pa-appel-sticky {
     left: 12px;
     right: 12px;
@@ -602,11 +706,16 @@ body.pa-lightbox-open .pa-appel-sticky {
   .pa-reveal,
   .pa-appel-sticky,
   .pa-galerie__item,
+  .pa-banniere__slide,
   .pa-lightbox,
   .pa-lightbox__nav button {
     animation: none !important;
     transition: none !important;
     transform: none !important;
     opacity: 1 !important;
+  }
+
+  .pa-banniere__slide:not(.is-active) {
+    opacity: 0 !important;
   }
 }
