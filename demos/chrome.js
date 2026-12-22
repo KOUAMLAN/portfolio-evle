@@ -15,7 +15,9 @@
       ".demo-menu-panel{display:none}" +
       ".demo-mobile-bar{display:none}" +
       "html,body{padding-bottom:0;margin-bottom:0}" +
-      ".evle-pied{background:#1a1a1a;color:#fff;padding:32px 20px 40px;margin:32px 0 0;font:400 15px/1.55 Arial,Helvetica,sans-serif}" +
+      "body:has(.demo-retour),body:has(.demo-mobile-bar){flex-direction:column;align-items:stretch}" +
+      ".evle-pied{background:#1a1a1a;color:#fff;padding:32px 20px 40px;margin:32px 0 0;width:100%;max-width:none;box-sizing:border-box;font:400 15px/1.55 Arial,Helvetica,sans-serif}" +
+      ".loader{pointer-events:none}" +
       ".evle-pied p{margin:0 0 12px;color:#e5e7eb}" +
       ".evle-pied a{color:#fff;font-weight:700}" +
       "@media (max-width:700px){" +
@@ -167,7 +169,6 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") closeMenu();
     });
-    window.addEventListener("scroll", closeMenu, { passive: true });
     var bar = document.createElement("div");
     bar.className = "demo-mobile-bar";
     var marque = document.querySelector(".marque, header h1, .header__logo-txt, .name");
@@ -186,14 +187,21 @@
     document.body.appendChild(panel);
   }
 
+  function pageFooterExists() {
+    return Array.prototype.some.call(document.querySelectorAll("footer"), function (footer) {
+      if (footer.classList.contains("evle-pied")) return false;
+      if (footer.closest("blockquote, figure")) return false;
+      return !footer.hidden;
+    });
+  }
+
   function addEvleFooter() {
-    if (document.querySelector(".evle-pied")) return;
+    if (document.querySelector(".evle-pied") || pageFooterExists()) return;
     var footer = document.createElement("footer");
     footer.className = "evle-pied";
     footer.innerHTML =
       "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
-      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a></p>" +
-      "<p><a href=\"" + tel + "\">" + phone + "</a> · <a href=\"mailto:" + email + "\">" + email + "</a></p>";
+      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a> · <a href=\"mailto:" + email + "\">" + email + "</a></p>";
     document.body.appendChild(footer);
   }
 
@@ -201,7 +209,19 @@
     injectStyles();
     addTopReturn();
     addMobileMenu();
-    addEvleFooter();
+    var root = document.getElementById("root");
+    if (!root) {
+      addEvleFooter();
+      return;
+    }
+    var tries = 0;
+    var timer = setInterval(function () {
+      tries += 1;
+      if (root.children.length > 0 || tries > 40) {
+        clearInterval(timer);
+        addEvleFooter();
+      }
+    }, 50);
   }
 
   if (document.body) startChrome();

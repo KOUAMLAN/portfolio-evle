@@ -6,6 +6,7 @@
 
   function addCallButton() {
     if (document.querySelector(".appel-sticky")) return;
+    if (/\/demos\/?(index\.html)?$/.test(location.pathname.replace(/\\/g, "/"))) return;
     var link = document.createElement("a");
     link.className = "appel-sticky";
     link.href = tel;
@@ -32,9 +33,10 @@
       ".demo-menu-panel{display:none}" +
       ".demo-mobile-bar{display:none}" +
       "html,body{padding-bottom:0;margin-bottom:0}" +
-      ".evle-pied{background:#1a1a1a;color:#fff;padding:32px 20px 40px;margin:32px 0 0;font:400 15px/1.55 Arial,Helvetica,sans-serif}" +
+      ".evle-pied{background:#1a1a1a;color:#fff;padding:32px 20px 88px;margin:32px 0 0;width:100%;max-width:none;box-sizing:border-box;font:400 15px/1.55 Arial,Helvetica,sans-serif}" +
       ".evle-pied p{margin:0 0 12px;color:#e5e7eb}" +
       ".evle-pied a{color:#fff;font-weight:700}" +
+      "footer[hidden]{display:none!important}" +
       "@media (max-width:700px){" +
       "body{padding-top:58px}" +
       "header,.site-header,.header,.top-header,body>header,header nav,header .tel-lien,header .demo-retour{display:none!important}" +
@@ -158,7 +160,6 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") closeDemoMenu();
     });
-    window.addEventListener("scroll", closeDemoMenu, { passive: true });
     var bar = document.createElement("div");
     bar.className = "demo-mobile-bar";
     var marque = document.querySelector(".marque, header h1, .header__logo-txt");
@@ -177,14 +178,23 @@
     document.body.appendChild(panel);
   }
 
+  function hideExistingDemoFooters() {
+    document.querySelectorAll("footer").forEach(function (footer) {
+      if (footer.classList.contains("evle-pied")) return;
+      if (footer.closest("blockquote, figure")) return;
+      footer.hidden = true;
+      footer.setAttribute("aria-hidden", "true");
+    });
+  }
+
   function addEvleFooter() {
+    hideExistingDemoFooters();
     if (document.querySelector(".evle-pied")) return;
     var footer = document.createElement("footer");
     footer.className = "evle-pied";
     footer.innerHTML =
       "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
-      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a></p>" +
-      "<p><a href=\"" + tel + "\">" + phone + "</a> · <a href=\"mailto:williams@evle-dev.fr\">williams@evle-dev.fr</a></p>";
+      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a> · <a href=\"mailto:williams@evle-dev.fr\">williams@evle-dev.fr</a></p>";
     document.body.appendChild(footer);
   }
 
@@ -330,46 +340,11 @@
   }
 
   function bindTilt() {
-    if (reduceMotion || !window.gsap) return;
-    document.querySelectorAll(".carte, .fiche, .formation-carte, .card, article.carte").forEach(function (card) {
-      if (card.dataset.tilt === "1") return;
-      card.dataset.tilt = "1";
-      card.addEventListener("mousemove", function (event) {
-        var box = card.getBoundingClientRect();
-        var x = (event.clientX - box.left) / box.width - 0.5;
-        var y = (event.clientY - box.top) / box.height - 0.5;
-        gsap.to(card, {
-          rotateY: x * 10,
-          rotateX: -y * 10,
-          transformPerspective: 900,
-          duration: 0.28,
-          ease: "power2.out"
-        });
-      });
-      card.addEventListener("mouseleave", function () {
-        gsap.to(card, { rotateY: 0, rotateX: 0, duration: 0.45, ease: "power3.out" });
-      });
-    });
+    return;
   }
 
   function bindMagnetic() {
-    if (reduceMotion || !window.gsap) return;
-    document.querySelectorAll(".appel-sticky, .appel-hero, .btn-plein, .tel-lien").forEach(function (btn) {
-      if (btn.dataset.magnet === "1") return;
-      btn.dataset.magnet = "1";
-      btn.addEventListener("mousemove", function (event) {
-        var box = btn.getBoundingClientRect();
-        gsap.to(btn, {
-          x: (event.clientX - box.left - box.width / 2) * 0.22,
-          y: (event.clientY - box.top - box.height / 2) * 0.22,
-          duration: 0.2,
-          ease: "power2.out"
-        });
-      });
-      btn.addEventListener("mouseleave", function () {
-        gsap.to(btn, { x: 0, y: 0, duration: 0.35, ease: "power3.out" });
-      });
-    });
+    return;
   }
 
   function revealWithObserver(items) {
