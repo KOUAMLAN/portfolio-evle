@@ -7,7 +7,7 @@ const DEMOS = [
     id: "artisan-rive",
     titre: "Artisan Rive",
     metier: "Artisan",
-    texte: "Exemple fictif : le visiteur dit son besoin, voit le travail, puis appelle ou prépare un devis.",
+    texte: "Le visiteur dit son besoin, voit le travail, puis appelle ou prépare un devis.",
     href: "/demos/metiers/artisan/index.html",
     image: "/image/carte-artisan-reel.jpg",
     imageAlt: "Plombier en intervention sous un évier",
@@ -16,7 +16,7 @@ const DEMOS = [
     id: "imprimerie-ligne",
     titre: "Imprimerie Ligne",
     metier: "Commerçant",
-    texte: "Exemple fictif : le client configure l’impression, puis appelle pour le devis.",
+    texte: "Le client configure l’impression, puis appelle pour le devis.",
     href: "/demos/metiers/commercant/index.html",
     image: "/image/carte-commercant-reel.jpg",
     imageAlt: "Comptoir d’une imprimerie",
@@ -25,7 +25,7 @@ const DEMOS = [
     id: "catalogue-habitat",
     titre: "Catalogue Habitat",
     metier: "Catalogue",
-    texte: "Exemple fictif : le visiteur filtre les fiches, compare deux choix, puis appelle.",
+    texte: "Le visiteur filtre les fiches, compare deux choix, puis appelle.",
     href: "/demos/metiers/catalogue/index.html",
     image: "/image/carte-catalogue-reel.jpg",
     imageAlt: "Intérieur meublé présenté au catalogue",
@@ -54,7 +54,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
-          Un site client livré, le site interne EVLE-Création, puis des démonstrations fictives.
+          Un site déjà livré, puis des exemples pour voir le parcours jusqu’à l’appel.
         </p>
 
         <div className="grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-5 mb-8 items-start">
@@ -65,7 +65,7 @@ const Realisations: React.FC = () => {
               className="w-full h-36 sm:h-auto sm:aspect-[16/9] object-cover"
             />
             <div className="p-5">
-              <p className="text-sm font-semibold text-primary mb-1">Commande client réelle</p>
+              <p className="text-sm font-semibold text-primary mb-1">Site livré</p>
               <h3 className="text-xl font-heading font-bold text-secondary mb-3">
                 Entreprise de nettoyage
               </h3>
@@ -104,7 +104,7 @@ const Realisations: React.FC = () => {
               Appeler pendant que vous regardez
             </h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              Pour un site du même type, appelez maintenant.
+              Vous voulez le même type de site pour votre activité ? Appelez maintenant.
             </p>
             <a
               href={PERSONAL_INFO.phoneHref}
@@ -129,7 +129,7 @@ const Realisations: React.FC = () => {
               </h3>
               <p className="text-gray-700 leading-relaxed mb-2">
                 Ce site présente les services et les tarifs, puis permet d’appeler ou de demander un
-                devis. Ce n’est pas une commande client.
+                devis. C’est le site d’EVLE-Création.
               </p>
               <a href="/" className="text-primary font-semibold">
                 Ouvrir le site EVLE-Création
@@ -142,11 +142,10 @@ const Realisations: React.FC = () => {
           id="demonstrations-sites"
           className="text-2xl font-heading font-bold text-secondary text-center mb-2"
         >
-          Démonstrations de sites
+          Exemples de sites
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-5">
-          Artisan Rive, Imprimerie Ligne et Catalogue Habitat sont des exemples fictifs. Leurs
-          formulaires n’envoient pas de vraie demande.
+          Ouvrez un exemple, voyez le parcours, puis appelez pour un site adapté à votre activité.
         </p>
 
         <div className="grid md:grid-cols-3 gap-4 mb-5">
@@ -158,7 +157,7 @@ const Realisations: React.FC = () => {
                 className="w-full h-32 object-cover"
               />
               <div className="p-4">
-                <p className="text-sm font-semibold text-primary mb-1">Démonstration fictive · {demo.metier}</p>
+                <p className="text-sm font-semibold text-primary mb-1">Exemple · {demo.metier}</p>
                 <h4 className="text-lg font-heading font-bold text-secondary mb-2">{demo.titre}</h4>
                 <p className="text-gray-700 leading-relaxed mb-3">{demo.texte}</p>
                 <a href={demo.href} className="text-primary font-semibold">
@@ -169,14 +168,20 @@ const Realisations: React.FC = () => {
           ))}
         </div>
 
-        <p className="text-center">
+        <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
+          <a
+            href={PERSONAL_INFO.phoneHref}
+            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+          >
+            Appeler le {PERSONAL_INFO.phone}
+          </a>
           <a
             href="/demos/index.html"
             className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"
           >
             Voir tous les exemples
           </a>
-        </p>
+        </div>
       </div>
     </section>
   );

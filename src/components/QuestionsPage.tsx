@@ -21,7 +21,7 @@ const QUESTIONS = [
   {
     question: "Quelle est la différence entre une réalisation et une démonstration ?",
     reponse:
-      "Une réalisation client est un site livré pour une entreprise. Le site EVLE-Création est un projet interne. Une démonstration est un exemple fictif. Elle n’est pas une commande client.",
+      "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, appelez le 07 46 19 64 09.",
   },
   {
     question: "Comment vous contacter ?",
