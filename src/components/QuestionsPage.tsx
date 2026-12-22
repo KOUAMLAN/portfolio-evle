@@ -21,12 +21,7 @@ const QUESTIONS = [
   {
     question: "Quelle est la différence entre une réalisation et une démonstration ?",
     reponse:
-      "Une réalisation est un travail réel : une commande client, ou le site EVLE-Création lui-même. Une démonstration est un exemple de métier. Elle n’est pas une commande client.",
-  },
-  {
-    question: "Y a-t-il des avis clients publiés ici ?",
-    reponse:
-      "Aucun avis client n’est publié sur ce site. Les travaux réels sont présentés dans les réalisations, sans témoignage inventé.",
+      "Une réalisation client est un site livré pour une entreprise. Le site EVLE-Création est un projet interne. Une démonstration est un exemple fictif. Elle n’est pas une commande client.",
   },
   {
     question: "Comment vous contacter ?",

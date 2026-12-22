@@ -13,11 +13,11 @@ export type Realisation = {
 export const REALISATIONS: Realisation[] = [
   {
     id: "nettoyage",
-    title: "Un site pour aider une entreprise de nettoyage à recevoir des appels",
+    title: "Site livré pour une entreprise de nettoyage",
     audience: "Entreprise de nettoyage",
     paragraphs: [
-      "Cette entreprise de nettoyage n’avait pas encore de site. Je lui ai créé un site clair pour présenter son activité, ses services et sa zone d’intervention.",
-      "Le site comprend un téléphone cliquable et un formulaire de demande de devis. Il s’affiche sur ordinateur, tablette et smartphone.",
+      "Cette entreprise de nettoyage n’avait pas encore de site. Le travail livré présente l’activité, les services et la zone d’intervention.",
+      "Le site comprend un téléphone cliquable et un formulaire de demande de devis. Il s’affiche sur ordinateur, tablette et smartphone. L’adresse du site client n’est pas publiée ici.",
     ],
     points: [
       "Présentation de l’activité",
@@ -27,9 +27,6 @@ export const REALISATIONS: Realisation[] = [
       "Formulaire de demande de devis",
       "Affichage ordinateur, tablette et smartphone",
     ],
-    result: "Résultat : depuis la mise en ligne, le site lui a apporté des appels.",
-    demoHref: "/demos/metiers/nettoyage/index.html",
-    demoLabel: "Voir un exemple de site de nettoyage",
     image: "/image/carte-nettoyage-reel.jpg",
   },
   {

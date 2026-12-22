@@ -41,7 +41,7 @@ const SERVICES = [
 
 const PUBLICS = [
   { titre: "Artisans", href: "/creation-de-site-internet-pour-artisans" },
-  { titre: "Commerçants", href: "/creation-de-site-internet-pour-commercants" },
+  { titre: "Commerçants", href: "/site-internet-commercant" },
   { titre: "Formateurs", href: "/creation-de-site-internet-pour-formateurs" },
   { titre: "Petites entreprises", href: "/creation" },
 ];

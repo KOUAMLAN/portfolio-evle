@@ -141,10 +141,14 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             <div className="pa-hero__orb pa-hero__orb--one" aria-hidden="true" />
             <div className="pa-hero__orb pa-hero__orb--two" aria-hidden="true" />
             <div className="pa-hero__inner">
-              <p className="pa-kicker">Plats africains · Nièvre</p>
+              <p className="pa-kicker">Démonstration d’une page de commande · Nièvre</p>
               <h1 id="commande-titre">{page.heading}</h1>
               <p className="pa-hero__lead">
-                Plats africains préparés sur commande, pour vos repas en famille ou en groupe
+                Cette page montre un parcours de commande. Elle n’est pas l’offre « création de site
+                internet pour commerçants ».
+              </p>
+              <p className="pa-hero__lead">
+                <a href="/site-internet-commercant">Voir l’offre pour commerçants</a>
               </p>
               <ul className="pa-hero__facts">
                 <li>Préparés à domicile</li>
@@ -222,11 +226,11 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
 
           <div className="pa-wrap">
             <section className="pa-section pa-reveal" aria-labelledby="envie-titre">
-              <h2 id="envie-titre">Des plats africains, préparés pour vous</h2>
+              <h2 id="envie-titre">Parcours de commande dans la Nièvre</h2>
               <p>
-                Un auto-entrepreneur prépare ces plats africains à domicile, pour tous. Vous commandez
-                pour un repas en famille, un repas en groupe, ou simplement pour goûter. La zone de
-                livraison est la Nièvre. Vous pouvez aussi retirer votre commande.
+                Cette démonstration permet d’indiquer les plats et les quantités, la date, puis le
+                retrait ou la livraison dans la Nièvre. Aucun nom de restaurant, aucune adresse de
+                rue, aucun plat nommé et aucun prix ne sont publiés ici.
               </p>
             </section>
 
@@ -567,7 +571,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               {" · "}
               <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             </p>
-            <p>Plats africains sur commande dans la Nièvre</p>
+            <p>Démonstration d’une page de commande dans la Nièvre</p>
           </div>
         </div>
       </main>

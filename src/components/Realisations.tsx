@@ -1,40 +1,36 @@
 import React, { useEffect } from "react";
-import { REALISATIONS } from "../realisations";
 import { PERSONAL_INFO } from "../personal";
 import { playSiteMotion } from "../motion";
 
-const CAS = [
+const DEMOS = [
   {
-    id: "cas-nettoyage",
-    titre: "Entreprise de nettoyage",
-    statut: "Commande client réelle",
-    besoin: "Présenter l’activité, les services et la zone, puis recevoir des appels et des devis.",
-    travail:
-      "Site mis en ligne pour cette entreprise : pages d’activité, téléphone cliquable, formulaire de devis, affichage ordinateur, tablette et mobile.",
-    resultat: "Depuis la mise en ligne, le site lui a apporté des appels.",
-    capture: "/image/carte-nettoyage-reel.jpg",
-    captureAlt: "Professionnelle du nettoyage essuyant une table",
-    note: "L’adresse du site client n’est pas publiée ici.",
+    id: "artisan-rive",
+    titre: "Artisan Rive",
+    metier: "Artisan",
+    texte: "Exemple fictif : le visiteur dit son besoin, voit le travail, puis appelle ou prépare un devis.",
+    href: "/demos/metiers/artisan/index.html",
+    image: "/image/carte-artisan-reel.jpg",
+    imageAlt: "Plombier en intervention sous un évier",
   },
   {
-    id: "cas-evle",
-    titre: "Site EVLE-Création",
-    statut: "Site réel en ligne",
-    besoin: "Présenter les services et les tarifs, puis permettre d’appeler ou de demander un devis.",
-    travail: "Site public evle-dev.fr, pages de services, téléphone visible et formulaire de devis.",
-    resultat: "Le site est en ligne : les pages, le téléphone et le formulaire peuvent être ouverts.",
-    capture: "/image/realisation-evle.jpg",
-    captureAlt: "Capture de l’accueil du site EVLE-Création",
-    lien: "/",
-    lienLabel: "Ouvrir le site EVLE-Création",
+    id: "imprimerie-ligne",
+    titre: "Imprimerie Ligne",
+    metier: "Commerçant",
+    texte: "Exemple fictif : le client configure l’impression, puis appelle pour le devis.",
+    href: "/demos/metiers/commercant/index.html",
+    image: "/image/carte-commercant-reel.jpg",
+    imageAlt: "Comptoir d’une imprimerie",
+  },
+  {
+    id: "catalogue-habitat",
+    titre: "Catalogue Habitat",
+    metier: "Catalogue",
+    texte: "Exemple fictif : le visiteur filtre les fiches, compare deux choix, puis appelle.",
+    href: "/demos/metiers/catalogue/index.html",
+    image: "/image/carte-catalogue-reel.jpg",
+    imageAlt: "Intérieur meublé présenté au catalogue",
   },
 ];
-
-const ORDRE = ["artisan", "commerce", "restaurant", "formateur", "catalogue", "reprise", "photographe"];
-
-const DEMOS = ORDRE.map((id) => REALISATIONS.find((item) => item.id === id)).filter(
-  (item): item is (typeof REALISATIONS)[number] => Boolean(item)
-);
 
 const Realisations: React.FC = () => {
   useEffect(() => {
@@ -58,34 +54,49 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
-          Deux travaux réels. Une démonstration de métier n’est pas une commande client.
+          Un site client livré, le site interne EVLE-Création, puis des démonstrations fictives.
         </p>
 
         <div className="grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-5 mb-8 items-start">
-          <div className="grid md:grid-cols-2 gap-5">
-            {CAS.map((item) => (
-              <article key={item.id} className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
-                <img
-                  src={item.capture}
-                  alt={item.captureAlt}
-                  className="w-full h-36 sm:h-auto sm:aspect-[16/9] object-cover"
-                />
-                <div className="p-5">
-                  <p className="text-sm font-semibold text-primary mb-1">{item.statut}</p>
-                  <h3 className="text-xl font-heading font-bold text-secondary mb-3">{item.titre}</h3>
-                  <p className="text-gray-700 leading-relaxed mb-2">{item.besoin}</p>
-                  <p className="text-gray-700 leading-relaxed mb-2">{item.travail}</p>
-                  <p className="text-gray-700 leading-relaxed mb-3">{item.resultat}</p>
-                  {item.note ? <p className="text-sm text-gray-500 mb-3">{item.note}</p> : null}
-                  {item.lien ? (
-                    <a href={item.lien} className="text-primary font-semibold">
-                      {item.lienLabel}
-                    </a>
-                  ) : null}
-                </div>
-              </article>
-            ))}
-          </div>
+          <article className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
+            <img
+              src="/image/carte-nettoyage-reel.jpg"
+              alt="Professionnelle du nettoyage essuyant une table"
+              className="w-full h-36 sm:h-auto sm:aspect-[16/9] object-cover"
+            />
+            <div className="p-5">
+              <p className="text-sm font-semibold text-primary mb-1">Commande client réelle</p>
+              <h3 className="text-xl font-heading font-bold text-secondary mb-3">
+                Entreprise de nettoyage
+              </h3>
+              <p className="text-gray-700 leading-relaxed mb-2">
+                Métier : nettoyage. Besoin de départ : présenter l’activité, les services et la zone,
+                puis permettre d’appeler ou de demander un devis.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-2">
+                Travail réalisé : site mis en ligne pour cette entreprise, avec les pages d’activité,
+                un téléphone cliquable, un formulaire de devis, et un affichage ordinateur, tablette
+                et mobile.
+              </p>
+              <p className="text-sm text-gray-500 mb-4">
+                L’adresse du site client n’est pas publiée ici.
+              </p>
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
+                <a
+                  href={PERSONAL_INFO.phoneHref}
+                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+                >
+                  Appeler le {PERSONAL_INFO.phone}
+                </a>
+                <a
+                  href="#devis"
+                  className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold whitespace-nowrap"
+                >
+                  Demander un devis
+                </a>
+              </div>
+            </div>
+          </article>
 
           <aside className="bg-white border border-gray-100 rounded-3xl p-5 shadow-sm lg:sticky lg:top-28">
             <p className="text-sm font-semibold text-primary mb-2">Parler du projet</p>
@@ -93,7 +104,7 @@ const Realisations: React.FC = () => {
               Appeler pendant que vous regardez
             </h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              Ces deux travaux sont réels. Pour un site du même type, appelez maintenant.
+              Pour un site du même type, appelez maintenant.
             </p>
             <a
               href={PERSONAL_INFO.phoneHref}
@@ -104,32 +115,68 @@ const Realisations: React.FC = () => {
           </aside>
         </div>
 
-        <h3 className="text-2xl font-heading font-bold text-secondary text-center mb-2">
-          Démonstrations de métier
+        <article className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm mb-8">
+          <div className="grid md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)]">
+            <img
+              src="/image/realisation-evle.jpg"
+              alt="Capture de l’accueil du site EVLE-Création"
+              className="w-full h-36 md:h-full object-cover"
+            />
+            <div className="p-5">
+              <p className="text-sm font-semibold text-primary mb-1">Projet interne</p>
+              <h3 className="text-xl font-heading font-bold text-secondary mb-3">
+                Site EVLE-Création — projet interne
+              </h3>
+              <p className="text-gray-700 leading-relaxed mb-2">
+                Ce site présente les services et les tarifs, puis permet d’appeler ou de demander un
+                devis. Ce n’est pas une commande client.
+              </p>
+              <a href="/" className="text-primary font-semibold">
+                Ouvrir le site EVLE-Création
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <h3
+          id="demonstrations-sites"
+          className="text-2xl font-heading font-bold text-secondary text-center mb-2"
+        >
+          Démonstrations de sites
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-5">
-          Exemples pour artisans, commerçants, restaurants, formateurs et TPE. Ce ne sont pas des commandes clients.
+          Artisan Rive, Imprimerie Ligne et Catalogue Habitat sont des exemples fictifs. Leurs
+          formulaires n’envoient pas de vraie demande.
         </p>
 
-        <div className="flex flex-wrap gap-2 justify-center">
+        <div className="grid md:grid-cols-3 gap-4 mb-5">
+          {DEMOS.map((demo) => (
+            <article key={demo.id} className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
+              <img
+                src={demo.image}
+                alt={demo.imageAlt}
+                className="w-full h-32 object-cover"
+              />
+              <div className="p-4">
+                <p className="text-sm font-semibold text-primary mb-1">Démonstration fictive · {demo.metier}</p>
+                <h4 className="text-lg font-heading font-bold text-secondary mb-2">{demo.titre}</h4>
+                <p className="text-gray-700 leading-relaxed mb-3">{demo.texte}</p>
+                <a href={demo.href} className="text-primary font-semibold">
+                  Ouvrir {demo.titre}
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <p className="text-center">
           <a
             href="/demos/index.html"
-            className="px-4 py-2 rounded-full bg-white border border-primary text-primary font-semibold text-sm"
+            className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"
           >
-            Toutes les démonstrations
+            Voir tous les exemples
           </a>
-          {DEMOS.map((item) =>
-            item.demoHref ? (
-              <a
-                key={item.id}
-                href={item.demoHref}
-                className="px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm"
-              >
-                Démonstration {item.audience}
-              </a>
-            ) : null
-          )}
-        </div>
+        </p>
       </div>
     </section>
   );

@@ -277,26 +277,58 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
-    path: "/creation-de-site-internet-pour-commercants",
-    title: "Commandez vos plats africains dans la Nièvre",
+    path: "/site-internet-commercant",
+    title: "Création de site internet pour commerçants | EVLE-Création",
     description:
-      "Plats africains préparés sur commande, pour vos repas en famille ou en groupe. Préparation à domicile, retrait ou livraison dans la Nièvre. Commandez au 07 46 19 64 09 ou par e-mail.",
-    heading: "Commandez vos plats africains dans la Nièvre",
+      "Création de site internet pour commerçants : présenter le commerce, les horaires et le moyen d’appeler ou de demander un devis. Site vitrine à partir de 500 €.",
+    heading: "Création de site internet pour commerçants",
     intro:
-      "Plats africains préparés sur commande, pour vos repas en famille ou en groupe. Un auto-entrepreneur prépare ces plats à domicile, pour tous. Retrait ou livraison dans la Nièvre. Commande au 07 46 19 64 09 ou à williams@evle-dev.fr.",
+      "Un commerçant a besoin que le visiteur voie ce que le commerce propose, où il se trouve, et comment appeler ou demander un renseignement. EVLE-Création conçoit ce site pour le téléphone et les autres écrans.",
+    offerTitle: "Site vitrine commerçant",
+    offerPrice: "À partir de 500 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
+    delivered: "Remis au client : le site en ligne, les pages du commerce, le téléphone cliquable et le formulaire.",
+    extra: "Supplément possible : catalogue, pages en plus, photos professionnelles, ou contenus non fournis.",
+    image: "/image/carte-commercant-reel.jpg",
+    imageAlt: "Comptoir d’une imprimerie",
     points: [
-      "Plats africains préparés sur commande",
-      "Préparation à domicile, pour tous",
+      "Présentation du commerce, des produits ou des prestations",
+      "Horaires et moyen d’appeler",
+      "Demande de devis ou de renseignement",
+      "Lecture claire sur téléphone",
+    ],
+    sections: [
+      {
+        heading: "Ce que cette offre n’est pas",
+        text: "Cette page présente l’offre de création de site internet pour commerçants. La page de commande de plats dans la Nièvre est une démonstration distincte.",
+      },
+      {
+        heading: "Parlons de votre projet",
+        text: "Contactez EVLE-Création pour présenter votre commerce.",
+      },
+    ],
+  },
+  {
+    path: "/creation-de-site-internet-pour-commercants",
+    title: "Démonstration d’une page de commande | EVLE-Création",
+    description:
+      "Démonstration d’une page de commande de plats dans la Nièvre. Cette page n’est pas l’offre de création de site internet pour commerçants. Commande au 07 46 19 64 09 ou par e-mail.",
+    heading: "Démonstration d’une page de commande",
+    intro:
+      "Cette page montre un parcours de commande de plats dans la Nièvre. Elle n’est pas l’offre commerciale « création de site internet pour commerçants ». Aucun nom de restaurant, aucune adresse de rue, aucun plat nommé et aucun prix ne sont publiés ici.",
+    points: [
+      "Démonstration d’une page de commande, distincte de l’offre commerçants",
+      "Plats indiqués par le visiteur, sans carte inventée",
       "Retrait ou livraison dans la Nièvre",
       "Commande par formulaire, téléphone 07 46 19 64 09 ou e-mail williams@evle-dev.fr",
     ],
     sections: [
       {
-        heading: "Des plats africains, préparés pour vous",
-        text: "Un auto-entrepreneur prépare ces plats africains à domicile, pour tous. Vous commandez pour un repas en famille, un repas en groupe, ou simplement pour goûter.",
+        heading: "Rôle de cette page",
+        text: "Le visiteur peut tester le parcours de commande. Pour un site de commerce, l’offre est la création de site internet pour commerçants.",
       },
       {
-        heading: "Comment commander",
+        heading: "Comment commander dans cette démonstration",
         text: "Indiquez les plats et les quantités, choisissez la date, puis le retrait ou la livraison dans la Nièvre. Envoyez la commande par le formulaire, ou appelez le 07 46 19 64 09.",
       },
       {
@@ -315,7 +347,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     closingSections: [
       {
         heading: "Passer commande",
-        text: "Commandez vos plats africains dans la Nièvre au 07 46 19 64 09 ou à williams@evle-dev.fr.",
+        text: "Dans cette démonstration, commandez au 07 46 19 64 09 ou à williams@evle-dev.fr.",
       },
     ],
   },
@@ -402,11 +434,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Quelle est la différence entre une réalisation et une démonstration ?",
-        text: "Une réalisation est un travail réel : une commande client, ou le site EVLE-Création lui-même. Une démonstration est un exemple de métier. Elle n’est pas une commande client.",
-      },
-      {
-        heading: "Y a-t-il des avis clients publiés ici ?",
-        text: "Aucun avis client n’est publié sur ce site. Les travaux réels sont présentés dans les réalisations, sans témoignage inventé.",
+        text: "Une réalisation client est un site livré pour une entreprise. Le site EVLE-Création est un projet interne. Une démonstration est un exemple fictif. Elle n’est pas une commande client.",
       },
       {
         heading: "Comment vous contacter ?",

@@ -3,7 +3,7 @@ import React from "react";
 const PREUVES = [
   "Le site EVLE-Création est public : pages, téléphone et formulaire de devis peuvent être ouverts.",
   "Les démonstrations de métier sont indiquées comme des exemples, pas comme des sites clients.",
-  "Aucun témoignage n’est rédigé à la place d’un client.",
+  "Les travaux réels sont présentés dans les réalisations.",
 ];
 
 const QUESTIONS = [
@@ -32,8 +32,6 @@ const Reviews: React.FC = () => {
           Avis clients
         </h3>
         <p className="text-gray-600 leading-relaxed mb-8">
-          Seuls les avis laissés par des clients sont publiés. EVLE-Création n’écrit pas
-          de témoignages à leur place. Aucune page d’avis publique, ouvrable sans connexion, n’est proposée ici.
           Pour un retour après une mission, le client peut appeler ou écrire.
         </p>
         <ul className="text-left max-w-md mx-auto space-y-3 mb-8">

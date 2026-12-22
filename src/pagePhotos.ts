@@ -80,6 +80,7 @@ const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
   "/referencement": [PHOTO.vitrine],
   "/webdesigner": [PHOTO.siteWeb],
   "/creation-de-site-internet-pour-artisans": [PHOTO.artisan, PHOTO.hero],
+  "/site-internet-commercant": [PHOTO.commercant, PHOTO.ecommerce],
   "/creation-de-site-internet-pour-formateurs": [PHOTO.formateur],
   "/tarifs": [PHOTO.tarifs],
 };

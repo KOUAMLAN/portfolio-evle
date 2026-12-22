@@ -118,6 +118,12 @@ body.pa-order-page {
   animation: pa-rise 0.9s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+.pa-hero__lead a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 .pa-hero__facts {
   display: flex;
   flex-wrap: wrap;
