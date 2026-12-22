@@ -80,12 +80,12 @@ const AIChat: React.FC = () => {
       {!isOpen && (
         <motion.button
           onClick={() => setIsOpen(true)}
-          className="fixed top-[4.6rem] right-3 sm:top-auto sm:bottom-6 sm:right-6 z-40 w-11 h-11 sm:w-12 sm:h-12 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center"
+          className="fixed top-2.5 left-[3.35rem] sm:top-auto sm:left-auto sm:bottom-6 sm:right-6 z-[60] sm:z-40 w-10 h-10 sm:w-12 sm:h-12 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center"
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
           aria-label="Ouvrir le chatbot IA"
         >
-          <MessageSquare size={24} />
+          <MessageSquare size={18} />
         </motion.button>
       )}
 
