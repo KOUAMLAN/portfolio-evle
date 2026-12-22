@@ -27,44 +27,6 @@ function startLenis() {
   }
 }
 
-function bindTilt(card: HTMLElement) {
-  if (card.dataset.tilt === "1" || reduceMotion()) return;
-  card.dataset.tilt = "1";
-  card.addEventListener("mousemove", (event) => {
-    const box = card.getBoundingClientRect();
-    const x = (event.clientX - box.left) / box.width - 0.5;
-    const y = (event.clientY - box.top) / box.height - 0.5;
-    gsap.to(card, {
-      rotateY: x * 8,
-      rotateX: -y * 8,
-      y: -8,
-      transformPerspective: 1000,
-      duration: 0.28,
-      ease: "power2.out",
-    });
-  });
-  card.addEventListener("mouseleave", () => {
-    gsap.to(card, { rotateY: 0, rotateX: 0, y: 0, duration: 0.45, ease: "power3.out" });
-  });
-}
-
-function bindMagnetic(button: HTMLElement) {
-  if (button.dataset.magnet === "1" || reduceMotion()) return;
-  button.dataset.magnet = "1";
-  button.addEventListener("mousemove", (event) => {
-    const box = button.getBoundingClientRect();
-    gsap.to(button, {
-      x: (event.clientX - box.left - box.width / 2) * 0.18,
-      y: (event.clientY - box.top - box.height / 2) * 0.18,
-      duration: 0.2,
-      ease: "power2.out",
-    });
-  });
-  button.addEventListener("mouseleave", () => {
-    gsap.to(button, { x: 0, y: 0, duration: 0.35, ease: "power3.out" });
-  });
-}
-
 export function playSiteMotion() {
   if (typeof window === "undefined" || reduceMotion()) return;
 
@@ -90,7 +52,6 @@ export function playSiteMotion() {
   if (call instanceof HTMLElement && !call.getAttribute("data-motion")) {
     call.setAttribute("data-motion", "1");
     gsap.from(call, { y: 28, opacity: 0, duration: 0.55, delay: 0.15, ease: "power3.out" });
-    bindMagnetic(call);
   }
 
   document.querySelectorAll("main section, main article").forEach((item) => {
@@ -103,7 +64,6 @@ export function playSiteMotion() {
 
   document.querySelectorAll(".carte-realisation").forEach((card) => {
     if (!(card instanceof HTMLElement)) return;
-    bindTilt(card);
     const photo = card.querySelector(".carte-realisation-photo img");
     if (photo instanceof HTMLElement && photo.dataset.motion !== "1") {
       photo.dataset.motion = "1";
@@ -111,10 +71,6 @@ export function playSiteMotion() {
       photo.style.clipPath = "none";
       photo.style.transform = "none";
     }
-  });
-
-  document.querySelectorAll(".btn-call, .btn-anim").forEach((button) => {
-    if (button instanceof HTMLElement) bindMagnetic(button);
   });
 
   document.documentElement.dataset.motion = "ok";

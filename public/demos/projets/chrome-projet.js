@@ -99,8 +99,6 @@
       var open = panel.classList.toggle("is-open");
       button.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    bar.appendChild(makeReturnLink("projet-mobile-retour"));
-    bar.appendChild(makeHomeLink("projet-mobile-accueil"));
     bar.appendChild(marque);
     bar.appendChild(call);
     bar.appendChild(button);
@@ -108,9 +106,40 @@
     document.body.appendChild(panel);
   }
 
+  function pageFooterExists() {
+    return Array.prototype.some.call(document.querySelectorAll("footer"), function (footer) {
+      if (footer.classList.contains("evle-pied")) return false;
+      if (footer.closest("blockquote, figure")) return false;
+      return !footer.hidden;
+    });
+  }
+
+  function addEvleFooter() {
+    if (document.querySelector(".evle-pied") || pageFooterExists()) return;
+    var footer = document.createElement("footer");
+    footer.className = "evle-pied";
+    footer.innerHTML =
+      "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
+      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a> · <a href=\"mailto:williams@evle-dev.fr\">williams@evle-dev.fr</a></p>";
+    document.body.appendChild(footer);
+  }
+
   function start() {
     enhanceChrome();
     addMobileBar();
+    var root = document.getElementById("root");
+    if (!root) {
+      addEvleFooter();
+      return;
+    }
+    var tries = 0;
+    var timer = setInterval(function () {
+      tries += 1;
+      if (root.children.length > 0 || tries > 40) {
+        clearInterval(timer);
+        addEvleFooter();
+      }
+    }, 50);
   }
 
   if (document.body) start();

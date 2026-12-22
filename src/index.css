@@ -34,7 +34,8 @@ html{
   position:fixed;
   left:12px;
   right:12px;
-  bottom:12px;
+  top:76px;
+  bottom:auto;
   z-index:45;
   max-width:26rem;
   padding:14px 16px;
@@ -96,13 +97,25 @@ html{
   .cookie-banner{
     left:16px;
     right:auto;
-    bottom:16px;
+    top:84px;
+    bottom:auto;
   }
 }
 
 :focus-visible{
   outline:3px solid #7451FC;
   outline-offset:3px;
+}
+
+a,
+button,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+a {
+  pointer-events: auto;
+  cursor: pointer;
 }
 
 body{
@@ -601,10 +614,14 @@ footer{
 .btn-anim{
   transition:transform .25s ease, box-shadow .25s ease, background-color .25s ease;
 }
-.btn-anim:hover,
 .btn-anim:focus-visible{
-  transform:translateY(-3px);
   box-shadow:0 12px 28px rgba(116,81,252,.28);
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn-anim:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 28px rgba(116,81,252,.28);
+  }
 }
 @keyframes btn-call{
   0%,100%{ transform:scale(1); opacity:.55; }
@@ -749,10 +766,14 @@ footer{
 .projet12-card{
   transition: transform .35s ease, box-shadow .35s ease;
 }
-.projet12-card:hover,
 .projet12-card:focus-within{
-  transform: translateY(-6px);
   box-shadow: 0 18px 36px rgba(26,26,26,.12);
+}
+@media (hover: hover) and (pointer: fine) {
+  .projet12-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(26,26,26,.12);
+  }
 }
 .projet12-preview{
   height: 220px;

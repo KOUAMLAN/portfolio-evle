@@ -17,6 +17,10 @@ function servicePages(): Plugin {
         const url = req.url?.split("?")[0] ?? "";
         const match = SERVICE_PAGES.some((page) => url === page.path || url === `${page.path}/`);
         if (match) req.url = "/";
+        if (url.startsWith("/demos/") && url.endsWith("/")) {
+          const demoIndex = path.resolve(rootDir, "public", `.${url}index.html`);
+          if (fs.existsSync(demoIndex)) req.url = `${url}index.html`;
+        }
         next();
       });
     },

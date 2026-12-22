@@ -41,9 +41,16 @@ html {
 .evle-pied {
   background: #1a1a1a;
   color: #fff;
-  padding: 32px 20px 40px;
+  padding: 32px 20px 88px;
   margin: 32px 0 0;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
   font: 400 15px/1.55 Arial, Helvetica, sans-serif;
+}
+
+footer[hidden] {
+  display: none !important;
 }
 
 .evle-pied p {
@@ -206,18 +213,20 @@ article,
   transition: transform 0.55s ease;
 }
 
-.carte:hover,
-.card:hover,
-article:hover,
-.formation-carte:hover,
-.fiche:hover {
-  box-shadow: 0 22px 40px rgba(27, 27, 27, 0.16);
-}
+@media (hover: hover) and (pointer: fine) {
+  .carte:hover,
+  .card:hover,
+  article:hover,
+  .formation-carte:hover,
+  .fiche:hover {
+    box-shadow: 0 22px 40px rgba(27, 27, 27, 0.16);
+  }
 
-.carte:hover img,
-.formation-carte:hover img,
-.fiche:hover img {
-  transform: scale(1.08);
+  .carte:hover img,
+  .formation-carte:hover img,
+  .fiche:hover img {
+    transform: scale(1.08);
+  }
 }
 
 .choix button,
@@ -272,6 +281,7 @@ article:hover,
     padding-top: 58px;
   }
 
+  .demo-retour,
   header,
   .site-header,
   .header,
@@ -308,7 +318,7 @@ article:hover,
   .demo-mobile-marque {
     margin-right: auto;
     min-width: 0;
-    max-width: 28vw;
+    max-width: none;
     flex: 1 1 auto;
     overflow: hidden;
     text-overflow: ellipsis;

@@ -10,10 +10,10 @@ import ServicePage from './components/ServicePage';
 import RestaurantDemoPage from './components/RestaurantDemoPage';
 import TarifsPage from './components/TarifsPage';
 import QuestionsPage from './components/QuestionsPage';
+import HomeServices from './components/HomeServices';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
-const HomeServices = lazy(() => import('./components/HomeServices'));
-const Contact = lazy(() => import('./components/Contact'));
-const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
 
 const HOME_TITLE = "EVLE-Création | création de site internet, création de site web, création de site vitrine";
@@ -32,7 +32,7 @@ function scrollToHash(hash: string) {
       target.scrollIntoView();
       return;
     }
-    if (tries++ < 30) window.setTimeout(attempt, 50);
+    if (tries++ < 80) window.setTimeout(attempt, 50);
   };
   window.requestAnimationFrame(attempt);
 }
@@ -212,11 +212,11 @@ const App: React.FC = () => {
           <main id="contenu" className="flex-1">
             <Hero />
             <HomeMenu />
+            <HomeServices />
+            <Realisations />
+            <Contact showDiagnostic={false} showCallback={false} />
+            <Footer />
             <Suspense fallback={null}>
-              <HomeServices />
-              <Realisations />
-              <Contact showDiagnostic={false} showCallback={false} />
-              <Footer />
               <AIChat />
             </Suspense>
           </main>
