@@ -432,7 +432,6 @@
 
     gsap.registerPlugin(ScrollTrigger);
     startLenis();
-    playEnter();
     bindTilt();
     bindMagnetic();
 
@@ -483,7 +482,7 @@
       });
     });
 
-    var gallery = document.querySelectorAll(".galerie img, .grille .carte img, .hero-photo img");
+    var gallery = document.querySelectorAll(".galerie img, .grille .carte img");
     if (gallery.length) {
       gsap.from(gallery, {
         y: 28,
