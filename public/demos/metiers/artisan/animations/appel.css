@@ -272,6 +272,7 @@ article:hover,
     padding-top: 58px;
   }
 
+  .demo-retour,
   header,
   .site-header,
   .header,
@@ -308,7 +309,7 @@ article:hover,
   .demo-mobile-marque {
     margin-right: auto;
     min-width: 0;
-    max-width: 28vw;
+    max-width: none;
     flex: 1 1 auto;
     overflow: hidden;
     text-overflow: ellipsis;

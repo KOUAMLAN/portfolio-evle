@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Artisan Rive - Travaux, urgence et devis</title>
   <meta name="description" content="Site d’artisan avec parcours travaux, avant-après, téléphone et demande de devis.">
+  <link rel="icon" type="image/png" href="/image/Logo.png">
+  <link rel="preload" as="image" href="./images/photo-reelle-800.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="./innovation.css">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./animations/appel.css">
 </head>
@@ -27,7 +30,16 @@
         <p>Le visiteur dit son besoin, voit le travail, puis appelle. Le téléphone reste visible sur ordinateur et sur mobile.</p>
       </div>
       <div class="hero-photo">
-        <img src="./images/photo-reelle.jpg" alt="Plombier en intervention sous un évier">
+        <img
+          src="./images/photo-reelle.jpg"
+          srcset="./images/photo-reelle-480.webp 480w, ./images/photo-reelle-800.webp 800w, ./images/photo-reelle-1200.webp 1200w"
+          sizes="(max-width: 800px) calc(100vw - 32px), 480px"
+          alt="Plombier en intervention sous un évier"
+          width="800"
+          height="450"
+          fetchpriority="high"
+          decoding="async"
+        >
       </div>
     </section>
 
@@ -45,9 +57,27 @@
       <h3>Avant / après</h3>
       <p>Glissez pour comparer l’état avant travaux et le résultat.</p>
       <div class="avant-apres">
-        <img src="./images/photo-reelle.jpg" alt="Intervention de plomberie en cours">
+        <img
+          src="./images/photo-reelle.jpg"
+          srcset="./images/photo-reelle-480.webp 480w, ./images/photo-reelle-800.webp 800w, ./images/photo-reelle-1200.webp 1200w"
+          sizes="(max-width: 800px) calc(100vw - 32px), 1060px"
+          alt="Intervention de plomberie en cours"
+          width="800"
+          height="450"
+          loading="lazy"
+          decoding="async"
+        >
         <div class="apres">
-          <img src="./images/atelier-artisan.jpg" alt="Artisan dans son atelier après le travail">
+          <img
+            src="./images/atelier-artisan.jpg"
+            srcset="./images/atelier-artisan-480.webp 480w, ./images/atelier-artisan-800.webp 800w, ./images/atelier-artisan-1200.webp 1200w"
+            sizes="(max-width: 800px) calc(100vw - 32px), 1060px"
+            alt="Artisan dans son atelier après le travail"
+            width="800"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          >
         </div>
         <input type="range" min="8" max="92" value="50" aria-label="Comparer avant et après">
       </div>
@@ -56,9 +86,9 @@
     <section class="bloc" id="prestations">
       <h2>Prestations</h2>
       <div class="grille">
-        <article class="carte"><img src="./images/photo-reelle.jpg" alt="Dépannage de plomberie"><div><h3>Dépannage</h3><p>Fuite, panne, intervention rapide. Devis sur demande.</p></div></article>
-        <article class="carte"><img src="./images/atelier-artisan.jpg" alt="Atelier pour la rénovation"><div><h3>Rénovation</h3><p>Salle de bain, cuisine, remise en état. Devis sur demande.</p></div></article>
-        <article class="carte"><img src="./images/artisan-telephone.jpg" alt="Artisan au téléphone pour l’entretien"><div><h3>Entretien</h3><p>Contrôle et entretien. Sur rendez-vous.</p></div></article>
+        <article class="carte"><img src="./images/photo-reelle.jpg" srcset="./images/photo-reelle-480.webp 480w, ./images/photo-reelle-800.webp 800w" sizes="(max-width: 800px) calc(100vw - 32px), 360px" alt="Dépannage de plomberie" width="800" height="450" loading="lazy" decoding="async"><div><h3>Dépannage</h3><p>Fuite, panne, intervention rapide. Devis sur demande.</p></div></article>
+        <article class="carte"><img src="./images/atelier-artisan.jpg" srcset="./images/atelier-artisan-480.webp 480w, ./images/atelier-artisan-800.webp 800w" sizes="(max-width: 800px) calc(100vw - 32px), 360px" alt="Atelier pour la rénovation" width="800" height="450" loading="lazy" decoding="async"><div><h3>Rénovation</h3><p>Salle de bain, cuisine, remise en état. Devis sur demande.</p></div></article>
+        <article class="carte"><img src="./images/artisan-telephone.jpg" srcset="./images/artisan-telephone-480.webp 480w, ./images/artisan-telephone-800.webp 800w" sizes="(max-width: 800px) calc(100vw - 32px), 360px" alt="Artisan au téléphone pour l’entretien" width="800" height="450" loading="lazy" decoding="async"><div><h3>Entretien</h3><p>Contrôle et entretien. Sur rendez-vous.</p></div></article>
       </div>
     </section>
 
