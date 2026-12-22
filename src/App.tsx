@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Realisations from './components/Realisations';
 import ProjetsDouze from './components/ProjetsDouze';
 import CallBar from './components/CallBar';
+import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 import { playSiteMotion } from './motion';
 
@@ -182,6 +183,7 @@ const App: React.FC = () => {
       </a>
       {page ? <CallBar /> : null}
       <Navbar />
+      <CookieConsent />
       {page ? (
         <Suspense fallback={null}>
           {page.path === "/creation-de-site-internet-pour-commercants" ? (

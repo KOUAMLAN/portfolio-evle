@@ -1,0 +1,104 @@
+(function () {
+  var CONSENT_KEY = "evle-analytics-consent";
+  var GA_ID = "G-P6RRXNJ6B3";
+  var GTM_ID = "GTM-PRRVWMCQ";
+  var GTM_GA_ID = "G-CL67LDGRDK";
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    window.dataLayer.push(arguments);
+  }
+  window.gtag = window.gtag || gtag;
+
+  gtag("consent", "default", {
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    analytics_storage: "denied",
+    wait_for_update: 500,
+  });
+
+  function readConsent() {
+    try {
+      return localStorage.getItem(CONSENT_KEY);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function writeConsent(value) {
+    try {
+      localStorage.setItem(CONSENT_KEY, value);
+    } catch (error) {}
+  }
+
+  function loadScript(src) {
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = src;
+    document.head.appendChild(script);
+  }
+
+  function clearAnalyticsCookies() {
+    var cookies = document.cookie ? document.cookie.split(";") : [];
+    var host = window.location.hostname;
+    var domains = ["", host, "." + host];
+    cookies.forEach(function (entry) {
+      var name = entry.split("=")[0].trim();
+      if (!/^(_ga|_gid|_gat|_gcl|_gac)/.test(name)) return;
+      domains.forEach(function (domain) {
+        document.cookie =
+          name +
+          "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" +
+          (domain ? "; domain=" + domain : "");
+      });
+    });
+  }
+
+  window.evleReadAnalyticsConsent = readConsent;
+
+  window.evleLoadGoogleTags = function () {
+    if (window.__evleGoogleLoaded) return;
+    window.__evleGoogleLoaded = true;
+    window["ga-disable-" + GTM_GA_ID] = true;
+    window["ga-disable-" + GA_ID] = false;
+
+    gtag("consent", "update", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: "granted",
+    });
+
+    window.dataLayer.push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+    loadScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
+    loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
+    gtag("js", new Date());
+    gtag("config", GA_ID);
+  };
+
+  window.evleGrantAnalyticsConsent = function () {
+    writeConsent("granted");
+    window.evleLoadGoogleTags();
+  };
+
+  window.evleDenyAnalyticsConsent = function () {
+    writeConsent("denied");
+    window["ga-disable-" + GA_ID] = true;
+    window["ga-disable-" + GTM_GA_ID] = true;
+    gtag("consent", "update", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: "denied",
+    });
+    clearAnalyticsCookies();
+  };
+
+  if (readConsent() === "granted") {
+    window.evleLoadGoogleTags();
+  }
+})();

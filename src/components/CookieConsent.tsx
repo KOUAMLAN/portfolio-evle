@@ -1,0 +1,61 @@
+import React, { useEffect, useState } from "react";
+
+type ConsentApi = Window & {
+  evleReadAnalyticsConsent?: () => string | null;
+  evleGrantAnalyticsConsent?: () => void;
+  evleDenyAnalyticsConsent?: () => void;
+};
+
+const CookieConsent: React.FC = () => {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const consent = (window as ConsentApi).evleReadAnalyticsConsent?.() ?? null;
+    if (consent !== "granted" && consent !== "denied") setVisible(true);
+
+    const open = () => setVisible(true);
+    window.addEventListener("evle-open-consent", open);
+    return () => window.removeEventListener("evle-open-consent", open);
+  }, []);
+
+  if (!visible) return null;
+
+  const accept = () => {
+    (window as ConsentApi).evleGrantAnalyticsConsent?.();
+    setVisible(false);
+  };
+
+  const refuse = () => {
+    (window as ConsentApi).evleDenyAnalyticsConsent?.();
+    setVisible(false);
+  };
+
+  return (
+    <div
+      className="cookie-banner"
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="cookie-banner-title"
+      aria-describedby="cookie-banner-text"
+    >
+      <p id="cookie-banner-title" className="cookie-banner-title">
+        Mesure d’audience
+      </p>
+      <p id="cookie-banner-text" className="cookie-banner-text">
+        Google Analytics et Tag Manager ne se chargent qu’avec votre accord. Ils
+        aident à comprendre les visites. L’appel et le devis restent disponibles
+        sans accepter.
+      </p>
+      <div className="cookie-banner-actions">
+        <button type="button" className="cookie-banner-accept" onClick={accept}>
+          Accepter
+        </button>
+        <button type="button" className="cookie-banner-refuse" onClick={refuse}>
+          Refuser
+        </button>
+      </div>
+    </div>
+  );
+};
+
+export default CookieConsent;
