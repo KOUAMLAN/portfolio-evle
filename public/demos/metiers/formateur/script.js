@@ -16,7 +16,7 @@
     }
     if (publicCible === "accueil") {
       page = "./formation-hotels.html";
-      nom = "Formation Hotels et restaurants";
+      nom = "Formation Hôtels et restaurants";
     }
     sortie.textContent = "Formation conseillée : " + nom + ", " + format + ". Dates et places : définies avec le formateur, selon le projet.";
     lien.href = page;
