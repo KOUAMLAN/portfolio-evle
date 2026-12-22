@@ -524,25 +524,7 @@
     addJsonLd();
     bindClicks();
     keepCallReachable();
-    var items = collectItems();
-    if (reduceMotion || items.length === 0) {
-      showAll(items);
-      return;
-    }
-
-    loadScript("https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js")
-      .then(function () {
-        return Promise.all([
-          loadScript("https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"),
-          loadScript("https://cdn.jsdelivr.net/npm/lenis@1.3.31/dist/lenis.min.js")
-        ]);
-      })
-      .then(function () {
-        revealWithGsap();
-      })
-      .catch(function () {
-        revealWithObserver(collectItems());
-      });
+    showAll(collectItems());
   }
 
   function waitForContent(done) {
