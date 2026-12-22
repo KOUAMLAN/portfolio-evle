@@ -1,0 +1,231 @@
+/* GENERAL */
+:root {
+    --main-color: #E44444;
+    --second-color: #CD487B;
+    --light-grey-color: #EDEDED;
+    --dark-grey-color: #4B4B4B;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-family: 'Archivo', sans-serif;
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: none;
+    padding-left: 10%;
+    padding-right: 10%;
+    box-sizing: border-box;
+}
+
+h2, h3 {
+    font-style: normal;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-top: 61.11%;
+}
+
+header img,
+header .headerTextContent {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+header img {
+    object-fit: cover;
+}
+
+header .headerTextContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 4.3vw;
+    line-height: 1.21;
+    color: white;
+}
+
+/* CONTENT */
+section {
+    padding: 5.56vw 0;
+}
+
+h2 {
+    font-weight: 900;
+    font-size: 2.43vw;
+    line-height: 1.09;
+    color: var(--main-color);
+    margin-bottom: 1.5vw; 
+}
+
+h3 {
+    font-weight: 800;
+    font-size: 1.74vw;
+    line-height: 1.08;
+    color: black;
+    margin-bottom: 0.69vw; 
+}
+
+article {
+    width: calc(22% - 20px);
+    margin-bottom: 2.78vw;
+}
+
+p {
+   font-weight: 400;
+   font-size: 1.11vw;
+   line-height: 1.06;
+   color: var(--dark-grey-color);
+}
+
+.directionRow {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-between; 
+}
+
+.sectionLightGreyBackground {
+   background-color: var(--light-grey-color);
+}
+
+/* FONDATEURS SECTION */
+.foundersSection {
+   background: linear-gradient(to right, #E44444, #CD487B);
+   padding-top :5.56vw;
+}
+
+.foundersSection h2,
+.foundersSection h3,
+.foundersSection p {
+   color: white; 
+}
+
+.founders {
+   display: flex; 
+   justify-content: center; 
+   gap: 0.005vw; /* Gap réduit pour rapprocher les articles */
+   margin-top :1vw; 
+}
+
+.founders article {
+   width :194px; /* Largeur fixe pour les articles */
+   height :262px; /* Hauteur fixe pour les articles */
+   display :flex; /* Flexbox pour l'alignement vertical */
+   flex-direction :column; /* Alignement en colonne */
+   align-items :center; /* Centrage horizontal */
+   text-align :center; /* Centre le texte */
+   margin :0; 
+}
+
+.founders img {
+   width :100%; /* Image occupe toute la largeur de l'article */
+   max-width :150px; /* Largeur maximale de l'image */
+   height :auto; /* Hauteur automatique pour conserver le ratio */
+   margin-bottom :1vw; 
+}
+
+/* BUTTONS STYLES */
+.button {
+   display :inline-block; /* Affichage en bloc en ligne */
+   margin :0 auto ; /* Centre le bouton horizontalement */
+   padding :.97vw .69vw ; /* Padding interne du bouton */
+   background-color :white ; /* Couleur de fond blanche */
+   border-radius :.35vw ; /* Coins arrondis du bouton */
+   font-weight :bold ; /* Texte en gras */
+   text-decoration :none ; /* Pas de soulignement sur le texte du bouton */
+   text-align :center ; /* Centre le texte du bouton */
+   border :none ; /* Pas de bordure par défaut */
+   color :black ; /* Couleur du texte noir */
+   margin-bottom :1vw ; 
+}
+
+.buttonMainColor {
+   color :var(--main-color); /* Couleur principale pour le bouton */
+   border :.14vw solid var(--main-color); /* Bordure de couleur principale */
+}
+
+.buttonSecondColor {
+   color :var(--second-color); /* Couleur secondaire pour le bouton */
+   border :.14vw solid var(--second-color); /* Bordure de couleur secondaire */
+}
+
+.buttonRounded {
+   border-radius :2.71vw ; /* Coins arrondis plus prononcés pour ce bouton */
+}
+
+.buttonHighlight:hover {
+   font-weight :800 ; /* Texte plus gras au survol du bouton */
+   border-width :.21vw ; /* Augmente la largeur de la bordure au survol */
+}
+
+.sectionDownload .directionRow {
+   flex-direction :column ; /* Colonne pour l'alignement dans cette section */
+   align-items :center ; /* Centre les éléments horizontalement dans cette section */
+}
+
+/* MEDIA QUERIES */
+@media (max-width :992px) {
+   .container {
+       padding-left :5%; 
+       padding-right :5%; 
+   }
+   
+   .founders article {
+       width :calc(33.33% - 2.5vw); /* Ajuste la largeur des articles pour les écrans plus petits */
+       gap: 0.005vw; /* Gap réduit également dans cette media query */ 
+   }
+}
+
+@media (max-width :768px) {
+   .container {
+       padding-left :2.5%; 
+       padding-right :2.5%; 
+   }
+   
+   h1 {
+       font-size :8vw; 
+   }
+   
+   h2 {
+       font-size :5vw; 
+   }
+   
+   h3 {
+       font-size :3.5vw; 
+   }
+   
+   p {
+       font-size :2.5vw; 
+   }
+   
+   article, .founders article {
+       width :100%; /* Articles prennent toute la largeur sur petits écrans */
+       gap: 0.005vw; /* Gap réduit également dans cette media query mobile */ 
+   }
+   
+   .button {
+       width :100%; 
+       font-size :2.5vw; 
+       gap=0.005vw;/* Gap réduit également dans cette media query mobile */  
+    }
