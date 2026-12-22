@@ -128,6 +128,10 @@
   grid-column: 1 / -1;
 }
 
+.pb-gallery__grid--pair li:first-child {
+  grid-column: auto;
+}
+
 .pb-gallery__item {
   display: block;
   width: 100%;
@@ -216,6 +220,14 @@ body.pb-lightbox-open {
     grid-column: span 2;
   }
 
+  .pb-gallery__grid--pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pb-gallery__grid--pair li:first-child {
+    grid-column: auto;
+  }
+
   .pb-gallery__item img,
   .pb-gallery__grid li:first-child img {
     height: 210px;
@@ -234,7 +246,8 @@ body.pb-lightbox-open {
   }
 
   .pb-gallery__grid li,
-  .pb-gallery__grid li:first-child {
+  .pb-gallery__grid li:first-child,
+  .pb-gallery__grid--pair li:first-child {
     grid-column: auto;
     width: min(100%, 21rem);
   }

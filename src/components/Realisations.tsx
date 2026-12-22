@@ -75,7 +75,7 @@ const Realisations: React.FC = () => {
           démonstrations. Ces exemples montrent le type de site qui peut être réalisé.
         </p>
 
-        <div className="card-grid mb-5">
+        <div className="realisation-grid mb-5">
           {ITEMS.map((item) => (
             <article key={item.id} className="site-card site-card-media">
               <ResponsivePhoto

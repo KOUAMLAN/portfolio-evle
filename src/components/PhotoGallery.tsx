@@ -41,7 +41,7 @@ const PhotoGallery: React.FC<{ photos: PagePhoto[]; heading?: string; note?: str
         <div className="pb-gallery__inner">
           <h2 id="galerie-titre">{heading}</h2>
           <p>{note}</p>
-          <ul className="pb-gallery__grid">
+          <ul className={`pb-gallery__grid${photos.length === 2 ? " pb-gallery__grid--pair" : ""}`}>
             {photos.map((photo, index) => (
               <li key={photo.src}>
                 <button

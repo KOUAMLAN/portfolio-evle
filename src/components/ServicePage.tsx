@@ -28,6 +28,31 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <QuestionText text={page.intro} />
               </p>
             ) : null}
+            {page.offerPrice ? (
+              <section className="site-card mb-5">
+                <h2 className="text-xl font-heading font-bold text-secondary mb-2">
+                  {page.offerTitle || "Cette offre"}
+                </h2>
+                <p className="text-primary font-bold text-lg mb-3">{page.offerPrice}</p>
+                {page.delay ? <p className="text-gray-700 leading-relaxed mb-2">{page.delay}</p> : null}
+                {page.delivered ? <p className="text-gray-700 leading-relaxed mb-2">{page.delivered}</p> : null}
+                {page.extra ? <p className="text-gray-700 leading-relaxed">{page.extra}</p> : null}
+                <p className="mt-4">
+                  <a href="/tarifs" className="text-primary font-semibold underline">
+                    Voir le détail des tarifs
+                  </a>
+                </p>
+              </section>
+            ) : null}
+            <div className="site-card-actions mb-6">
+              <a
+                href="#devis"
+                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
+              >
+                Écrire le projet
+                <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
+              </a>
+            </div>
             {page.steps?.length ? (
               <section className="site-card mb-5">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
@@ -84,22 +109,6 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 )}
               </section>
             ))}
-            {page.offerPrice ? (
-              <section className="site-card mb-6">
-                <h2 className="text-xl font-heading font-bold text-secondary mb-2">
-                  {page.offerTitle || "Cette offre"}
-                </h2>
-                <p className="text-primary font-bold text-lg mb-3">{page.offerPrice}</p>
-                {page.delay ? <p className="text-gray-700 leading-relaxed mb-2">{page.delay}</p> : null}
-                {page.delivered ? <p className="text-gray-700 leading-relaxed mb-2">{page.delivered}</p> : null}
-                {page.extra ? <p className="text-gray-700 leading-relaxed">{page.extra}</p> : null}
-                <p className="mt-4">
-                  <a href="/tarifs" className="text-primary font-semibold underline">
-                    Voir le détail des tarifs
-                  </a>
-                </p>
-              </section>
-            ) : null}
             <div className="site-card-actions">
               <a
                 href="#devis"
