@@ -2,19 +2,32 @@ import React, { useState } from "react";
 import { PERSONAL_INFO } from "../personal";
 
 async function sendMail(subject: string, fields: Record<string, string>) {
-  const response = await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Accept: "application/json",
-    },
-    body: JSON.stringify({
-      _subject: subject,
-      _template: "table",
-      _captcha: "false",
-      ...fields,
-    }),
-  });
+  const controller = new AbortController();
+  const timeoutId = window.setTimeout(() => controller.abort(), 15000);
+  let response: Response;
+  try {
+    response = await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        _subject: subject,
+        _template: "table",
+        _captcha: "false",
+        ...fields,
+      }),
+      signal: controller.signal,
+    });
+  } catch (error) {
+    if (error instanceof DOMException && error.name === "AbortError") {
+      throw new Error("Le message n’a pas pu partir. Réessayez, ou écrivez à " + PERSONAL_INFO.email + ".");
+    }
+    throw error;
+  } finally {
+    window.clearTimeout(timeoutId);
+  }
   const data = (await response.json()) as { success?: string | boolean; message?: string };
   const ok = data.success === true || data.success === "true";
   if (!response.ok || !ok) {

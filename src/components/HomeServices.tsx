@@ -1,23 +1,27 @@
 import React from "react";
+import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 
 const CREATIONS = [
   {
     titre: "création de site internet",
     texte:
-      "Un premier site pour une activité qui n’en a pas encore : pages utiles, zone, puis un moyen d’appeler ou de demander un devis.",
+      "Le besoin de départ : une activité encore sans site doit être comprise dès la première visite. On commence par le métier, les services et la zone, puis le moyen d’être contacté.",
     href: "/creation",
+    lien: "Voir la création de site internet",
   },
   {
     titre: "création de site web",
     texte:
-      "Une lecture confortable sur ordinateur, tablette et téléphone, avec le contact accessible dès l’ouverture de la page.",
-    href: "/creation",
+      "Un site web peut aussi servir à vendre : fiches, catalogue, puis une demande de commande ou de devis. La lecture doit rester simple sur téléphone, jusqu’au dernier écran.",
+    href: "/ecommerce",
+    lien: "Voir la boutique en ligne",
   },
   {
     titre: "création de site vitrine",
     texte:
-      "Les informations essentielles restent visibles, sans catalogue ni paiement en ligne, pour encourager l’appel ou le devis.",
-    href: "/creation",
+      "L’offre vitrine commence à 500 €. Les tarifs séparent ce prix de départ, la boutique, la reprise et le diagnostic, pour savoir quoi demander avant le devis.",
+    href: "/tarifs",
+    lien: "Voir les tarifs du site vitrine",
   },
 ];
 
@@ -61,8 +65,9 @@ const HomeServices: React.FC = () => {
                   {bloc.titre}
                 </h2>
                 <p className="text-gray-700 leading-snug mb-2">{bloc.texte}</p>
-                <a href={bloc.href} className="text-primary font-semibold">
-                  Voir la création
+                <a href={bloc.href} className="inline-flex items-center justify-center text-primary font-semibold">
+                  {bloc.lien}
+                  <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
                 </a>
               </article>
             ))}
@@ -76,6 +81,7 @@ const HomeServices: React.FC = () => {
                 className="inline-flex items-center px-4 py-2 rounded-full border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
               >
                 {service.titre}
+                <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
               </a>
             ))}
           </div>

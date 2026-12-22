@@ -368,13 +368,6 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
         >
           Écrire pour un devis
         </motion.a>
-
-        <a
-          href={PERSONAL_INFO.phoneHref}
-          className="btn-anim btn-call inline-flex items-center justify-center px-8 py-4 bg-secondary text-white font-bold rounded-full text-lg"
-        >
-          Appeler
-        </a>
         </div>
         )}
 

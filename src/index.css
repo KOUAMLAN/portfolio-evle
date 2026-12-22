@@ -326,10 +326,19 @@ main ol{
 .site-card-photo{
   display:block;
   width:100%;
-  height:auto;
   aspect-ratio:16 / 9;
+  overflow:hidden;
+  background-color:#f3f4f6;
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+
+.site-card-photo img{
+  display:block;
+  width:100%;
+  height:100%;
   object-fit:cover;
-  background:#f3f4f6;
 }
 
 .site-card-actions{
@@ -449,6 +458,17 @@ main > section{
 .carte-realisation-lien{
   color:inherit;
   text-decoration:none;
+}
+
+.btn-arrow{
+  width:14px;
+  height:14px;
+  flex-shrink:0;
+  animation:btn-arrow-nudge 1.6s ease-in-out infinite;
+}
+@keyframes btn-arrow-nudge{
+  0%,100%{ transform:translateX(0); }
+  50%{ transform:translateX(3px); }
 }
 
 .btn-anim{
@@ -579,6 +599,7 @@ main > section{
   .hero-frame,
   .btn-call,
   .btn-call::after,
+  .btn-arrow,
   .btn-anim,
   .btn-anim:hover,
   .oc-card,

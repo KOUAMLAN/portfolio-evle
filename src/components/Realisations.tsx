@@ -1,6 +1,4 @@
 import React from "react";
-import { PERSONAL_INFO } from "../personal";
-import { QuestionText } from "../keepQuestionMark";
 import ResponsivePhoto from "./ResponsivePhoto";
 
 const DEMOS = [
@@ -47,20 +45,12 @@ const Realisations: React.FC = () => {
         >
           Réalisations
         </h2>
-        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
+        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
           Un site déjà livré, le site EVLE-Création, puis des démonstrations. Ces exemples montrent
           le type de site qui peut être réalisé pour votre activité.
         </p>
-        <div className="flex justify-center mb-6">
-          <a
-            href={PERSONAL_INFO.phoneHref}
-            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
-          >
-            Appeler
-          </a>
-        </div>
 
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-5 mb-8 items-start">
+        <div className="mb-8">
           <article className="site-card site-card-media">
             <ResponsivePhoto
               name="carte-nettoyage-reel"
@@ -90,12 +80,6 @@ const Realisations: React.FC = () => {
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
                 <a
-                  href={PERSONAL_INFO.phoneHref}
-                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
-                >
-                  Appeler
-                </a>
-                <a
                   href="#devis"
                   className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold max-w-full"
                 >
@@ -104,22 +88,6 @@ const Realisations: React.FC = () => {
               </div>
             </div>
           </article>
-
-          <aside className="site-card lg:sticky lg:top-28">
-            <p className="text-sm font-semibold text-primary mb-2">Parler du projet</p>
-            <h3 className="text-xl font-heading font-bold text-secondary mb-3">
-              Appeler pendant que vous regardez
-            </h3>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              <QuestionText text="Vous voulez le même type de site pour votre activité ? Appelez maintenant." />
-            </p>
-            <a
-              href={PERSONAL_INFO.phoneHref}
-              className="btn-anim btn-call inline-flex w-full items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
-            >
-              Appeler
-            </a>
-          </aside>
         </div>
 
         <article className="site-card site-card-media mb-8">
@@ -145,12 +113,6 @@ const Realisations: React.FC = () => {
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
                 <a href="/" className="text-primary font-semibold self-center">
                   Ouvrir le site EVLE-Création
-                </a>
-                <a
-                  href={PERSONAL_INFO.phoneHref}
-                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
-                >
-                  Appeler
                 </a>
               </div>
             </div>
@@ -188,25 +150,13 @@ const Realisations: React.FC = () => {
                   <a href={demo.href} className="text-primary font-semibold">
                     Ouvrir {demo.titre}
                   </a>
-                  <a
-                    href={PERSONAL_INFO.phoneHref}
-                    className="btn-anim btn-call inline-flex items-center justify-center px-4 py-2.5 rounded-full text-white bg-secondary font-semibold"
-                  >
-                    Appeler
-                  </a>
                 </div>
               </div>
             </article>
           ))}
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-          <a
-            href={PERSONAL_INFO.phoneHref}
-            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
-          >
-            Appeler
-          </a>
+        <div className="flex justify-center">
           <a
             href="/demos/index.html"
             className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"

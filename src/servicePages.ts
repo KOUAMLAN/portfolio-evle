@@ -579,7 +579,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Quelle est la différence entre une réalisation et une démonstration ?",
-        text: "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, utilisez le bouton Appeler.",
+        text: "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, utilisez le numéro en haut de page.",
       },
       {
         heading: "Comment vous contacter ?",

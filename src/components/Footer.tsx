@@ -33,10 +33,6 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
           
           <div className="text-center md:text-right space-y-2">
             <p className="text-slate-300 text-sm">
-              <a href={PERSONAL_INFO.phoneHref} className="hover:text-white font-semibold">
-                {PERSONAL_INFO.phone}
-              </a>
-              {" · "}
               <a href={`mailto:${PERSONAL_INFO.email}`} className="hover:text-white">
                 {PERSONAL_INFO.email}
               </a>

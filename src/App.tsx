@@ -2,7 +2,6 @@ import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Realisations from './components/Realisations';
-import CallBar from './components/CallBar';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
@@ -195,7 +194,6 @@ const App: React.FC = () => {
       <a href="#contenu" className="skip-link">
         Aller au contenu
       </a>
-      {page ? <CallBar /> : null}
       <Navbar />
       <CookieConsent />
       {page ? (

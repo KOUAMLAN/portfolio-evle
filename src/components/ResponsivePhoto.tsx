@@ -25,24 +25,28 @@ const ResponsivePhoto: React.FC<ResponsivePhotoProps> = ({
   const [useWebp, setUseWebp] = useState(true);
 
   return (
-    <img
-      src={src}
-      srcSet={useWebp ? webpSrcSet : undefined}
-      alt={alt}
+    <span
       className={className}
-      width={width}
-      height={height}
-      sizes={sizes}
-      loading={priority ? "eager" : "eager"}
-      decoding="async"
-      fetchPriority={priority ? "high" : "auto"}
-      onError={() => {
-        if (useWebp) {
-          setUseWebp(false);
-          setSrc(jpgSrc);
-        }
-      }}
-    />
+      style={{ backgroundImage: `url("${jpgSrc}")` }}
+    >
+      <img
+        src={src}
+        srcSet={useWebp ? webpSrcSet : undefined}
+        alt={alt}
+        width={width}
+        height={height}
+        sizes={sizes}
+        loading="eager"
+        decoding="async"
+        fetchPriority={priority ? "high" : "auto"}
+        onError={() => {
+          if (useWebp) {
+            setUseWebp(false);
+            setSrc(jpgSrc);
+          }
+        }}
+      />
+    </span>
   );
 };
 

@@ -86,13 +86,13 @@ function servicePages(): Plugin {
               (page.closingSections || [])
                 .map((section) =>
                   section.heading === "Parlons de votre projet"
-                    ? `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)} <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a> · <a href="tel:+33746196409">Appeler</a>.</p>`
+                    ? `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)} <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a>.</p>`
                     : `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)}</p>`
                 )
                 .join("")
             }${
               page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""}</p>` : ""
-            }<p><a href="tel:+33746196409">Appeler</a></p></main></div>`
+            }</main></div>`
           );
         const folder = path.resolve(rootDir, "dist", page.path.slice(1));
         fs.mkdirSync(folder, { recursive: true });

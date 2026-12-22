@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { photosForPath } from "../pagePhotos";
 import { QuestionText } from "../keepQuestionMark";
+import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Contact from "./Contact";
 import Footer from "./Footer";
 import PhotoGallery from "./PhotoGallery";
@@ -74,10 +75,6 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                     <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold underline">
                       williams@evle-dev.fr
                     </a>
-                    {" · "}
-                    <a href="tel:+33746196409" className="text-primary font-semibold underline">
-                      Appeler
-                    </a>
                     .
                   </p>
                 ) : (
@@ -109,12 +106,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
               >
                 Écrire le projet
-              </a>
-              <a
-                href="tel:+33746196409"
-                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
-              >
-                Appeler
+                <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
               </a>
             </div>
           </div>
