@@ -21,20 +21,60 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/creation",
     title: "Création de site internet | EVLE-Création",
     description:
-      "Création de site internet pour artisans, commerçants, TPE et formateurs. Site vitrine à partir de 500 €.",
+      "Création d’un site vitrine pour une TPE ou une PME : pages de l’activité, téléphone et formulaire. À partir de 500 €. Le délai dépend du devis et des contenus fournis.",
     heading: "Création de site internet",
     intro:
-      "EVLE-Création crée le site des TPE, PME, artisans, commerçants et formateurs. Cette page présente la création d’un site vitrine.",
+      "Cette page présente la création d’un site vitrine pour une petite entreprise qui doit expliquer son activité et recevoir des contacts. Ce n’est ni la page métier des artisans, ni la boutique en ligne.",
     offerTitle: "Site vitrine",
     offerPrice: "À partir de 500 €",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
     delivered: "Remis au client : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
-    extra: "Supplément possible : pages en plus, textes à rédiger, ou contenus non fournis.",
+    extra: "Supplément possible : pages en plus, textes à rédiger, photos professionnelles, boutique, ou contenus non fournis.",
     points: [
-      "Activité, services, zone et formulaire",
-      "Affichage soigné sur téléphone",
-      "Pages prévues pour être trouvées sur Google",
-      "Mise en ligne après validation",
+      "Pages de l’activité, des services et de la zone",
+      "Téléphone cliquable et formulaire de devis",
+      "Affichage ordinateur, tablette et smartphone",
+      "Mise en ligne après votre validation",
+    ],
+    sections: [
+      {
+        heading: "Besoin d’une petite entreprise",
+        text: "Une TPE a souvent besoin d’un site simple : qui elle est, ce qu’elle propose, où elle intervient, et comment la joindre. Le visiteur doit pouvoir appeler ou envoyer une demande sans chercher le numéro.",
+      },
+      {
+        heading: "Ce qui est inclus à partir de 500 €",
+        text: "Les pages convenues, le téléphone cliquable, le formulaire de devis, et un affichage lisible sur ordinateur, tablette et smartphone. La mise en ligne se fait après votre validation.",
+      },
+      {
+        heading: "Ce qui coûte en plus",
+        text: "Les pages supplémentaires, la rédaction des textes, les photos professionnelles, une boutique, la maintenance mensuelle et la publicité payante ne sont pas dans le prix de départ. Le devis indique le montant exact.",
+      },
+      {
+        heading: "Étapes jusqu’à la mise en ligne",
+        text: "D’abord un échange sur l’activité et les pages utiles. Ensuite la réception des textes, des photos et des accès. Puis la construction du site, la relecture et les corrections demandées. La mise en ligne a lieu après votre accord. Le délai dépend du devis et des éléments fournis.",
+      },
+      {
+        heading: "Exemples autorisés",
+        text: "Un site a été livré pour une entreprise de nettoyage : activité, services, zone, téléphone cliquable et formulaire de devis. L’adresse de ce site client n’est pas publiée. Le site EVLE-Création est le projet interne, ouvert au public, avec les services, les tarifs et le formulaire.",
+      },
+    ],
+    closingSections: [
+      {
+        heading: "Combien coûte un site vitrine ?",
+        text: "À partir de 500 €. Le devis fixe le montant selon les pages et les contenus fournis.",
+      },
+      {
+        heading: "Quand le site est-il mis en ligne ?",
+        text: "Après réception des textes, des photos et des accès, puis après votre validation. Le délai est écrit dans le devis.",
+      },
+      {
+        heading: "Une boutique est-elle comprise dans ce prix ?",
+        text: "Non. Un site vitrine n’inclut ni catalogue de vente ni paiement en ligne. Une boutique commence à partir de 1 200 €, sur la page e-commerce.",
+      },
+      {
+        heading: "Parlons de votre projet",
+        text: "Pour créer le site d’une petite entreprise, appelez EVLE-Création au 07 46 19 64 09, ou décrivez l’activité dans le formulaire de devis ci-dessous.",
+      },
     ],
   },
   {
@@ -115,10 +155,10 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/ecommerce",
     title: "création de site e-commerce | EVLE-Création",
     description:
-      "création de site e-commerce pour une TPE : boutique à partir de 1 200 €, fiches produits, téléphone et demande de commande. Le paiement en ligne n’est pas inclus sauf s’il figure au devis.",
+      "Boutique en ligne pour une TPE à partir de 1 200 € : fiches, parcours de commande ou de devis, gestion des produits. Le paiement en ligne n’est pas inclus sauf s’il figure au devis.",
     heading: "création de site e-commerce",
     intro:
-      "La création de site e-commerce met les produits ou les prestations devant le client, sur téléphone, jusqu’à la commande ou au devis. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+      "Cette page concerne la boutique : fiches produits ou prestations, parcours jusqu’à la commande ou au devis, et gestion du catalogue. Ce n’est pas un site vitrine.",
     image: "/image/accueil-ecommerce.jpg",
     imageAlt: "Commerçante préparant un colis de produits",
     offerTitle: "Boutique",
@@ -127,11 +167,58 @@ export const SERVICE_PAGES: ServicePage[] = [
     delivered: "Remis au client : le catalogue en ligne, les fiches convenues, le téléphone et la demande de commande ou de devis.",
     extra: "Supplément possible : fiches en plus, photos produits, stock avancé. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
     points: [
-      "Catalogue et fiches claires",
-      "Parcours mobile",
-      "Commande ou demande de devis",
-      "Paiement en ligne non inclus, sauf s’il figure au devis",
-      "Pages produits lisibles pour Google",
+      "Catalogue et fiches convenues dans le devis",
+      "Parcours lisible sur téléphone jusqu’à la demande",
+      "Téléphone visible pour conclure la vente",
+      "Paiement en ligne seulement s’il figure au devis",
+    ],
+    sections: [
+      {
+        heading: "Ce qui est inclus",
+        text: "À partir de 1 200 €, la boutique comprend le catalogue, les fiches convenues, une lecture claire sur téléphone, le téléphone visible, et une demande de commande ou de devis. Le nombre de fiches est fixé dans le devis.",
+      },
+      {
+        heading: "Parcours d’achat",
+        text: "Le visiteur ouvre une fiche, lit le produit ou la prestation, puis envoie une demande de commande ou de devis, ou appelle. Sans paiement en ligne, la vente se conclut ensuite par téléphone, e-mail ou devis.",
+      },
+      {
+        heading: "Paiements",
+        text: "Le paiement en ligne n’est pas inclus, sauf s’il figure au devis. Aucun moyen de paiement n’est ajouté sans cette mention écrite.",
+      },
+      {
+        heading: "Gestion des produits",
+        text: "Les fiches prévues au devis sont mises en ligne avec le nom, le descriptif et le prix ou la mention sur devis, selon ce que vous fournissez. Ajouter des fiches, des photos produits ou un stock avancé se chiffre à part. Une mise à jour plus tard du catalogue peut être demandée dans un devis de maintenance.",
+      },
+      {
+        heading: "Options de devis",
+        text: "Le devis peut prévoir une demande de commande, une demande de devis avant la vente, ou un paiement en ligne seulement s’il est écrit dans le devis. Le choix dépend de vos produits et de la façon dont vous voulez être contacté.",
+      },
+      {
+        heading: "Exemple de parcours",
+        text: "La démonstration Catalogue Habitat montre un visiteur qui filtre des fiches, compare deux choix, puis appelle. Ce n’est pas une boutique cliente livrée, et aucun paiement en ligne n’y est présenté comme inclus.",
+      },
+      {
+        heading: "Preuves déjà publiées",
+        text: "Aucun site de boutique cliente n’est publié ici. Le site client dont la livraison est présentée est celui d’une entreprise de nettoyage, sans adresse. Le site EVLE-Création est le projet interne. Aucun autre lien client n’est ajouté.",
+      },
+    ],
+    closingSections: [
+      {
+        heading: "Le client peut-il payer sur le site ?",
+        text: "Seulement si le paiement en ligne figure au devis. Sinon, la boutique sert à demander une commande ou un devis, puis à appeler.",
+      },
+      {
+        heading: "Combien de fiches sont incluses ?",
+        text: "Le nombre est fixé dans le devis. Les fiches en plus sont un supplément.",
+      },
+      {
+        heading: "Qui met à jour les produits ensuite ?",
+        text: "La mise en ligne initiale suit les fiches fournies. Les ajouts ou corrections après la mise en ligne se précisent dans un devis, ou dans la maintenance si vous la demandez.",
+      },
+      {
+        heading: "Parlons de votre projet",
+        text: "Pour une boutique, indiquez vos produits ou prestations, le nombre de fiches, et si vous voulez un paiement en ligne. Appelez le 07 46 19 64 09, ou écrivez dans le formulaire de devis ci-dessous.",
+      },
     ],
   },
   {
@@ -255,24 +342,63 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/creation-de-site-internet-pour-artisans",
     title: "Création de site internet pour artisans",
     description:
-      "Votre savoir-faire mérite d’être facile à trouver et à comprendre. EVLE-Création conçoit des sites adaptés au mobile et à tous les écrans, pour présenter votre activité et guider vos visiteurs vers une demande de devis ou un appel.",
+      "Site pour artisan : métier, ville, zone d’intervention, téléphone visible pendant le chantier, et demande de devis. Site vitrine à partir de 500 €.",
     heading: "Création de site internet pour artisans",
     intro:
-      "Votre savoir-faire doit être facile à trouver. EVLE-Création conçoit un site adapté au mobile, pour présenter l’activité et mener vers un appel ou un devis.",
+      "Un artisan est souvent appelé depuis un téléphone, parfois pendant un chantier. Le site doit dire le métier, la ville et la zone, puis laisser le numéro sous le pouce.",
     offerTitle: "Site vitrine artisan",
     offerPrice: "À partir de 500 €",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
-    delivered: "Remis au client : le site en ligne, les pages du métier, le téléphone cliquable et le formulaire.",
+    delivered: "Remis au client : le site en ligne, les pages du métier, le téléphone cliquable et le formulaire de devis.",
     extra: "Supplément possible : pages en plus, photos professionnelles, ou contenus non fournis.",
     points: [
-      "Métier, zone et téléphone visibles",
-      "Lecture claire sur téléphone",
-      "Demande de devis ou appel",
+      "Métier, ville et zone d’intervention",
+      "Urgence, rénovation ou entretien, selon vos prestations",
+      "Téléphone cliquable en haut de page",
+      "Formulaire pour décrire le besoin avant le devis",
     ],
     sections: [
       {
+        heading: "Besoins du métier",
+        text: "Le visiteur veut savoir si vous faites de l’urgence, de la rénovation ou de l’entretien, dans quelle zone, et comment décrire le problème avant d’appeler. Un site d’artisan sert d’abord à préparer cet appel.",
+      },
+      {
+        heading: "Ce que le site doit montrer",
+        text: "Le métier, la ville, les prestations, la zone d’intervention, et les photos du travail si vous les fournissez. Le téléphone reste cliquable en haut, sur ordinateur et sur mobile. Aucune photo de chantier n’est inventée.",
+      },
+      {
+        heading: "Étapes pour un site d’artisan",
+        text: "Vous listez les prestations et la zone. Vous envoyez, si vous les avez, des photos de chantiers déjà réalisés. Le site est relu sur téléphone, puis mis en ligne après votre accord. Le délai dépend du devis et de ces éléments.",
+      },
+      {
+        heading: "Ce qui est remis",
+        text: "Les pages du métier, le téléphone cliquable et le formulaire de devis. Le site vitrine artisan commence à partir de 500 €. Les pages en plus et les photos professionnelles se chiffrent à part.",
+      },
+      {
+        heading: "Exemple de parcours",
+        text: "La démonstration Artisan Rive montre un visiteur qui choisit urgence, rénovation ou entretien, voit le travail, puis appelle. Ce n’est pas un site client livré. Aucun site d’artisan client n’est publié ici avec une adresse.",
+      },
+      {
+        heading: "Preuves déjà publiées",
+        text: "Aucun site d’artisan client n’est publié ici. Le site client dont la livraison est présentée est celui d’une entreprise de nettoyage, sans adresse. Le site EVLE-Création est le projet interne. Aucun témoignage ni résultat d’appels n’est ajouté.",
+      },
+    ],
+    closingSections: [
+      {
+        heading: "Faut-il des photos de chantier ?",
+        text: "Elles aident, si vous les fournissez. Sinon le site présente le métier et la zone, sans photos inventées.",
+      },
+      {
+        heading: "Le site remplace-t-il l’appel ?",
+        text: "Non. Il aide le visiteur à comprendre le métier et la zone, puis à appeler ou à demander un devis.",
+      },
+      {
+        heading: "Intervenez-vous seulement près de chez vous ?",
+        text: "La zone d’intervention est écrite sur le site, selon ce que vous indiquez. Le visiteur doit la voir avant d’appeler.",
+      },
+      {
         heading: "Parlons de votre projet",
-        text: "Contactez EVLE-Création pour présenter votre activité d’artisan.",
+        text: "Pour un site d’artisan, indiquez le métier, la ville et la zone. Appelez EVLE-Création au 07 46 19 64 09, ou décrivez l’activité dans le formulaire de devis ci-dessous.",
       },
     ],
   },

@@ -4,19 +4,19 @@ const CREATIONS = [
   {
     titre: "création de site internet",
     texte:
-      "Un site clair pour présenter l’activité, les services et la zone, puis faciliter l’appel ou la demande de devis.",
+      "Un premier site pour une activité qui n’en a pas encore : pages utiles, zone, puis un moyen d’appeler ou de demander un devis.",
     href: "/creation",
   },
   {
     titre: "création de site web",
     texte:
-      "Un site lisible sur ordinateur, tablette et mobile, pensé pour les appels et les demandes de devis.",
+      "Une lecture confortable sur ordinateur, tablette et téléphone, avec le contact accessible dès l’ouverture de la page.",
     href: "/creation",
   },
   {
     titre: "création de site vitrine",
     texte:
-      "Les services et les informations essentielles restent visibles pour encourager l’appel ou le devis.",
+      "Les informations essentielles restent visibles, sans catalogue ni paiement en ligne, pour encourager l’appel ou le devis.",
     href: "/creation",
   },
 ];
@@ -53,7 +53,7 @@ const HomeServices: React.FC = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pr-16 sm:pr-6">
           <div className="grid md:grid-cols-3 gap-3 mb-4">
             {CREATIONS.map((bloc) => (
-              <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4 pr-16 sm:pr-4">
+              <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4 pr-16 sm:pr-4 text-center">
                 <h2
                   id={bloc.titre === "création de site internet" ? "creation-internet-title" : undefined}
                   className="text-lg font-heading font-bold text-secondary mb-1"
