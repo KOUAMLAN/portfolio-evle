@@ -27,7 +27,7 @@ export const REALISATIONS: Realisation[] = [
       "Formulaire de demande de devis",
       "Affichage ordinateur, tablette et smartphone",
     ],
-    image: "/image/carte-nettoyage-reel.jpg",
+    image: "/image/carte-nettoyage-reel.webp",
   },
   {
     id: "artisan",
@@ -47,7 +47,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/artisan/index.html",
     demoLabel: "Voir un exemple de site artisan",
-    image: "/image/carte-artisan-reel.jpg",
+    image: "/image/carte-artisan-reel.webp",
   },
   {
     id: "commerce",
@@ -67,7 +67,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/commercant/index.html",
     demoLabel: "Voir un exemple de site commerçant",
-    image: "/image/carte-commercant-reel.jpg",
+    image: "/image/carte-commercant-reel.webp",
   },
   {
     id: "restaurant",
@@ -145,7 +145,7 @@ export const REALISATIONS: Realisation[] = [
     ],
     demoHref: "/demos/metiers/catalogue/index.html",
     demoLabel: "Voir un exemple de catalogue",
-    image: "/image/carte-catalogue-reel.jpg",
+    image: "/image/carte-catalogue-reel.webp",
   },
   {
     id: "reprise",

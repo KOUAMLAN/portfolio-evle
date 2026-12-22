@@ -57,7 +57,7 @@ function servicePages(): Plugin {
             /<link rel="canonical" href="[^"]*"\s*\/?>/,
             `<link rel="canonical" href="https://evle-dev.fr${page.path}/" />`
           )
-          .replace(/<link rel="preload" as="image" href="\/image\/hero-lcp\.jpg\?v=\d+" fetchpriority="high" \/>\s*/, "")
+          .replace(/<link\s+rel="preload"\s+as="image"[\s\S]*?\/>\s*/, "")
           .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "")
           .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
           .replace(
@@ -118,6 +118,6 @@ export default defineConfig({
   // Build production (inchangé ✅)
   build: {
     outDir: "dist",
-    sourcemap: true
+    sourcemap: false
   }
 });

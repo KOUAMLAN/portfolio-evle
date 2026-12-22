@@ -14,10 +14,13 @@ const Hero: React.FC = () => {
     if (!(img instanceof HTMLImageElement)) {
       const created = document.createElement("img");
       created.id = "lcp-hero";
-      created.src = "/image/hero-lcp.jpg?v=6";
+      created.src = "/image/hero-lcp-800.webp";
+      created.srcset = "/image/hero-lcp-480.webp 480w, /image/hero-lcp-800.webp 800w, /image/hero-lcp-1024.webp 1024w";
+      created.sizes = "(min-width: 1024px) 32rem, (min-width: 640px) 28rem, min(22rem, 90vw)";
       created.alt = "Artisan dans son atelier, au téléphone avec un client";
       created.width = 800;
       created.height = 450;
+      created.fetchPriority = "high";
       img = created;
     }
     img.className =

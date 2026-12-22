@@ -142,7 +142,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     heading: "site internet artisan",
     intro:
       "Un site internet artisan sert à être trouvé, puis appelé. Le visiteur voit le métier, la ville, les prestations et la zone, puis appelle ou demande un devis. Le site vitrine est à partir de 500 €.",
-    image: "/image/carte-artisan-reel.jpg",
+    image: "/image/carte-artisan-reel.webp",
     imageAlt: "Plombier en intervention sous un évier",
     offerTitle: "Site vitrine artisan",
     offerPrice: "À partir de 500 €",
@@ -289,7 +289,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
     delivered: "Remis au client : le site en ligne, les pages du commerce, le téléphone cliquable et le formulaire.",
     extra: "Supplément possible : catalogue, pages en plus, photos professionnelles, ou contenus non fournis.",
-    image: "/image/carte-commercant-reel.jpg",
+    image: "/image/carte-commercant-reel.webp",
     imageAlt: "Comptoir d’une imprimerie",
     points: [
       "Présentation du commerce, des produits ou des prestations",

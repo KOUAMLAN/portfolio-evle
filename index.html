@@ -7,7 +7,7 @@
       content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://tagmanager.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.g.doubleclick.net; connect-src 'self' https://formsubmit.co https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com https://*.g.doubleclick.net; frame-src https://www.googletagmanager.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co"
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="/consent.js"></script>
+    <script src="/consent.js" defer></script>
 
     <title>EVLE-Création | création de site internet, création de site web, création de site vitrine</title>
     <meta name="description" content="EVLE-Création : création de site internet, création de site web et création de site vitrine pour plus d’appels et de devis. Appelez le 07 46 19 64 09." />
@@ -35,7 +35,15 @@
     </script>
 
     <link rel="icon" type="image/png" href="/image/Logo.png" />
-    <link rel="preload" as="image" href="/image/hero-lcp.jpg?v=6" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/image/hero-lcp-480.webp"
+      imagesrcset="/image/hero-lcp-480.webp 480w, /image/hero-lcp-800.webp 800w, /image/hero-lcp-1024.webp 1024w"
+      imagesizes="(min-width: 1024px) 32rem, (min-width: 640px) 28rem, min(22rem, 90vw)"
+      fetchpriority="high"
+    />
     <style>
       #lcp-hero.lcp-pending {
         position: absolute;
@@ -141,7 +149,9 @@
     <img
       id="lcp-hero"
       class="lcp-pending"
-      src="/image/hero-lcp.jpg?v=6"
+      src="/image/hero-lcp-800.webp"
+      srcset="/image/hero-lcp-480.webp 480w, /image/hero-lcp-800.webp 800w, /image/hero-lcp-1024.webp 1024w"
+      sizes="(min-width: 1024px) 32rem, (min-width: 640px) 28rem, min(22rem, 90vw)"
       alt="Artisan dans son atelier, au téléphone avec un client"
       width="800"
       height="450"

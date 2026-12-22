@@ -5,7 +5,7 @@ export type PagePhoto = {
 
 const PHOTO = {
   hero: {
-    src: "/image/hero-lcp.jpg",
+    src: "/image/hero-lcp.webp",
     alt: "Artisan dans son atelier, au téléphone avec un client",
   },
   siteInternet: {
@@ -37,11 +37,11 @@ const PHOTO = {
     alt: "Commerçante remettant un document à un client au comptoir",
   },
   artisan: {
-    src: "/image/carte-artisan-reel.jpg",
+    src: "/image/carte-artisan-reel.webp",
     alt: "Plombier en intervention sous un évier",
   },
   commercant: {
-    src: "/image/carte-commercant-reel.jpg",
+    src: "/image/carte-commercant-reel.webp",
     alt: "Commerçante remettant un document à un client",
   },
   formateur: {
@@ -53,7 +53,7 @@ const PHOTO = {
     alt: "Commerçante regardant son téléphone au comptoir",
   },
   catalogue: {
-    src: "/image/carte-catalogue-reel.jpg",
+    src: "/image/carte-catalogue-reel.webp",
     alt: "Pièce de vie claire avec canapé et table en bois",
   },
   photographe: {
@@ -61,7 +61,7 @@ const PHOTO = {
     alt: "Photographe regardant l’écran de son appareil",
   },
   realisationEvle: {
-    src: "/image/realisation-evle.jpg",
+    src: "/image/realisation-evle.webp",
     alt: "Capture de l’accueil du site EVLE-Création",
   },
 } as const;

@@ -1,6 +1,6 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { PERSONAL_INFO } from "../personal";
-import { playSiteMotion } from "../motion";
+import ResponsivePhoto from "./ResponsivePhoto";
 
 const DEMOS = [
   {
@@ -9,7 +9,7 @@ const DEMOS = [
     metier: "Artisan",
     texte: "Exemple de site : le visiteur dit son besoin, voit le travail, puis appelle ou prépare un devis.",
     href: "/demos/metiers/artisan/index.html",
-    image: "/image/carte-artisan-reel.jpg",
+    image: "carte-artisan-reel",
     imageAlt: "Plombier en intervention sous un évier",
   },
   {
@@ -18,7 +18,7 @@ const DEMOS = [
     metier: "Commerçant",
     texte: "Exemple de site : le client configure l’impression, puis appelle pour le devis.",
     href: "/demos/metiers/commercant/index.html",
-    image: "/image/carte-commercant-reel.jpg",
+    image: "carte-commercant-reel",
     imageAlt: "Comptoir d’une imprimerie",
   },
   {
@@ -27,19 +27,12 @@ const DEMOS = [
     metier: "Catalogue",
     texte: "Exemple de site : le visiteur filtre les fiches, compare deux choix, puis appelle.",
     href: "/demos/metiers/catalogue/index.html",
-    image: "/image/carte-catalogue-reel.jpg",
+    image: "carte-catalogue-reel",
     imageAlt: "Intérieur meublé présenté au catalogue",
   },
 ];
 
 const Realisations: React.FC = () => {
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      playSiteMotion();
-    }, 60);
-    return () => window.clearTimeout(timer);
-  }, []);
-
   return (
     <section
       id="realisations"
@@ -68,10 +61,14 @@ const Realisations: React.FC = () => {
 
         <div className="grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-5 mb-8 items-start">
           <article className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
-            <img
-              src="/image/carte-nettoyage-reel.jpg"
+            <ResponsivePhoto
+              name="carte-nettoyage-reel"
               alt="Professionnelle du nettoyage essuyant une table"
               className="w-full h-36 sm:h-auto sm:aspect-[16/9] object-cover"
+              sizes="(min-width: 1024px) 42rem, calc(100vw - 2rem)"
+              width={800}
+              height={450}
+              priority
             />
             <div className="p-5">
               <p className="text-sm font-semibold text-primary mb-1">Site livré</p>
@@ -126,10 +123,13 @@ const Realisations: React.FC = () => {
 
         <article className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm mb-8">
           <div className="grid md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)]">
-            <img
-              src="/image/realisation-evle.jpg"
+            <ResponsivePhoto
+              name="realisation-evle"
               alt="Capture de l’accueil du site EVLE-Création"
               className="w-full h-36 md:h-full object-cover"
+              sizes="(min-width: 768px) 18rem, calc(100vw - 2rem)"
+              width={800}
+              height={450}
             />
             <div className="p-5">
               <p className="text-sm font-semibold text-primary mb-1">Projet interne</p>
@@ -169,10 +169,13 @@ const Realisations: React.FC = () => {
         <div className="grid md:grid-cols-3 gap-4 mb-5">
           {DEMOS.map((demo) => (
             <article key={demo.id} className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
-              <img
-                src={demo.image}
+              <ResponsivePhoto
+                name={demo.image}
                 alt={demo.imageAlt}
                 className="w-full h-32 object-cover"
+                sizes="(min-width: 768px) 20rem, calc(100vw - 2rem)"
+                width={800}
+                height={450}
               />
               <div className="p-4">
                 <p className="text-sm font-semibold text-primary mb-1">Démonstration · {demo.metier}</p>

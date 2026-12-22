@@ -2,11 +2,9 @@ import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Realisations from './components/Realisations';
-import ProjetsDouze from './components/ProjetsDouze';
 import CallBar from './components/CallBar';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
-import { playSiteMotion } from './motion';
 
 const HomeServices = lazy(() => import('./components/HomeServices'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
@@ -170,10 +168,25 @@ const App: React.FC = () => {
   }, [foldStep, page]);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      playSiteMotion();
-    }, 80);
-    return () => window.clearTimeout(timer);
+    let cancelled = false;
+    let idleId = 0;
+    let timeoutId = 0;
+    const startMotion = () => {
+      import("./motion").then((mod) => {
+        if (!cancelled) mod.playSiteMotion();
+      });
+    };
+    const schedule = () => {
+      timeoutId = window.setTimeout(startMotion, 200);
+    };
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", schedule, { once: true });
+    return () => {
+      cancelled = true;
+      window.removeEventListener("load", schedule);
+      if (idleId) window.cancelIdleCallback(idleId);
+      if (timeoutId) window.clearTimeout(timeoutId);
+    };
   }, [foldStep, page]);
 
   return (
@@ -204,7 +217,6 @@ const App: React.FC = () => {
               <Realisations />
               <HomeServices />
               <Contact showDiagnostic={false} showCallback={false} />
-              <ProjetsDouze />
               <Footer />
               <AIChat />
             </Suspense>

@@ -10,24 +10,58 @@ const CookieConsent: React.FC = () => {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const consent = (window as ConsentApi).evleReadAnalyticsConsent?.() ?? null;
-    if (consent !== "granted" && consent !== "denied") setVisible(true);
+    const readConsent = () => {
+      const fromApi = (window as ConsentApi).evleReadAnalyticsConsent?.();
+      if (fromApi === "granted" || fromApi === "denied") return fromApi;
+      try {
+        return localStorage.getItem("evle-analytics-consent");
+      } catch {
+        return null;
+      }
+    };
+
+    const syncBanner = () => {
+      const consent = readConsent();
+      setVisible(consent !== "granted" && consent !== "denied");
+    };
+
+    syncBanner();
+    const retryId = window.setTimeout(syncBanner, 0);
 
     const open = () => setVisible(true);
     window.addEventListener("evle-open-consent", open);
-    return () => window.removeEventListener("evle-open-consent", open);
+    return () => {
+      window.clearTimeout(retryId);
+      window.removeEventListener("evle-open-consent", open);
+    };
   }, []);
 
   if (!visible) return null;
 
   const accept = () => {
-    (window as ConsentApi).evleGrantAnalyticsConsent?.();
-    setVisible(false);
+    const grant = (window as ConsentApi).evleGrantAnalyticsConsent;
+    if (grant) {
+      grant();
+      setVisible(false);
+      return;
+    }
+    window.setTimeout(() => {
+      (window as ConsentApi).evleGrantAnalyticsConsent?.();
+      setVisible(false);
+    }, 50);
   };
 
   const refuse = () => {
-    (window as ConsentApi).evleDenyAnalyticsConsent?.();
-    setVisible(false);
+    const deny = (window as ConsentApi).evleDenyAnalyticsConsent;
+    if (deny) {
+      deny();
+      setVisible(false);
+      return;
+    }
+    window.setTimeout(() => {
+      (window as ConsentApi).evleDenyAnalyticsConsent?.();
+      setVisible(false);
+    }, 50);
   };
 
   return (
