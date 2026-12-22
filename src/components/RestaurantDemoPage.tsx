@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { PERSONAL_INFO } from "../personal";
+import { QuestionText } from "../keepQuestionMark";
 import Footer from "./Footer";
 import "../platsAfricains.css";
 
@@ -468,8 +469,9 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             <section className="pa-section pa-reveal" id="proposer" aria-labelledby="proposer-titre">
               <h2 id="proposer-titre">Proposez le prochain plat</h2>
               <p>
-                Un plat africain vous manque ? Écrivez-le ici, ou appelez le {TEL_LABEL}. La proposition
-                part vers {EMAIL}.
+                <QuestionText
+                  text={`Un plat africain vous manque ? Écrivez-le ici, ou appelez le ${TEL_LABEL}. La proposition part vers ${EMAIL}.`}
+                />
               </p>
               <div className="pa-card">
                 <form

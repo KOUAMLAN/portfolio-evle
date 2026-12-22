@@ -1,5 +1,6 @@
 import React from "react";
 import { PERSONAL_INFO } from "../personal";
+import { QuestionText } from "../keepQuestionMark";
 import ResponsivePhoto from "./ResponsivePhoto";
 
 const DEMOS = [
@@ -110,7 +111,7 @@ const Realisations: React.FC = () => {
               Appeler pendant que vous regardez
             </h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              Vous voulez le même type de site pour votre activité ? Appelez maintenant.
+              <QuestionText text="Vous voulez le même type de site pour votre activité ? Appelez maintenant." />
             </p>
             <a
               href={PERSONAL_INFO.phoneHref}

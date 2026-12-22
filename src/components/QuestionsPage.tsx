@@ -1,4 +1,5 @@
 import React, { useEffect } from "react";
+import { QuestionText } from "../keepQuestionMark";
 import Contact from "./Contact";
 import Footer from "./Footer";
 
@@ -61,8 +62,12 @@ const QuestionsPage: React.FC = () => {
             <div className="space-y-8">
               {QUESTIONS.map((item) => (
                 <section key={item.question}>
-                  <h2 className="text-2xl font-heading font-bold text-secondary mb-3">{item.question}</h2>
-                  <p className="text-gray-600 leading-8">{item.reponse}</p>
+                  <h2 className="text-2xl font-heading font-bold text-secondary mb-3">
+                    <QuestionText text={item.question} />
+                  </h2>
+                  <p className="text-gray-600 leading-8">
+                    <QuestionText text={item.reponse} />
+                  </p>
                 </section>
               ))}
             </div>

@@ -5,6 +5,10 @@ import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { SERVICE_PAGES } from "./src/servicePages";
 
+function keepQuestionHtml(value: string) {
+  return value.replace(/(\S+) \?/g, '<span class="keep-question-mark">$1&nbsp;?</span>');
+}
+
 function servicePages(): Plugin {
   return {
     name: "service-pages",
@@ -66,18 +70,18 @@ function servicePages(): Plugin {
               page.path === "/creation-de-site-internet-pour-commercants"
                 ? ""
                 : `<p><a href="/">Retour à l’accueil</a></p>`
-            }<h1>${page.heading}</h1>${
-              page.intro ? `<p>${page.intro}</p>` : ""
+            }<h1>${keepQuestionHtml(page.heading)}</h1>${
+              page.intro ? `<p>${keepQuestionHtml(page.intro)}</p>` : ""
             }${
               (page.sections || [])
-                .map((section) => `<h2>${section.heading}</h2><p>${section.text}</p>`)
+                .map((section) => `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)}</p>`)
                 .join("")
-            }${page.points.length ? `<ul>${page.points.map((point) => `<li>${point}</li>`).join("")}</ul>` : ""}${
+            }${page.points.length ? `<ul>${page.points.map((point) => `<li>${keepQuestionHtml(point)}</li>`).join("")}</ul>` : ""}${
               (page.closingSections || [])
                 .map((section) =>
                   section.heading === "Parlons de votre projet"
-                    ? `<h2>${section.heading}</h2><p>${section.text} <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a> · <a href="tel:+33746196409">07 46 19 64 09</a>.</p>`
-                    : `<h2>${section.heading}</h2><p>${section.text}</p>`
+                    ? `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)} <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a> · <a href="tel:+33746196409">07 46 19 64 09</a>.</p>`
+                    : `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)}</p>`
                 )
                 .join("")
             }${

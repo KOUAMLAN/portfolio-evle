@@ -290,6 +290,10 @@ h1,h2,h3,h4,h5,h6{
   font-family:'Poppins',sans-serif;
 }
 
+.keep-question-mark{
+  white-space:nowrap;
+}
+
 @keyframes oc-rise{
   from{ transform:translateY(10px); }
   to{ transform:none; }

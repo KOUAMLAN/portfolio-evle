@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { photosForPath } from "../pagePhotos";
+import { QuestionText } from "../keepQuestionMark";
 import Contact from "./Contact";
 import Footer from "./Footer";
 import PhotoGallery from "./PhotoGallery";
@@ -17,17 +18,21 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
           <div className="max-w-3xl mx-auto">
             <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
             <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-4 leading-tight">
-              {page.heading}
+              <QuestionText text={page.heading} />
             </h1>
             {page.intro ? (
-              <p className="text-lg text-gray-600 leading-8 mb-8">{page.intro}</p>
+              <p className="text-lg text-gray-600 leading-8 mb-8">
+                <QuestionText text={page.intro} />
+              </p>
             ) : null}
             {page.sections?.map((section) => (
               <section key={section.heading} className="mb-8">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
-                  {section.heading}
+                  <QuestionText text={section.heading} />
                 </h2>
-                <p className="text-gray-600 leading-7">{section.text}</p>
+                <p className="text-gray-600 leading-7">
+                  <QuestionText text={section.text} />
+                </p>
               </section>
             ))}
             {page.points.length ? (
@@ -35,7 +40,9 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 {page.points.map((point) => (
                   <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
                     <span className="text-primary" aria-hidden="true">•</span>
-                    <span>{point}</span>
+                    <span>
+                      <QuestionText text={point} />
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -43,11 +50,11 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             {page.closingSections?.map((section) => (
               <section key={section.heading} className="mb-8">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
-                  {section.heading}
+                  <QuestionText text={section.heading} />
                 </h2>
                 {section.heading === "Parlons de votre projet" ? (
                   <p className="text-gray-600 leading-8">
-                    {section.text}{" "}
+                    <QuestionText text={section.text} />{" "}
                     <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold underline">
                       williams@evle-dev.fr
                     </a>
@@ -58,7 +65,9 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                     .
                   </p>
                 ) : (
-                  <p className="text-gray-600 leading-8">{section.text}</p>
+                  <p className="text-gray-600 leading-8">
+                    <QuestionText text={section.text} />
+                  </p>
                 )}
               </section>
             ))}

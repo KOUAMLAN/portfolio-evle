@@ -7,6 +7,7 @@ import User from 'lucide-react/dist/esm/icons/user';
 import Bot from 'lucide-react/dist/esm/icons/bot';
 import { motion, AnimatePresence } from 'framer-motion';
 import { sendMessageToGemini } from '../services/geminiService';
+import { QuestionText } from '../keepQuestionMark';
 
 interface Message {
   id: string;
@@ -139,7 +140,7 @@ const AIChat: React.FC = () => {
                           {msg.role === 'user' ? <User size={10} /> : <Bot size={10} />}
                           <span>{msg.role === 'user' ? 'Vous' : 'IA'}</span>
                         </div>
-                        <p>{msg.text}</p>
+                        <p><QuestionText text={msg.text} /></p>
                       </div>
                     </div>
                   ))}
