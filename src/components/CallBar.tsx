@@ -24,7 +24,7 @@ const CallBar: React.FC = () => {
     <div className="appel-barre" role="region" aria-label="Appel direct">
       {label ? <p className="appel-barre-source">{label}</p> : null}
       <a href={PERSONAL_INFO.phoneHref} className="appel-barre-lien btn-call">
-        Appel direct {PERSONAL_INFO.phone}
+        Appeler
       </a>
     </div>
   );

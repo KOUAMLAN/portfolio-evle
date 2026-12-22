@@ -231,7 +231,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
       >
         <h3 className="text-xl font-heading font-bold mb-2">Appeler</h3>
         <p className="text-sm text-white mb-6">
-          Appelez le <a href={PERSONAL_INFO.phoneHref} className="underline font-semibold">{PERSONAL_INFO.phone}</a>.
+          <a href={PERSONAL_INFO.phoneHref} className="underline font-semibold">Appelez</a>.
           Ou laissez le numéro sur lequel vous voulez être rappelé.
         </p>
         <div className="grid gap-4">

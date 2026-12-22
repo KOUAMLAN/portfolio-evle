@@ -83,7 +83,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Parlons de votre projet",
-        text: "Pour créer le site d’une petite entreprise, appelez EVLE-Création au 07 46 19 64 09, ou décrivez l’activité dans le formulaire de devis ci-dessous.",
+        text: "Pour créer le site d’une petite entreprise, appelez EVLE-Création, ou décrivez l’activité dans le formulaire de devis ci-dessous.",
       },
     ],
   },
@@ -115,7 +115,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     closingSections: [
       {
         heading: "Parlons de votre projet",
-        text: "Pour faire relire un site qui n’apporte plus d’appels, appelez EVLE-Création au 07 46 19 64 09, ou décrivez le site dans le formulaire de devis ci-dessous. Indiquez l’adresse du site et, si vous les avez, les accès disponibles.",
+        text: "Pour faire relire un site qui n’apporte plus d’appels, appelez EVLE-Création, ou décrivez le site dans le formulaire de devis ci-dessous. Indiquez l’adresse du site et, si vous les avez, les accès disponibles.",
       },
     ],
   },
@@ -228,7 +228,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Parlons de votre projet",
-        text: "Pour une boutique, indiquez vos produits ou prestations, le nombre de fiches, et si vous voulez un paiement en ligne. Appelez le 07 46 19 64 09, ou écrivez dans le formulaire de devis ci-dessous.",
+        text: "Pour une boutique, indiquez vos produits ou prestations, le nombre de fiches, et si vous voulez un paiement en ligne. Appelez, ou écrivez dans le formulaire de devis ci-dessous.",
       },
     ],
   },
@@ -417,7 +417,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Parlons de votre projet",
-        text: "Pour un site d’artisan, indiquez le métier, la ville et la zone. Appelez EVLE-Création au 07 46 19 64 09, ou décrivez l’activité dans le formulaire de devis ci-dessous.",
+        text: "Pour un site d’artisan, indiquez le métier, la ville et la zone. Appelez EVLE-Création, ou décrivez l’activité dans le formulaire de devis ci-dessous.",
       },
     ],
   },
@@ -457,7 +457,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/creation-de-site-internet-pour-commercants",
     title: "Démonstration d’une page de commande | EVLE-Création",
     description:
-      "Démonstration d’une page de commande de plats dans la Nièvre. Cette page n’est pas l’offre de création de site internet pour commerçants. Commande au 07 46 19 64 09 ou par e-mail.",
+      "Démonstration d’une page de commande de plats dans la Nièvre. Cette page n’est pas l’offre de création de site internet pour commerçants. Commande par téléphone ou par e-mail.",
     heading: "Démonstration d’une page de commande",
     intro:
       "Cette page montre un parcours de commande de plats dans la Nièvre. Elle n’est pas l’offre commerciale « création de site internet pour commerçants ». Aucun nom de restaurant, aucune adresse de rue, aucun plat nommé et aucun prix ne sont publiés ici.",
@@ -465,7 +465,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Démonstration d’une page de commande, distincte de l’offre commerçants",
       "Plats indiqués par le visiteur, sans carte inventée",
       "Retrait ou livraison dans la Nièvre",
-      "Commande par formulaire, téléphone 07 46 19 64 09 ou e-mail williams@evle-dev.fr",
+      "Commande par formulaire, téléphone ou e-mail williams@evle-dev.fr",
     ],
     sections: [
       {
@@ -474,7 +474,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Comment commander dans cette démonstration",
-        text: "Indiquez les plats et les quantités, choisissez la date, puis le retrait ou la livraison dans la Nièvre. Envoyez la commande par le formulaire, ou appelez le 07 46 19 64 09.",
+        text: "Indiquez les plats et les quantités, choisissez la date, puis le retrait ou la livraison dans la Nièvre. Envoyez la commande par le formulaire, ou appelez.",
       },
       {
         heading: "Retrait et livraison",
@@ -482,17 +482,17 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Proposez le prochain plat",
-        text: "Vous pouvez proposer un plat par le formulaire de la page, par téléphone au 07 46 19 64 09, ou par e-mail à williams@evle-dev.fr.",
+        text: "Vous pouvez proposer un plat par le formulaire de la page, par téléphone, ou par e-mail à williams@evle-dev.fr.",
       },
       {
         heading: "Commander ou appeler",
-        text: "Pour commander, appelez le 07 46 19 64 09 ou écrivez à williams@evle-dev.fr.",
+        text: "Pour commander, appelez ou écrivez à williams@evle-dev.fr.",
       },
     ],
     closingSections: [
       {
         heading: "Passer commande",
-        text: "Dans cette démonstration, commandez au 07 46 19 64 09 ou à williams@evle-dev.fr.",
+        text: "Dans cette démonstration, commandez par téléphone ou à williams@evle-dev.fr.",
       },
     ],
   },
@@ -579,7 +579,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Quelle est la différence entre une réalisation et une démonstration ?",
-        text: "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, appelez le 07 46 19 64 09.",
+        text: "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, utilisez le bouton Appeler.",
       },
       {
         heading: "Comment vous contacter ?",

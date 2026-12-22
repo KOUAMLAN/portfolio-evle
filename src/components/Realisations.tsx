@@ -56,7 +56,7 @@ const Realisations: React.FC = () => {
             href={PERSONAL_INFO.phoneHref}
             className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
           >
-            Appeler le {PERSONAL_INFO.phone}
+            Appeler
           </a>
         </div>
 
@@ -93,7 +93,7 @@ const Realisations: React.FC = () => {
                   href={PERSONAL_INFO.phoneHref}
                   className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
                 >
-                  Appeler le {PERSONAL_INFO.phone}
+                  Appeler
                 </a>
                 <a
                   href="#devis"
@@ -117,7 +117,7 @@ const Realisations: React.FC = () => {
               href={PERSONAL_INFO.phoneHref}
               className="btn-anim btn-call inline-flex w-full items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
             >
-              {PERSONAL_INFO.phone}
+              Appeler
             </a>
           </aside>
         </div>
@@ -150,7 +150,7 @@ const Realisations: React.FC = () => {
                   href={PERSONAL_INFO.phoneHref}
                   className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
                 >
-                  Appeler le {PERSONAL_INFO.phone}
+                  Appeler
                 </a>
               </div>
             </div>
@@ -192,7 +192,7 @@ const Realisations: React.FC = () => {
                     href={PERSONAL_INFO.phoneHref}
                     className="btn-anim btn-call inline-flex items-center justify-center px-4 py-2.5 rounded-full text-white bg-secondary font-semibold"
                   >
-                    Appeler le {PERSONAL_INFO.phone}
+                    Appeler
                   </a>
                 </div>
               </div>
@@ -205,7 +205,7 @@ const Realisations: React.FC = () => {
             href={PERSONAL_INFO.phoneHref}
             className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
           >
-            Appeler le {PERSONAL_INFO.phone}
+            Appeler
           </a>
           <a
             href="/demos/index.html"

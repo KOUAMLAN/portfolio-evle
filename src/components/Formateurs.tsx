@@ -45,7 +45,7 @@ const Formateurs: React.FC = () => {
             href={PERSONAL_INFO.phoneHref}
             className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
           >
-            Appeler le {PERSONAL_INFO.phone}
+            Appeler
           </a>
         </div>
       </div>

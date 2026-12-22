@@ -6,7 +6,6 @@ import Footer from "./Footer";
 import "../platsAfricains.css";
 
 const TEL_HREF = PERSONAL_INFO.phoneHref;
-const TEL_LABEL = PERSONAL_INFO.phone;
 const EMAIL = PERSONAL_INFO.email;
 
 const EXAMPLE_PHOTOS = [
@@ -161,7 +160,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                   Passer commande
                 </a>
                 <a className="pa-btn-call" href={TEL_HREF}>
-                  Appeler {TEL_LABEL}
+                  Appeler
                 </a>
               </div>
             </div>
@@ -281,8 +280,8 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             <section className="pa-section pa-reveal" id="commander" aria-labelledby="form-titre">
               <h2 id="form-titre">Passer commande</h2>
               <p>
-                Écrivez votre commande ci-dessous. Elle part vers {EMAIL}. Vous pouvez aussi appeler le{" "}
-                <a href={TEL_HREF}>{TEL_LABEL}</a>.
+                Écrivez votre commande ci-dessous. Elle part vers {EMAIL}. Vous pouvez aussi{" "}
+                <a href={TEL_HREF}>appeler</a>.
               </p>
               <div className="pa-card">
                 <form
@@ -454,12 +453,12 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                   </button>
                   {orderSent ? (
                     <p className="pa-ok" role="status">
-                      Votre commande est partie vers {EMAIL}. Vous pouvez aussi appeler le {TEL_LABEL}.
+                      Votre commande est partie vers {EMAIL}. Vous pouvez aussi appeler.
                     </p>
                   ) : null}
                   {orderSendError ? (
                     <p className="pa-error" role="alert">
-                      {orderSendError} Appelez le {TEL_LABEL}.
+                      {orderSendError} Appelez.
                     </p>
                   ) : null}
                 </form>
@@ -470,7 +469,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               <h2 id="proposer-titre">Proposez le prochain plat</h2>
               <p>
                 <QuestionText
-                  text={`Un plat africain vous manque ? Écrivez-le ici, ou appelez le ${TEL_LABEL}. La proposition part vers ${EMAIL}.`}
+                  text={`Un plat africain vous manque ? Écrivez-le ici, ou appelez. La proposition part vers ${EMAIL}.`}
                 />
               </p>
               <div className="pa-card">
@@ -542,7 +541,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                   ) : null}
                   {ideaSendError ? (
                     <p className="pa-error" role="alert">
-                      {ideaSendError} Appelez le {TEL_LABEL}.
+                      {ideaSendError} Appelez.
                     </p>
                   ) : null}
                 </form>
@@ -553,7 +552,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               <h2 id="contact-titre">Commander ou appeler</h2>
               <p>Pour commander, utilisez le formulaire, le téléphone ou l’e-mail.</p>
               <p className="pa-contact-line">
-                <a href={TEL_HREF}>{TEL_LABEL}</a>
+                <a href={TEL_HREF}>Appeler</a>
                 <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
               </p>
               <div className="pa-actions" style={{ justifyContent: "flex-start", margin: "18px 0 8px" }}>
@@ -561,7 +560,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                   Passer commande
                 </a>
                 <a className="pa-btn-call" href={TEL_HREF}>
-                  Appeler {TEL_LABEL}
+                  Appeler
                 </a>
               </div>
             </section>
@@ -569,7 +568,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
 
           <div className="pa-footer-local">
             <p>
-              <a href={TEL_HREF}>{TEL_LABEL}</a>
+              <a href={TEL_HREF}>Appeler</a>
               {" · "}
               <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             </p>
@@ -619,7 +618,6 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
 
       <a className="pa-appel-sticky" href={TEL_HREF}>
         <span>Appeler</span>
-        <strong>{TEL_LABEL}</strong>
       </a>
 
       <Footer />

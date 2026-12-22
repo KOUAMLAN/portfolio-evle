@@ -76,7 +76,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                     </a>
                     {" · "}
                     <a href="tel:+33746196409" className="text-primary font-semibold underline">
-                      07 46 19 64 09
+                      Appeler
                     </a>
                     .
                   </p>
@@ -114,7 +114,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 href="tel:+33746196409"
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
               >
-                Appeler le 07 46 19 64 09
+                Appeler
               </a>
             </div>
           </div>

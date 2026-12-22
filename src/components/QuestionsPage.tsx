@@ -22,7 +22,7 @@ const QUESTIONS = [
   {
     question: "Quelle est la différence entre une réalisation et une démonstration ?",
     reponse:
-      "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, appelez le 07 46 19 64 09.",
+      "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, utilisez le bouton Appeler.",
   },
   {
     question: "Comment vous contacter ?",

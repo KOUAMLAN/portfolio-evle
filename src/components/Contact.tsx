@@ -373,7 +373,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
           href={PERSONAL_INFO.phoneHref}
           className="btn-anim btn-call inline-flex items-center justify-center px-8 py-4 bg-secondary text-white font-bold rounded-full text-lg"
         >
-          Appeler le {PERSONAL_INFO.phone}
+          Appeler
         </a>
         </div>
         )}
