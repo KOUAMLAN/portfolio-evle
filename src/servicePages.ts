@@ -65,7 +65,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Exemples autorisés",
-        text: "Un site a été livré pour une entreprise de nettoyage : activité, services, zone, téléphone cliquable et formulaire de devis. L’adresse de ce site client n’est pas publiée. Le site EVLE-Création est le projet interne, ouvert au public, avec les services, les tarifs et le formulaire.",
+        text: "Un site a été livré pour une entreprise de nettoyage : il présente l’activité, les services et la zone, avec un téléphone cliquable et un formulaire de devis, sur ordinateur, tablette et mobile. Le site EVLE-Création est le projet interne, ouvert au public, avec les services, les tarifs et le formulaire.",
       },
     ],
     closingSections: [

@@ -288,6 +288,12 @@ picture img{
   margin-right:auto;
 }
 
+.page-stack .site-card,
+.quote-form.site-card{
+  width:100%;
+  max-width:none;
+}
+
 .page-stack ol,
 main ol{
   list-style:decimal;
@@ -296,19 +302,19 @@ main ol{
 
 .card-grid{
   display:grid;
-  gap:1rem;
+  gap:.85rem;
   justify-items:center;
 }
 
 .site-card{
-  width:min(100%, 28rem);
+  width:min(100%, 21rem);
   margin-left:auto;
   margin-right:auto;
   box-sizing:border-box;
   background:#fff;
   border:1px solid #f3f4f6;
-  border-radius:1.5rem;
-  padding:1.25rem;
+  border-radius:1rem;
+  padding:1rem;
   box-shadow:0 1px 2px rgba(15,23,42,.04);
   overflow:hidden;
 }
@@ -320,13 +326,14 @@ main ol{
 .site-card-media > .p-5,
 .site-card-media .p-4,
 .site-card-media .p-5{
-  padding:1.25rem;
+  padding:.9rem 1rem 1rem;
 }
 
 .site-card-photo{
   display:block;
   width:100%;
   aspect-ratio:16 / 9;
+  max-height:8.75rem;
   overflow:hidden;
   background-color:#f3f4f6;
   background-position:center;
@@ -364,6 +371,10 @@ main ol{
   }
   .site-card{
     width:100%;
+    max-width:18.5rem;
+  }
+  .page-stack .site-card,
+  .quote-form.site-card{
     max-width:none;
   }
   .site-card-actions{

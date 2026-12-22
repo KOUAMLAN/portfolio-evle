@@ -236,7 +236,7 @@ body.pb-lightbox-open {
   .pb-gallery__grid li,
   .pb-gallery__grid li:first-child {
     grid-column: auto;
-    width: min(100%, 28rem);
+    width: min(100%, 21rem);
   }
 
   .pb-gallery__item img,

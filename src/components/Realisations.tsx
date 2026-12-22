@@ -1,33 +1,58 @@
 import React from "react";
 import ResponsivePhoto from "./ResponsivePhoto";
 
-const DEMOS = [
+const ITEMS = [
+  {
+    id: "nettoyage",
+    label: "Site livré",
+    titre: "Entreprise de nettoyage",
+    texte:
+      "Métier : nettoyage. Le site présente l’activité, les services et la zone, avec un téléphone cliquable et un formulaire de devis, sur ordinateur, tablette et mobile.",
+    image: "carte-nettoyage-reel",
+    imageAlt: "Professionnelle du nettoyage essuyant une table",
+    href: "#devis",
+    lien: "Demander un devis",
+  },
+  {
+    id: "evle",
+    label: "Projet interne",
+    titre: "Site EVLE-Création",
+    texte:
+      "Ce site présente les services et les tarifs, puis permet d’appeler ou de demander un devis. C’est le site d’EVLE-Création.",
+    image: "realisation-evle",
+    imageAlt: "Capture de l’accueil du site EVLE-Création",
+    href: "/",
+    lien: "Ouvrir le site EVLE-Création",
+  },
   {
     id: "artisan-rive",
+    label: "Démonstration · Artisan",
     titre: "Artisan Rive",
-    metier: "Artisan",
     texte: "Exemple de site : le visiteur dit son besoin, voit le travail, puis appelle ou prépare un devis.",
-    href: "/demos/metiers/artisan/index.html",
     image: "carte-artisan-reel",
     imageAlt: "Plombier en intervention sous un évier",
+    href: "/demos/metiers/artisan/index.html",
+    lien: "Ouvrir Artisan Rive",
   },
   {
     id: "imprimerie-ligne",
+    label: "Démonstration · Commerçant",
     titre: "Imprimerie Ligne",
-    metier: "Commerçant",
     texte: "Exemple de site : le client configure l’impression, puis appelle pour le devis.",
-    href: "/demos/metiers/commercant/index.html",
     image: "carte-commercant-reel",
     imageAlt: "Comptoir d’une imprimerie",
+    href: "/demos/metiers/commercant/index.html",
+    lien: "Ouvrir Imprimerie Ligne",
   },
   {
     id: "catalogue-habitat",
+    label: "Démonstration · Catalogue",
     titre: "Catalogue Habitat",
-    metier: "Catalogue",
     texte: "Exemple de site : le visiteur filtre les fiches, compare deux choix, puis appelle.",
-    href: "/demos/metiers/catalogue/index.html",
     image: "carte-catalogue-reel",
     imageAlt: "Intérieur meublé présenté au catalogue",
+    href: "/demos/metiers/catalogue/index.html",
+    lien: "Ouvrir Catalogue Habitat",
   },
 ];
 
@@ -45,110 +70,30 @@ const Realisations: React.FC = () => {
         >
           Réalisations
         </h2>
-        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
-          Un site déjà livré, le site EVLE-Création, puis des démonstrations. Ces exemples montrent
-          le type de site qui peut être réalisé pour votre activité.
-        </p>
-
-        <div className="mb-8">
-          <article className="site-card site-card-media">
-            <ResponsivePhoto
-              name="carte-nettoyage-reel"
-              alt="Professionnelle du nettoyage essuyant une table"
-              className="site-card-photo"
-              sizes="(min-width: 1024px) 42rem, calc(100vw - 2rem)"
-              width={800}
-              height={450}
-              priority
-            />
-            <div className="p-5">
-              <p className="text-sm font-semibold text-primary mb-1">Site livré</p>
-              <h3 className="text-xl font-heading font-bold text-secondary mb-3">
-                Entreprise de nettoyage
-              </h3>
-              <p className="text-gray-700 leading-relaxed mb-2">
-                Métier : nettoyage. Besoin de départ : présenter l’activité, les services et la zone,
-                puis permettre d’appeler ou de demander un devis.
-              </p>
-              <p className="text-gray-700 leading-relaxed mb-2">
-                Travail réalisé : site mis en ligne pour cette entreprise, avec les pages d’activité,
-                un téléphone cliquable, un formulaire de devis, et un affichage ordinateur, tablette
-                et mobile.
-              </p>
-              <p className="text-sm text-gray-500 mb-4">
-                L’adresse du site client n’est pas publiée ici.
-              </p>
-              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
-                <a
-                  href="#devis"
-                  className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold max-w-full"
-                >
-                  Demander un devis
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <article className="site-card site-card-media mb-8">
-          <div className="grid md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)]">
-            <ResponsivePhoto
-              name="realisation-evle"
-              alt="Capture de l’accueil du site EVLE-Création"
-              className="site-card-photo"
-              sizes="(min-width: 768px) 18rem, calc(100vw - 2rem)"
-              width={800}
-              height={450}
-              priority
-            />
-            <div className="p-5">
-              <p className="text-sm font-semibold text-primary mb-1">Projet interne</p>
-              <h3 className="text-xl font-heading font-bold text-secondary mb-3">
-                Site EVLE-Création — projet interne
-              </h3>
-              <p className="text-gray-700 leading-relaxed mb-3">
-                Ce site présente les services et les tarifs, puis permet d’appeler ou de demander un
-                devis. C’est le site d’EVLE-Création.
-              </p>
-              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
-                <a href="/" className="text-primary font-semibold self-center">
-                  Ouvrir le site EVLE-Création
-                </a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <h3
-          id="demonstrations-sites"
-          className="text-2xl font-heading font-bold text-secondary text-center mb-2"
-        >
-          Démonstrations de sites
-        </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-5">
-          Ouvrez une démonstration, voyez le parcours, puis appelez pour un site adapté à votre
-          activité. Ce ne sont pas des commandes clients livrées.
+          Un site livré pour une entreprise de nettoyage, le site EVLE-Création, puis trois
+          démonstrations. Ces exemples montrent le type de site qui peut être réalisé.
         </p>
 
         <div className="card-grid mb-5">
-          {DEMOS.map((demo) => (
-            <article key={demo.id} className="site-card site-card-media">
+          {ITEMS.map((item) => (
+            <article key={item.id} className="site-card site-card-media">
               <ResponsivePhoto
-                name={demo.image}
-                alt={demo.imageAlt}
+                name={item.image}
+                alt={item.imageAlt}
                 className="site-card-photo"
-                sizes="(min-width: 768px) 20rem, calc(100vw - 2rem)"
+                sizes="(min-width: 768px) 16rem, min(100vw - 2rem, 21rem)"
                 width={800}
                 height={450}
                 priority
               />
               <div className="p-4">
-                <p className="text-sm font-semibold text-primary mb-1">Démonstration · {demo.metier}</p>
-                <h4 className="text-lg font-heading font-bold text-secondary mb-2">{demo.titre}</h4>
-                <p className="text-gray-700 leading-relaxed mb-3">{demo.texte}</p>
+                <p className="text-sm font-semibold text-primary mb-1">{item.label}</p>
+                <h3 className="text-lg font-heading font-bold text-secondary mb-2">{item.titre}</h3>
+                <p className="text-gray-700 leading-relaxed mb-3 text-sm">{item.texte}</p>
                 <div className="site-card-actions">
-                  <a href={demo.href} className="text-primary font-semibold">
-                    Ouvrir {demo.titre}
+                  <a href={item.href} className="text-primary font-semibold">
+                    {item.lien}
                   </a>
                 </div>
               </div>

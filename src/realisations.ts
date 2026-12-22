@@ -17,7 +17,7 @@ export const REALISATIONS: Realisation[] = [
     audience: "Entreprise de nettoyage",
     paragraphs: [
       "Cette entreprise de nettoyage n’avait pas encore de site. Le travail livré présente l’activité, les services et la zone d’intervention.",
-      "Le site comprend un téléphone cliquable et un formulaire de demande de devis. Il s’affiche sur ordinateur, tablette et smartphone. L’adresse du site client n’est pas publiée ici.",
+      "Le site présente l’activité, les services et la zone, avec un téléphone cliquable et un formulaire de devis, sur ordinateur, tablette et mobile.",
     ],
     points: [
       "Présentation de l’activité",
