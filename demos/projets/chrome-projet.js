@@ -99,6 +99,8 @@
       var open = panel.classList.toggle("is-open");
       button.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    bar.appendChild(makeReturnLink("projet-mobile-retour"));
+    bar.appendChild(makeHomeLink("projet-mobile-accueil"));
     bar.appendChild(marque);
     bar.appendChild(call);
     bar.appendChild(button);
