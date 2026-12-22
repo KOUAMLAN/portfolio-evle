@@ -1,7 +1,9 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
+import { photosForPath } from "../pagePhotos";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PhotoBannerGallery from "./PhotoBannerGallery";
 
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   useEffect(() => {
@@ -11,7 +13,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
       <main id="contenu" className="flex-1">
-        <article className="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
+        <article className="pt-32 pb-6 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
             <p className="mb-4">
               <a href="/" className="text-primary font-semibold underline">
@@ -19,18 +21,14 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </a>
             </p>
             <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
-            <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-8 leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-0 leading-tight">
               {page.heading}
             </h1>
-            {page.image ? (
-              <img
-                src={page.image}
-                alt={page.imageAlt || page.heading}
-                width={800}
-                height={450}
-                className="w-full aspect-[16/9] object-cover rounded-3xl border-4 border-white shadow-xl mb-8"
-              />
-            ) : null}
+          </div>
+        </article>
+        <PhotoBannerGallery key={page.path} photos={photosForPath(page.path)} />
+        <article className="pt-10 pb-16 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto">
             {page.intro ? (
               <p className="text-lg text-gray-600 leading-8 mb-12">{page.intro}</p>
             ) : null}

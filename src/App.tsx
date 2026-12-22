@@ -2,6 +2,8 @@ import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Realisations from './components/Realisations';
+import PhotoBannerGallery from './components/PhotoBannerGallery';
+import { HOME_PHOTOS } from './pagePhotos';
 import CallBar from './components/CallBar';
 import { SERVICE_PAGES } from './servicePages';
 import { playSiteMotion } from './motion';
@@ -192,6 +194,7 @@ const App: React.FC = () => {
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">
             <Hero />
+            <PhotoBannerGallery photos={HOME_PHOTOS} heading="Galerie photos" />
             <Realisations />
             <Suspense fallback={null}>
               <HomeServices />
