@@ -1,6 +1,7 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import HomeMenu from './components/HomeMenu';
 import Realisations from './components/Realisations';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
@@ -210,9 +211,10 @@ const App: React.FC = () => {
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">
             <Hero />
+            <HomeMenu />
             <Suspense fallback={null}>
-              <Realisations />
               <HomeServices />
+              <Realisations />
               <Contact showDiagnostic={false} showCallback={false} />
               <Footer />
               <AIChat />

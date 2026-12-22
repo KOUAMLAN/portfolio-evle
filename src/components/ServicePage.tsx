@@ -7,7 +7,15 @@ import Contact from "./Contact";
 import Footer from "./Footer";
 import PhotoGallery from "./PhotoGallery";
 
+const SHORT_OFFER_PATHS = new Set([
+  "/creation",
+  "/ecommerce",
+  "/creation-de-site-internet-pour-artisans",
+]);
+
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
+  const shortOffer = SHORT_OFFER_PATHS.has(page.path);
+
   useEffect(() => {
     document.getElementById("lcp-hero")?.remove();
     document.getElementById("lcp-copy")?.remove();
@@ -17,19 +25,19 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans overflow-x-hidden">
       <main id="contenu" className="flex-1">
-        <article className="pt-28 pb-12 px-4 sm:px-6 lg:px-8">
+        <article className={`${shortOffer ? "pt-24 pb-6" : "pt-28 pb-12"} px-4 sm:px-6 lg:px-8`}>
           <div className="page-stack">
             <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
             <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-4 leading-tight">
               <QuestionText text={page.heading} />
             </h1>
             {page.intro ? (
-              <p className="text-lg text-gray-600 leading-8 mb-6">
+              <p className={`${shortOffer ? "text-base leading-7 mb-4" : "text-lg leading-8 mb-6"} text-gray-600`}>
                 <QuestionText text={page.intro} />
               </p>
             ) : null}
             {page.offerPrice ? (
-              <section className="site-card mb-5">
+              <section className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-2">
                   {page.offerTitle || "Cette offre"}
                 </h2>
@@ -44,7 +52,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </p>
               </section>
             ) : null}
-            <div className="site-card-actions mb-6">
+            <div className={`site-card-actions ${shortOffer ? "mb-4" : "mb-6"}`}>
               <a
                 href="#devis"
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
@@ -54,7 +62,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </a>
             </div>
             {page.steps?.length ? (
-              <section className="site-card mb-5">
+              <section className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={page.stepsHeading || "Étapes jusqu’à la mise en ligne"} />
                 </h2>
@@ -68,7 +76,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </section>
             ) : null}
             {page.sections?.map((section) => (
-              <section key={section.heading} className="site-card mb-5">
+              <section key={section.heading} className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={section.heading} />
                 </h2>
@@ -78,7 +86,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </section>
             ))}
             {page.points.length ? (
-              <ul className="site-card space-y-3 mb-5">
+              <ul className={`site-card space-y-3 ${shortOffer ? "mb-4" : "mb-5"}`}>
                 {page.points.map((point) => (
                   <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
                     <span className="text-primary" aria-hidden="true">•</span>
@@ -90,7 +98,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </ul>
             ) : null}
             {page.closingSections?.map((section) => (
-              <section key={section.heading} className="site-card mb-5">
+              <section key={section.heading} className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={section.heading} />
                 </h2>
@@ -109,6 +117,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 )}
               </section>
             ))}
+            {shortOffer ? null : (
             <div className="site-card-actions">
               <a
                 href="#devis"
@@ -118,9 +127,13 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
               </a>
             </div>
+            )}
           </div>
         </article>
-        <PhotoGallery photos={photosForPath(page.path)} />
+        <PhotoGallery
+          photos={photosForPath(page.path)}
+          note={shortOffer ? "Touchez une photo pour l’agrandir." : undefined}
+        />
         <Contact compact showDiagnostic={page.path === "/securite"} />
       </main>
       <Footer />

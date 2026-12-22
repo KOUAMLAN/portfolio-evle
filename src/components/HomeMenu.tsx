@@ -3,7 +3,6 @@ import React from "react";
 const LIENS = [
   { href: "#services", label: "Ce que je propose" },
   { href: "#pour-qui", label: "À qui je m’adresse" },
-  { href: "#projets", label: "Mes 12 projets" },
   { href: "#realisations", label: "Réalisations" },
   { href: "/tarifs", label: "Tarifs" },
   { href: "/questions", label: "Questions" },

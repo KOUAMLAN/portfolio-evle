@@ -53,17 +53,23 @@ const PUBLICS = [
 const HomeServices: React.FC = () => {
   return (
     <>
-      <section id="services" aria-labelledby="creation-internet-title" className="scroll-mt-28 py-6 sm:py-8 bg-white">
+      <section id="services" aria-labelledby="services-title" className="scroll-mt-28 py-6 sm:py-8 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 id="services-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
+            Ce que je propose
+          </h2>
+          <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
+            Création, boutique, reprise et suivi. Le détail de chaque prestation est sur sa page.
+          </p>
           <div className="card-grid mb-4">
             {CREATIONS.map((bloc) => (
               <article key={bloc.titre} className="site-card text-center">
-                <h2
+                <h3
                   id={bloc.titre === "création de site internet" ? "creation-internet-title" : undefined}
                   className="text-lg font-heading font-bold text-secondary mb-1"
                 >
                   {bloc.titre}
-                </h2>
+                </h3>
                 <p className="text-gray-700 leading-snug mb-2">{bloc.texte}</p>
                 <a href={bloc.href} className="inline-flex items-center justify-center text-primary font-semibold">
                   {bloc.lien}

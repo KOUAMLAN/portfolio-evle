@@ -69,17 +69,17 @@ const PHOTO = {
 export const HOME_PHOTOS: PagePhoto[] = [PHOTO.hero, PHOTO.realisationEvle];
 
 const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
-  "/creation": [PHOTO.siteInternet, PHOTO.siteWeb, PHOTO.vitrine],
+  "/creation": [PHOTO.vitrine],
   "/reprise": [PHOTO.reprise],
   "/maintenance": [PHOTO.maintenance],
   "/securite": [PHOTO.realisationEvle],
-  "/ecommerce": [PHOTO.ecommerce, PHOTO.catalogue],
+  "/ecommerce": [PHOTO.ecommerce],
   "/site-internet-artisan": [PHOTO.artisan],
   "/refonte-de-site-internet": [PHOTO.parlons],
   "/formation": [PHOTO.formateur],
   "/referencement": [PHOTO.vitrine],
   "/webdesigner": [PHOTO.siteWeb],
-  "/creation-de-site-internet-pour-artisans": [PHOTO.artisan, PHOTO.hero],
+  "/creation-de-site-internet-pour-artisans": [PHOTO.artisan],
   "/site-internet-commercant": [PHOTO.commercant, PHOTO.ecommerce],
   "/creation-de-site-internet-pour-formateurs": [PHOTO.formateur],
   "/tarifs": [PHOTO.tarifs],
