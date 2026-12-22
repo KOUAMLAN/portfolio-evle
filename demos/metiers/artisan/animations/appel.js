@@ -448,15 +448,6 @@
 
     var photo = document.querySelector(".hero-photo img");
     if (photo) {
-      gsap.fromTo(photo, {
-        scale: 1.22,
-        clipPath: "inset(18% 18% 18% 18% round 28px)"
-      }, {
-        scale: 1,
-        clipPath: "inset(0% 0% 0% 0% round 18px)",
-        duration: 1.25,
-        ease: "power3.out"
-      });
       gsap.to(photo, {
         yPercent: 10,
         ease: "none",
