@@ -27,7 +27,7 @@ async function sendMail(subject: string, fields: Record<string, string>) {
   return data.message || "";
 }
 
-const fieldClass = "font-normal border border-gray-300 rounded-lg px-3 py-2";
+const fieldClass = "font-normal border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base";
 
 type FieldErrors = Record<string, string>;
 
@@ -51,11 +51,11 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
   const [callSendError, setCallSendError] = useState("");
 
   return (
-    <div className="mt-10 grid gap-8 max-w-xl mx-auto text-left">
+    <div className="mt-10 grid gap-8 w-full max-w-xl mx-auto text-left">
       <form
         id="devis"
         noValidate
-        className="scroll-mt-28 bg-white border border-gray-200 rounded-2xl p-5 sm:p-8 shadow-sm"
+        className="quote-form site-card scroll-mt-28"
         onSubmit={async (event) => {
           event.preventDefault();
           const form = event.currentTarget;
@@ -127,7 +127,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
       <form
         id="audit"
         noValidate
-        className="scroll-mt-28 bg-white border border-gray-200 rounded-2xl p-5 sm:p-8 shadow-sm"
+        className="quote-form site-card scroll-mt-28"
         onSubmit={async (event) => {
           event.preventDefault();
           const form = event.currentTarget;
@@ -202,7 +202,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
       <form
         id="appel"
         noValidate
-        className="scroll-mt-28 bg-[#1A1A1A] text-white rounded-2xl p-5 sm:p-8 shadow-sm"
+        className="quote-form site-card scroll-mt-28 bg-[#1A1A1A] text-white"
         onSubmit={async (event) => {
           event.preventDefault();
           const form = event.currentTarget;
@@ -237,17 +237,17 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold">
             <label htmlFor="appel-nom">Nom</label>
-            <input id="appel-nom" name="nom" required autoComplete="name" aria-invalid={Boolean(callErrors.nom)} aria-describedby={callErrors.nom ? "appel-nom-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2" />
+            <input id="appel-nom" name="nom" required autoComplete="name" aria-invalid={Boolean(callErrors.nom)} aria-describedby={callErrors.nom ? "appel-nom-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base" />
             {callErrors.nom && <p id="appel-nom-erreur" className="font-normal text-red-200">{callErrors.nom}</p>}
           </div>
           <div className="grid gap-1 text-sm font-semibold">
             <label htmlFor="appel-telephone">Numéro à appeler</label>
-            <input id="appel-telephone" name="telephone" type="tel" required autoComplete="tel" aria-invalid={Boolean(callErrors.telephone)} aria-describedby={callErrors.telephone ? "appel-telephone-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2" />
+            <input id="appel-telephone" name="telephone" type="tel" required autoComplete="tel" aria-invalid={Boolean(callErrors.telephone)} aria-describedby={callErrors.telephone ? "appel-telephone-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base" />
             {callErrors.telephone && <p id="appel-telephone-erreur" className="font-normal text-red-200">{callErrors.telephone}</p>}
           </div>
           <div className="grid gap-1 text-sm font-semibold">
             <label htmlFor="appel-moment">Moment pour l’appel</label>
-            <input id="appel-moment" name="moment" required placeholder="Aujourd’hui, en fin de journée" aria-invalid={Boolean(callErrors.moment)} aria-describedby={callErrors.moment ? "appel-moment-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2" />
+            <input id="appel-moment" name="moment" required placeholder="Aujourd’hui, en fin de journée" aria-invalid={Boolean(callErrors.moment)} aria-describedby={callErrors.moment ? "appel-moment-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base" />
             {callErrors.moment && <p id="appel-moment-erreur" className="font-normal text-red-200">{callErrors.moment}</p>}
           </div>
           <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-white text-secondary font-semibold">

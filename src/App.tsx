@@ -6,11 +6,12 @@ import CallBar from './components/CallBar';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
+import ServicePage from './components/ServicePage';
+import RestaurantDemoPage from './components/RestaurantDemoPage';
+import TarifsPage from './components/TarifsPage';
+import QuestionsPage from './components/QuestionsPage';
+
 const HomeServices = lazy(() => import('./components/HomeServices'));
-const ServicePage = lazy(() => import('./components/ServicePage'));
-const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
-const TarifsPage = lazy(() => import('./components/TarifsPage'));
-const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
@@ -198,17 +199,15 @@ const App: React.FC = () => {
       <Navbar />
       <CookieConsent />
       {page ? (
-        <Suspense fallback={null}>
-          {page.path === "/creation-de-site-internet-pour-commercants" ? (
-            <RestaurantDemoPage page={page} />
-          ) : page.path === "/tarifs" ? (
-            <TarifsPage />
-          ) : page.path === "/questions" ? (
-            <QuestionsPage />
-          ) : (
-            <ServicePage page={page} />
-          )}
-        </Suspense>
+        page.path === "/creation-de-site-internet-pour-commercants" ? (
+          <RestaurantDemoPage page={page} />
+        ) : page.path === "/tarifs" ? (
+          <TarifsPage />
+        ) : page.path === "/questions" ? (
+          <QuestionsPage />
+        ) : (
+          <ServicePage page={page} />
+        )
       ) : (
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">

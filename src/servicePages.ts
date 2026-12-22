@@ -14,6 +14,8 @@ export type ServicePage = {
   delay?: string;
   delivered?: string;
   extra?: string;
+  stepsHeading?: string;
+  steps?: string[];
 };
 
 export const SERVICE_PAGES: ServicePage[] = [
@@ -30,6 +32,14 @@ export const SERVICE_PAGES: ServicePage[] = [
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
     delivered: "Remis au client : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
     extra: "Supplément possible : pages en plus, textes à rédiger, photos professionnelles, boutique, ou contenus non fournis.",
+    stepsHeading: "Étapes jusqu’à la mise en ligne",
+    steps: [
+      "Échange sur l’activité et les pages utiles.",
+      "Réception des textes, des photos et des accès.",
+      "Construction du site, puis relecture sur ordinateur et téléphone.",
+      "Corrections demandées, puis votre validation.",
+      "Mise en ligne du site après votre accord. Le délai dépend du devis et des éléments fournis.",
+    ],
     points: [
       "Pages de l’activité, des services et de la zone",
       "Téléphone cliquable et formulaire de devis",
@@ -50,8 +60,8 @@ export const SERVICE_PAGES: ServicePage[] = [
         text: "Les pages supplémentaires, la rédaction des textes, les photos professionnelles, une boutique, la maintenance mensuelle et la publicité payante ne sont pas dans le prix de départ. Le devis indique le montant exact.",
       },
       {
-        heading: "Étapes jusqu’à la mise en ligne",
-        text: "D’abord un échange sur l’activité et les pages utiles. Ensuite la réception des textes, des photos et des accès. Puis la construction du site, la relecture et les corrections demandées. La mise en ligne a lieu après votre accord. Le délai dépend du devis et des éléments fournis.",
+        heading: "Délai et remise",
+        text: "Le délai est indiqué dans le devis, après réception des textes, des photos et des accès. Le client reçoit le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
       },
       {
         heading: "Exemples autorisés",
@@ -167,10 +177,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     delivered: "Remis au client : le catalogue en ligne, les fiches convenues, le téléphone et la demande de commande ou de devis.",
     extra: "Supplément possible : fiches en plus, photos produits, stock avancé. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
     points: [
-      "Catalogue et fiches convenues dans le devis",
-      "Parcours lisible sur téléphone jusqu’à la demande",
-      "Téléphone visible pour conclure la vente",
-      "Paiement en ligne seulement s’il figure au devis",
+      "Ce qui est inclus : catalogue, fiches convenues, téléphone et demande de commande ou de devis",
+      "Parcours d’achat : ouvrir une fiche, puis demander une commande ou un devis, ou appeler",
+      "Paiements : le paiement en ligne n’est pas inclus, sauf s’il figure au devis",
+      "Gestion des produits : fiches mises en ligne selon les contenus fournis",
+      "Options de devis : commande, devis avant la vente, ou paiement en ligne seulement s’il est écrit au devis",
     ],
     sections: [
       {
@@ -361,6 +372,14 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         heading: "Besoins du métier",
         text: "Le visiteur veut savoir si vous faites de l’urgence, de la rénovation ou de l’entretien, dans quelle zone, et comment décrire le problème avant d’appeler. Un site d’artisan sert d’abord à préparer cet appel.",
+      },
+      {
+        heading: "Détails du chantier",
+        text: "Le formulaire sert à décrire le chantier : urgence, rénovation ou entretien, le lieu, et le travail demandé. Ces détails du chantier aident à préparer le devis. Aucune photo de chantier n’est inventée.",
+      },
+      {
+        heading: "Appel pendant une intervention",
+        text: "L’artisan peut être appelé pendant une intervention, depuis un téléphone. Le numéro reste cliquable en haut de page, pour que le visiteur puisse appeler même si le travail est déjà en cours sur un chantier.",
       },
       {
         heading: "Ce que le site doit montrer",

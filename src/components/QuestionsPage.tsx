@@ -50,7 +50,7 @@ const QuestionsPage: React.FC = () => {
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
       <main id="contenu" className="flex-1">
         <article className="pt-32 pb-10 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto">
+          <div className="page-stack">
             <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-4 leading-tight">
               Questions fréquentes
@@ -61,7 +61,7 @@ const QuestionsPage: React.FC = () => {
 
             <div className="space-y-8">
               {QUESTIONS.map((item) => (
-                <section key={item.question}>
+                <section key={item.question} className="site-card">
                   <h2 className="text-2xl font-heading font-bold text-secondary mb-3">
                     <QuestionText text={item.question} />
                   </h2>

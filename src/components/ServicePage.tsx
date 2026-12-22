@@ -9,24 +9,40 @@ import PhotoGallery from "./PhotoGallery";
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   useEffect(() => {
     document.getElementById("lcp-hero")?.remove();
+    document.getElementById("lcp-copy")?.remove();
+    document.getElementById("static-mobile-nav")?.remove();
   }, []);
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
+    <div className="min-h-screen flex flex-col bg-white text-secondary font-sans overflow-x-hidden">
       <main id="contenu" className="flex-1">
         <article className="pt-28 pb-12 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto">
+          <div className="page-stack">
             <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
             <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-4 leading-tight">
               <QuestionText text={page.heading} />
             </h1>
             {page.intro ? (
-              <p className="text-lg text-gray-600 leading-8 mb-8">
+              <p className="text-lg text-gray-600 leading-8 mb-6">
                 <QuestionText text={page.intro} />
               </p>
             ) : null}
+            {page.steps?.length ? (
+              <section className="site-card mb-5">
+                <h2 className="text-xl font-heading font-bold text-secondary mb-3">
+                  <QuestionText text={page.stepsHeading || "Étapes jusqu’à la mise en ligne"} />
+                </h2>
+                <ol className="list-decimal pl-5 space-y-2 text-gray-700 leading-7">
+                  {page.steps.map((step) => (
+                    <li key={step}>
+                      <QuestionText text={step} />
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            ) : null}
             {page.sections?.map((section) => (
-              <section key={section.heading} className="mb-8">
+              <section key={section.heading} className="site-card mb-5">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={section.heading} />
                 </h2>
@@ -36,7 +52,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </section>
             ))}
             {page.points.length ? (
-              <ul className="space-y-3 mb-8">
+              <ul className="site-card space-y-3 mb-5">
                 {page.points.map((point) => (
                   <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
                     <span className="text-primary" aria-hidden="true">•</span>
@@ -48,7 +64,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </ul>
             ) : null}
             {page.closingSections?.map((section) => (
-              <section key={section.heading} className="mb-8">
+              <section key={section.heading} className="site-card mb-5">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={section.heading} />
                 </h2>
@@ -72,7 +88,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </section>
             ))}
             {page.offerPrice ? (
-              <section className="mb-10 rounded-3xl border border-gray-100 bg-[#f7f7f8] p-6">
+              <section className="site-card mb-6">
                 <h2 className="text-xl font-heading font-bold text-secondary mb-2">
                   {page.offerTitle || "Cette offre"}
                 </h2>
@@ -87,16 +103,16 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </p>
               </section>
             ) : null}
-            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+            <div className="site-card-actions">
               <a
                 href="#devis"
-                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold whitespace-nowrap"
+                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
               >
                 Écrire le projet
               </a>
               <a
                 href="tel:+33746196409"
-                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
               >
                 Appeler le 07 46 19 64 09
               </a>

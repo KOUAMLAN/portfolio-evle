@@ -50,10 +50,10 @@ const HomeServices: React.FC = () => {
   return (
     <>
       <section id="services" aria-labelledby="creation-internet-title" className="scroll-mt-28 py-6 sm:py-8 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pr-16 sm:pr-6">
-          <div className="grid md:grid-cols-3 gap-3 mb-4">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="card-grid mb-4">
             {CREATIONS.map((bloc) => (
-              <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4 pr-16 sm:pr-4 text-center">
+              <article key={bloc.titre} className="site-card text-center">
                 <h2
                   id={bloc.titre === "création de site internet" ? "creation-internet-title" : undefined}
                   className="text-lg font-heading font-bold text-secondary mb-1"

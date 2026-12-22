@@ -106,6 +106,8 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
           px-4
           sm:px-6
           lg:px-8
+          w-full
+          box-border
 
           text-center
 

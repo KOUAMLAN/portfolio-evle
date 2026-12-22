@@ -223,6 +223,28 @@ body.pb-lightbox-open {
 }
 
 @media (max-width: 639px) {
+  .pb-gallery {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .pb-gallery__grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+
+  .pb-gallery__grid li,
+  .pb-gallery__grid li:first-child {
+    grid-column: auto;
+    width: min(100%, 28rem);
+  }
+
+  .pb-gallery__item img,
+  .pb-gallery__grid li:first-child img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
   .pb-banner__viewport {
     height: 230px;
   }

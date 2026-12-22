@@ -40,7 +40,7 @@ const Realisations: React.FC = () => {
       aria-labelledby="realisations-title"
       className="scroll-mt-28 py-6 sm:py-8 bg-[#f7f7f8]"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pr-16 sm:pr-6">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
           id="realisations-title"
           className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3"
@@ -54,18 +54,18 @@ const Realisations: React.FC = () => {
         <div className="flex justify-center mb-6">
           <a
             href={PERSONAL_INFO.phoneHref}
-            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
           >
             Appeler le {PERSONAL_INFO.phone}
           </a>
         </div>
 
         <div className="grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-5 mb-8 items-start">
-          <article className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
+          <article className="site-card site-card-media">
             <ResponsivePhoto
               name="carte-nettoyage-reel"
               alt="Professionnelle du nettoyage essuyant une table"
-              className="w-full h-36 sm:h-auto sm:aspect-[16/9] object-cover"
+              className="site-card-photo"
               sizes="(min-width: 1024px) 42rem, calc(100vw - 2rem)"
               width={800}
               height={450}
@@ -91,13 +91,13 @@ const Realisations: React.FC = () => {
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
                 <a
                   href={PERSONAL_INFO.phoneHref}
-                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
                 >
                   Appeler le {PERSONAL_INFO.phone}
                 </a>
                 <a
                   href="#devis"
-                  className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold whitespace-nowrap"
+                  className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold max-w-full"
                 >
                   Demander un devis
                 </a>
@@ -105,7 +105,7 @@ const Realisations: React.FC = () => {
             </div>
           </article>
 
-          <aside className="bg-white border border-gray-100 rounded-3xl p-5 shadow-sm lg:sticky lg:top-28">
+          <aside className="site-card lg:sticky lg:top-28">
             <p className="text-sm font-semibold text-primary mb-2">Parler du projet</p>
             <h3 className="text-xl font-heading font-bold text-secondary mb-3">
               Appeler pendant que vous regardez
@@ -115,22 +115,23 @@ const Realisations: React.FC = () => {
             </p>
             <a
               href={PERSONAL_INFO.phoneHref}
-              className="btn-anim btn-call inline-flex w-full items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+              className="btn-anim btn-call inline-flex w-full items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
             >
               {PERSONAL_INFO.phone}
             </a>
           </aside>
         </div>
 
-        <article className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm mb-8">
+        <article className="site-card site-card-media mb-8">
           <div className="grid md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)]">
             <ResponsivePhoto
               name="realisation-evle"
               alt="Capture de l’accueil du site EVLE-Création"
-              className="w-full h-36 md:h-full object-cover"
+              className="site-card-photo"
               sizes="(min-width: 768px) 18rem, calc(100vw - 2rem)"
               width={800}
               height={450}
+              priority
             />
             <div className="p-5">
               <p className="text-sm font-semibold text-primary mb-1">Projet interne</p>
@@ -147,7 +148,7 @@ const Realisations: React.FC = () => {
                 </a>
                 <a
                   href={PERSONAL_INFO.phoneHref}
-                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+                  className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
                 >
                   Appeler le {PERSONAL_INFO.phone}
                 </a>
@@ -167,28 +168,29 @@ const Realisations: React.FC = () => {
           activité. Ce ne sont pas des commandes clients livrées.
         </p>
 
-        <div className="grid md:grid-cols-3 gap-4 mb-5">
+        <div className="card-grid mb-5">
           {DEMOS.map((demo) => (
-            <article key={demo.id} className="bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm">
+            <article key={demo.id} className="site-card site-card-media">
               <ResponsivePhoto
                 name={demo.image}
                 alt={demo.imageAlt}
-                className="w-full h-32 object-cover"
+                className="site-card-photo"
                 sizes="(min-width: 768px) 20rem, calc(100vw - 2rem)"
                 width={800}
                 height={450}
+                priority
               />
               <div className="p-4">
                 <p className="text-sm font-semibold text-primary mb-1">Démonstration · {demo.metier}</p>
                 <h4 className="text-lg font-heading font-bold text-secondary mb-2">{demo.titre}</h4>
                 <p className="text-gray-700 leading-relaxed mb-3">{demo.texte}</p>
-                <div className="flex flex-col gap-2">
+                <div className="site-card-actions">
                   <a href={demo.href} className="text-primary font-semibold">
                     Ouvrir {demo.titre}
                   </a>
                   <a
                     href={PERSONAL_INFO.phoneHref}
-                    className="btn-anim btn-call inline-flex items-center justify-center px-4 py-2.5 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+                    className="btn-anim btn-call inline-flex items-center justify-center px-4 py-2.5 rounded-full text-white bg-secondary font-semibold"
                   >
                     Appeler le {PERSONAL_INFO.phone}
                   </a>
@@ -201,7 +203,7 @@ const Realisations: React.FC = () => {
         <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
           <a
             href={PERSONAL_INFO.phoneHref}
-            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold max-w-full"
           >
             Appeler le {PERSONAL_INFO.phone}
           </a>

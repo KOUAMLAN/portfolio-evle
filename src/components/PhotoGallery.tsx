@@ -50,7 +50,7 @@ const PhotoGallery: React.FC<{ photos: PagePhoto[]; heading?: string; note?: str
                   onClick={() => setGalleryIndex(index)}
                   aria-label={`Agrandir la photo ${index + 1}`}
                 >
-                  <img src={photo.src} alt={photo.alt} width={800} height={560} loading="lazy" />
+                  <img src={photo.src} alt={photo.alt} width={800} height={560} loading="eager" decoding="async" />
                 </button>
               </li>
             ))}

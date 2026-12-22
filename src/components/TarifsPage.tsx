@@ -14,7 +14,7 @@ const TarifsPage: React.FC = () => {
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
       <main id="contenu" className="flex-1">
         <article className="pt-32 pb-10 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto">
+          <div className="page-stack">
             <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-4 leading-tight">
               Tarifs
@@ -25,7 +25,7 @@ const TarifsPage: React.FC = () => {
 
             <div className="space-y-6">
               {QUOTE_EXAMPLES.map((example) => (
-                <section key={example.title} className="rounded-3xl border border-gray-100 bg-[#f7f7f8] p-6">
+                <section key={example.title} className="site-card bg-[#f7f7f8]">
                   <h2 className="text-2xl font-heading font-bold text-secondary mb-1">{example.title}</h2>
                   <p className="text-primary font-bold text-lg mb-3">{example.price}</p>
                   <p className="text-gray-700 leading-relaxed mb-3">{example.detail}</p>

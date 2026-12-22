@@ -282,6 +282,97 @@ picture img{
   width:100%;
 }
 
+.page-stack{
+  width:min(100%, 42rem);
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.page-stack ol,
+main ol{
+  list-style:decimal;
+  padding-left:1.25rem;
+}
+
+.card-grid{
+  display:grid;
+  gap:1rem;
+  justify-items:center;
+}
+
+.site-card{
+  width:min(100%, 28rem);
+  margin-left:auto;
+  margin-right:auto;
+  box-sizing:border-box;
+  background:#fff;
+  border:1px solid #f3f4f6;
+  border-radius:1.5rem;
+  padding:1.25rem;
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+  overflow:hidden;
+}
+
+.site-card-media{
+  padding:0;
+}
+
+.site-card-media > .p-5,
+.site-card-media .p-4,
+.site-card-media .p-5{
+  padding:1.25rem;
+}
+
+.site-card-photo{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16 / 9;
+  object-fit:cover;
+  background:#f3f4f6;
+}
+
+.site-card-actions{
+  display:flex;
+  flex-direction:column;
+  gap:.75rem;
+  width:100%;
+}
+
+.site-card-actions a,
+.site-card a.btn-anim,
+.site-card a.btn-call{
+  max-width:100%;
+  box-sizing:border-box;
+  white-space:normal;
+  text-align:center;
+}
+
+@media (min-width:768px){
+  .card-grid{
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    justify-items:stretch;
+  }
+  .site-card{
+    width:100%;
+    max-width:none;
+  }
+  .site-card-actions{
+    flex-direction:row;
+    flex-wrap:wrap;
+  }
+}
+
+.quote-form input,
+.quote-form textarea,
+.quote-form select{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  font-size:16px;
+  min-height:44px;
+}
+
 .main{
   flex:1;
 }

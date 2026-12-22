@@ -73,6 +73,12 @@ function servicePages(): Plugin {
             }<h1>${keepQuestionHtml(page.heading)}</h1>${
               page.intro ? `<p>${keepQuestionHtml(page.intro)}</p>` : ""
             }${
+              page.steps?.length
+                ? `<h2>${keepQuestionHtml(page.stepsHeading || "Étapes jusqu’à la mise en ligne")}</h2><ol>${page.steps
+                    .map((step) => `<li>${keepQuestionHtml(step)}</li>`)
+                    .join("")}</ol>`
+                : ""
+            }${
               (page.sections || [])
                 .map((section) => `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)}</p>`)
                 .join("")
