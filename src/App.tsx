@@ -1,9 +1,9 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import HomeMenu from './components/HomeMenu';
 import Realisations from './components/Realisations';
-import PhotoBannerGallery from './components/PhotoBannerGallery';
-import { HOME_PHOTOS } from './pagePhotos';
+import ProjetsDouze from './components/ProjetsDouze';
 import CallBar from './components/CallBar';
 import { SERVICE_PAGES } from './servicePages';
 import { playSiteMotion } from './motion';
@@ -11,7 +11,8 @@ import { playSiteMotion } from './motion';
 const HomeServices = lazy(() => import('./components/HomeServices'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
-const Offers = lazy(() => import('./components/Offers'));
+const TarifsPage = lazy(() => import('./components/TarifsPage'));
+const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 const AIChat = lazy(() => import('./components/AIChat'));
@@ -186,6 +187,10 @@ const App: React.FC = () => {
         <Suspense fallback={null}>
           {page.path === "/creation-de-site-internet-pour-commercants" ? (
             <RestaurantDemoPage page={page} />
+          ) : page.path === "/tarifs" ? (
+            <TarifsPage />
+          ) : page.path === "/questions" ? (
+            <QuestionsPage />
           ) : (
             <ServicePage page={page} />
           )}
@@ -194,11 +199,11 @@ const App: React.FC = () => {
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">
             <Hero />
-            <PhotoBannerGallery photos={HOME_PHOTOS} heading="Galerie photos" />
-            <Realisations />
+            <HomeMenu />
             <Suspense fallback={null}>
               <HomeServices />
-              <Offers />
+              <ProjetsDouze />
+              <Realisations />
               <Contact showDiagnostic={false} showCallback={false} />
               <Footer />
               <AIChat />
