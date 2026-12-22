@@ -80,8 +80,9 @@ const AIChat: React.FC = () => {
     <>
       {!isOpen && (
         <motion.button
+          type="button"
           onClick={() => setIsOpen(true)}
-          className="fixed top-2.5 left-[3.35rem] sm:top-auto sm:left-auto sm:bottom-6 sm:right-6 z-[60] sm:z-40 w-10 h-10 sm:w-12 sm:h-12 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center"
+          className="chat-launch bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center"
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
           aria-label="Ouvrir le chatbot IA"
@@ -94,14 +95,14 @@ const AIChat: React.FC = () => {
         {isOpen && (
           <>
             <motion.div
-              className="fixed inset-0 z-40 bg-black/40"
+              className="fixed inset-0 z-[55] bg-black/40"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsOpen(false)}
             />
             <motion.div
-              className="fixed z-50 left-3 right-3 bottom-3 sm:left-auto sm:right-6 sm:bottom-6 sm:w-96"
+              className="chat-panel fixed z-[60] left-3 right-3 bottom-3 sm:left-auto sm:right-4 sm:bottom-4 sm:w-96"
               initial={{ opacity: 0, scale: 0.9, y: 30 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.9, y: 30 }}

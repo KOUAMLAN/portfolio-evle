@@ -471,6 +471,34 @@ main > section{
   text-decoration:none;
 }
 
+.chat-launch{
+  position:fixed;
+  right:12px;
+  bottom:12px;
+  left:auto;
+  top:auto;
+  z-index:50;
+  width:44px;
+  height:44px;
+}
+
+.quote-form{
+  padding-bottom:3.5rem;
+}
+
+footer{
+  padding-bottom:4.5rem;
+}
+
+@media (min-width:641px){
+  .chat-launch{
+    right:16px;
+    bottom:16px;
+    width:48px;
+    height:48px;
+  }
+}
+
 .btn-arrow{
   width:14px;
   height:14px;
@@ -611,6 +639,7 @@ main > section{
   .btn-call,
   .btn-call::after,
   .btn-arrow,
+  .chat-launch,
   .btn-anim,
   .btn-anim:hover,
   .oc-card,

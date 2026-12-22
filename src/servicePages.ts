@@ -210,7 +210,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Preuves déjà publiées",
-        text: "Aucun site de boutique cliente n’est publié ici. Le site client dont la livraison est présentée est celui d’une entreprise de nettoyage, sans adresse. Le site EVLE-Création est le projet interne. Aucun autre lien client n’est ajouté.",
+        text: "Aucun site de boutique cliente n’est publié ici. Le site client dont la livraison est présentée est celui d’une entreprise de nettoyage : activité, services, zone, téléphone cliquable et formulaire de devis. Le site EVLE-Création est le projet interne. Aucun autre lien client n’est ajouté.",
       },
     ],
     closingSections: [
@@ -399,7 +399,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Preuves déjà publiées",
-        text: "Aucun site d’artisan client n’est publié ici. Le site client dont la livraison est présentée est celui d’une entreprise de nettoyage, sans adresse. Le site EVLE-Création est le projet interne. Aucun témoignage ni résultat d’appels n’est ajouté.",
+        text: "Aucun site d’artisan client n’est publié ici. Le site client dont la livraison est présentée est celui d’une entreprise de nettoyage : activité, services, zone, téléphone cliquable et formulaire de devis. Le site EVLE-Création est le projet interne. Aucun témoignage ni résultat d’appels n’est ajouté.",
       },
     ],
     closingSections: [
