@@ -10,7 +10,7 @@ const Offers: React.FC = () => {
             Tarifs
           </h2>
           <p className="text-gray-600 text-sm text-center max-w-2xl mx-auto mb-4 leading-relaxed">
-            Le détail du délai, de ce qui est remis et des suppléments est précisé dans le devis.
+            Tous les prix sont indiqués TTC. Le détail du délai, de ce qui est remis et des suppléments est précisé dans le devis.
           </p>
           <ul className="max-w-xl mx-auto divide-y divide-gray-100 border border-gray-100 rounded-2xl">
             {QUOTE_EXAMPLES.map((example) => (

@@ -44,7 +44,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 5. Tarifs / prix
       if (lower.includes('prix') || lower.includes('tarif') || lower.includes('budget') || lower.includes('combien')) {
         resolve(
-          "Site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic ciblé 150 €. " +
+          "Tous les prix sont TTC. Site vitrine à partir de 500 € TTC, boutique à partir de 1 200 € TTC, reprise 250 € TTC, diagnostic ciblé 150 € TTC, plateforme de formation à partir de 1 290 € TTC. " +
           "Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. " +
           "Appelez le 07 46 19 64 09, ou écrivez à williams@evle-dev.fr."
         );

@@ -17,7 +17,7 @@ const QUESTIONS = [
   {
     question: "Combien coûte un site ?",
     reponse:
-      "Un site vitrine commence à partir de 500 €. Une boutique commence à partir de 1 200 €. La reprise est à 250 €, le diagnostic ciblé à 150 €. Le montant exact est indiqué dans le devis.",
+      "Tous les prix sont TTC. Un site vitrine, y compris un site formateur, commence à partir de 500 € TTC. Une boutique commence à partir de 1 200 € TTC. La plateforme de formation en ligne commence à partir de 1 290 € TTC. La reprise est à 250 € TTC, le diagnostic ciblé à 150 € TTC. Le montant exact est indiqué dans le devis.",
   },
   {
     question: "Quelle est la différence entre une réalisation et une démonstration ?",

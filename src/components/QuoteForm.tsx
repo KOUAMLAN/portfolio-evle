@@ -174,12 +174,12 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
         }}
       >
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">
-          {compact ? "Demander un diagnostic ciblé" : "Demander un diagnostic ciblé — 150 €"}
+          {compact ? "Demander un diagnostic ciblé" : "Demander un diagnostic ciblé — 150 € TTC"}
         </h3>
         <p className="text-sm text-gray-700 mb-6">
           {compact
             ? `Indiquez le site. Le message part vers ${PERSONAL_INFO.email}.`
-            : `Le diagnostic ciblé à 150 € sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
+            : `Le diagnostic ciblé à 150 € TTC sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections et un échange pour présenter les conclusions. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-4">
           <div className="grid gap-1 text-sm font-semibold text-secondary">

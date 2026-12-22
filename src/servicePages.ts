@@ -23,12 +23,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/creation",
     title: "Création de site internet | EVLE-Création",
     description:
-      "Création d’un site vitrine pour une TPE ou une PME : pages de l’activité, téléphone et formulaire. À partir de 500 €. Le délai dépend du devis et des contenus fournis.",
+      "Création d’un site vitrine pour une TPE ou une PME : pages de l’activité, téléphone et formulaire. À partir de 500 € TTC. Le délai dépend du devis et des contenus fournis.",
     heading: "Création de site internet",
     intro:
       "Site vitrine pour une petite entreprise : présenter l’activité, puis appeler ou demander un devis.",
     offerTitle: "Site vitrine",
-    offerPrice: "À partir de 500 €",
+    offerPrice: "À partir de 500 € TTC",
     delay: "Délai : indiqué dans le devis, après les textes, les photos et les accès.",
     delivered: "Remis : le site en ligne, les pages convenues, le téléphone cliquable et le formulaire.",
     extra: "Supplément : pages en plus, textes à rédiger, photos, boutique, ou contenus non fournis.",
@@ -50,12 +50,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/reprise",
     title: "Reprise de site WordPress, Wix ou Shopify | EVLE-Création",
     description:
-      "Reprise de site à 250 € pour une TPE : appels, mobile, formulaire, HTTPS, accès, pages altérées. WordPress, Wix ou Shopify, selon les accès.",
+      "Reprise de site à 250 € TTC pour une TPE : appels, mobile, formulaire, HTTPS, accès, pages altérées. WordPress, Wix ou Shopify, selon les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Un site déjà en ligne peut cesser d’apporter des appels. EVLE-Création reprend le site existant pour traiter ces blocages, sur WordPress, Wix, Shopify ou un outil d’IA, sous réserve d’accès. La reprise est à 250 €.",
+      "Un site déjà en ligne peut cesser d’apporter des appels. EVLE-Création reprend le site existant pour traiter ces blocages, sur WordPress, Wix, Shopify ou un outil d’IA, sous réserve d’accès. La reprise est à 250 € TTC.",
     offerTitle: "Reprise",
-    offerPrice: "250 €",
+    offerPrice: "250 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après lecture du site et réception des accès disponibles.",
     delivered: "Remis au client : le site corrigé sur le périmètre convenu, avec le téléphone, le formulaire et les pages importantes plus utilisables.",
     extra: "Supplément possible : refonte complète, nouvelles fonctions hors périmètre, ou intervention impossible faute d’accès.",
@@ -82,12 +82,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/maintenance",
     title: "Maintenance site internet entreprise | EVLE-Création",
     description:
-      "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME. À partir de 49 € par mois.",
+      "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME. À partir de 49 € TTC par mois.",
     heading: "Maintenance site internet entreprise",
     intro:
       "La maintenance site internet entreprise garde le site utile après la mise en ligne : pages, formulaire, mises à jour et petites modifications.",
     offerTitle: "Maintenance",
-    offerPrice: "À partir de 49 € / mois",
+    offerPrice: "À partir de 49 € TTC / mois",
     delay: "Délai indicatif : selon la formule choisie dans le devis.",
     delivered: "Remis au client : le suivi des pages, les corrections signalées et les petites mises à jour prévues.",
     extra: "Supplément possible : nouvelles pages hors formule, ou intervention hors suivi.",
@@ -101,19 +101,19 @@ export const SERVICE_PAGES: ServicePage[] = [
   },
   {
     path: "/securite",
-    title: "Diagnostic ciblé 150 € | EVLE-Création",
+    title: "Diagnostic ciblé 150 € TTC | EVLE-Création",
     description:
-      "Diagnostic ciblé à 150 € : voir pourquoi le site n’attire pas d’appels, avec la liste de ce qui est inclus et exclu.",
+      "Diagnostic ciblé à 150 € TTC : voir pourquoi le site n’attire pas d’appels, avec la liste de ce qui est inclus et exclu.",
     heading: "Diagnostic ciblé",
     intro:
       "Le diagnostic ciblé sert à voir ce qui bloque les appels et les devis. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue.",
     offerTitle: "Diagnostic ciblé",
-    offerPrice: "150 €",
+    offerPrice: "150 € TTC",
     delay: "Délai indicatif : indiqué après réception de l’adresse du site et des accès utiles.",
-    delivered: "Remis au client : la liste des corrections, puis un échange pour ouvrir le contact.",
+    delivered: "Remis au client : la liste des corrections, puis un échange pour présenter les conclusions.",
     extra: "Supplément possible : les corrections elles-mêmes, chiffrées ensuite dans un devis séparé.",
     points: [
-      "Lecture du site pour ouvrir le contact",
+      "Échange pour présenter les conclusions",
       "Inclus : contrôle des accès, des formulaires et du HTTPS",
       "Inclus : lecture du parcours appel, devis, réservation ou vente",
       "Inclus : liste des corrections, puis devis",
@@ -124,14 +124,14 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/ecommerce",
     title: "création de site e-commerce | EVLE-Création",
     description:
-      "Boutique en ligne pour une TPE à partir de 1 200 € : catalogue, fiches, et parcours de commande ou de devis.",
+      "Boutique en ligne pour une TPE à partir de 1 200 € TTC : catalogue, fiches, et parcours de commande ou de devis.",
     heading: "création de site e-commerce",
     intro:
       "Catalogue de fiches, puis demande de commande ou de devis. Distinct d’un site vitrine.",
     image: "/image/accueil-ecommerce.jpg",
     imageAlt: "Commerçante préparant un colis de produits",
     offerTitle: "Boutique",
-    offerPrice: "À partir de 1 200 €",
+    offerPrice: "À partir de 1 200 € TTC",
     delay: "Délai : indiqué dans le devis, après les fiches, les photos et les accès.",
     delivered: "Remis : le catalogue en ligne, les fiches convenues, et la demande de commande ou de devis.",
     extra: "Supplément : fiches en plus, photos produits ou stock. Paiement en ligne seulement s’il figure au devis.",
@@ -153,14 +153,14 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/site-internet-artisan",
     title: "site internet artisan | EVLE-Création",
     description:
-      "site internet artisan : présenter le métier, la zone et le téléphone, pour être appelé depuis le mobile. Site vitrine à partir de 500 €.",
+      "site internet artisan : présenter le métier, la zone et le téléphone, pour être appelé depuis le mobile. Site vitrine à partir de 500 € TTC.",
     heading: "site internet artisan",
     intro:
-      "Un site internet artisan sert à être trouvé, puis appelé. Le visiteur voit le métier, la ville, les prestations et la zone, puis appelle ou demande un devis. Le site vitrine est à partir de 500 €.",
+      "Un site internet artisan sert à être trouvé, puis appelé. Le visiteur voit le métier, la ville, les prestations et la zone, puis appelle ou demande un devis. Le site vitrine est à partir de 500 € TTC.",
     image: "/image/carte-artisan-reel.webp",
     imageAlt: "Plombier en intervention sous un évier",
     offerTitle: "Site vitrine artisan",
-    offerPrice: "À partir de 500 €",
+    offerPrice: "À partir de 500 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
     delivered: "Remis au client : le site en ligne, les pages du métier, le téléphone cliquable et le formulaire de devis.",
     extra: "Supplément possible : pages en plus, photos professionnelles, ou contenus non fournis.",
@@ -169,7 +169,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Prestations lisibles sur téléphone",
       "Téléphone cliquable en haut de page",
       "Formulaire de demande de devis",
-      "Site vitrine à partir de 500 €",
+      "Site vitrine à partir de 500 € TTC",
     ],
     sections: [
       {
@@ -185,11 +185,11 @@ export const SERVICE_PAGES: ServicePage[] = [
       "refonte de site internet : reprendre un site existant pour remettre l’activité, le téléphone et le formulaire en évidence. Le périmètre est précisé dans le devis.",
     heading: "refonte de site internet",
     intro:
-      "La refonte de site internet sert quand le site actuel ne présente plus clairement l’activité, ou quand le téléphone et le formulaire sont difficiles à trouver. La reprise à 250 € corrige ce qui bloque. Une refonte plus large est chiffrée dans le devis, après lecture du site et des accès.",
+      "La refonte de site internet sert quand le site actuel ne présente plus clairement l’activité, ou quand le téléphone et le formulaire sont difficiles à trouver. La reprise à 250 € TTC corrige ce qui bloque. Une refonte plus large est chiffrée dans le devis, après lecture du site et des accès.",
     image: "/image/carte-reprise-reel.jpg",
     imageAlt: "Commerçante regardant son téléphone au comptoir",
     offerTitle: "Reprise ou refonte",
-    offerPrice: "Reprise 250 € · refonte sur devis",
+    offerPrice: "Reprise 250 € TTC · refonte sur devis",
     delay: "Délai indicatif : indiqué dans le devis, après lecture du site actuel et des accès.",
     delivered: "Remis au client : le site repris ou refondu selon le périmètre écrit dans le devis.",
     extra: "Supplément possible : nouvelles pages, boutique, ou contenus à créer. Si l’accès n’est pas possible, le devis le dit.",
@@ -197,7 +197,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Lecture du site actuel",
       "Téléphone et formulaire remis en évidence",
       "Pages importantes lisibles sur mobile",
-      "Reprise à 250 € si le périmètre le permet",
+      "Reprise à 250 € TTC si le périmètre le permet",
       "Refonte plus large chiffrée dans le devis",
     ],
   },
@@ -205,12 +205,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/formation",
     title: "Plateforme de formation en ligne | EVLE-Création",
     description:
-      "Plateforme de formation en ligne pour formateurs et organismes : programmes, dates, public et inscription. À partir de 1 290 €.",
+      "Plateforme de formation en ligne pour formateurs et organismes : programmes, dates, public et inscription. À partir de 1 290 € TTC. Distincte du site formateur à partir de 500 € TTC.",
     heading: "Plateforme de formation en ligne",
     intro:
-      "EVLE-Création construit la plateforme de formation en ligne d’un formateur indépendant ou d’un organisme. Le visiteur comprend le programme, le public et les dates, puis s’inscrit ou demande un devis.",
+      "EVLE-Création construit la plateforme de formation en ligne d’un formateur indépendant ou d’un organisme. Le visiteur comprend le programme, le public et les dates, puis s’inscrit ou demande un devis. Cette plateforme, à partir de 1 290 € TTC, est distincte du site formateur de présentation, à partir de 500 € TTC.",
     offerTitle: "Plateforme de formation",
-    offerPrice: "À partir de 1 290 €",
+    offerPrice: "À partir de 1 290 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des programmes et des dates.",
     delivered: "Remis au client : les pages de formation, le public, les dates prévues et l’inscription ou la demande de devis.",
     extra: "Supplément possible : espace apprenant, paiement en ligne ou replay, seulement s’ils figurent au devis.",
@@ -258,7 +258,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         text: "Le site présente votre métier, vos services et la façon dont vos clients vous contactent, puis mène à l’appel ou au devis.",
       },
     ],
-    points: ["Site vitrine à partir de 500 €"],
+    points: ["Site vitrine à partir de 500 € TTC"],
     closingSections: [
       {
         heading: "Parlons de votre projet",
@@ -270,12 +270,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/creation-de-site-internet-pour-artisans",
     title: "Création de site internet pour artisans",
     description:
-      "Site pour artisan : métier, ville, zone d’intervention, téléphone visible pendant le chantier, et demande de devis. Site vitrine à partir de 500 €.",
+      "Site pour artisan : métier, ville, zone d’intervention, téléphone visible pendant le chantier, et demande de devis. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet pour artisans",
     intro:
       "Le visiteur lit le métier et la zone, puis appelle, y compris pendant un chantier.",
     offerTitle: "Site vitrine artisan",
-    offerPrice: "À partir de 500 €",
+    offerPrice: "À partir de 500 € TTC",
     delay: "Délai : indiqué dans le devis, après les textes, les photos et les accès.",
     delivered: "Remis : les pages du métier et de la zone, le téléphone cliquable et le formulaire.",
     extra: "Supplément : pages en plus, photos de chantier, ou contenus non fournis.",
@@ -295,12 +295,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/site-internet-commercant",
     title: "Création de site internet pour commerçants | EVLE-Création",
     description:
-      "Création de site internet pour commerçants : présenter le commerce, les horaires et le moyen d’appeler ou de demander un devis. Site vitrine à partir de 500 €.",
+      "Création de site internet pour commerçants : présenter le commerce, les horaires et le moyen d’appeler ou de demander un devis. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet pour commerçants",
     intro:
       "Un commerçant a besoin que le visiteur voie ce que le commerce propose, où il se trouve, et comment appeler ou demander un renseignement. EVLE-Création conçoit ce site pour le téléphone et les autres écrans.",
     offerTitle: "Site vitrine commerçant",
-    offerPrice: "À partir de 500 €",
+    offerPrice: "À partir de 500 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
     delivered: "Remis au client : le site en ligne, les pages du commerce, le téléphone cliquable et le formulaire.",
     extra: "Supplément possible : catalogue, pages en plus, photos professionnelles, ou contenus non fournis.",
@@ -373,18 +373,24 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Un site web adapté au mobile et à tous les écrans aide vos futurs participants à découvrir vos formations et à vous contacter. EVLE-Création conçoit des sites qui présentent clairement votre activité et facilitent les demandes d’inscription ou de renseignements.",
     heading: "Création de site internet pour formateurs",
     intro:
-      "Un site adapté au mobile aide les futurs participants à découvrir les formations et à vous contacter. EVLE-Création présente l’offre et facilite l’inscription ou la demande de renseignement.",
+      "Un site adapté au mobile aide les futurs participants à découvrir les formations et à vous contacter. Le site formateur de présentation commence à 500 € TTC. La plateforme de formation en ligne, avec programmes, dates et inscription, commence à 1 290 € TTC. Ce sont deux prestations distinctes.",
     offerTitle: "Site formateur",
-    offerPrice: "À partir de 500 €",
+    offerPrice: "À partir de 500 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des programmes et des dates.",
     delivered: "Remis au client : les pages de formation, le public, les dates prévues et le contact.",
-    extra: "Supplément possible : plateforme plus complète, espace apprenant ou paiement, seulement s’ils figurent au devis.",
+    extra: "La plateforme de formation en ligne, à partir de 1 290 € TTC, est une autre prestation. Espace apprenant, paiement ou replay : seulement s’ils figurent au devis.",
     points: [
+      "Site formateur de présentation : à partir de 500 € TTC",
+      "Plateforme de formation en ligne : à partir de 1 290 € TTC",
       "Formations, public et dates lisibles",
       "Inscription ou demande de renseignement",
       "Lecture claire sur téléphone",
     ],
     sections: [
+      {
+        heading: "Site formateur ou plateforme de formation",
+        text: "Le site formateur, à partir de 500 € TTC, présente l’activité et le moyen de vous contacter. La plateforme de formation en ligne, à partir de 1 290 € TTC, ajoute les programmes, les dates et l’inscription ou la demande de devis. L’espace apprenant, le paiement et le replay restent hors de ces prix de départ, sauf s’ils figurent au devis.",
+      },
       {
         heading: "Parlons de vos formations",
         text: "Contactez EVLE-Création pour présenter votre activité de formation.",
@@ -395,34 +401,34 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/tarifs",
     title: "Tarifs | EVLE-Création",
     description:
-      "Tarifs EVLE-Création : site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic 150 €. Appelez le 07 46 19 64 09.",
+      "Tarifs EVLE-Création TTC : site vitrine à partir de 500 € TTC, boutique à partir de 1 200 € TTC, reprise 250 € TTC, diagnostic 150 € TTC. Appelez le 07 46 19 64 09.",
     heading: "Tarifs",
     intro:
-      "Les montants sont des points de départ. Le délai, ce qui est remis et les suppléments sont précisés dans le devis.",
+      "Tous les prix sont indiqués TTC. Les montants sont des points de départ. Le site formateur de présentation suit le tarif vitrine, à partir de 500 € TTC. La plateforme de formation en ligne est une autre prestation, à partir de 1 290 € TTC. Le délai, ce qui est remis et les suppléments sont précisés dans le devis.",
     points: [
-      "Site vitrine : à partir de 500 €",
-      "Boutique : à partir de 1 200 €",
-      "Reprise : 250 €",
-      "Diagnostic ciblé : 150 €",
-      "Maintenance : à partir de 49 € / mois",
-      "Plateforme de formation en ligne : à partir de 1 290 €",
+      "Site vitrine, y compris site formateur : à partir de 500 € TTC",
+      "Boutique : à partir de 1 200 € TTC",
+      "Reprise : 250 € TTC",
+      "Diagnostic ciblé : 150 € TTC",
+      "Maintenance : à partir de 49 € TTC / mois",
+      "Plateforme de formation en ligne : à partir de 1 290 € TTC",
     ],
     sections: [
       {
         heading: "Site vitrine",
-        text: "À partir de 500 €. Un site clair pour présenter l’activité et faire appeler. Le délai est indiqué dans le devis, après réception des textes, des photos et des accès.",
+        text: "À partir de 500 € TTC. Un site clair pour présenter l’activité et faire appeler. Le site formateur de présentation suit ce même prix de départ. Le délai est indiqué dans le devis, après réception des textes, des photos et des accès.",
       },
       {
         heading: "Boutique",
-        text: "À partir de 1 200 €. Un catalogue lisible jusqu’à la commande ou au devis. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+        text: "À partir de 1 200 € TTC. Un catalogue lisible jusqu’à la commande ou au devis. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
       },
       {
         heading: "Reprise",
-        text: "250 €. On reprend le site existant pour débloquer les contacts. Une refonte complète n’est pas incluse.",
+        text: "250 € TTC. On reprend le site existant pour débloquer les contacts. Une refonte complète n’est pas incluse.",
       },
       {
         heading: "Diagnostic ciblé",
-        text: "150 €. On voit ce qui empêche le site de convertir, puis on en parle. Les corrections elles-mêmes sont chiffrées ensuite.",
+        text: "150 € TTC. On voit ce qui empêche le site de convertir, puis on présente les conclusions. Les corrections elles-mêmes sont chiffrées ensuite.",
       },
     ],
   },
@@ -445,7 +451,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Combien coûte un site ?",
-        text: "Un site vitrine commence à partir de 500 €. Une boutique commence à partir de 1 200 €. La reprise est à 250 €, le diagnostic ciblé à 150 €. Le montant exact est indiqué dans le devis.",
+        text: "Tous les prix sont TTC. Un site vitrine, y compris un site formateur, commence à partir de 500 € TTC. Une boutique commence à partir de 1 200 € TTC. La plateforme de formation en ligne commence à partir de 1 290 € TTC. La reprise est à 250 € TTC, le diagnostic ciblé à 150 € TTC. Le montant exact est indiqué dans le devis.",
       },
       {
         heading: "Quelle est la différence entre une réalisation et une démonstration ?",

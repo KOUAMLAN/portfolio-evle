@@ -20,7 +20,7 @@ const TarifsPage: React.FC = () => {
               Tarifs
             </h1>
             <p className="text-lg text-gray-600 leading-8 mb-10">
-              Les montants ci-dessous sont des points de départ. Le délai, ce qui est remis et les suppléments sont précisés dans le devis.
+              Tous les prix sont indiqués TTC. Les montants ci-dessous sont des points de départ. Le site formateur de présentation suit le tarif vitrine, à partir de 500 € TTC. La plateforme de formation en ligne est une autre prestation, à partir de 1 290 € TTC. Le délai, ce qui est remis et les suppléments sont précisés dans le devis.
             </p>
 
             <div className="space-y-6">

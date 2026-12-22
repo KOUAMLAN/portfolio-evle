@@ -19,7 +19,7 @@ const CREATIONS = [
   {
     titre: "création de site vitrine",
     texte:
-      "L’offre vitrine commence à 500 €. Les tarifs séparent ce prix de départ, la boutique, la reprise et le diagnostic, pour savoir quoi demander avant le devis.",
+      "L’offre vitrine commence à 500 € TTC. Les tarifs séparent ce prix de départ, la boutique, la reprise et le diagnostic, pour savoir quoi demander avant le devis.",
     href: "/tarifs",
     lien: "Voir les tarifs du site vitrine",
   },
