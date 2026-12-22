@@ -170,6 +170,8 @@
     call.className = "demo-mobile-tel";
     call.href = tel;
     call.textContent = phone;
+    bar.appendChild(makeReturnLink("demo-mobile-retour"));
+    bar.appendChild(makeHomeLink("demo-mobile-accueil"));
     bar.appendChild(brand);
     bar.appendChild(call);
     bar.appendChild(button);

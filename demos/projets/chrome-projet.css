@@ -110,8 +110,7 @@
   .projet-mobile-marque {
     margin-right: auto;
     min-width: 0;
-    max-width: none;
-    flex: 1 1 auto;
+    max-width: 22vw;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
