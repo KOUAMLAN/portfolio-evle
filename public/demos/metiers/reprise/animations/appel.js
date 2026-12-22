@@ -72,7 +72,7 @@
       add(label, href);
     });
     add("Appeler " + phone, tel);
-    add("Tarifs", "https://evle-dev.fr/#tarifs");
+    add("Tarifs", "/tarifs");
     return items;
   }
 
@@ -153,7 +153,7 @@
     footer.className = "evle-pied";
     footer.innerHTML =
       "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
-      "<p><a href=\"https://evle-dev.fr/#tarifs\">Voir le détail des tarifs</a></p>" +
+      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a></p>" +
       "<p><a href=\"" + tel + "\">" + phone + "</a> · <a href=\"mailto:williams@evle-dev.fr\">williams@evle-dev.fr</a></p>";
     document.body.appendChild(footer);
   }
@@ -167,29 +167,16 @@
   }
 
   function addTopReturn() {
+    if (/\/demos\/?(index\.html)?$/.test(location.pathname.replace(/\\/g, "/"))) return;
     if (document.querySelector(".demo-retour")) return;
     var wrap = document.createElement("nav");
     wrap.className = "demo-retour";
     wrap.setAttribute("aria-label", "Retour");
     var back = document.createElement("a");
     back.className = "demo-retour-lien";
-    back.href = demoBackHref();
-    back.textContent = "Retour";
-    back.addEventListener("click", function (event) {
-      try {
-        var ref = document.referrer ? new URL(document.referrer) : null;
-        if (ref && ref.origin === location.origin && window.history.length > 1) {
-          event.preventDefault();
-          history.back();
-        }
-      } catch (err) {}
-    });
-    var home = document.createElement("a");
-    home.className = "demo-retour-lien demo-retour-accueil";
-    home.href = "/";
-    home.textContent = "Accueil";
+    back.href = "/demos/index.html";
+    back.textContent = "Démonstrations";
     wrap.appendChild(back);
-    wrap.appendChild(home);
     var header = document.querySelector(".site-header, header");
     if (header) header.insertBefore(wrap, header.firstChild);
     else document.body.insertBefore(wrap, document.body.firstChild);
@@ -215,9 +202,7 @@
     band.className = "appel-marquee";
     var piste = document.createElement("div");
     piste.className = "appel-marquee-piste";
-    piste.textContent = isFormateurDemo()
-      ? "Démonstration · " + phone
-      : "Site d’exemple · " + phone;
+    piste.textContent = "Démonstration · " + phone;
     band.appendChild(piste);
     var header = document.querySelector(".site-header, header");
     if (header && header.parentNode) header.parentNode.insertBefore(band, header.nextSibling);

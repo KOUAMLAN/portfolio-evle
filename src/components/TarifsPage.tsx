@@ -13,11 +13,6 @@ const TarifsPage: React.FC = () => {
       <main id="contenu" className="flex-1">
         <article className="pt-32 pb-10 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
-            <p className="mb-4">
-              <a href="/" className="text-primary font-semibold underline">
-                Retour à l’accueil
-              </a>
-            </p>
             <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-4 leading-tight">
               Tarifs

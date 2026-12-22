@@ -1,9 +1,7 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
-import { photosForPath } from "../pagePhotos";
 import Contact from "./Contact";
 import Footer from "./Footer";
-import PhotoBannerGallery from "./PhotoBannerGallery";
 
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   useEffect(() => {
@@ -13,35 +11,25 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
       <main id="contenu" className="flex-1">
-        <article className="pt-32 pb-6 px-4 sm:px-6 lg:px-8">
+        <article className="pt-28 pb-12 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
-            <p className="mb-4">
-              <a href="/" className="text-primary font-semibold underline">
-                Retour à l’accueil
-              </a>
-            </p>
-            <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
-            <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-0 leading-tight">
+            <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
+            <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-4 leading-tight">
               {page.heading}
             </h1>
-          </div>
-        </article>
-        <PhotoBannerGallery key={page.path} photos={photosForPath(page.path)} />
-        <article className="pt-10 pb-16 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto">
             {page.intro ? (
-              <p className="text-lg text-gray-600 leading-8 mb-12">{page.intro}</p>
+              <p className="text-lg text-gray-600 leading-8 mb-8">{page.intro}</p>
             ) : null}
             {page.sections?.map((section) => (
-              <section key={section.heading} className="mb-12">
-                <h2 className="text-2xl font-heading font-bold text-secondary mb-4">
+              <section key={section.heading} className="mb-8">
+                <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   {section.heading}
                 </h2>
-                <p className="text-gray-600 leading-8">{section.text}</p>
+                <p className="text-gray-600 leading-7">{section.text}</p>
               </section>
             ))}
             {page.points.length ? (
-              <ul className="space-y-5 mb-10">
+              <ul className="space-y-3 mb-8">
                 {page.points.map((point) => (
                   <li key={point} className="flex gap-3 text-gray-700 leading-relaxed">
                     <span className="text-primary" aria-hidden="true">•</span>
@@ -51,8 +39,8 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </ul>
             ) : null}
             {page.closingSections?.map((section) => (
-              <section key={section.heading} className="mb-12">
-                <h2 className="text-2xl font-heading font-bold text-secondary mb-4">
+              <section key={section.heading} className="mb-8">
+                <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   {section.heading}
                 </h2>
                 {section.heading === "Parlons de votre projet" ? (
@@ -82,7 +70,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 {page.delivered ? <p className="text-gray-700 leading-relaxed mb-2">{page.delivered}</p> : null}
                 {page.extra ? <p className="text-gray-700 leading-relaxed">{page.extra}</p> : null}
                 <p className="mt-4">
-                  <a href="/#tarifs" className="text-primary font-semibold underline">
+                  <a href="/tarifs" className="text-primary font-semibold underline">
                     Voir le détail des tarifs
                   </a>
                 </p>

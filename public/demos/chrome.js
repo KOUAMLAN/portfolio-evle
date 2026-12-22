@@ -68,7 +68,7 @@
       add(label, href);
     });
     add("Appeler " + phone, tel);
-    add("Tarifs", "https://evle-dev.fr/#tarifs");
+    add("Tarifs", "/tarifs");
     return items;
   }
 
@@ -149,7 +149,7 @@
     footer.className = "evle-pied";
     footer.innerHTML =
       "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
-      "<p><a href=\"https://evle-dev.fr/#tarifs\">Voir le détail des tarifs</a></p>" +
+      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a></p>" +
       "<p><a href=\"" + tel + "\">" + phone + "</a> · <a href=\"mailto:" + email + "\">" + email + "</a></p>";
     document.body.appendChild(footer);
   }

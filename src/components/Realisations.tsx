@@ -9,7 +9,7 @@ const CAS = [
     statut: "Commande client",
     besoin: "Présenter l’activité, les services et la zone, puis recevoir des appels et des devis.",
     travail: "Site clair, téléphone cliquable, formulaire de devis, affichage ordinateur, tablette et mobile.",
-    resultat: "Depuis la mise en ligne, le site lui a apporté des appels. L’adresse du site client n’est pas publiée ici.",
+    resultat: "Depuis la mise en ligne, le site lui a apporté des appels.",
     capture: "/image/realisation-nettoyage.jpg",
     captureAlt: "Capture de l’exemple de site de nettoyage",
     lien: "/demos/metiers/nettoyage/index.html",
@@ -71,7 +71,8 @@ const Realisations: React.FC = () => {
               <div className="p-5">
                 <p className="text-sm font-semibold text-primary mb-1">{item.statut}</p>
                 <h3 className="text-xl font-heading font-bold text-secondary mb-3">{item.titre}</h3>
-                <p className="text-gray-700 leading-relaxed mb-3">{item.besoin}</p>
+                <p className="text-gray-700 leading-relaxed mb-2">{item.besoin}</p>
+                <p className="text-gray-700 leading-relaxed mb-3">{item.resultat}</p>
                 <a href={item.lien} className="text-primary font-semibold">
                   {item.lienLabel}
                 </a>

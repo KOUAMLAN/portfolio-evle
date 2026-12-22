@@ -44,7 +44,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Reprise de site à 250 € pour une TPE : appels, mobile, formulaire, HTTPS, accès, pages altérées. WordPress, Wix ou Shopify, selon les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Un site déjà en ligne peut rester ouvert tout en cessant d’apporter des appels. Le visiteur ne trouve pas le numéro, le mobile casse la lecture, le formulaire ne part pas, le navigateur signale une page non sécurisée, ou l’accès d’administration a été perdu. EVLE-Création reprend le site existant pour traiter ces blocages, sur WordPress, Wix, Shopify ou un site créé avec un outil d’IA, sous réserve de compatibilité et d’accès. La reprise est à 250 €. Un diagnostic ciblé à 150 € permet d’abord de lister ce qui bloque.",
+      "Un site déjà en ligne peut cesser d’apporter des appels. EVLE-Création reprend le site existant pour traiter ces blocages, sur WordPress, Wix, Shopify ou un outil d’IA, sous réserve d’accès. La reprise est à 250 €.",
     offerTitle: "Reprise",
     offerPrice: "250 €",
     delay: "Délai indicatif : indiqué dans le devis, après lecture du site et réception des accès disponibles.",
@@ -58,44 +58,8 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     sections: [
       {
-        heading: "Le site est en ligne, mais il n’apporte plus d’appels",
-        text: "Le problème le plus tenace n’est pas toujours une page « moche ». Souvent, le visiteur arrive, ne comprend pas l’activité en quelques secondes, ne voit pas le téléphone, et repart. Un menu trop long, un numéro relégué en bas de page, un bouton Contact sans numéro cliquable, ou des horaires absents suffisent à perdre l’appel. EVLE-Création relit le parcours réel : ce que voit une personne pressée sur téléphone, puis ce qui l’empêche d’appeler ou de demander un devis. La reprise remet l’activité, la zone et le moyen de contact là où ils se voient.",
-      },
-      {
-        heading: "Téléphone difficile à trouver",
-        text: "Si le numéro n’est pas visible en haut de page, beaucoup de visiteurs n’iront pas le chercher. Sur mobile, un numéro non cliquable oblige à le recopier. La reprise peut rendre le téléphone visible et cliquable, et vérifier que le lien d’appel correspond bien au numéro affiché. Cela dépend de l’accès au thème, à l’éditeur ou au code du site.",
-      },
-      {
-        heading: "Affichage cassé sur mobile",
-        text: "Un site lisible sur ordinateur peut devenir inutilisable sur smartphone : texte trop petit, boutons hors écran, menu qui recouvre le contenu, images trop lourdes, formulaire impossible à remplir. La reprise contrôle les pages importantes sur téléphone, tablette et ordinateur, puis corrige ce qui bloque la lecture et le contact, dans la limite de ce que la plateforme permet de modifier.",
-      },
-      {
-        heading: "Formulaire qui ne part pas",
-        text: "Un formulaire peut sembler fonctionner alors que le message n’arrive jamais : champ obligatoire mal réglé, envoi vers une ancienne adresse, message d’erreur absent, ou service d’envoi désactivé. EVLE-Création peut tester le parcours visible, vérifier la destination indiquée et corriger le formulaire lorsque l’accès le permet. La réception dans une boîte mail précise ne peut être confirmée qu’avec l’accès à cette boîte ou un retour du destinataire.",
-      },
-      {
-        heading: "HTTPS, contenu mixte et avertissement du navigateur",
-        text: "Un cadenas absent, une page encore en HTTP, ou des images et scripts chargés en HTTP sur une page HTTPS déclenchent un avertissement ou un affichage incomplet. Le visiteur hésite alors à appeler ou à écrire. La reprise peut contrôler l’adresse publique, le certificat visible et le contenu mixte. L’activation réelle du HTTPS dépend de l’hébergeur, du nom de domaine et des droits sur la plateforme. Aucune intervention ne constitue une garantie de sécurité absolue.",
-      },
-      {
-        heading: "WordPress, Wix ou Shopify laissés sans suivi",
-        text: "Un thème ancien, des extensions inutilisées, une boutique dont les fiches ne s’ouvrent plus, ou un éditeur Wix dont une page a été déplacée créent des pannes discrètes. EVLE-Création peut relire l’état visible du site, repérer les pages cassées et proposer les corrections possibles. Les mises à jour, la boutique et les réglages internes ne se font que si un accès administrateur est fourni. Le paiement en ligne, le stock et la base de données restent du ressort de la plateforme et du client, sauf mention contraire dans le devis.",
-      },
-      {
-        heading: "Accès perdus",
-        text: "Il arrive que le prestataire précédent ne réponde plus, que l’e-mail d’administration soit inaccessible, ou que personne ne sache où le nom de domaine est géré. Sans accès, certaines corrections sont impossibles. La reprise commence donc par inventorier ce qui est disponible : hébergeur, CMS, registrar, boîte mail liée au site. EVLE-Création indique clairement ce qui peut être fait avec les accès fournis, et ce qui doit d’abord être récupéré par le titulaire du compte.",
-      },
-      {
-        heading: "Pages piratées, défigurées ou saturées de spam",
-        text: "Une page d’accueil remplacée, des liens inconnus, des commentaires automatiques, des redirections vers un autre site, ou des messages indésirables dans le formulaire sont des signaux sérieux. La reprise peut constater ce qui est visible publiquement, retirer le contenu injecté lorsque l’accès le permet, et rétablir les pages convenues. Un nettoyage utile demande souvent l’accès à l’administration, à l’hébergement et aux comptes liés. Aucune promesse n’est faite d’immunité définitive, ni de maîtrise complète des sauvegardes, des paiements ou des bases de données.",
-      },
-      {
-        heading: "Pages lentes",
-        text: "Des images trop lourdes, trop de scripts, ou une page d’accueil surchargée font attendre le visiteur, surtout en 4G. La reprise peut alléger les pages importantes et vérifier que le téléphone et le formulaire restent utilisables pendant le chargement. Le gain dépend de l’hébergement et de ce que la plateforme autorise.",
-      },
-      {
-        heading: "Ce qui peut être vérifié, et ce qui dépend des accès",
-        text: "Sans identifiant, EVLE-Création peut déjà lire le site public : mobile, téléphone, formulaire visible, HTTPS, pages d’erreur, lenteur apparente, contenu suspect. Avec les accès, il devient possible de corriger le thème, les pages, le formulaire, certains réglages HTTPS et le contenu altéré. Restent hors de cette offre, sauf devis distinct : la refonte complète, la récupération d’un compte dont le titulaire n’a plus la preuve d’identité, le paiement en ligne, l’administration avancée d’une base de données, et toute garantie de position dans Google.",
+        heading: "Ce que la reprise traite",
+        text: "Téléphone peu visible, affichage mobile cassé, formulaire qui ne part pas, HTTPS, accès perdus, pages altérées ou trop lentes. Le périmètre exact dépend des accès fournis.",
       },
     ],
     closingSections: [
@@ -276,15 +240,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Création de site internet adaptée à votre activité",
-        text: "Le site présente votre métier, vos services et la façon dont vos clients vous contactent. Chaque page suit votre activité, pour que le visiteur comprenne l’offre puis appelle ou demande un devis.",
-      },
-      {
-        heading: "Un site pensé pour votre commerce",
-        text: "Besoin d’un site vitrine ou d’une boutique en ligne ? Votre projet est réalisé selon vos objectifs, vos services et votre clientèle. Une navigation claire et un affichage soigné aident vos visiteurs à trouver les informations essentielles et à passer à l’action.",
-      },
-      {
-        heading: "Création ou refonte de site web",
-        text: "EVLE-Création vous conseille pour créer ou faire évoluer votre présence en ligne, avec une solution adaptée à votre activité et à votre budget.",
+        text: "Le site présente votre métier, vos services et la façon dont vos clients vous contactent, puis mène à l’appel ou au devis.",
       },
     ],
     points: ["Site vitrine à partir de 500 €"],
@@ -301,23 +257,22 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Votre savoir-faire mérite d’être facile à trouver et à comprendre. EVLE-Création conçoit des sites adaptés au mobile et à tous les écrans, pour présenter votre activité et guider vos visiteurs vers une demande de devis ou un appel.",
     heading: "Création de site internet pour artisans",
-    points: [],
+    intro:
+      "Votre savoir-faire doit être facile à trouver. EVLE-Création conçoit un site adapté au mobile, pour présenter l’activité et mener vers un appel ou un devis.",
+    offerTitle: "Site vitrine artisan",
+    offerPrice: "À partir de 500 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
+    delivered: "Remis au client : le site en ligne, les pages du métier, le téléphone cliquable et le formulaire.",
+    extra: "Supplément possible : pages en plus, photos professionnelles, ou contenus non fournis.",
+    points: [
+      "Métier, zone et téléphone visibles",
+      "Lecture claire sur téléphone",
+      "Demande de devis ou appel",
+    ],
     sections: [
       {
-        heading: "Un site web qui aide vos clients à vous contacter",
-        text: "Votre savoir-faire mérite d’être facile à trouver et à comprendre. EVLE-Création conçoit des sites adaptés au mobile et à tous les écrans, pour présenter votre activité et guider vos visiteurs vers une demande de devis ou un appel.",
-      },
-      {
-        heading: "Un site à l’image de votre métier",
-        text: "Présentez vos services, vos réalisations et votre façon de travailler avec des pages claires. Vos clients peuvent parcourir votre site sur téléphone, tablette ou ordinateur.",
-      },
-      {
-        heading: "De la création à la maintenance",
-        text: "Que vous partiez de zéro ou que votre site ait besoin d’être repris, EVLE-Création vous accompagne de la création à la maintenance pour garder un outil numérique fiable et utile à votre activité.",
-      },
-      {
         heading: "Parlons de votre projet",
-        text: "Vous souhaitez créer ou faire évoluer votre site internet ? Contactez EVLE-Création pour présenter votre activité et vos besoins.",
+        text: "Contactez EVLE-Création pour présenter votre activité d’artisan.",
       },
     ],
   },
@@ -370,23 +325,92 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Un site web adapté au mobile et à tous les écrans aide vos futurs participants à découvrir vos formations et à vous contacter. EVLE-Création conçoit des sites qui présentent clairement votre activité et facilitent les demandes d’inscription ou de renseignements.",
     heading: "Création de site internet pour formateurs",
+    intro:
+      "Un site adapté au mobile aide les futurs participants à découvrir les formations et à vous contacter. EVLE-Création présente l’offre et facilite l’inscription ou la demande de renseignement.",
+    offerTitle: "Site formateur",
+    offerPrice: "À partir de 500 €",
+    delay: "Délai indicatif : indiqué dans le devis, après réception des programmes et des dates.",
+    delivered: "Remis au client : les pages de formation, le public, les dates prévues et le contact.",
+    extra: "Supplément possible : plateforme plus complète, espace apprenant ou paiement, seulement s’ils figurent au devis.",
+    points: [
+      "Formations, public et dates lisibles",
+      "Inscription ou demande de renseignement",
+      "Lecture claire sur téléphone",
+    ],
+    sections: [
+      {
+        heading: "Parlons de vos formations",
+        text: "Contactez EVLE-Création pour présenter votre activité de formation.",
+      },
+    ],
+  },
+  {
+    path: "/tarifs",
+    title: "Tarifs | EVLE-Création",
+    description:
+      "Tarifs EVLE-Création : site vitrine à partir de 500 €, boutique à partir de 1 200 €, reprise 250 €, diagnostic 150 €. Appelez le 07 46 19 64 09.",
+    heading: "Tarifs",
+    intro:
+      "Les montants sont des points de départ. Le délai, ce qui est remis et les suppléments sont précisés dans le devis.",
+    points: [
+      "Site vitrine : à partir de 500 €",
+      "Boutique : à partir de 1 200 €",
+      "Reprise : 250 €",
+      "Diagnostic ciblé : 150 €",
+      "Maintenance : à partir de 49 € / mois",
+      "Plateforme de formation en ligne : à partir de 1 290 €",
+    ],
+    sections: [
+      {
+        heading: "Site vitrine",
+        text: "À partir de 500 €. Un site clair pour présenter l’activité et faire appeler. Le délai est indiqué dans le devis, après réception des textes, des photos et des accès.",
+      },
+      {
+        heading: "Boutique",
+        text: "À partir de 1 200 €. Un catalogue lisible jusqu’à la commande ou au devis. Le paiement en ligne n’est pas inclus, sauf s’il figure au devis.",
+      },
+      {
+        heading: "Reprise",
+        text: "250 €. On reprend le site existant pour débloquer les contacts. Une refonte complète n’est pas incluse.",
+      },
+      {
+        heading: "Diagnostic ciblé",
+        text: "150 €. On voit ce qui empêche le site de convertir, puis on en parle. Les corrections elles-mêmes sont chiffrées ensuite.",
+      },
+    ],
+  },
+  {
+    path: "/questions",
+    title: "Questions fréquentes | EVLE-Création",
+    description:
+      "Réponses sur les services EVLE-Création, le public visé, les tarifs, les démonstrations et le contact. Appelez le 07 46 19 64 09.",
+    heading: "Questions fréquentes",
+    intro: "Les réponses utiles avant d’appeler ou de demander un devis.",
     points: [],
     sections: [
       {
-        heading: "Présentez vos formations avec un site simple à parcourir",
-        text: "Un site web adapté au mobile et à tous les écrans aide vos futurs participants à découvrir vos formations et à vous contacter. EVLE-Création conçoit des sites qui présentent clairement votre activité et facilitent les demandes d’inscription ou de renseignements.",
+        heading: "Que propose EVLE-Création ?",
+        text: "La création de site, la boutique en ligne, la reprise d’un site déjà en ligne, la maintenance et le diagnostic. Chaque prestation a sa page, avec le détail de ce qui est fait.",
       },
       {
-        heading: "Des informations faciles à trouver",
-        text: "Organisez vos contenus pour que vos visiteurs comprennent votre offre et sachent comment vous contacter. Votre site reste lisible sur téléphone, tablette et ordinateur.",
+        heading: "À qui s’adresse ce travail ?",
+        text: "Aux artisans, commerçants, formateurs et petites entreprises qui veulent un site lisible, avec le téléphone et le devis faciles à trouver.",
       },
       {
-        heading: "Un outil numérique suivi dans le temps",
-        text: "EVLE-Création vous accompagne de la création à la maintenance afin que votre site reste fiable et utile à votre activité.",
+        heading: "Combien coûte un site ?",
+        text: "Un site vitrine commence à partir de 500 €. Une boutique commence à partir de 1 200 €. La reprise est à 250 €, le diagnostic ciblé à 150 €. Le montant exact est indiqué dans le devis.",
       },
       {
-        heading: "Parlons de vos formations",
-        text: "Vous souhaitez créer ou reprendre le site de votre activité de formation ? Contactez EVLE-Création pour présenter vos besoins.",
+        heading: "Quelle est la différence entre une réalisation et une démonstration ?",
+        text: "Une réalisation est un travail réel : une commande client, ou le site EVLE-Création lui-même. Une démonstration est un exemple de métier. Elle n’est pas une commande client.",
+      },
+      {
+        heading: "Y a-t-il des avis clients publiés ici ?",
+        text: "Aucun avis client n’est publié sur ce site. Les travaux réels sont présentés dans les réalisations, sans témoignage inventé.",
+      },
+      {
+        heading: "Comment vous contacter ?",
+        text: "Par téléphone au 07 46 19 64 09, par e-mail à williams@evle-dev.fr, ou avec le formulaire de devis.",
       },
     ],
   },

@@ -38,11 +38,23 @@
       gap: 12px;
       align-items: center;
       border-bottom: 1px solid #ececec;
+      padding: 14px 20px;
     }
     .marque {
       font-weight: 800;
       color: var(--encre);
       text-decoration: none;
+    }
+    .demo-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .demo-nav a {
+      color: var(--encre);
+      text-decoration: none;
+      font-weight: 700;
     }
     .tel-lien, .btn, .btn-clair {
       display: inline-flex;
@@ -119,16 +131,16 @@
 <body>
   <header>
     <a class="marque" href="/">EVLE-Création</a>
-    <nav class="demo-retour" aria-label="Retour">
-      <a class="demo-retour-lien" href="/">Retour</a>
-      <a class="demo-retour-lien demo-retour-accueil" href="/">Accueil</a>
+    <nav class="demo-nav" aria-label="Navigation des démonstrations">
+      <a href="/">Accueil</a>
+      <a href="/tarifs">Tarifs</a>
     </nav>
-    <a class="tel-lien" href="tel:+33746196409">Appeler EVLE-Création 07 46 19 64 09</a>
+    <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
   </header>
   <main>
-    <p class="metier">Index des sites</p>
-    <h1>Les sites TPE et la plateforme des formateurs</h1>
-    <p class="intro">Chaque site présente un métier, montre une action utile, puis laisse le téléphone visible. Ouvrez la plateforme de formation ou un site TPE.</p>
+    <p class="metier">Démonstrations</p>
+    <h1>Démonstrations de métier</h1>
+    <p class="intro">Chaque démonstration présente un métier. Une démonstration n’est pas une commande client.</p>
 
     <section class="grille" aria-label="Sites métier">
       <article>

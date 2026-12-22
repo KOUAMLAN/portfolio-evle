@@ -1,92 +1,107 @@
 import React from "react";
 
-const BLOCS = [
+const CREATIONS = [
   {
     titre: "création de site internet",
     texte:
       "Un site clair pour présenter l’activité, les services et la zone, puis faciliter l’appel ou la demande de devis.",
     href: "/creation",
-    heading: "h2" as const,
   },
   {
     titre: "création de site web",
     texte:
       "Un site lisible sur ordinateur, tablette et mobile, pensé pour les appels et les demandes de devis.",
     href: "/creation",
-    heading: "h2" as const,
   },
   {
     titre: "création de site vitrine",
     texte:
       "Les services et les informations essentielles restent visibles pour encourager l’appel ou le devis.",
     href: "/creation",
-    heading: "h2" as const,
-  },
-  {
-    titre: "Boutique en ligne",
-    texte:
-      "Un catalogue lisible jusqu’à la commande ou au devis, pensé pour le téléphone.",
-    href: "/ecommerce",
-    heading: "h3" as const,
-  },
-  {
-    titre: "Reprise de site",
-    texte:
-      "Un site déjà en ligne est relu pour les appels, le mobile, le formulaire, le HTTPS et les accès. Le détail est sur la page Reprise.",
-    href: "/reprise",
-    heading: "h3" as const,
-  },
-  {
-    titre: "Maintenance et diagnostic",
-    texte:
-      "Le site reste suivi après la mise en ligne. Un diagnostic ciblé montre d’abord ce qui bloque les appels.",
-    href: "/maintenance",
-    heading: "h3" as const,
   },
 ];
 
-const LIENS = [
-  { href: "/creation-de-site-internet-pour-artisans", label: "Création de site internet pour artisans" },
-  { href: "/creation-de-site-internet-pour-commercants", label: "Plats africains dans la Nièvre" },
-  { href: "/creation-de-site-internet-pour-formateurs", label: "Création de site internet pour formateurs" },
+const SERVICES = [
+  {
+    titre: "Boutique en ligne",
+    texte: "Un catalogue lisible jusqu’à la commande ou au devis, pensé pour le téléphone.",
+    href: "/ecommerce",
+  },
+  {
+    titre: "Reprise de site",
+    texte: "Un site déjà en ligne est relu pour débloquer les appels, le mobile et le formulaire.",
+    href: "/reprise",
+  },
+  {
+    titre: "Maintenance et diagnostic",
+    texte: "Le site reste suivi après la mise en ligne. Un diagnostic montre d’abord ce qui bloque les appels.",
+    href: "/maintenance",
+  },
+];
+
+const PUBLICS = [
+  { titre: "Artisans", href: "/creation-de-site-internet-pour-artisans" },
+  { titre: "Commerçants", href: "/creation-de-site-internet-pour-commercants" },
+  { titre: "Formateurs", href: "/creation-de-site-internet-pour-formateurs" },
+  { titre: "Petites entreprises", href: "/creation" },
 ];
 
 const HomeServices: React.FC = () => {
   return (
-    <section id="services" aria-labelledby="services-title" className="scroll-mt-28 py-10 sm:py-12 bg-white">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="services-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-4">
-          Services
-        </h2>
-        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-8">
-          Création, reprise et maintenance, pour un site lisible sur ordinateur, tablette et mobile.
-        </p>
+    <>
+      <section id="services" aria-labelledby="creation-internet-title" className="scroll-mt-28 py-8 sm:py-10 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid md:grid-cols-3 gap-3 mb-6">
+            {CREATIONS.map((bloc) => (
+              <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4">
+                <h2
+                  id={bloc.titre === "création de site internet" ? "creation-internet-title" : undefined}
+                  className="text-lg font-heading font-bold text-secondary mb-1"
+                >
+                  {bloc.titre}
+                </h2>
+                <p className="text-gray-700 leading-snug mb-2">{bloc.texte}</p>
+                <a href={bloc.href} className="text-primary font-semibold">
+                  Voir la création
+                </a>
+              </article>
+            ))}
+          </div>
 
-        <div className="grid md:grid-cols-2 gap-3 mb-6">
-          {BLOCS.map((bloc) => (
-            <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4">
-              {bloc.heading === "h2" ? (
-                <h2 className="text-lg font-heading font-bold text-secondary mb-1">{bloc.titre}</h2>
-              ) : (
-                <h3 className="text-lg font-heading font-bold text-secondary mb-1">{bloc.titre}</h3>
-              )}
-              <p className="text-gray-700 leading-snug mb-2">{bloc.texte}</p>
-              <a href={bloc.href} className="text-primary font-semibold">
-                Voir cette prestation
-              </a>
-            </article>
-          ))}
+          <div className="grid md:grid-cols-3 gap-3">
+            {SERVICES.map((service) => (
+              <article key={service.titre} className="border border-gray-100 rounded-2xl p-4">
+                <h3 className="text-lg font-heading font-bold text-secondary mb-1">{service.titre}</h3>
+                <p className="text-gray-700 leading-snug mb-2">{service.texte}</p>
+                <a href={service.href} className="text-primary font-semibold">
+                  Voir le détail
+                </a>
+              </article>
+            ))}
+          </div>
         </div>
+      </section>
 
-        <div className="flex flex-wrap gap-3 justify-center">
-          {LIENS.map((lien) => (
-            <a key={lien.href} href={lien.href} className="px-4 py-2 rounded-full bg-[#f3f0ff] text-[#4c1d95] font-semibold text-sm">
-              {lien.label}
-            </a>
-          ))}
+      <section id="pour-qui" aria-labelledby="pour-qui-title" className="scroll-mt-28 py-8 bg-[#f7f7f8]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 id="pour-qui-title" className="text-2xl font-heading font-extrabold text-secondary text-center mb-4">
+            À qui je m’adresse
+          </h2>
+          <ul className="flex flex-wrap gap-2 justify-center">
+            {PUBLICS.map((publicCible) => (
+              <li key={publicCible.titre}>
+                <a
+                  href={publicCible.href}
+                  className="inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                >
+                  {publicCible.titre}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 };
 
