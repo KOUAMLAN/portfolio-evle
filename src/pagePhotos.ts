@@ -56,10 +56,6 @@ const PHOTO = {
     src: "/image/carte-catalogue-reel.jpg",
     alt: "Pièce de vie claire avec canapé et table en bois",
   },
-  nettoyage: {
-    src: "/image/carte-nettoyage-reel.jpg",
-    alt: "Professionnelle du nettoyage essuyant une table",
-  },
   photographe: {
     src: "/image/carte-photographe-reel.jpg",
     alt: "Photographe regardant l’écran de son appareil",
@@ -68,38 +64,26 @@ const PHOTO = {
     src: "/image/realisation-evle.jpg",
     alt: "Capture de l’accueil du site EVLE-Création",
   },
-  realisationNettoyage: {
-    src: "/image/realisation-nettoyage.jpg",
-    alt: "Capture de l’exemple de site de nettoyage",
-  },
 } as const;
 
-export const HOME_PHOTOS: PagePhoto[] = [
-  PHOTO.hero,
-  PHOTO.siteInternet,
-  PHOTO.siteWeb,
-  PHOTO.vitrine,
-  PHOTO.ecommerce,
-  PHOTO.parlons,
-  PHOTO.realisationEvle,
-  PHOTO.realisationNettoyage,
-];
+export const HOME_PHOTOS: PagePhoto[] = [PHOTO.hero, PHOTO.realisationEvle];
 
 const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
-  "/creation": [PHOTO.siteInternet, PHOTO.siteWeb, PHOTO.vitrine, PHOTO.hero, PHOTO.parlons],
-  "/reprise": [PHOTO.reprise, PHOTO.maintenance, PHOTO.siteWeb, PHOTO.realisationEvle],
-  "/maintenance": [PHOTO.maintenance, PHOTO.siteWeb, PHOTO.reprise, PHOTO.parlons],
-  "/securite": [PHOTO.maintenance, PHOTO.siteWeb, PHOTO.realisationEvle, PHOTO.parlons],
-  "/ecommerce": [PHOTO.ecommerce, PHOTO.catalogue, PHOTO.commercant, PHOTO.vitrine],
-  "/site-internet-artisan": [PHOTO.artisan, PHOTO.hero, PHOTO.siteInternet, PHOTO.parlons],
-  "/refonte-de-site-internet": [PHOTO.reprise, PHOTO.maintenance, PHOTO.realisationEvle, PHOTO.siteWeb],
-  "/formation": [PHOTO.formateur, PHOTO.vitrine, PHOTO.siteWeb, PHOTO.parlons],
-  "/referencement": [PHOTO.siteWeb, PHOTO.realisationEvle, PHOTO.siteInternet, PHOTO.vitrine],
-  "/webdesigner": [PHOTO.siteWeb, PHOTO.commercant, PHOTO.ecommerce, PHOTO.vitrine],
-  "/creation-de-site-internet-pour-artisans": [PHOTO.artisan, PHOTO.hero, PHOTO.siteInternet, PHOTO.maintenance],
-  "/creation-de-site-internet-pour-formateurs": [PHOTO.formateur, PHOTO.vitrine, PHOTO.siteWeb, PHOTO.parlons],
+  "/creation": [PHOTO.siteInternet, PHOTO.siteWeb, PHOTO.vitrine],
+  "/reprise": [PHOTO.reprise],
+  "/maintenance": [PHOTO.maintenance],
+  "/securite": [PHOTO.realisationEvle],
+  "/ecommerce": [PHOTO.ecommerce, PHOTO.catalogue],
+  "/site-internet-artisan": [PHOTO.artisan],
+  "/refonte-de-site-internet": [PHOTO.parlons],
+  "/formation": [PHOTO.formateur],
+  "/referencement": [PHOTO.vitrine],
+  "/webdesigner": [PHOTO.siteWeb],
+  "/creation-de-site-internet-pour-artisans": [PHOTO.artisan, PHOTO.hero],
+  "/creation-de-site-internet-pour-formateurs": [PHOTO.formateur],
+  "/tarifs": [PHOTO.tarifs],
 };
 
 export function photosForPath(path: string): PagePhoto[] {
-  return PAGE_PHOTOS[path] ?? HOME_PHOTOS;
+  return PAGE_PHOTOS[path] ?? [];
 }

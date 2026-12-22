@@ -49,11 +49,11 @@ const PUBLICS = [
 const HomeServices: React.FC = () => {
   return (
     <>
-      <section id="services" aria-labelledby="creation-internet-title" className="scroll-mt-28 py-8 sm:py-10 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-3 mb-6">
+      <section id="services" aria-labelledby="creation-internet-title" className="scroll-mt-28 py-6 sm:py-8 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pr-16 sm:pr-6">
+          <div className="grid md:grid-cols-3 gap-3 mb-4">
             {CREATIONS.map((bloc) => (
-              <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4">
+              <article key={bloc.titre} className="bg-[#f7f7f8] rounded-2xl p-4 pr-16 sm:pr-4">
                 <h2
                   id={bloc.titre === "création de site internet" ? "creation-internet-title" : undefined}
                   className="text-lg font-heading font-bold text-secondary mb-1"
@@ -68,21 +68,21 @@ const HomeServices: React.FC = () => {
             ))}
           </div>
 
-          <div className="grid md:grid-cols-3 gap-3">
+          <div className="flex flex-wrap gap-2 justify-center">
             {SERVICES.map((service) => (
-              <article key={service.titre} className="border border-gray-100 rounded-2xl p-4">
-                <h3 className="text-lg font-heading font-bold text-secondary mb-1">{service.titre}</h3>
-                <p className="text-gray-700 leading-snug mb-2">{service.texte}</p>
-                <a href={service.href} className="text-primary font-semibold">
-                  Voir le détail
-                </a>
-              </article>
+              <a
+                key={service.titre}
+                href={service.href}
+                className="inline-flex items-center px-4 py-2 rounded-full border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+              >
+                {service.titre}
+              </a>
             ))}
           </div>
         </div>
       </section>
 
-      <section id="pour-qui" aria-labelledby="pour-qui-title" className="scroll-mt-28 py-8 bg-[#f7f7f8]">
+      <section id="pour-qui" aria-labelledby="pour-qui-title" className="scroll-mt-28 py-6 bg-[#f7f7f8]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 id="pour-qui-title" className="text-2xl font-heading font-extrabold text-secondary text-center mb-4">
             À qui je m’adresse

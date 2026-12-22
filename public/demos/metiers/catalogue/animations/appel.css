@@ -16,7 +16,9 @@ html {
   align-items: center;
 }
 
-.demo-retour-lien {
+.demo-retour-lien,
+.demo-mobile-retour,
+.demo-mobile-accueil {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -27,6 +29,7 @@ html {
   color: #7451FC !important;
   text-decoration: none !important;
   font: 700 14px/1.2 Arial, sans-serif;
+  white-space: nowrap;
 }
 
 .demo-menu-btn,
@@ -269,14 +272,14 @@ article:hover,
     padding-top: 58px;
   }
 
-  .demo-retour,
   header,
   .site-header,
   .header,
   .top-header,
   body > header,
   header nav,
-  header .tel-lien {
+  header .tel-lien,
+  header .demo-retour {
     display: none !important;
   }
 
@@ -289,23 +292,30 @@ article:hover,
     z-index: 10050;
     align-items: center;
     justify-content: flex-end;
-    gap: 8px;
-    padding: 8px 12px;
+    gap: 6px;
+    padding: 8px 10px;
     background: rgba(255, 255, 255, 0.96);
     box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+  }
+
+  .demo-mobile-retour,
+  .demo-mobile-accueil {
+    padding: 8px 10px;
+    font-size: 13px;
+    flex: 0 0 auto;
   }
 
   .demo-mobile-marque {
     margin-right: auto;
     min-width: 0;
-    max-width: none;
+    max-width: 28vw;
     flex: 1 1 auto;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
     color: #1a1a1a !important;
     text-decoration: none !important;
-    font: 800 14px/1.2 Arial, sans-serif;
+    font: 800 13px/1.2 Arial, sans-serif;
   }
 
   .demo-mobile-tel {

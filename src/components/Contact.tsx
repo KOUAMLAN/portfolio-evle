@@ -24,7 +24,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
     <section
       id="contact"
       className="
-        py-8
+        py-6
         bg-[#f7f7f8]
         text-secondary
         relative

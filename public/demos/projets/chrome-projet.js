@@ -5,12 +5,43 @@
   var phone = "07 46 19 64 09";
   var tel = "tel:+33746196409";
 
+  function bindHistoryBack(link) {
+    link.addEventListener("click", function (event) {
+      try {
+        var ref = document.referrer ? new URL(document.referrer) : null;
+        if (ref && ref.origin === location.origin && window.history.length > 1) {
+          event.preventDefault();
+          history.back();
+        }
+      } catch (err) {}
+    });
+  }
+
+  function makeReturnLink(className) {
+    var back = document.createElement("a");
+    back.className = className;
+    back.href = "/";
+    back.textContent = "Retour";
+    bindHistoryBack(back);
+    return back;
+  }
+
+  function makeHomeLink(className) {
+    var home = document.createElement("a");
+    home.className = className;
+    home.href = "/";
+    home.textContent = "Accueil";
+    return home;
+  }
+
   function enhanceChrome() {
     var chrome = document.querySelector(".projet-chrome");
     if (!chrome || chrome.getAttribute("data-evle") === "1") return;
     chrome.setAttribute("data-evle", "1");
     var label = (chrome.querySelector("span") && chrome.querySelector("span").textContent) || "Projet de formation";
     chrome.innerHTML = "";
+    chrome.appendChild(makeReturnLink("projet-chrome-retour"));
+    chrome.appendChild(makeHomeLink("projet-chrome-accueil"));
     var marque = document.createElement("a");
     marque.className = "projet-chrome-marque";
     marque.href = "/";
@@ -52,20 +83,24 @@
     panel.className = "projet-menu-panel";
     panel.setAttribute("aria-label", "Menu");
     [
+      ["Retour", "/"],
       ["Accueil", "/"],
       ["Mes 12 projets", "/#projets"],
       ["Tarifs", "/tarifs"],
       ["Appeler " + phone, tel],
-    ].forEach(function (item) {
+    ].forEach(function (item, index) {
       var link = document.createElement("a");
       link.href = item[1];
       link.textContent = item[0];
+      if (index === 0) bindHistoryBack(link);
       panel.appendChild(link);
     });
     button.addEventListener("click", function () {
       var open = panel.classList.toggle("is-open");
       button.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    bar.appendChild(makeReturnLink("projet-mobile-retour"));
+    bar.appendChild(makeHomeLink("projet-mobile-accueil"));
     bar.appendChild(marque);
     bar.appendChild(call);
     bar.appendChild(button);

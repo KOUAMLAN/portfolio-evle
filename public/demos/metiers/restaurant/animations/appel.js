@@ -37,9 +37,10 @@
       ".evle-pied a{color:#fff;font-weight:700}" +
       "@media (max-width:700px){" +
       "body{padding-top:58px}" +
-      ".demo-retour,header,.site-header,.header,.top-header,body>header,header nav,header .tel-lien{display:none!important}" +
-      ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:8px;padding:8px 12px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
-      ".demo-mobile-marque{margin-right:auto;flex:1 1 auto;min-width:0;max-width:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#1a1a1a!important;text-decoration:none!important;font:800 14px/1.2 Arial,sans-serif}" +
+      "header,.site-header,.header,.top-header,body>header,header nav,header .tel-lien,header .demo-retour{display:none!important}" +
+      ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:6px;padding:8px 10px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
+      ".demo-mobile-retour,.demo-mobile-accueil{display:inline-flex;align-items:center;justify-content:center;padding:8px 10px;border-radius:999px;border:1px solid #7451FC;background:#fff;color:#7451FC!important;text-decoration:none!important;font:700 13px/1.2 Arial,sans-serif;white-space:nowrap}" +
+      ".demo-mobile-marque{margin-right:auto;flex:1 1 auto;min-width:0;max-width:28vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#1a1a1a!important;text-decoration:none!important;font:800 13px/1.2 Arial,sans-serif}" +
       ".demo-mobile-tel{margin-left:0;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:999px;background:#1a1a1a;color:#fff!important;text-decoration:none;font:700 13px/1.2 Arial,sans-serif;white-space:nowrap}" +
       ".demo-menu-btn{display:flex;position:relative;top:auto;right:auto;left:auto;z-index:10051;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;color:#1a1a1a;font:700 22px/1 Arial,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.16)}" +
       ".demo-menu-panel{position:fixed;top:62px;left:12px;right:12px;z-index:10050;background:#fff;border:1px solid #ececec;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18);padding:8px;max-height:min(70vh,28rem);overflow:auto}" +
@@ -101,6 +102,35 @@
     }
   }
 
+  function bindHistoryBack(link) {
+    link.addEventListener("click", function (event) {
+      try {
+        var ref = document.referrer ? new URL(document.referrer) : null;
+        if (ref && ref.origin === location.origin && window.history.length > 1) {
+          event.preventDefault();
+          history.back();
+        }
+      } catch (err) {}
+    });
+  }
+
+  function makeReturnLink(className) {
+    var back = document.createElement("a");
+    back.className = className;
+    back.href = "/";
+    back.textContent = "Retour";
+    bindHistoryBack(back);
+    return back;
+  }
+
+  function makeHomeLink(className) {
+    var home = document.createElement("a");
+    home.className = className;
+    home.href = "/";
+    home.textContent = "Accueil";
+    return home;
+  }
+
   function addMobileMenu() {
     if (document.querySelector(".demo-menu-btn")) return;
     var button = document.createElement("button");
@@ -140,6 +170,8 @@
     call.className = "demo-mobile-tel";
     call.href = tel;
     call.textContent = phone;
+    bar.appendChild(makeReturnLink("demo-mobile-retour"));
+    bar.appendChild(makeHomeLink("demo-mobile-accueil"));
     bar.appendChild(brand);
     bar.appendChild(call);
     bar.appendChild(button);
@@ -162,6 +194,7 @@
     if (window.__evleDemoChrome) return;
     window.__evleDemoChrome = true;
     injectChromeStyles();
+    addTopReturn();
     addMobileMenu();
     addEvleFooter();
   }
@@ -172,11 +205,8 @@
     var wrap = document.createElement("nav");
     wrap.className = "demo-retour";
     wrap.setAttribute("aria-label", "Retour");
-    var back = document.createElement("a");
-    back.className = "demo-retour-lien";
-    back.href = "/demos/index.html";
-    back.textContent = "Démonstrations";
-    wrap.appendChild(back);
+    wrap.appendChild(makeReturnLink("demo-retour-lien"));
+    wrap.appendChild(makeHomeLink("demo-retour-lien demo-retour-accueil"));
     var header = document.querySelector(".site-header, header");
     if (header) header.insertBefore(wrap, header.firstChild);
     else document.body.insertBefore(wrap, document.body.firstChild);
@@ -500,7 +530,6 @@
     if (started) return;
     started = true;
     addCallButton();
-    addTopReturn();
     addHeroCall();
     addMarquee();
     addSourceBanner();

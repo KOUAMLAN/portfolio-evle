@@ -16,7 +16,6 @@ interface Message {
 
 const AIChat: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [hideLauncher, setHideLauncher] = useState(true);
   const [messages, setMessages] = useState<Message[]>([
     { id: '1', role: 'assistant', text: "Posez-moi des questions sur mes compétences, projets ou expérience !" }
   ]);
@@ -32,25 +31,6 @@ const AIChat: React.FC = () => {
   useEffect(() => {
     scrollToBottom();
   }, [messages, isOpen, scrollToBottom]);
-
-  useEffect(() => {
-    const updateLauncher = () => {
-      const images = document.querySelectorAll("#realisations img");
-      const imageOnScreen = Array.from(images).some((image) => {
-        const rect = image.getBoundingClientRect();
-        return rect.width > 0 && rect.bottom > 0 && rect.top < window.innerHeight;
-      });
-      setHideLauncher(imageOnScreen);
-    };
-
-    updateLauncher();
-    window.addEventListener("scroll", updateLauncher, { passive: true });
-    window.addEventListener("resize", updateLauncher);
-    return () => {
-      window.removeEventListener("scroll", updateLauncher);
-      window.removeEventListener("resize", updateLauncher);
-    };
-  }, []);
 
   const handleSend = async (e?: React.FormEvent) => {
     e?.preventDefault();
@@ -97,10 +77,10 @@ const AIChat: React.FC = () => {
 
   return (
     <>
-      {!isOpen && !hideLauncher && (
+      {!isOpen && (
         <motion.button
           onClick={() => setIsOpen(true)}
-          className="fixed bottom-4 right-3 sm:bottom-6 sm:right-6 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center"
+          className="fixed top-[4.6rem] right-3 sm:top-auto sm:bottom-6 sm:right-6 z-40 w-11 h-11 sm:w-12 sm:h-12 bg-blue-600 text-white rounded-full shadow-2xl flex items-center justify-center"
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
           aria-label="Ouvrir le chatbot IA"

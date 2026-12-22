@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { PERSONAL_INFO } from "../personal";
 import Footer from "./Footer";
@@ -10,24 +10,12 @@ const EMAIL = PERSONAL_INFO.email;
 
 const EXAMPLE_PHOTOS = [
   {
-    src: "/demos/ohmyfood/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg",
-    alt: "Photo d’exemple : assiette servie à table",
-  },
-  {
-    src: "/demos/ohmyfood/assets/images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg",
-    alt: "Photo d’exemple : toast et œufs",
-  },
-  {
-    src: "/demos/ohmyfood/assets/images/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg",
-    alt: "Photo d’exemple : table de restaurant vue du dessus",
-  },
-  {
-    src: "/demos/ohmyfood/assets/images/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg",
-    alt: "Photo d’exemple : plat allongé en sauce",
-  },
-  {
     src: "/image/carte-restaurant-reel.jpg",
     alt: "Photo d’exemple : poisson et lentilles",
+  },
+  {
+    src: "/demos/ohmyfood/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+    alt: "Photo d’exemple : assiette servie à table",
   },
 ];
 
@@ -81,6 +69,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   const [galleryIndex, setGalleryIndex] = useState<number | null>(null);
   const [bannerIndex, setBannerIndex] = useState(0);
   const [pauseBanner, setPauseBanner] = useState(false);
+  const touchX = useRef(0);
 
   const closeGallery = () => setGalleryIndex(null);
   const showGalleryPhoto = (delta: number) => {
@@ -590,6 +579,14 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
           aria-modal="true"
           aria-labelledby="galerie-lightbox-titre"
           onClick={closeGallery}
+          onTouchStart={(event) => {
+            touchX.current = event.changedTouches[0].clientX;
+          }}
+          onTouchEnd={(event) => {
+            const delta = event.changedTouches[0].clientX - touchX.current;
+            if (Math.abs(delta) < 40) return;
+            showGalleryPhoto(delta < 0 ? 1 : -1);
+          }}
         >
           <div className="pa-lightbox__panel" onClick={(event) => event.stopPropagation()}>
             <p id="galerie-lightbox-titre" className="pa-lightbox__label">

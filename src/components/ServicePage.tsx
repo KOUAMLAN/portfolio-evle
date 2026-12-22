@@ -1,7 +1,9 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
+import { photosForPath } from "../pagePhotos";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PhotoGallery from "./PhotoGallery";
 
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   useEffect(() => {
@@ -83,9 +85,16 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               >
                 Écrire le projet
               </a>
+              <a
+                href="tel:+33746196409"
+                className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold whitespace-nowrap"
+              >
+                Appeler le 07 46 19 64 09
+              </a>
             </div>
           </div>
         </article>
+        <PhotoGallery photos={photosForPath(page.path)} />
         <Contact compact showDiagnostic={page.path === "/securite"} />
       </main>
       <Footer />

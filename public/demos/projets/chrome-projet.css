@@ -8,7 +8,8 @@
   border-bottom: 1px solid #ececec;
   font: 600 13px/1.3 Arial, Helvetica, sans-serif;
   color: #1A1A1A;
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 2147483000;
 }
 
@@ -30,6 +31,14 @@
   background: #1A1A1A;
   color: #fff;
   border-color: #1A1A1A;
+}
+
+.projet-chrome a.projet-chrome-retour,
+.projet-chrome a.projet-chrome-accueil,
+.projet-mobile-retour,
+.projet-mobile-accueil {
+  border-color: #7451FC;
+  color: #7451FC;
 }
 
 .projet-chrome a:hover,
@@ -76,21 +85,38 @@
     z-index: 2147483001;
     align-items: center;
     justify-content: flex-end;
-    gap: 8px;
-    padding: 8px 12px;
+    gap: 6px;
+    padding: 8px 10px;
     background: rgba(255, 255, 255, 0.96);
     box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+  }
+
+  .projet-mobile-retour,
+  .projet-mobile-accueil {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    border-radius: 999px;
+    border: 1px solid #7451FC;
+    background: #fff;
+    color: #7451FC !important;
+    text-decoration: none !important;
+    font: 700 13px/1.2 Arial, sans-serif;
+    white-space: nowrap;
+    flex: 0 0 auto;
   }
 
   .projet-mobile-marque {
     margin-right: auto;
     min-width: 0;
+    max-width: 22vw;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
     color: #1A1A1A !important;
     text-decoration: none !important;
-    font: 800 14px/1.2 Arial, sans-serif;
+    font: 800 13px/1.2 Arial, sans-serif;
     border: 0 !important;
     background: transparent !important;
     padding: 0 !important;

@@ -30,7 +30,7 @@ const Hero: React.FC = () => {
       id="hero"
       className="flex items-start pt-20 bg-white relative overflow-hidden w-full max-w-[100vw]"
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 w-full box-border">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-12 w-full box-border">
         <div className="flex flex-col-reverse lg:flex-row items-center lg:items-start gap-8 sm:gap-12">
           <div className="lg:w-1/2 w-full min-w-0 text-center lg:text-left space-y-4 sm:space-y-6">
             <p className="text-base sm:text-lg font-semibold text-secondary">
