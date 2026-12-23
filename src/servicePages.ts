@@ -232,14 +232,41 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/referencement",
     title: "Référencement site TPE | EVLE-Création",
     description:
-      "Le référencement aide à être trouvé. Il ne suffit pas : le site doit convertir rapidement un visiteur en client.",
+      "Référencement pour TPE : pages claires, titres compréhensibles et parcours jusqu’à l’appel ou au devis. Tarif et délai indiqués dans le devis. Pas de publicité payante ni de position Google garantie.",
     heading: "Référencement",
     intro:
-      "Chaque page vise une recherche réelle. Être trouvé sur Google doit mener à un appel, un devis ou une vente.",
+      "Chaque page vise une recherche réelle. Être trouvé doit mener à un appel, un devis ou une vente. Le tarif et le délai sont indiqués dans le devis, après lecture du site et des pages concernées.",
+    offerTitle: "Référencement",
+    offerPrice: "Sur devis",
+    delay: "Délai : indiqué dans le devis, après lecture du site et des pages à travailler.",
+    delivered:
+      "Remis : les pages convenues, avec un sujet clair, un titre compréhensible et un parcours jusqu’à l’appel ou au devis.",
+    extra:
+      "Supplément : pages en plus, textes à rédiger, ou suivi après la mise en ligne, seulement s’ils figurent au devis.",
     points: [
+      "Diagnostic des pages qui doivent générer des contacts",
       "Un sujet par page, avec un titre compréhensible",
       "Site rapide et lisible sur téléphone",
+      "Référencement local : activité, ville et zone, quand le projet le demande",
       "Parcours clair jusqu’à l’appel ou au devis",
+    ],
+    sections: [
+      {
+        heading: "Prestations incluses",
+        text: "Lecture des pages qui doivent générer des contacts, un sujet par page, titres compréhensibles, affichage lisible sur téléphone, et parcours jusqu’à l’appel ou au formulaire de devis. Le référencement local est inclus quand l’activité dépend d’une ville ou d’une zone.",
+      },
+      {
+        heading: "Livrables",
+        text: "Les pages convenues dans le devis, avec le titre, le contenu utile et le moyen d’appeler ou de demander un devis.",
+      },
+      {
+        heading: "Ce qui n’est pas inclus",
+        text: "La publicité payante, une position garantie sur Google, la boutique en ligne, la maintenance mensuelle et la rédaction de contenus non fournis, sauf mention dans le devis. Le diagnostic ciblé à 150 € TTC reste une prestation distincte.",
+      },
+      {
+        heading: "Tarif et délai",
+        text: "Aucun tarif fixe n’est publié pour cette offre. Le montant et le délai sont écrits dans le devis, selon le nombre de pages et l’état du site.",
+      },
     ],
   },
   {

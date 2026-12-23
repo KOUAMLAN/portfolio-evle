@@ -24,6 +24,10 @@ function readPath() {
   return window.location.pathname.replace(/\/index\.html$/, "").replace(/\.html$/, "").replace(/\/$/, "") || "/";
 }
 
+if (typeof window !== "undefined" && readPath() === "/artisans") {
+  window.location.replace("/creation-de-site-internet-pour-artisans/");
+}
+
 function scrollToHash(hash: string) {
   let tries = 0;
   const attempt = () => {

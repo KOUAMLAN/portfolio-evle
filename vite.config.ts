@@ -13,8 +13,14 @@ function servicePages(): Plugin {
   return {
     name: "service-pages",
     configureServer(server) {
-      server.middlewares.use((req, _res, next) => {
+      server.middlewares.use((req, res, next) => {
         const url = req.url?.split("?")[0] ?? "";
+        if (url === "/artisans" || url === "/artisans/" || url === "/artisans.html" || url === "/artisans/index.html") {
+          res.statusCode = 301;
+          res.setHeader("Location", "/creation-de-site-internet-pour-artisans/");
+          res.end();
+          return;
+        }
         const match = SERVICE_PAGES.some(
           (page) => url === page.path || url === `${page.path}/` || url === `${page.path}.html`
         );
@@ -22,6 +28,18 @@ function servicePages(): Plugin {
         if (url.startsWith("/demos/") && url.endsWith("/")) {
           const demoIndex = path.resolve(rootDir, "public", `.${url}index.html`);
           if (fs.existsSync(demoIndex)) req.url = `${url}index.html`;
+        }
+        next();
+      });
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const url = req.url?.split("?")[0] ?? "";
+        if (url === "/artisans" || url === "/artisans/" || url === "/artisans.html" || url === "/artisans/index.html") {
+          res.statusCode = 301;
+          res.setHeader("Location", "/creation-de-site-internet-pour-artisans/");
+          res.end();
+          return;
         }
         next();
       });
