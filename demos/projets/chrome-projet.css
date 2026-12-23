@@ -53,6 +53,25 @@
   font-weight: 600;
 }
 
+.projet-maquette {
+  margin: 0;
+  padding: 10px 16px;
+  background: #fff7ed;
+  border-bottom: 1px solid #fdba74;
+  color: #1A1A1A;
+  font: 700 14px/1.45 Arial, Helvetica, sans-serif;
+}
+
+.projet-form-note {
+  display: block;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  color: #1A1A1A;
+  font: 600 14px/1.45 Arial, Helvetica, sans-serif;
+}
+
 .projet-chrome-marque {
   font-weight: 800;
   color: #1A1A1A !important;
@@ -122,14 +141,7 @@ body > footer,
 }
 
 @media (max-width: 700px) {
-  .projet-chrome,
-  .top-header,
-  header.top-header,
-  header.header,
-  .header,
-  header:has(nav),
-  .conteneur-principal > header,
-  .container > header:has(nav) {
+  .projet-chrome {
     display: none !important;
   }
 

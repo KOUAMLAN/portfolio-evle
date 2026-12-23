@@ -82,27 +82,13 @@
     var panel = document.createElement("nav");
     panel.className = "projet-menu-panel";
     panel.setAttribute("aria-label", "Menu");
-    var items = [
+    [
       ["Retour", "/"],
       ["Accueil", "/"],
       ["Mes 12 projets", "/#projets"],
-    ];
-    var seen = { "Retour|/": true, "Accueil|/": true, "Mes 12 projets|/#projets": true };
-    document.querySelectorAll("header a[href], .top-header a[href], nav a[href]").forEach(function (anchor) {
-      if (anchor.closest(".projet-chrome, .projet-mobile-bar, .projet-menu-panel")) return;
-      var href = anchor.getAttribute("href") || "";
-      var label = (anchor.textContent || "").replace(/\s+/g, " ").trim();
-      if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
-      if (!label && anchor.querySelector("i, img, svg")) label = "Retour";
-      if (!label || /^(retour|accueil)$/i.test(label)) return;
-      var key = label + "|" + href;
-      if (seen[key]) return;
-      seen[key] = true;
-      items.push([label, href]);
-    });
-    items.push(["Tarifs", "/tarifs"]);
-    items.push(["Appeler " + phone, tel]);
-    items.forEach(function (item, index) {
+      ["Tarifs", "/tarifs"],
+      ["Appeler " + phone, tel],
+    ].forEach(function (item, index) {
       var link = document.createElement("a");
       link.href = item[1];
       link.textContent = item[0];
@@ -128,6 +114,71 @@
     });
   }
 
+  function addMaquetteBanner() {
+    if (document.querySelector(".projet-maquette")) return;
+    var banner = document.createElement("p");
+    banner.className = "projet-maquette";
+    banner.setAttribute("role", "note");
+    banner.textContent = "Maquette de formation. Ce n’est pas un site client livré.";
+    var chrome = document.querySelector(".projet-chrome");
+    if (chrome && chrome.parentNode) chrome.parentNode.insertBefore(banner, chrome.nextSibling);
+    else document.body.insertBefore(banner, document.body.firstChild);
+  }
+
+  function formNoteText(form) {
+    if (form.querySelector('input[type="password"]') || form.getAttribute("name") === "loginform") {
+      return "Connexion fictive de la maquette. Elle n’envoie aucune demande à EVLE-Création.";
+    }
+    if (form.id === "image-form") {
+      return "Formulaire fictif. Aucun fichier n’est envoyé à un client ni à EVLE-Création.";
+    }
+    if (form.classList.contains("formulaire-recherche")) {
+      return "Recherche fictive. Elle n’envoie aucune demande.";
+    }
+    if (form.classList.contains("restaurant-page__form")) {
+      return "Choix fictif. Aucune commande n’est envoyée.";
+    }
+    return "Formulaire fictif. Il n’envoie aucune demande.";
+  }
+
+  function isDemoInteractionForm(form) {
+    return Boolean(
+      form.querySelector('input[type="password"]') ||
+        form.getAttribute("name") === "loginform" ||
+        form.id === "image-form"
+    );
+  }
+
+  function annotateForms() {
+    document.querySelectorAll("form").forEach(function (form) {
+      if (form.getAttribute("data-evle-note") === "1") return;
+      form.setAttribute("data-evle-note", "1");
+      var note = document.createElement("p");
+      note.className = "projet-form-note";
+      note.setAttribute("role", "note");
+      note.textContent = formNoteText(form);
+      form.parentNode.insertBefore(note, form);
+      if (!isDemoInteractionForm(form)) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+        });
+      }
+    });
+  }
+
+  function watchForms() {
+    annotateForms();
+    if (!document.getElementById("root") || typeof MutationObserver !== "function") return;
+    var observer = new MutationObserver(function () {
+      annotateForms();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+    window.setTimeout(function () {
+      observer.disconnect();
+      annotateForms();
+    }, 6000);
+  }
+
   function addEvleFooter() {
     if (document.querySelector(".evle-pied") || pageFooterExists()) return;
     var footer = document.createElement("footer");
@@ -140,7 +191,9 @@
 
   function start() {
     enhanceChrome();
+    addMaquetteBanner();
     addMobileBar();
+    watchForms();
     var root = document.getElementById("root");
     if (!root) {
       addEvleFooter();
@@ -151,6 +204,7 @@
       tries += 1;
       if (root.children.length > 0 || tries > 40) {
         clearInterval(timer);
+        annotateForms();
         addEvleFooter();
       }
     }, 50);

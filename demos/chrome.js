@@ -22,7 +22,7 @@
       ".evle-pied a{color:#fff;font-weight:700}" +
       "@media (max-width:700px){" +
       "body{padding-top:58px}" +
-      "html body .demo-retour,html body .site-header,html body header.top-header,html body .top-header,html body header.header,html body .header,html body header nav,html body header .tel-lien,html body .conteneur-principal>header,html body .container>header:has(nav),html body header:has(nav){display:none!important}" +
+      ".demo-retour,.site-header,header nav,.top-header,header .tel-lien{display:none!important}" +
       ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:6px;padding:8px 10px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
       ".demo-mobile-retour,.demo-mobile-accueil,.demo-retour-lien{display:inline-flex;align-items:center;justify-content:center;padding:8px 10px;border-radius:999px;border:1px solid #7451FC;background:#fff;color:#7451FC!important;text-decoration:none!important;font:700 13px/1.2 Arial,sans-serif;white-space:nowrap}" +
       ".demo-retour{display:flex;flex-wrap:wrap;gap:8px;align-items:center}" +
@@ -65,11 +65,8 @@
     document.querySelectorAll("header a[href], .site-header a[href], nav a[href], .nav a[href]").forEach(function (link) {
       var href = link.getAttribute("href") || "";
       var label = (link.textContent || "").replace(/\s+/g, " ").trim();
-      if (link.closest(".demo-retour, .demo-mobile-bar, #demo-menu-panel")) return;
       if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
-      if (!label && link.querySelector("i, img, svg")) label = "Retour";
       if (!label) return;
-      if (/^(retour|accueil)$/i.test(label)) return;
       if (/retour à l['’]accueil/i.test(label)) return;
       if (/07\s*46\s*19\s*64\s*09/.test(label)) return;
       add(label, href);
