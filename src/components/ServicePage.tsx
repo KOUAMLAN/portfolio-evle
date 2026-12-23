@@ -11,6 +11,10 @@ const SHORT_OFFER_PATHS = new Set([
   "/creation",
   "/ecommerce",
   "/creation-de-site-internet-pour-artisans",
+  "/creation-de-site-internet-pour-formateurs",
+  "/site-internet-commercant",
+  "/reprise",
+  "/maintenance",
 ]);
 
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
@@ -25,10 +29,10 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans overflow-x-hidden">
       <main id="contenu" className="flex-1">
-        <article className={`${shortOffer ? "pt-24 pb-6" : "pt-28 pb-12"} px-4 sm:px-6 lg:px-8`}>
+        <article className={`${shortOffer ? "pt-20 pb-4" : "pt-24 pb-8"} px-4 sm:px-6 lg:px-8`}>
           <div className="page-stack">
             <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
-            <h1 className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-4 leading-tight">
+            <h1 className="text-2xl sm:text-4xl font-heading font-extrabold text-secondary mb-3 leading-tight">
               <QuestionText text={page.heading} />
             </h1>
             {page.intro ? (
@@ -46,7 +50,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 {page.delivered ? <p className="text-gray-700 leading-relaxed mb-2">{page.delivered}</p> : null}
                 {page.extra ? <p className="text-gray-700 leading-relaxed">{page.extra}</p> : null}
                 <p className="mt-4">
-                  <a href="/tarifs" className="text-primary font-semibold underline">
+                  <a href="/tarifs/" className="text-primary font-semibold underline">
                     Voir le détail des tarifs
                   </a>
                 </p>
@@ -97,7 +101,9 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 ))}
               </ul>
             ) : null}
-            {page.closingSections?.map((section) => (
+            {page.closingSections
+              ?.filter((section) => !(shortOffer && section.heading === "Parlons de votre projet"))
+              .map((section) => (
               <section key={section.heading} className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={section.heading} />

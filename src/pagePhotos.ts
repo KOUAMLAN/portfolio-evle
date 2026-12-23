@@ -9,31 +9,31 @@ const PHOTO = {
     alt: "Artisan dans son atelier, au téléphone avec un client",
   },
   siteInternet: {
-    src: "/image/accueil-site-internet.jpg",
+    src: "/image/accueil-site-internet.webp",
     alt: "Boulanger dans sa boutique, face à une cliente",
   },
   siteWeb: {
-    src: "/image/accueil-site-web.jpg",
+    src: "/image/accueil-site-web.webp",
     alt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
   },
   vitrine: {
-    src: "/image/accueil-site-vitrine.jpg",
+    src: "/image/accueil-site-vitrine.webp",
     alt: "Cliente devant la vitrine d’un commerce",
   },
   ecommerce: {
-    src: "/image/accueil-ecommerce.jpg",
+    src: "/image/accueil-ecommerce.webp",
     alt: "Commerçante préparant un colis de produits",
   },
   maintenance: {
-    src: "/image/accueil-maintenance.jpg",
+    src: "/image/accueil-maintenance.webp",
     alt: "Artisan notant des informations près d’un ordinateur portable",
   },
   parlons: {
-    src: "/image/accueil-parlons.jpg",
+    src: "/image/accueil-parlons.webp",
     alt: "Artisan au téléphone, un carnet ouvert sur l’établi",
   },
   tarifs: {
-    src: "/image/accueil-tarifs.jpg",
+    src: "/image/accueil-tarifs.webp",
     alt: "Commerçante remettant un document à un client au comptoir",
   },
   artisan: {
@@ -45,11 +45,11 @@ const PHOTO = {
     alt: "Commerçante remettant un document à un client",
   },
   formateur: {
-    src: "/image/carte-formateur-reel.jpg",
+    src: "/image/carte-formateur-reel.webp",
     alt: "Formatrice devant un petit groupe en salle",
   },
   reprise: {
-    src: "/image/carte-reprise-reel.jpg",
+    src: "/image/carte-reprise-reel.webp",
     alt: "Commerçante regardant son téléphone au comptoir",
   },
   catalogue: {

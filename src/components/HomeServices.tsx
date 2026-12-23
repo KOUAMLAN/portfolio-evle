@@ -5,22 +5,22 @@ const CREATIONS = [
   {
     titre: "création de site internet",
     texte:
-      "Le besoin de départ : une activité encore sans site doit être comprise dès la première visite. On commence par le métier, les services et la zone, puis le moyen d’être contacté.",
-    href: "/creation",
+      "Présenter le métier, les services et la zone, puis le moyen d’être contacté.",
+    href: "/creation/",
     lien: "Voir la création de site internet",
   },
   {
     titre: "Boutique en ligne",
     texte:
-      "Un site web peut aussi servir à vendre : fiches, catalogue, puis une demande de commande ou de devis. La lecture doit rester simple sur téléphone, jusqu’au dernier écran.",
-    href: "/ecommerce",
+      "Fiches, catalogue, puis une demande de commande ou de devis, lisible sur téléphone.",
+    href: "/ecommerce/",
     lien: "Voir la boutique en ligne",
   },
   {
     titre: "création de site vitrine",
     texte:
-      "L’offre vitrine commence à 500 € TTC. Les tarifs séparent ce prix de départ, la boutique, la reprise et le diagnostic, pour savoir quoi demander avant le devis.",
-    href: "/tarifs",
+      "L’offre vitrine commence à 500 € TTC. Les tarifs séparent vitrine, boutique, reprise et diagnostic.",
+    href: "/tarifs/",
     lien: "Voir les tarifs du site vitrine",
   },
 ];
@@ -29,36 +29,36 @@ const SERVICES = [
   {
     titre: "Boutique en ligne",
     texte: "Un catalogue lisible jusqu’à la commande ou au devis, pensé pour le téléphone.",
-    href: "/ecommerce",
+    href: "/ecommerce/",
   },
   {
     titre: "Reprise de site",
     texte: "Un site déjà en ligne est relu pour débloquer les appels, le mobile et le formulaire.",
-    href: "/reprise",
+    href: "/reprise/",
   },
   {
     titre: "Maintenance et diagnostic",
     texte: "Le site reste suivi après la mise en ligne. Un diagnostic montre d’abord ce qui bloque les appels.",
-    href: "/maintenance",
+    href: "/maintenance/",
   },
 ];
 
 const PUBLICS = [
-  { titre: "Artisans", href: "/creation-de-site-internet-pour-artisans" },
-  { titre: "Commerçants", href: "/site-internet-commercant" },
-  { titre: "Formateurs", href: "/creation-de-site-internet-pour-formateurs" },
-  { titre: "Petites entreprises", href: "/creation" },
+  { titre: "Artisans", href: "/creation-de-site-internet-pour-artisans/" },
+  { titre: "Commerçants", href: "/site-internet-commercant/" },
+  { titre: "Formateurs", href: "/creation-de-site-internet-pour-formateurs/" },
+  { titre: "Petites entreprises", href: "/creation/" },
 ];
 
 const HomeServices: React.FC = () => {
   return (
     <>
-      <section id="services" aria-labelledby="services-title" className="scroll-mt-28 py-6 sm:py-8 bg-white">
+      <section id="services" aria-labelledby="services-title" className="scroll-mt-28 py-4 sm:py-8 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 id="services-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
             Ce que je propose
           </h2>
-          <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-6">
+          <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
             Création, boutique, reprise et suivi. Le détail de chaque prestation est sur sa page.
           </p>
           <div className="card-grid mb-4">
@@ -94,7 +94,7 @@ const HomeServices: React.FC = () => {
         </div>
       </section>
 
-      <section id="pour-qui" aria-labelledby="pour-qui-title" className="scroll-mt-28 py-6 bg-[#f7f7f8]">
+      <section id="pour-qui" aria-labelledby="pour-qui-title" className="scroll-mt-28 py-4 bg-[#f7f7f8]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 id="pour-qui-title" className="text-2xl font-heading font-extrabold text-secondary text-center mb-4">
             À qui je m’adresse

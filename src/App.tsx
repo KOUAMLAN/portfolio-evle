@@ -6,14 +6,14 @@ import Realisations from './components/Realisations';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
-import ServicePage from './components/ServicePage';
-import RestaurantDemoPage from './components/RestaurantDemoPage';
-import TarifsPage from './components/TarifsPage';
-import QuestionsPage from './components/QuestionsPage';
 import HomeServices from './components/HomeServices';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
+const ServicePage = lazy(() => import('./components/ServicePage'));
+const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
+const TarifsPage = lazy(() => import('./components/TarifsPage'));
+const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
 const AIChat = lazy(() => import('./components/AIChat'));
 
 const HOME_TITLE = "EVLE-Création | création de site internet, création de site web, création de site vitrine";
@@ -21,7 +21,7 @@ const HOME_DESCRIPTION =
   "EVLE-Création : création de site internet, création de site web et création de site vitrine pour plus d’appels et de devis. Appelez le 07 46 19 64 09.";
 
 function readPath() {
-  return window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "") || "/";
+  return window.location.pathname.replace(/\/index\.html$/, "").replace(/\.html$/, "").replace(/\/$/, "") || "/";
 }
 
 function scrollToHash(hash: string) {
@@ -59,6 +59,29 @@ const App: React.FC = () => {
   const [foldStep, setFoldStep] = useState(0);
   const page = SERVICE_PAGES.find((item) => item.path === path);
   const skipFirstPageView = useRef(true);
+  const [chatReady, setChatReady] = useState(false);
+
+  useEffect(() => {
+    let idleId = 0;
+    let timeoutId = 0;
+    const showChat = () => setChatReady(true);
+    const start = () => {
+      window.requestAnimationFrame(() => {
+        if (typeof window.requestIdleCallback === "function") {
+          idleId = window.requestIdleCallback(showChat, { timeout: 2800 });
+        } else {
+          timeoutId = window.setTimeout(showChat, 1200);
+        }
+      });
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => {
+      window.removeEventListener("load", start);
+      if (idleId) window.cancelIdleCallback(idleId);
+      if (timeoutId) window.clearTimeout(timeoutId);
+    };
+  }, []);
 
   useEffect(() => {
     let timeoutId = 0;
@@ -114,7 +137,11 @@ const App: React.FC = () => {
       if (url.pathname.startsWith("/demos/")) return;
 
       event.preventDefault();
-      window.history.pushState({}, "", `${url.pathname}${url.search}${url.hash}`);
+      const nextPath =
+        url.pathname !== "/" && !url.pathname.endsWith("/") && !url.pathname.includes(".")
+          ? `${url.pathname}/`
+          : url.pathname;
+      window.history.pushState({}, "", `${nextPath}${url.search}${url.hash}`);
       setPath(readPath());
       if (url.hash) {
         setFoldStep(8);
@@ -178,7 +205,15 @@ const App: React.FC = () => {
       });
     };
     const schedule = () => {
-      timeoutId = window.setTimeout(startMotion, 200);
+      window.requestAnimationFrame(() => {
+        window.requestAnimationFrame(() => {
+          if (typeof window.requestIdleCallback === "function") {
+            idleId = window.requestIdleCallback(startMotion, { timeout: 2200 });
+          } else {
+            timeoutId = window.setTimeout(startMotion, 900);
+          }
+        });
+      });
     };
     if (document.readyState === "complete") schedule();
     else window.addEventListener("load", schedule, { once: true });
@@ -198,15 +233,17 @@ const App: React.FC = () => {
       <Navbar />
       <CookieConsent />
       {page ? (
-        page.path === "/creation-de-site-internet-pour-commercants" ? (
-          <RestaurantDemoPage page={page} />
-        ) : page.path === "/tarifs" ? (
-          <TarifsPage />
-        ) : page.path === "/questions" ? (
-          <QuestionsPage />
-        ) : (
-          <ServicePage page={page} />
-        )
+        <Suspense fallback={<div className="min-h-screen bg-white" />}>
+          {page.path === "/creation-de-site-internet-pour-commercants" ? (
+            <RestaurantDemoPage page={page} />
+          ) : page.path === "/tarifs" ? (
+            <TarifsPage />
+          ) : page.path === "/questions" ? (
+            <QuestionsPage />
+          ) : (
+            <ServicePage page={page} />
+          )}
+        </Suspense>
       ) : (
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">
@@ -216,9 +253,11 @@ const App: React.FC = () => {
             <Realisations />
             <Contact showDiagnostic={false} showCallback={false} />
             <Footer />
-            <Suspense fallback={null}>
-              <AIChat />
-            </Suspense>
+            {chatReady ? (
+              <Suspense fallback={null}>
+                <AIChat />
+              </Suspense>
+            ) : null}
           </main>
         </div>
       )}

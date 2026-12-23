@@ -104,10 +104,10 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">
           {compact ? "Votre message" : "Demander un devis"}
         </h3>
-        <p className="text-sm text-gray-700 mb-6">
+        <p className="text-sm text-gray-700 mb-3">
           {`Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
-        <div className="grid gap-4">
+        <div className="grid gap-3">
           <div className="grid gap-1 text-sm font-semibold text-secondary">
             <label htmlFor="devis-nom">Nom</label>
             <input id="devis-nom" name="nom" required autoComplete="name" aria-invalid={Boolean(devisErrors.nom)} aria-describedby={devisErrors.nom ? "devis-nom-erreur" : undefined} className={fieldClass} />
@@ -125,7 +125,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
           </div>
           <div className="grid gap-1 text-sm font-semibold text-secondary">
             <label htmlFor="devis-message">Le projet</label>
-            <textarea id="devis-message" name="message" required rows={5} aria-invalid={Boolean(devisErrors.message)} aria-describedby={devisErrors.message ? "devis-message-erreur" : undefined} className={fieldClass} />
+            <textarea id="devis-message" name="message" required rows={3} aria-invalid={Boolean(devisErrors.message)} aria-describedby={devisErrors.message ? "devis-message-erreur" : undefined} className={fieldClass} />
             {devisErrors.message && <p id="devis-message-erreur" className="font-normal text-red-700">{devisErrors.message}</p>}
           </div>
           <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">

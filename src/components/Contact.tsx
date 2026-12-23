@@ -24,7 +24,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
     <section
       id="contact"
       className="
-        py-6
+        py-4
         bg-[#f7f7f8]
         text-secondary
         relative
@@ -143,10 +143,11 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
 
 
           className="
-            text-3xl
+            text-2xl
+            sm:text-3xl
             font-heading
             font-bold
-            mb-4
+            mb-2
           "
 
         >
@@ -187,11 +188,11 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
 
           className="
             text-gray-600
-            mb-6
+            mb-3
             max-w-2xl
             mx-auto
 
-            text-lg
+            text-base
             leading-relaxed
           "
 
@@ -242,7 +243,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
             justify-center
             gap-6
             sm:gap-8
-            mb-6
+            mb-3
           "
 
         >
@@ -269,7 +270,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
 
 
               className="
-                p-4
+                p-2
 
                 bg-white
                 text-secondary

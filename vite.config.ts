@@ -15,7 +15,9 @@ function servicePages(): Plugin {
     configureServer(server) {
       server.middlewares.use((req, _res, next) => {
         const url = req.url?.split("?")[0] ?? "";
-        const match = SERVICE_PAGES.some((page) => url === page.path || url === `${page.path}/`);
+        const match = SERVICE_PAGES.some(
+          (page) => url === page.path || url === `${page.path}/` || url === `${page.path}.html`
+        );
         if (match) req.url = "/";
         if (url.startsWith("/demos/") && url.endsWith("/")) {
           const demoIndex = path.resolve(rootDir, "public", `.${url}index.html`);
@@ -98,9 +100,11 @@ function servicePages(): Plugin {
               page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""}</p>` : ""
             }</main></div>`
           );
-        const folder = path.resolve(rootDir, "dist", page.path.slice(1));
+        const slug = page.path.slice(1);
+        const folder = path.resolve(rootDir, "dist", slug);
         fs.mkdirSync(folder, { recursive: true });
         fs.writeFileSync(path.join(folder, "index.html"), html);
+        fs.writeFileSync(path.resolve(rootDir, "dist", `${slug}.html`), html);
       }
     },
   };

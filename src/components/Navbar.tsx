@@ -57,8 +57,8 @@ const Navbar: React.FC = () => {
     { name: "Services", href: "/#services" },
     { name: "Public", href: "/#pour-qui" },
     { name: "Réalisations", href: "/#realisations" },
-    { name: "Tarifs", href: "/tarifs" },
-    { name: "Questions", href: "/questions" },
+    { name: "Tarifs", href: "/tarifs/" },
+    { name: "Questions", href: "/questions/" },
     { name: "Contact", href: "/#contact" },
     { name: "Devis", href: "#devis" },
   ];
@@ -108,7 +108,7 @@ const Navbar: React.FC = () => {
               <a
                 key={link.name}
                 href={link.href}
-                aria-current={link.href === currentPath ? "page" : undefined}
+                aria-current={(link.href.replace(/\/$/, "") || "/") === currentPath ? "page" : undefined}
                 className="
                   text-secondary
                   hover:text-primary
@@ -196,7 +196,7 @@ const Navbar: React.FC = () => {
                       key={link.name}
                       href={link.href}
                       role="menuitem"
-                      aria-current={link.href === currentPath ? "page" : undefined}
+                      aria-current={(link.href.replace(/\/$/, "") || "/") === currentPath ? "page" : undefined}
                       onClick={() => setIsOpen(false)}
                       className="
                         block

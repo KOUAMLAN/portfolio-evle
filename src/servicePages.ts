@@ -53,7 +53,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Reprise de site à 250 € TTC pour une TPE : appels, mobile, formulaire, HTTPS, accès, pages altérées. WordPress, Wix ou Shopify, selon les accès.",
     heading: "Reprise de sites existants",
     intro:
-      "Un site déjà en ligne peut cesser d’apporter des appels. EVLE-Création reprend le site existant pour traiter ces blocages, sur WordPress, Wix, Shopify ou un outil d’IA, sous réserve d’accès. La reprise est à 250 € TTC.",
+      "La reprise corrige un site déjà en ligne qui n’apporte plus d’appels, sous réserve d’accès. Prix : 250 € TTC.",
     offerTitle: "Reprise",
     offerPrice: "250 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après lecture du site et réception des accès disponibles.",
@@ -128,7 +128,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     heading: "création de site e-commerce",
     intro:
       "Catalogue de fiches, puis demande de commande ou de devis. Distinct d’un site vitrine.",
-    image: "/image/accueil-ecommerce.jpg",
+    image: "/image/accueil-ecommerce.webp",
     imageAlt: "Commerçante préparant un colis de produits",
     offerTitle: "Boutique",
     offerPrice: "À partir de 1 200 € TTC",
@@ -186,7 +186,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     heading: "refonte de site internet",
     intro:
       "La refonte de site internet sert quand le site actuel ne présente plus clairement l’activité, ou quand le téléphone et le formulaire sont difficiles à trouver. La reprise à 250 € TTC corrige ce qui bloque. Une refonte plus large est chiffrée dans le devis, après lecture du site et des accès.",
-    image: "/image/carte-reprise-reel.jpg",
+    image: "/image/carte-reprise-reel.webp",
     imageAlt: "Commerçante regardant son téléphone au comptoir",
     offerTitle: "Reprise ou refonte",
     offerPrice: "Reprise 250 € TTC · refonte sur devis",
@@ -250,7 +250,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     heading: "Webdesigner pour commerçants : un site qui donne envie de vous contacter",
     intro:
       "EVLE-Création accompagne les commerçants dans la création de site internet et le développement de site internet. Depuis La Charité-sur-Loire, nous réalisons des sites adaptés aux mobiles et à tous les écrans, conçus pour présenter votre activité et encourager les demandes de devis, les appels et les ventes.",
-    image: "/image/accueil-site-web.jpg",
+    image: "/image/accueil-site-web.webp",
     imageAlt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
     sections: [
       {
@@ -298,7 +298,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Création de site internet pour commerçants : présenter le commerce, les horaires et le moyen d’appeler ou de demander un devis. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet pour commerçants",
     intro:
-      "Un commerçant a besoin que le visiteur voie ce que le commerce propose, où il se trouve, et comment appeler ou demander un renseignement. EVLE-Création conçoit ce site pour le téléphone et les autres écrans.",
+      "Le visiteur voit l’offre, le lieu et le moyen d’appeler ou de demander un renseignement, sur téléphone et sur les autres écrans.",
     offerTitle: "Site vitrine commerçant",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
@@ -315,11 +315,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Ce que cette offre n’est pas",
-        text: "Cette page présente l’offre de création de site internet pour commerçants. La page de commande de plats dans la Nièvre est une démonstration distincte.",
-      },
-      {
-        heading: "Parlons de votre projet",
-        text: "Contactez EVLE-Création pour présenter votre commerce.",
+        text: "Cette page présente l’offre commerçants. La page de commande de plats dans la Nièvre est une démonstration distincte.",
       },
     ],
   },
@@ -373,7 +369,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Un site web adapté au mobile et à tous les écrans aide vos futurs participants à découvrir vos formations et à vous contacter. EVLE-Création conçoit des sites qui présentent clairement votre activité et facilitent les demandes d’inscription ou de renseignements.",
     heading: "Création de site internet pour formateurs",
     intro:
-      "Un site adapté au mobile aide les futurs participants à découvrir les formations et à vous contacter. Le site formateur de présentation commence à 500 € TTC. La plateforme de formation en ligne, avec programmes, dates et inscription, commence à 1 290 € TTC. Ce sont deux prestations distinctes.",
+      "Le site formateur de présentation commence à 500 € TTC. La plateforme de formation en ligne, avec programmes, dates et inscription, commence à 1 290 € TTC.",
     offerTitle: "Site formateur",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des programmes et des dates.",
@@ -389,11 +385,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Site formateur ou plateforme de formation",
-        text: "Le site formateur, à partir de 500 € TTC, présente l’activité et le moyen de vous contacter. La plateforme de formation en ligne, à partir de 1 290 € TTC, ajoute les programmes, les dates et l’inscription ou la demande de devis. L’espace apprenant, le paiement et le replay restent hors de ces prix de départ, sauf s’ils figurent au devis.",
-      },
-      {
-        heading: "Parlons de vos formations",
-        text: "Contactez EVLE-Création pour présenter votre activité de formation.",
+        text: "Le site formateur présente l’activité et le contact. La plateforme ajoute programmes, dates et inscription. Espace apprenant, paiement et replay seulement s’ils figurent au devis.",
       },
     ],
   },
@@ -436,7 +428,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/questions",
     title: "Questions fréquentes | EVLE-Création",
     description:
-      "Réponses sur les services EVLE-Création, le public visé, les tarifs, les démonstrations et le contact. Appelez le 07 46 19 64 09.",
+      "Réponses sur les services EVLE-Création, le public visé, les tarifs, les exemples de sites et le contact. Appelez le 07 46 19 64 09.",
     heading: "Questions fréquentes",
     intro: "Les réponses utiles avant d’appeler ou de demander un devis.",
     points: [],
@@ -454,8 +446,8 @@ export const SERVICE_PAGES: ServicePage[] = [
         text: "Tous les prix sont TTC. Un site vitrine, y compris un site formateur, commence à partir de 500 € TTC. Une boutique commence à partir de 1 200 € TTC. La plateforme de formation en ligne commence à partir de 1 290 € TTC. La reprise est à 250 € TTC, le diagnostic ciblé à 150 € TTC. Le montant exact est indiqué dans le devis.",
       },
       {
-        heading: "Quelle est la différence entre une réalisation et une démonstration ?",
-        text: "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, utilisez le numéro en haut de page.",
+        heading: "Quelle est la différence entre un site livré et un exemple ?",
+        text: "Un site livré est une réalisation pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, appelez le 07 46 19 64 09.",
       },
       {
         heading: "Comment vous contacter ?",

@@ -95,7 +95,7 @@
 }
 
 .pb-gallery {
-  padding: 28px 16px 8px;
+  padding: 8px 16px 4px;
 }
 
 .pb-gallery__inner {
@@ -110,7 +110,7 @@
 }
 
 .pb-gallery p {
-  margin: 0 0 16px;
+  margin: 0 0 10px;
   color: #4b5563;
   line-height: 1.55;
 }
@@ -147,6 +147,7 @@
 .pb-gallery__grid.pb-gallery__grid--single .pb-gallery__item img,
 .pb-gallery__grid.pb-gallery__grid--single li:first-child img {
   height: auto;
+  max-height: 9.5rem;
   aspect-ratio: 16 / 9;
 }
 
@@ -165,12 +166,12 @@
 .pb-gallery__item img {
   display: block;
   width: 100%;
-  height: 170px;
+  height: 140px;
   object-fit: cover;
 }
 
 .pb-gallery__grid li:first-child img {
-  height: 230px;
+  height: 168px;
 }
 
 body.pb-lightbox-open {

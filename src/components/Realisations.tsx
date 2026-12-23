@@ -1,4 +1,5 @@
 import React from "react";
+import { PERSONAL_INFO } from "../personal";
 import ResponsivePhoto from "./ResponsivePhoto";
 
 const ITEMS = [
@@ -7,7 +8,7 @@ const ITEMS = [
     label: "Site livré",
     titre: "Entreprise de nettoyage",
     texte:
-      "Métier : nettoyage. Le site présente l’activité, les services et la zone, avec un téléphone cliquable et un formulaire de devis, sur ordinateur, tablette et mobile.",
+      "Site livré : activité, services, zone, téléphone et devis.",
     image: "carte-nettoyage-reel",
     imageAlt: "Professionnelle du nettoyage essuyant une table",
     href: "#devis",
@@ -18,7 +19,7 @@ const ITEMS = [
     label: "Projet interne",
     titre: "Site EVLE-Création",
     texte:
-      "Ce site présente les services et les tarifs, puis permet d’appeler ou de demander un devis. C’est le site d’EVLE-Création.",
+      "Services, tarifs, appel et devis sur ce site.",
     image: "realisation-evle",
     imageAlt: "Capture de l’accueil du site EVLE-Création",
     href: "/",
@@ -26,9 +27,9 @@ const ITEMS = [
   },
   {
     id: "artisan-rive",
-    label: "Démonstration · Artisan",
+    label: "Exemple · Artisan",
     titre: "Artisan Rive",
-    texte: "Exemple de site : le visiteur dit son besoin, voit le travail, puis appelle ou prépare un devis.",
+    texte: "Exemple : besoin, travail, puis appel ou devis.",
     image: "carte-artisan-reel",
     imageAlt: "Plombier en intervention sous un évier",
     href: "/demos/metiers/artisan/index.html",
@@ -36,9 +37,9 @@ const ITEMS = [
   },
   {
     id: "imprimerie-ligne",
-    label: "Démonstration · Commerçant",
+    label: "Exemple · Commerçant",
     titre: "Imprimerie Ligne",
-    texte: "Exemple de site : le client configure l’impression, puis appelle pour le devis.",
+    texte: "Exemple : configurer l’impression, puis appeler.",
     image: "carte-commercant-reel",
     imageAlt: "Comptoir d’une imprimerie",
     href: "/demos/metiers/commercant/index.html",
@@ -46,9 +47,9 @@ const ITEMS = [
   },
   {
     id: "catalogue-habitat",
-    label: "Démonstration · Catalogue",
+    label: "Exemple · Catalogue",
     titre: "Catalogue Habitat",
-    texte: "Exemple de site : le visiteur filtre les fiches, compare deux choix, puis appelle.",
+    texte: "Exemple : filtrer les fiches, comparer, puis appeler.",
     image: "carte-catalogue-reel",
     imageAlt: "Intérieur meublé présenté au catalogue",
     href: "/demos/metiers/catalogue/index.html",
@@ -61,7 +62,7 @@ const Realisations: React.FC = () => {
     <section
       id="realisations"
       aria-labelledby="realisations-title"
-      className="scroll-mt-28 py-6 sm:py-8 bg-[#f7f7f8]"
+      className="scroll-mt-28 py-4 sm:py-8 bg-[#f7f7f8]"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
@@ -70,22 +71,22 @@ const Realisations: React.FC = () => {
         >
           Réalisations
         </h2>
-        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-5">
-          Un site livré pour une entreprise de nettoyage, le site EVLE-Création, puis trois
-          démonstrations. Ces exemples montrent le type de site qui peut être réalisé.
+        <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
+          Un site déjà livré pour une entreprise de nettoyage. Les autres cartes montrent le type de
+          site possible pour votre activité. Pour en parler, appelez le {PERSONAL_INFO.phone}.
         </p>
 
-        <div className="realisation-grid mb-5">
+        <div className="realisation-grid mb-3">
           {ITEMS.map((item) => (
             <article key={item.id} className="site-card site-card-media">
               <ResponsivePhoto
                 name={item.image}
                 alt={item.imageAlt}
                 className="site-card-photo"
-                sizes="(min-width: 768px) 16rem, min(100vw - 2rem, 21rem)"
+                sizes="(min-width: 768px) 16rem, calc(50vw - 1.25rem)"
                 width={800}
                 height={450}
-                priority
+                priority={false}
               />
               <div className="p-4">
                 <p className="text-sm font-semibold text-primary mb-1">{item.label}</p>
@@ -101,7 +102,13 @@ const Realisations: React.FC = () => {
           ))}
         </div>
 
-        <div className="flex justify-center">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a
+            href={PERSONAL_INFO.phoneHref}
+            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
+          >
+            Appeler le {PERSONAL_INFO.phone}
+          </a>
           <a
             href="/demos/index.html"
             className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"

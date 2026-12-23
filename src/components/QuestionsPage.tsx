@@ -20,9 +20,9 @@ const QUESTIONS = [
       "Tous les prix sont TTC. Un site vitrine, y compris un site formateur, commence à partir de 500 € TTC. Une boutique commence à partir de 1 200 € TTC. La plateforme de formation en ligne commence à partir de 1 290 € TTC. La reprise est à 250 € TTC, le diagnostic ciblé à 150 € TTC. Le montant exact est indiqué dans le devis.",
   },
   {
-    question: "Quelle est la différence entre une réalisation et une démonstration ?",
+    question: "Quelle est la différence entre un site livré et un exemple ?",
     reponse:
-      "Une réalisation est un site livré pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, utilisez le numéro en haut de page.",
+      "Un site livré est une réalisation pour une entreprise. Le site EVLE-Création est le site interne. Un exemple montre un parcours possible. Pour un site adapté à votre activité, appelez le 07 46 19 64 09.",
   },
   {
     question: "Comment vous contacter ?",
@@ -49,31 +49,31 @@ const QuestionsPage: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans">
       <main id="contenu" className="flex-1">
-        <article className="pt-32 pb-10 px-4 sm:px-6 lg:px-8">
+        <article className="pt-20 pb-4 px-4 sm:px-6 lg:px-8">
           <div className="page-stack">
-            <p className="text-sm font-semibold text-primary mb-4">EVLE-Création</p>
-            <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-4 leading-tight">
+            <p className="text-sm font-semibold text-primary mb-2">EVLE-Création</p>
+            <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-2 leading-tight">
               Questions fréquentes
             </h1>
-            <p className="text-lg text-gray-600 leading-8 mb-10">
+            <p className="text-base text-gray-600 leading-7 mb-4">
               Les réponses utiles avant d’appeler ou de demander un devis.
             </p>
 
-            <div className="space-y-8">
+            <div className="space-y-3">
               {QUESTIONS.map((item) => (
                 <section key={item.question} className="site-card">
-                  <h2 className="text-2xl font-heading font-bold text-secondary mb-3">
+                  <h2 className="text-xl font-heading font-bold text-secondary mb-2">
                     <QuestionText text={item.question} />
                   </h2>
-                  <p className="text-gray-600 leading-8">
+                  <p className="text-gray-600 leading-7">
                     <QuestionText text={item.reponse} />
                   </p>
                 </section>
               ))}
             </div>
 
-            <p className="mt-10">
-              <a href="/tarifs" className="text-primary font-semibold underline">
+            <p className="mt-5">
+              <a href="/tarifs/" className="text-primary font-semibold underline">
                 Voir le détail des tarifs
               </a>
             </p>
