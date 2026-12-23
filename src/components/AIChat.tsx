@@ -18,7 +18,7 @@ interface Message {
 const AIChat: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
-    { id: '1', role: 'assistant', text: "Posez-moi des questions sur mes compétences, projets ou expérience !" }
+    { id: '1', role: 'assistant', text: "Bonjour, posez votre question sur le site, les tarifs ou le devis." }
   ]);
   const [inputValue, setInputValue] = useState('');
   const [isLoading, setIsLoading] = useState(false);

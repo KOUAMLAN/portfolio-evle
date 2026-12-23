@@ -253,14 +253,14 @@ const App: React.FC = () => {
             <Realisations />
             <Contact showDiagnostic={false} showCallback={false} />
             <Footer />
-            {chatReady ? (
-              <Suspense fallback={null}>
-                <AIChat />
-              </Suspense>
-            ) : null}
           </main>
         </div>
       )}
+      {chatReady ? (
+        <Suspense fallback={null}>
+          <AIChat />
+        </Suspense>
+      ) : null}
     </>
   );
 };
