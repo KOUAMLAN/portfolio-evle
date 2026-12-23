@@ -591,6 +591,24 @@ footer{
   padding-bottom:4.5rem;
 }
 
+@media (max-width:767px){
+  main{
+    padding-right:3.5rem;
+    padding-bottom:5.5rem;
+    box-sizing:border-box;
+  }
+  .quote-form{
+    padding-bottom:5rem;
+  }
+  footer{
+    padding-bottom:5.75rem;
+  }
+  .chat-launch{
+    right:10px;
+    bottom:max(14px, env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (min-width:641px){
   .chat-launch{
     right:16px;

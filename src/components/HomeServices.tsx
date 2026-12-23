@@ -10,7 +10,7 @@ const CREATIONS = [
     lien: "Voir la création de site internet",
   },
   {
-    titre: "création de site web",
+    titre: "Boutique en ligne",
     texte:
       "Un site web peut aussi servir à vendre : fiches, catalogue, puis une demande de commande ou de devis. La lecture doit rester simple sur téléphone, jusqu’au dernier écran.",
     href: "/ecommerce",
