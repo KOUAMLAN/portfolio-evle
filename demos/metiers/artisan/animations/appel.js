@@ -67,8 +67,10 @@
     document.querySelectorAll("header a[href], .site-header a[href], nav a[href]").forEach(function (link) {
       var href = link.getAttribute("href") || "";
       var label = (link.textContent || "").replace(/\s+/g, " ").trim();
+      if (link.closest(".demo-retour, .demo-mobile-bar, #demo-menu-panel")) return;
       if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
       if (!label) return;
+      if (/^(retour|accueil)$/i.test(label)) return;
       if (/retour à l['’]accueil/i.test(label)) return;
       if (/07\s*46\s*19\s*64\s*09/.test(label)) return;
       add(label, href);
@@ -384,17 +386,7 @@
 
   function playEnter() {
     if (reduceMotion) return;
-    var voile = document.createElement("div");
-    voile.className = "appel-voile";
-    document.body.appendChild(voile);
-    gsap.to(voile, {
-      clipPath: "inset(0 0 100% 0)",
-      duration: 0.85,
-      ease: "power4.inOut",
-      onComplete: function () {
-        voile.remove();
-      }
-    });
+    document.documentElement.classList.add("page-enter");
   }
 
   function revealWithGsap() {
@@ -520,6 +512,8 @@
   function start() {
     waitForContent(runAnimations);
   }
+
+  playEnter();
 
   if (document.body) startChrome();
   else document.addEventListener("DOMContentLoaded", startChrome);

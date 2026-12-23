@@ -426,12 +426,18 @@ body {
 }
 
 .appel-voile {
-  position: fixed;
-  inset: 0;
-  z-index: 10000;
-  background: var(--bg, #111);
-  pointer-events: none;
-  clip-path: inset(0 0 0 0);
+  display: none !important;
+}
+
+@keyframes appel-page-fade {
+  from { opacity: 0.82; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.page-enter body {
+    animation: appel-page-fade 0.28s ease-out both;
+  }
 }
 
 .carte,
@@ -646,7 +652,8 @@ article,
   .formation-carte,
   .fiche,
   .appel-voile,
-  .resultat.is-live {
+  .resultat.is-live,
+  html.page-enter body {
     animation: none;
     opacity: 1;
     transform: none;
