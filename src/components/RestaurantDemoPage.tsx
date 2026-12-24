@@ -143,8 +143,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               <p className="pa-kicker">Démonstration d’une page de commande · Nièvre</p>
               <h1 id="commande-titre">{page.heading}</h1>
               <p className="pa-hero__lead">
-                Cette page montre un parcours de commande. Elle n’est pas l’offre « création de site
-                internet pour commerçants ».
+                Parcours de commande. Ce n’est pas l’offre commerçants.
               </p>
               <p className="pa-hero__lead">
                 <a href="/site-internet-commercant">Voir l’offre pour commerçants</a>
@@ -224,9 +223,8 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             <section className="pa-section pa-reveal" aria-labelledby="envie-titre">
               <h2 id="envie-titre">Parcours de commande dans la Nièvre</h2>
               <p>
-                Cette démonstration permet d’indiquer les plats et les quantités, la date, puis le
-                retrait ou la livraison dans la Nièvre. Aucun nom de restaurant, aucune adresse de
-                rue, aucun plat nommé et aucun prix ne sont publiés ici.
+                Indiquez les plats, la date, puis le retrait ou la livraison dans la Nièvre. Aucun
+                nom de restaurant, aucune adresse de rue, aucun plat nommé et aucun prix.
               </p>
             </section>
 

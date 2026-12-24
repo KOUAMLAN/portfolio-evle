@@ -1,5 +1,4 @@
 import React from "react";
-import { PERSONAL_INFO } from "../personal";
 import ResponsivePhoto from "./ResponsivePhoto";
 
 const ITEMS = [
@@ -82,8 +81,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Un site déjà livré pour une entreprise de nettoyage. Les autres cartes montrent le type de
-          site possible pour votre activité. Pour en parler, appelez le {PERSONAL_INFO.phone}.
+          Un site livré pour une entreprise de nettoyage. Les autres cartes sont des exemples.
         </p>
 
         <div className="realisation-grid mb-3">
@@ -113,12 +111,6 @@ const Realisations: React.FC = () => {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <a
-            href={PERSONAL_INFO.phoneHref}
-            className="btn-anim btn-call inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold"
-          >
-            Appeler le {PERSONAL_INFO.phone}
-          </a>
           <a
             href="/demos/index.html"
             className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"

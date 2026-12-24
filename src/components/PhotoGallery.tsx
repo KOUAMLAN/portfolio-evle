@@ -5,7 +5,7 @@ import "../photoBanner.css";
 const PhotoGallery: React.FC<{ photos: PagePhoto[]; heading?: string; note?: string }> = ({
   photos,
   heading = "Galerie photos",
-  note = "Touchez une photo pour l’agrandir, puis passez à la précédente ou à la suivante.",
+  note = "Touchez une photo pour l’agrandir.",
 }) => {
   const [galleryIndex, setGalleryIndex] = useState<number | null>(null);
   const [failedSrc, setFailedSrc] = useState<Record<string, boolean>>({});

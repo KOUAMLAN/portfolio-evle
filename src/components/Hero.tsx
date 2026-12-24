@@ -43,12 +43,8 @@ const Hero: React.FC = () => {
               Un site qui transforme vos visites en appels et en ventes
             </h1>
 
-            <p className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.15rem] sm:text-2xl lg:text-4xl">
-              Plus d’appels, de demandes de devis et de ventes grâce à un site adapté au mobile et à tous les écrans.
-            </p>
-
             <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Un site clair, pensé pour vos clients et vos demandes de contact. EVLE-Création conçoit et reprend des sites pour les artisans, commerçants, petites entreprises et formateurs.
+              Sites pour artisans, commerçants, petites entreprises et formateurs. Site vitrine à partir de 500 € TTC.
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">

@@ -4,28 +4,25 @@ import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 const CREATIONS = [
   {
     titre: "création de site internet",
-    texte:
-      "Présenter le métier, les services et la zone, puis le moyen d’être contacté.",
+    texte: "Métier, services et zone, puis le moyen d’être contacté.",
     href: "/creation/",
     lien: "Voir la création de site internet",
   },
   {
     titre: "Boutique en ligne",
-    texte:
-      "Fiches, catalogue, puis une demande de commande ou de devis, lisible sur téléphone.",
+    texte: "Fiches, catalogue, puis commande ou devis.",
     href: "/ecommerce/",
     lien: "Voir la boutique en ligne",
   },
   {
     titre: "création de site vitrine",
-    texte:
-      "L’offre vitrine commence à 500 € TTC. Les tarifs séparent vitrine, boutique, reprise et diagnostic.",
+    texte: "À partir de 500 € TTC. Les tarifs séparent chaque offre.",
     href: "/tarifs/",
     lien: "Voir les tarifs du site vitrine",
   },
   {
     titre: "Reprise de site",
-    texte: "Un site déjà en ligne est relu pour débloquer les appels, le mobile et le formulaire.",
+    texte: "Débloquer les appels, le mobile et le formulaire.",
     href: "/reprise/",
     lien: "Voir la reprise de site",
   },
@@ -70,7 +67,7 @@ const HomeServices: React.FC = () => {
             Ce que je propose
           </h2>
           <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-            Création, boutique, reprise et suivi. Le détail de chaque prestation est sur sa page.
+            Création, boutique, reprise et suivi.
           </p>
           <div className="card-grid mb-4">
             {CREATIONS.map((bloc) => (

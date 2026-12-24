@@ -21,7 +21,7 @@ const TarifsPage: React.FC = () => {
               Tarifs
             </h1>
             <p className="text-base text-gray-600 leading-7 mb-4">
-              Tous les prix sont indiqués TTC. Les montants ci-dessous sont des points de départ. Le site formateur de présentation suit le tarif vitrine, à partir de 500 € TTC. La plateforme de formation en ligne est une autre prestation, à partir de 1 290 € TTC. Le délai, ce qui est remis et les suppléments sont précisés dans le devis.
+              Prix TTC, points de départ. Délai, remise et suppléments : dans le devis.
             </p>
 
             <div className="space-y-3">
@@ -30,9 +30,6 @@ const TarifsPage: React.FC = () => {
                   <h2 className="text-xl font-heading font-bold text-secondary mb-1">{example.title}</h2>
                   <p className="text-primary font-bold text-lg mb-2">{example.price}</p>
                   <p className="text-gray-700 leading-relaxed mb-2">{example.detail}</p>
-                  <p className="text-gray-700 leading-relaxed mb-1">{example.delay}</p>
-                  <p className="text-gray-700 leading-relaxed mb-1">{example.delivered}</p>
-                  <p className="text-gray-700 leading-relaxed mb-2">{example.extra}</p>
                   <h3 className="font-heading font-bold text-secondary mb-1">Inclus</h3>
                   <ul className="space-y-0.5 mb-2">
                     {example.included.map((item) => (
@@ -55,7 +52,7 @@ const TarifsPage: React.FC = () => {
             <PageLinks current="/tarifs/" />
           </div>
         </article>
-        <PhotoGallery photos={photosForPath("/tarifs")} />
+        <PhotoGallery photos={photosForPath("/tarifs")} note="Touchez une photo pour l’agrandir." />
         <Contact compact showDiagnostic={false} showCallback={false} />
       </main>
       <Footer />
