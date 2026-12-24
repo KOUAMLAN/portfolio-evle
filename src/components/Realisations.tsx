@@ -55,6 +55,16 @@ const ITEMS = [
     href: "/demos/metiers/catalogue/index.html",
     lien: "Ouvrir Catalogue Habitat",
   },
+  {
+    id: "restaurant-exemple",
+    label: "Exemple · Restaurant",
+    titre: "Exemple restaurant",
+    texte: "Exemple : carte, horaires, puis appel ou réservation.",
+    image: "carte-restaurant-reel",
+    imageAlt: "Assiette de poisson, lentilles et verre de vin sur une table de restaurant",
+    href: "/demos/metiers/restaurant/index.html",
+    lien: "Ouvrir l’exemple restaurant",
+  },
 ];
 
 const Realisations: React.FC = () => {

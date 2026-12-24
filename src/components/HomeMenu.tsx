@@ -20,12 +20,12 @@ const HomeMenu: React.FC = () => {
         <p className="text-sm font-semibold text-secondary mb-2 text-center">
           Aller directement à
         </p>
-        <ul className="flex flex-wrap gap-2 justify-center">
+        <ul className="pair-grid">
           {LIENS.map((lien) => (
             <li key={lien.href}>
               <a
                 href={lien.href}
-                className="inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                className="inline-flex items-center justify-center w-full px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
               >
                 {lien.label}
               </a>

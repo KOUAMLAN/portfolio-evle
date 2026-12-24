@@ -5,6 +5,7 @@ import { QuestionText } from "../keepQuestionMark";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PageLinks from "./PageLinks";
 import PhotoGallery from "./PhotoGallery";
 
 const SHORT_OFFER_PATHS = new Set([
@@ -134,6 +135,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </a>
             </div>
             )}
+            <PageLinks current={`${page.path}/`} />
           </div>
         </article>
         <PhotoGallery

@@ -158,9 +158,21 @@
   border: 0;
   border-radius: 18px;
   overflow: hidden;
-  background: #fff;
+  background: #efe8df;
   box-shadow: 0 10px 24px rgba(26, 26, 26, 0.08);
   cursor: pointer;
+}
+
+.pb-gallery__fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 9.5rem;
+  padding: 1rem;
+  color: #1a1a1a;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .pb-gallery__item img {
@@ -288,7 +300,7 @@ body.pb-lightbox-open {
   .pb-gallery__grid.pb-gallery__grid--single li,
   .pb-gallery__grid.pb-gallery__grid--single li:first-child {
     grid-column: auto;
-    width: min(100%, 21rem);
+    width: min(100%, 16.5rem);
   }
 
   .pb-gallery__item img,

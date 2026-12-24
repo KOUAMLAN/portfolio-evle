@@ -8,6 +8,7 @@ const PhotoGallery: React.FC<{ photos: PagePhoto[]; heading?: string; note?: str
   note = "Touchez une photo pour l’agrandir, puis passez à la précédente ou à la suivante.",
 }) => {
   const [galleryIndex, setGalleryIndex] = useState<number | null>(null);
+  const [failedSrc, setFailedSrc] = useState<Record<string, boolean>>({});
   const touchX = useRef(0);
 
   const closeGallery = () => setGalleryIndex(null);
@@ -54,7 +55,19 @@ const PhotoGallery: React.FC<{ photos: PagePhoto[]; heading?: string; note?: str
                   onClick={() => setGalleryIndex(index)}
                   aria-label={`Agrandir la photo ${index + 1}`}
                 >
-                  <img src={photo.src} alt={photo.alt} width={800} height={450} loading="lazy" decoding="async" />
+                  {failedSrc[photo.src] ? (
+                    <span className="pb-gallery__fallback">{photo.alt}</span>
+                  ) : (
+                    <img
+                      src={photo.src}
+                      alt={photo.alt}
+                      width={800}
+                      height={450}
+                      loading={index === 0 ? "eager" : "lazy"}
+                      decoding="async"
+                      onError={() => setFailedSrc((current) => ({ ...current, [photo.src]: true }))}
+                    />
+                  )}
                 </button>
               </li>
             ))}

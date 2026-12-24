@@ -313,30 +313,25 @@ main ol{
   padding-left:1.25rem;
 }
 
-.card-grid{
+.card-grid,
+.realisation-grid,
+.pair-grid{
   display:grid;
   gap:.7rem;
   justify-items:stretch;
   grid-template-columns:repeat(2, minmax(0, 1fr));
 }
 
-.card-grid .site-card{
+.card-grid .site-card,
+.realisation-grid .site-card{
   width:100%;
   max-width:none;
 }
 
-.card-grid > :last-child:nth-child(odd){
-  grid-column:1 / -1;
-  width:calc((100% - .7rem) / 2);
-  max-width:calc((100% - .7rem) / 2);
-  justify-self:center;
-}
-
-.realisation-grid{
-  display:grid;
-  gap:.7rem;
-  justify-items:center;
-  grid-template-columns:repeat(2, minmax(0, 1fr));
+.pair-grid a{
+  width:100%;
+  box-sizing:border-box;
+  text-align:center;
 }
 
 .realisation-grid .site-card{
@@ -414,29 +409,22 @@ main ol{
     width:100%;
     max-width:none;
   }
-  .realisation-grid > :last-child:nth-child(odd){
-    grid-column:1 / -1;
-    width:calc((100% - .85rem) / 2);
-    max-width:calc((100% - .85rem) / 2);
-    justify-self:center;
-  }
 }
 
 @media (min-width:768px){
-  .card-grid{
-    grid-template-columns:repeat(3, minmax(0, 1fr));
+  .card-grid,
+  .pair-grid{
+    grid-template-columns:repeat(2, minmax(0, 1fr));
     justify-items:stretch;
-  }
-  .card-grid > :last-child:nth-child(odd){
-    grid-column:auto;
-    width:100%;
-    max-width:18.5rem;
-    justify-self:stretch;
+    max-width:42rem;
+    margin-left:auto;
+    margin-right:auto;
   }
   .site-card{
     width:100%;
     max-width:18.5rem;
   }
+  .card-grid .site-card,
   .realisation-grid .site-card{
     max-width:none;
   }
@@ -613,15 +601,43 @@ footer{
 }
 
 @media (max-width:767px){
+  html{
+    scroll-padding-bottom:6.25rem;
+  }
   main{
-    padding-bottom:5.5rem;
+    padding-bottom:6.25rem;
     box-sizing:border-box;
   }
   .quote-form{
-    padding-bottom:5rem;
+    padding-bottom:6.25rem;
+    padding-right:3.6rem;
+  }
+  .card-grid .site-card,
+  .realisation-grid .site-card,
+  .page-stack .site-card{
+    padding-right:2.85rem;
+  }
+  .pair-grid{
+    padding-left:3rem;
+    padding-right:3rem;
+    box-sizing:border-box;
+  }
+  footer .max-w-7xl{
+    padding-left:3.5rem;
+    padding-right:3.5rem;
+  }
+  .quote-form input,
+  .quote-form textarea,
+  .quote-form button,
+  .quote-form a,
+  .pb-gallery__item,
+  footer a,
+  footer button{
+    scroll-margin-bottom:6.25rem;
+    scroll-margin-top:5.5rem;
   }
   footer{
-    padding-bottom:5.75rem;
+    padding-bottom:6.5rem;
   }
   .chat-launch{
     right:10px;

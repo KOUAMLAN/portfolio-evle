@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { QuestionText } from "../keepQuestionMark";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PageLinks from "./PageLinks";
 
 const QUESTIONS = [
   {
@@ -77,6 +78,7 @@ const QuestionsPage: React.FC = () => {
                 Voir le détail des tarifs
               </a>
             </p>
+            <PageLinks current="/questions/" />
           </div>
         </article>
         <Contact compact showDiagnostic={false} showCallback={false} />

@@ -9,6 +9,7 @@ import { SERVICE_PAGES } from './servicePages';
 import HomeServices from './components/HomeServices';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import NotFound from './components/NotFound';
 
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
@@ -33,7 +34,10 @@ function scrollToHash(hash: string) {
   const attempt = () => {
     const target = document.querySelector(hash);
     if (target) {
-      target.scrollIntoView();
+      const customScroll = (window as Window & { evleScrollToElement?: (node: Element) => void })
+        .evleScrollToElement;
+      if (customScroll) customScroll(target);
+      else target.scrollIntoView();
       return;
     }
     if (tries++ < 80) window.setTimeout(attempt, 50);
@@ -58,10 +62,23 @@ function setMeta(title: string, description: string, path: string) {
   if (canonical) canonical.setAttribute("href", url);
 }
 
+function setRobots(content: string | null) {
+  const existing = document.querySelector('meta[name="robots"]');
+  if (!content) {
+    existing?.remove();
+    return;
+  }
+  const tag = existing ?? document.createElement("meta");
+  tag.setAttribute("name", "robots");
+  tag.setAttribute("content", content);
+  if (!existing) document.head.appendChild(tag);
+}
+
 const App: React.FC = () => {
   const [path, setPath] = useState(readPath);
   const [foldStep, setFoldStep] = useState(0);
   const page = SERVICE_PAGES.find((item) => item.path === path);
+  const missing = path !== "/" && !page;
   const skipFirstPageView = useRef(true);
   const [chatReady, setChatReady] = useState(false);
 
@@ -166,15 +183,24 @@ const App: React.FC = () => {
   useEffect(() => {
     if (page) {
       setMeta(page.title, page.description, page.path);
+      setRobots(null);
+    } else if (missing) {
+      setMeta(
+        "Page introuvable | EVLE-Création",
+        "Cette adresse n’existe pas sur le site EVLE-Création.",
+        path
+      );
+      setRobots("noindex, follow");
     } else {
       setMeta(HOME_TITLE, HOME_DESCRIPTION, "/");
+      setRobots(null);
     }
 
     if (skipFirstPageView.current) {
       skipFirstPageView.current = false;
       return;
     }
-    const pagePath = page ? `${page.path}/` : "/";
+    const pagePath = page ? `${page.path}/` : missing ? `${path}/` : "/";
     const pageLocation = `https://evle-dev.fr${pagePath === "/" ? "/" : pagePath}`;
     const dataLayer = (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer;
     dataLayer?.push({
@@ -190,7 +216,7 @@ const App: React.FC = () => {
       page_location: pageLocation,
       page_path: pagePath,
     });
-  }, [page]);
+  }, [page, missing, path]);
 
   useEffect(() => {
     if (foldStep < 8 || page) return;
@@ -248,6 +274,8 @@ const App: React.FC = () => {
             <ServicePage page={page} />
           )}
         </Suspense>
+      ) : missing ? (
+        <NotFound />
       ) : (
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">

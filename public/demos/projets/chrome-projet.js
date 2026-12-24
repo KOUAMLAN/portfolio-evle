@@ -82,13 +82,27 @@
     var panel = document.createElement("nav");
     panel.className = "projet-menu-panel";
     panel.setAttribute("aria-label", "Menu");
-    [
+    var items = [
       ["Retour", "/"],
       ["Accueil", "/"],
       ["Mes 12 projets", "/#projets"],
-      ["Tarifs", "/tarifs"],
-      ["Appeler " + phone, tel],
-    ].forEach(function (item, index) {
+    ];
+    var seen = { "Retour|/": true, "Accueil|/": true, "Mes 12 projets|/#projets": true };
+    document.querySelectorAll("header a[href], .top-header a[href], nav a[href]").forEach(function (anchor) {
+      if (anchor.closest(".projet-chrome, .projet-mobile-bar, .projet-menu-panel")) return;
+      var href = anchor.getAttribute("href") || "";
+      var label = (anchor.textContent || "").replace(/\s+/g, " ").trim();
+      if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
+      if (!label && anchor.querySelector("i, img, svg")) label = "Retour";
+      if (!label || /^(retour|accueil)$/i.test(label)) return;
+      var key = label + "|" + href;
+      if (seen[key]) return;
+      seen[key] = true;
+      items.push([label, href]);
+    });
+    items.push(["Tarifs", "/tarifs"]);
+    items.push(["Appeler " + phone, tel]);
+    items.forEach(function (item, index) {
       var link = document.createElement("a");
       link.href = item[1];
       link.textContent = item[0];

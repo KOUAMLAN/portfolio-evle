@@ -33,6 +33,28 @@ const AIChat: React.FC = () => {
     scrollToBottom();
   }, [messages, isOpen, scrollToBottom]);
 
+  useEffect(() => {
+    const keepFieldClearOfChat = (event: FocusEvent) => {
+      const field = event.target;
+      if (!(field instanceof HTMLElement)) return;
+      if (!window.matchMedia("(max-width: 767px)").matches) return;
+      if (!field.matches("input, textarea, select, button")) return;
+      const chat = document.querySelector(".chat-launch");
+      if (!(chat instanceof HTMLElement)) return;
+      const fieldBox = field.getBoundingClientRect();
+      const chatBox = chat.getBoundingClientRect();
+      const overlapsChat =
+        fieldBox.right > chatBox.left &&
+        fieldBox.left < chatBox.right &&
+        fieldBox.bottom > chatBox.top - 8 &&
+        fieldBox.top < chatBox.bottom;
+      if (!overlapsChat) return;
+      field.scrollIntoView({ block: "center", behavior: "smooth" });
+    };
+    document.addEventListener("focusin", keepFieldClearOfChat);
+    return () => document.removeEventListener("focusin", keepFieldClearOfChat);
+  }, []);
+
   const handleSend = async (e?: React.FormEvent) => {
     e?.preventDefault();
     if (!inputValue.trim() || isLoading) return;

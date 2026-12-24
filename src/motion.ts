@@ -6,9 +6,22 @@ gsap.registerPlugin(ScrollTrigger);
 
 let started = false;
 let lenisStarted = false;
+let lenisRef: Lenis | null = null;
+
+type ScrollWindow = Window & {
+  evleScrollToElement?: (target: Element) => void;
+};
 
 function reduceMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+export function scrollToElement(target: Element) {
+  if (lenisRef) {
+    lenisRef.scrollTo(target);
+    return;
+  }
+  target.scrollIntoView();
 }
 
 function startLenis() {
@@ -17,6 +30,8 @@ function startLenis() {
     lenisStarted = true;
     document.documentElement.style.scrollBehavior = "auto";
     const lenis = new Lenis({ autoRaf: false, lerp: 0.08 });
+    lenisRef = lenis;
+    (window as ScrollWindow).evleScrollToElement = scrollToElement;
     lenis.on("scroll", ScrollTrigger.update);
     gsap.ticker.add((time) => {
       lenis.raf(time * 1000);
@@ -24,6 +39,7 @@ function startLenis() {
     gsap.ticker.lagSmoothing(0);
   } catch {
     lenisStarted = false;
+    lenisRef = null;
   }
 }
 

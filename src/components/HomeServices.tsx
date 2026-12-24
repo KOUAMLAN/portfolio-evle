@@ -23,23 +23,34 @@ const CREATIONS = [
     href: "/tarifs/",
     lien: "Voir les tarifs du site vitrine",
   },
-];
-
-const SERVICES = [
-  {
-    titre: "Boutique en ligne",
-    texte: "Un catalogue lisible jusqu’à la commande ou au devis, pensé pour le téléphone.",
-    href: "/ecommerce/",
-  },
   {
     titre: "Reprise de site",
     texte: "Un site déjà en ligne est relu pour débloquer les appels, le mobile et le formulaire.",
     href: "/reprise/",
+    lien: "Voir la reprise de site",
+  },
+];
+
+const SERVICES = [
+  {
+    titre: "Maintenance",
+    texte: "Le site reste suivi après la mise en ligne.",
+    href: "/maintenance/",
   },
   {
-    titre: "Maintenance et diagnostic",
-    texte: "Le site reste suivi après la mise en ligne. Un diagnostic montre d’abord ce qui bloque les appels.",
-    href: "/maintenance/",
+    titre: "Diagnostic ciblé",
+    texte: "Voir d’abord ce qui bloque les appels.",
+    href: "/securite/",
+  },
+  {
+    titre: "Référencement",
+    texte: "Des pages claires jusqu’à l’appel ou au devis.",
+    href: "/referencement/",
+  },
+  {
+    titre: "Plateforme de formation",
+    texte: "Programmes, dates et inscription.",
+    href: "/formation/",
   },
 ];
 
@@ -79,12 +90,12 @@ const HomeServices: React.FC = () => {
             ))}
           </div>
 
-          <div className="flex flex-wrap gap-2 justify-center">
+          <div className="pair-grid">
             {SERVICES.map((service) => (
               <a
                 key={service.titre}
                 href={service.href}
-                className="inline-flex items-center px-4 py-2 rounded-full border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                className="inline-flex items-center justify-center px-4 py-2 rounded-full border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
               >
                 {service.titre}
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
@@ -99,12 +110,12 @@ const HomeServices: React.FC = () => {
           <h2 id="pour-qui-title" className="text-2xl font-heading font-extrabold text-secondary text-center mb-4">
             À qui je m’adresse
           </h2>
-          <ul className="flex flex-wrap gap-2 justify-center">
+          <ul className="pair-grid">
             {PUBLICS.map((publicCible) => (
               <li key={publicCible.titre}>
                 <a
                   href={publicCible.href}
-                  className="inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                  className="inline-flex items-center justify-center w-full px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
                 >
                   {publicCible.titre}
                 </a>

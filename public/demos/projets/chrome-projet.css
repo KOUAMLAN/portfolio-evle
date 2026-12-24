@@ -141,7 +141,14 @@ body > footer,
 }
 
 @media (max-width: 700px) {
-  .projet-chrome {
+  .projet-chrome,
+  .top-header,
+  header.top-header,
+  header.header,
+  .header,
+  header:has(nav),
+  .conteneur-principal > header,
+  .container > header:has(nav) {
     display: none !important;
   }
 

@@ -3,6 +3,7 @@ import { QUOTE_EXAMPLES } from "../constants";
 import { photosForPath } from "../pagePhotos";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PageLinks from "./PageLinks";
 import PhotoGallery from "./PhotoGallery";
 
 const TarifsPage: React.FC = () => {
@@ -51,6 +52,7 @@ const TarifsPage: React.FC = () => {
                 </section>
               ))}
             </div>
+            <PageLinks current="/tarifs/" />
           </div>
         </article>
         <PhotoGallery photos={photosForPath("/tarifs")} />
