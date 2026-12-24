@@ -98,12 +98,9 @@ html {
 }
 
 @media (max-width: 700px) {
-    body .conteneur-principal > header {
-        display: flex !important;
-    }
-
+    body .conteneur-principal > header,
     body .conteneur-principal > header nav {
-        display: block !important;
+        display: none !important;
     }
 
     .demo-mobile-bar {
