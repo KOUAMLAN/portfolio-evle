@@ -171,8 +171,8 @@ body {
 }
 
 .reveal-ready .reveal-item {
-  opacity: 0;
-  transform: translateY(42px);
+  opacity: 1;
+  transform: none;
 }
 
 .reveal-ready .reveal-item.is-visible {
@@ -210,7 +210,6 @@ article,
 .formation-carte,
 .fiche {
   transition: box-shadow 0.35s ease;
-  transform-style: preserve-3d;
 }
 
 .carte img,
@@ -277,7 +276,7 @@ article,
   to { transform: translateX(-50%); }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 1024px) {
   .appel-sticky {
     display: none;
   }
@@ -401,6 +400,61 @@ article,
     inset: 0;
     z-index: 10040;
     background: rgba(0, 0, 0, 0.28);
+  }
+}
+
+.carte,
+.fiche,
+.formation-carte,
+article.carte {
+  overflow: hidden;
+}
+
+.carte img,
+.fiche img,
+.formation-carte img,
+.galerie img,
+.carte-photo img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  object-fit: cover;
+  opacity: 1;
+  visibility: visible;
+}
+
+.carte img,
+.fiche img,
+.formation-carte img,
+.carte-photo img {
+  height: 160px;
+  min-height: 160px;
+}
+
+.carte h3,
+.fiche h3,
+.formation-carte h3,
+.carte > div,
+.fiche > div {
+  position: relative;
+  z-index: 3;
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 1024px) {
+  .reveal-ready .reveal-item,
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+  .carte h3,
+  .fiche h3,
+  .formation-carte h3 {
+    display: block;
+    font-size: 1.15rem;
+    line-height: 1.35;
+    color: inherit;
   }
 }
 

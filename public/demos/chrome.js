@@ -20,7 +20,7 @@
       ".loader{pointer-events:none}" +
       ".evle-pied p{margin:0 0 12px;color:#e5e7eb}" +
       ".evle-pied a{color:#fff;font-weight:700}" +
-      "@media (max-width:700px){" +
+      "@media (max-width:1024px){" +
       "body{padding-top:58px}" +
       "html body .demo-retour,html body .site-header,html body header.top-header,html body .top-header,html body header.header,html body .header,html body header nav,html body header .tel-lien,html body .conteneur-principal>header,html body .container>header:has(nav),html body header:has(nav){display:none!important}" +
       ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:6px;padding:8px 10px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
