@@ -121,7 +121,7 @@ const Realisations: React.FC = () => {
           </a>
           <a
             href="/demos/index.html"
-            className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"
+            className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full bg-white border border-primary text-primary font-semibold"
           >
             Voir tous les exemples
           </a>

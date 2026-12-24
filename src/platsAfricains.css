@@ -177,6 +177,33 @@ body.pa-order-page {
   transform: translateY(-2px);
 }
 
+.pa-btn:active,
+.pa-btn-call:active,
+.pa-submit:active {
+  transform: scale(0.97);
+}
+
+.pa-card,
+.pa-plat,
+article.pa-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pa-card:active,
+.pa-plat:active,
+article.pa-card:active {
+  transform: scale(0.985);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pa-card:hover,
+  .pa-plat:hover,
+  article.pa-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(42, 22, 15, 0.12);
+  }
+}
+
 .pa-btn-call {
   background: #fff8ee;
   color: #2a160f;

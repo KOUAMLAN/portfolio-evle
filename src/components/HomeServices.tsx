@@ -95,7 +95,7 @@ const HomeServices: React.FC = () => {
               <a
                 key={service.titre}
                 href={service.href}
-                className="inline-flex items-center justify-center px-4 py-2 rounded-full border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                className="btn-anim inline-flex items-center justify-center px-4 py-2 rounded-full border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
               >
                 {service.titre}
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
@@ -115,7 +115,7 @@ const HomeServices: React.FC = () => {
               <li key={publicCible.titre}>
                 <a
                   href={publicCible.href}
-                  className="inline-flex items-center justify-center w-full px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                  className="btn-anim inline-flex items-center justify-center w-full px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
                 >
                   {publicCible.titre}
                 </a>

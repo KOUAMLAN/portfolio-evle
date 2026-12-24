@@ -150,7 +150,7 @@ const Navbar: React.FC = () => {
                 flex
                 items-center
                 justify-center
-                rounded-lg
+                rounded-full
                 border
                 border-gray-200
                 bg-white

@@ -29,7 +29,7 @@ const PageLinks: React.FC<{ current?: string }> = ({ current }) => {
             ) : (
               <a
                 href={lien.href}
-                className="inline-flex items-center justify-center w-full px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
+                className="btn-anim inline-flex items-center justify-center w-full px-4 py-2 rounded-full bg-white border border-gray-200 text-secondary font-semibold text-sm hover:border-primary hover:text-primary"
               >
                 {lien.label}
               </a>

@@ -48,6 +48,56 @@
   color: #fff;
 }
 
+.projet-chrome a,
+.projet-mobile-retour,
+.projet-mobile-accueil,
+.projet-mobile-tel,
+.projet-menu-btn,
+button,
+.card,
+.logement,
+.gallery .card,
+.cards .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.projet-chrome a:active,
+.projet-mobile-retour:active,
+.projet-mobile-accueil:active,
+.projet-mobile-tel:active,
+.projet-menu-btn:active,
+button:active {
+  transform: scale(0.97);
+}
+
+.card:active,
+.logement:active {
+  transform: scale(0.985);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .projet-chrome a:hover,
+  .projet-mobile-tel:hover {
+    transform: translateY(-2px);
+  }
+  .card:hover,
+  .logement:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(26, 26, 26, 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projet-chrome a,
+  .card,
+  .logement,
+  button,
+  .projet-menu-btn {
+    transition: none;
+    transform: none;
+  }
+}
+
 .projet-chrome span {
   color: #4b5563;
   font-weight: 600;
@@ -132,7 +182,7 @@ body > footer,
 }
 
 #root .footer {
-  width: 100vw;
+  width: 100%;
   max-width: none;
 }
 
@@ -224,7 +274,7 @@ body > footer,
     height: 44px;
     min-width: 44px;
     border: 1px solid #e5e7eb;
-    border-radius: 10px;
+    border-radius: 999px;
     background: #fff;
     color: #1A1A1A;
     font: 700 22px/1 Arial, sans-serif;
