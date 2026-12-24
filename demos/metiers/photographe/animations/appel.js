@@ -37,7 +37,7 @@
       ".evle-pied p{margin:0 0 12px;color:#e5e7eb}" +
       ".evle-pied a{color:#fff;font-weight:700}" +
       "footer[hidden]{display:none!important}" +
-      "@media (max-width:700px){" +
+      "@media (max-width:1024px){" +
       "body{padding-top:58px}" +
       "header,.site-header,.header,.top-header,body>header,header nav,header .tel-lien,header .demo-retour{display:none!important}" +
       ".demo-mobile-bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:10050;align-items:center;justify-content:flex-end;gap:6px;padding:8px 10px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.08)}" +
@@ -500,25 +500,7 @@
     addJsonLd();
     bindClicks();
     keepCallReachable();
-    var items = collectItems();
-    if (reduceMotion || items.length === 0) {
-      showAll(items);
-      return;
-    }
-
-    loadScript("https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js")
-      .then(function () {
-        return Promise.all([
-          loadScript("https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"),
-          loadScript("https://cdn.jsdelivr.net/npm/lenis@1.3.31/dist/lenis.min.js")
-        ]);
-      })
-      .then(function () {
-        revealWithGsap();
-      })
-      .catch(function () {
-        revealWithObserver(collectItems());
-      });
+    showAll(collectItems());
   }
 
   function waitForContent(done) {
