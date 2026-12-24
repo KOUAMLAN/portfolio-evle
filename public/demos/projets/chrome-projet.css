@@ -186,6 +186,25 @@ body > footer,
   max-width: none;
 }
 
+#root .SliderContainer,
+#root .SlideCardList,
+#root .SlideCard {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+#root .SlideCard img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+#root .SlideCard__description {
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
+}
+
 .loader {
   pointer-events: none;
 }
