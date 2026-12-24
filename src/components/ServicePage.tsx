@@ -41,6 +41,20 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <QuestionText text={page.intro} />
               </p>
             ) : null}
+            {page.path === "/site-internet-commercant"
+              ? page.sections?.map((section) => (
+                  <section key={section.heading} className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
+                    <h2 className="text-xl font-heading font-bold text-secondary mb-3">
+                      <QuestionText text={section.heading} />
+                    </h2>
+                    {section.text.split("\n\n").map((paragraph) => (
+                      <p key={paragraph} className="text-gray-600 leading-7 mb-3 last:mb-0">
+                        <QuestionText text={paragraph} />
+                      </p>
+                    ))}
+                  </section>
+                ))
+              : null}
             {page.offerPrice ? (
               <section className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-2">
@@ -80,7 +94,9 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 </ol>
               </section>
             ) : null}
-            {page.sections?.map((section) => (
+            {page.path === "/site-internet-commercant"
+              ? null
+              : page.sections?.map((section) => (
               <section key={section.heading} className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-3">
                   <QuestionText text={section.heading} />

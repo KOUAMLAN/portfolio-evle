@@ -104,7 +104,13 @@ function servicePages(): Plugin {
                 : ""
             }${
               (page.sections || [])
-                .map((section) => `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)}</p>`)
+                .map(
+                  (section) =>
+                    `<h2>${keepQuestionHtml(section.heading)}</h2>${section.text
+                      .split("\n\n")
+                      .map((paragraph) => `<p>${keepQuestionHtml(paragraph)}</p>`)
+                      .join("")}`
+                )
                 .join("")
             }${page.points.length ? `<ul>${page.points.map((point) => `<li>${keepQuestionHtml(point)}</li>`).join("")}</ul>` : ""}${
               (page.closingSections || [])

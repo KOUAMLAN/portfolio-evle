@@ -322,10 +322,10 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/site-internet-commercant",
     title: "Création de site internet pour commerçants | EVLE-Création",
     description:
-      "Création de site internet pour commerçants : présenter le commerce, les horaires et le moyen d’appeler ou de demander un devis. Site vitrine à partir de 500 € TTC.",
+      "Création de site internet pour commerçants : site vitrine, boutique en ligne ou refonte, adapté au mobile et à tous les écrans. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet pour commerçants",
     intro:
-      "Le visiteur voit l’offre, le lieu et le moyen d’appeler ou de demander un renseignement, sur téléphone et sur les autres écrans.",
+      "EVLE-Création accompagne les commerçants dans la création ou l’amélioration de leur présence en ligne. Nous concevons des sites adaptés au mobile et à tous les écrans, afin de favoriser les appels, les demandes de devis et les ventes.",
     offerTitle: "Site vitrine commerçant",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai indicatif : indiqué dans le devis, après réception des textes, des photos et des accès.",
@@ -341,8 +341,16 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     sections: [
       {
-        heading: "Ce que cette offre n’est pas",
-        text: "Cette page présente l’offre commerçants. La page de commande de plats dans la Nièvre est une démonstration distincte.",
+        heading: "Un site professionnel adapté à votre activité",
+        text: "Pour présenter vos produits et vos services, nous réalisons un site vitrine clair et efficace. Si vous disposez d’un catalogue à vendre en ligne, la création d’un site e-commerce peut vous aider à développer votre boutique, y compris pour une petite entreprise.\n\nVotre site a besoin d’évoluer ? La refonte améliore son apparence, le confort de navigation et l’adaptation aux téléphones. Le webdesign et la conception du site tiennent compte de vos objectifs à chaque étape du développement.",
+      },
+      {
+        heading: "Un site pensé pour attirer des clients",
+        text: "Un site qui n’attire pas de clients manque souvent de clarté, de visibilité ou d’appels à l’action. Un site lent sur téléphone, tablette ou ordinateur risque également de faire partir les visiteurs. Nous vous aidons à améliorer l’expérience de vos clients, que vous soyez commerçant ou que vous recherchiez un site internet pour artisan.",
+      },
+      {
+        heading: "Parlons de votre projet",
+        text: "EVLE-Création accompagne les entreprises partout en France. Décrivez votre projet dans le formulaire ci-dessous afin d’en échanger.",
       },
     ],
   },
