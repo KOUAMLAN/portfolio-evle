@@ -482,8 +482,18 @@ article,
 .choix button:active,
 .puce:active,
 .btn:active,
-.plat:active {
+.plat:active,
+.fiche:active,
+.carte:active,
+.card:active,
+article:active {
   transform: scale(0.96);
+}
+
+.carte:active,
+.fiche:active,
+.formation-carte:active {
+  box-shadow: 0 10px 24px rgba(116, 81, 252, 0.14);
 }
 
 .resultat.is-live {
@@ -597,7 +607,7 @@ article,
     height: 44px;
     min-width: 44px;
     border: 1px solid #e5e7eb;
-    border-radius: 10px;
+    border-radius: 999px;
     background: #fff;
     color: #1a1a1a;
     font: 700 22px/1 Arial, sans-serif;
