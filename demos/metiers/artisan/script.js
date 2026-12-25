@@ -19,6 +19,12 @@
       document.querySelectorAll("[data-besoin]").forEach(function (b) { b.classList.remove("actif"); });
       btn.classList.add("actif");
       document.getElementById("resultat-besoin").textContent = textes[btn.getAttribute("data-besoin")];
+      var besoin = btn.getAttribute("data-besoin");
+      var titres = { urgence: "Dépannage", renovation: "Rénovation", entretien: "Entretien" };
+      document.querySelectorAll("#prestations .carte").forEach(function (carte) {
+        var titre = carte.querySelector("h3");
+        carte.hidden = !titre || titre.textContent !== titres[besoin];
+      });
     });
   });
 

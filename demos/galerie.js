@@ -11,7 +11,10 @@
 
   function collect() {
     photos = Array.prototype.slice.call(
-      document.querySelectorAll(".galerie img, [data-galerie] img")
+      Array.prototype.filter.call(
+        document.querySelectorAll(".galerie img, [data-galerie] img"),
+        function (photo) { return !photo.hidden; }
+      )
     );
   }
 
@@ -103,12 +106,14 @@
       photo.style.cursor = "pointer";
       photo.addEventListener("click", function (event) {
         event.preventDefault();
-        open(photoIndex);
+        collect();
+        open(Math.max(0, photos.indexOf(photo)));
       });
       photo.addEventListener("keydown", function (event) {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
-          open(photoIndex);
+          collect();
+          open(Math.max(0, photos.indexOf(photo)));
         }
       });
     });
