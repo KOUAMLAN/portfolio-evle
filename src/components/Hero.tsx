@@ -41,30 +41,19 @@ const Hero: React.FC = () => {
             </p>
 
             <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.25rem] sm:text-3xl lg:text-5xl">
-              Un site qui transforme vos visites en appels et en ventes
+              Des sites web pensés pour faire passer tes visiteurs à l’action
             </h1>
 
-            <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Sites pour artisans, commerçants, petites entreprises et formateurs. Site vitrine à partir de 500 € TTC.
+            <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+              EVLE-Création crée des sites vitrines et des boutiques en ligne pour les artisans, les commerçants, les formateurs et les petites entreprises. Chaque site est adapté aux mobiles et aide tes visiteurs à comprendre tes services, puis à t’appeler, demander un devis, s’inscrire ou acheter.
             </p>
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
+              Tu as déjà un site ? Je peux aussi le reprendre ou le refondre, assurer sa maintenance, travailler son référencement ou réaliser un diagnostic ciblé de sécurité.
             </p>
             <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Téléphone{" "}
-              <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
-                {PERSONAL_INFO.phone}
-              </a>
-              {" · "}
-              e-mail{" "}
-              <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
-                {PERSONAL_INFO.email}
-              </a>
-              {" · "}
-              <a href="https://evle-dev.fr/" className="text-primary font-semibold">
-                evle-dev.fr
-              </a>
-              {" · "}
+              Un projet de site web ? Parlons de tes besoins et du résultat que tu veux obtenir.
+            </p>
+            <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
               <a
                 href={PERSONAL_INFO.googleMaps}
                 className="text-primary font-semibold"
@@ -79,6 +68,9 @@ const Hero: React.FC = () => {
               <a href="#devis" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold whitespace-nowrap">
                 Demander un devis
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true"/>
+              </a>
+              <a href={PERSONAL_INFO.phoneHref} className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary hover:bg-black font-semibold whitespace-nowrap">
+                Appeler le {PERSONAL_INFO.phone}
               </a>
             </div>
           </div>

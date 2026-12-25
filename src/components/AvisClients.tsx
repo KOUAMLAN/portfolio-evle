@@ -9,7 +9,7 @@ const AvisClients: React.FC = () => {
           Avis clients
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-          La fiche Google d’EVLE-Création est publiée. Aucun avis n’était visible sur cette fiche. Aucun avis n’est inventé sur ce site.
+          Consultez EVLE-Création sur Google. Après un travail ensemble, vous pourrez y laisser votre avis.
         </p>
         <p className="text-center">
           <a

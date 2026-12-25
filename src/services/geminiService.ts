@@ -25,7 +25,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 3. Fiche Google
       if (lower.includes('avis') || lower.includes('google') || lower.includes('maps')) {
         resolve(
-          "La fiche Google d’EVLE-Création est publiée : https://maps.google.com/maps?cid=7825251210524493275. Aucun avis n’était visible sur cette fiche. Aucun avis n’est inventé sur ce site."
+          "Consultez EVLE-Création sur Google : https://maps.google.com/maps?cid=7825251210524493275. Après un travail ensemble, vous pourrez y laisser votre avis."
         );
         return;
       }
