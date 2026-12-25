@@ -29,7 +29,7 @@ const QUESTIONS = [
   },
   {
     question: "Comment vous contacter ?",
-    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, ou formulaire de devis.",
+    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis.",
   },
   {
     question: "Le site fonctionne-t-il sur téléphone ?",

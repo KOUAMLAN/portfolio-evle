@@ -203,7 +203,7 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             ? showDiagnostic && !showDevis
               ? "Indiquez le site à vérifier."
               : "Décrivez le projet."
-            : "EVLE-Création conçoit des sites vitrines, des boutiques en ligne, des reprises de sites et des sites de formation, adaptés au mobile et à tous les écrans, pour les appels et les devis."}
+            : "EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes."}
 
         </motion.p>
 
@@ -220,10 +220,29 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             {email}
           </a>
         </p>
-        <p className="text-gray-700 mb-3">
+        <p className="text-gray-700 mb-1">
           Site{" "}
           <a href="https://evle-dev.fr/" className="text-primary font-semibold">
             evle-dev.fr
+          </a>
+        </p>
+        <p className="text-gray-700 mb-3">
+          <a
+            href={PERSONAL_INFO.googleMaps}
+            className="text-primary font-semibold"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Voir la fiche Google
+          </a>
+          {" · "}
+          <a
+            href={PERSONAL_INFO.googleMaps}
+            className="text-primary font-semibold"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Voir sur Google Maps
           </a>
         </p>
 

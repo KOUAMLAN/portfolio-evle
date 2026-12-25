@@ -20,6 +20,7 @@ export const PERSONAL_INFO = {
   email: "williams@evle-dev.fr",
   phone: "07 46 19 64 09",
   phoneHref: "tel:+33746196409",
+  googleMaps: "https://maps.google.com/maps?cid=7825251210524493275",
   socials: [
     {
       name: "GitHub",

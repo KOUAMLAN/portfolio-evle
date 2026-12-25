@@ -7,7 +7,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div className="text-slate-200 text-sm">
-            EVLE-Création — sites internet vitrine et boutiques en ligne pour artisans, commerçants, petites entreprises et formateurs
+            EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
             <p className="mt-2">
               {compact ? null : (
                 <>
@@ -45,6 +45,25 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
             <p className="text-slate-300 text-sm">
               <a href="https://evle-dev.fr/" className="hover:text-white">
                 evle-dev.fr
+              </a>
+            </p>
+            <p className="text-slate-300 text-sm">
+              <a
+                href={PERSONAL_INFO.googleMaps}
+                className="hover:text-white underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir la fiche Google
+              </a>
+              {" · "}
+              <a
+                href={PERSONAL_INFO.googleMaps}
+                className="hover:text-white underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir sur Google Maps
               </a>
             </p>
             <p className="text-slate-200 text-sm font-sans">

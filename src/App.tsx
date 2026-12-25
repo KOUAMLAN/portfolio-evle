@@ -341,6 +341,25 @@ const App: React.FC = () => {
                         evle-dev.fr
                       </a>
                     </p>
+                    <p className="mt-1">
+                      <a
+                        href="https://maps.google.com/maps?cid=7825251210524493275"
+                        className="text-primary font-semibold"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Voir la fiche Google
+                      </a>
+                      {" · "}
+                      <a
+                        href="https://maps.google.com/maps?cid=7825251210524493275"
+                        className="text-primary font-semibold"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Voir sur Google Maps
+                      </a>
+                    </p>
                     <div id="devis" className="scroll-mt-28 min-h-[12rem]" />
                   </section>
                 }
@@ -352,7 +371,7 @@ const App: React.FC = () => {
                 <p className="text-secondary font-semibold">Contact</p>
                 <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
                 <p className="mt-2 text-gray-600">
-                  EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
+                  EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
                 </p>
                 <p className="mt-3">
                   <a href="tel:+33746196409" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
@@ -367,6 +386,25 @@ const App: React.FC = () => {
                 <p className="mt-1">
                   <a href="https://evle-dev.fr/" className="text-primary font-semibold">
                     evle-dev.fr
+                  </a>
+                </p>
+                <p className="mt-1">
+                  <a
+                    href="https://maps.google.com/maps?cid=7825251210524493275"
+                    className="text-primary font-semibold"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Voir la fiche Google
+                  </a>
+                  {" · "}
+                  <a
+                    href="https://maps.google.com/maps?cid=7825251210524493275"
+                    className="text-primary font-semibold"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Voir sur Google Maps
                   </a>
                 </p>
                 <div id="devis" className="scroll-mt-28 min-h-[8rem]" />

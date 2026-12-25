@@ -64,6 +64,15 @@ const Hero: React.FC = () => {
               <a href="https://evle-dev.fr/" className="text-primary font-semibold">
                 evle-dev.fr
               </a>
+              {" · "}
+              <a
+                href={PERSONAL_INFO.googleMaps}
+                className="text-primary font-semibold"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir sur Google Maps
+              </a>
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">

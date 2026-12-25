@@ -22,6 +22,14 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
         return;
       }
 
+      // 3. Fiche Google
+      if (lower.includes('avis') || lower.includes('google') || lower.includes('maps')) {
+        resolve(
+          "La fiche Google d’EVLE-Création est publiée : https://maps.google.com/maps?cid=7825251210524493275. Aucun avis n’était visible sur cette fiche. Aucun avis n’est inventé sur ce site."
+        );
+        return;
+      }
+
       // 3. Projets / portfolio
       if (lower.includes('projet') || lower.includes('portfolio') || lower.includes('réalisation') || lower.includes('realisation') || lower.includes('démonstration') || lower.includes('demonstration') || lower.includes('exemple')) {
         resolve(
@@ -53,15 +61,15 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 6. Contact
       if (lower.includes('contact') || lower.includes('email') || lower.includes('mail') || lower.includes('joindre')) {
         resolve(
-          "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, ou formulaire de devis."
+          "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis."
         );
         return;
       }
 
       // 7. Question générale
       resolve(
-        "Je suis l’assistant d’EVLE-Création. Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans. " +
-        "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr."
+        "Je suis l’assistant d’EVLE-Création. EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes. " +
+        "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275."
       );
     }, 1200); // délai réaliste
   });

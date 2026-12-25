@@ -1,4 +1,5 @@
 import React from "react";
+import { PERSONAL_INFO } from "../personal";
 
 const AvisClients: React.FC = () => {
   return (
@@ -8,16 +9,25 @@ const AvisClients: React.FC = () => {
           Avis clients
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-          Aucun avis Google n’est encore publié pour EVLE-Création. Les invitations envoyées le 24 décembre 2026 n’ont pas encore donné d’avis visible. Aucun avis n’est inventé sur ce site.
+          La fiche Google d’EVLE-Création est publiée. Aucun avis n’était visible sur cette fiche. Aucun avis n’est inventé sur ce site.
         </p>
         <p className="text-center">
           <a
-            href="https://www.google.com/maps/search/?api=1&query=EVLE-Cr%C3%A9ation+La+Charit%C3%A9-sur-Loire"
+            href={PERSONAL_INFO.googleMaps}
             className="text-primary font-semibold underline"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Voir la fiche Google d’EVLE-Création
+            Voir la fiche Google
+          </a>
+          {" · "}
+          <a
+            href={PERSONAL_INFO.googleMaps}
+            className="text-primary font-semibold underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Voir sur Google Maps
           </a>
         </p>
       </div>
