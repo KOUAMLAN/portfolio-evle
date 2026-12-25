@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /message-envoye
+Disallow: /message-envoye/
 
 Sitemap: https://evle-dev.fr/sitemap.xml

@@ -99,6 +99,15 @@
   };
 
   if (readConsent() === "granted") {
-    window.evleLoadGoogleTags();
+    var loaded = false;
+    var startTags = function () {
+      if (loaded) return;
+      loaded = true;
+      window.evleLoadGoogleTags();
+    };
+    ["pointerdown", "keydown", "scroll", "touchstart"].forEach(function (eventName) {
+      window.addEventListener(eventName, startTags, { once: true, passive: true });
+    });
+    window.setTimeout(startTags, 12000);
   }
 })();
