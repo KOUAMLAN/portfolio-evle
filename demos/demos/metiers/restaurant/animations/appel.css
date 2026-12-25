@@ -1,0 +1,493 @@
+html {
+  background: var(--bg, #fff);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg, #fff);
+}
+
+.demo-retour {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.demo-retour-lien,
+.demo-mobile-retour,
+.demo-mobile-accueil {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #7451FC;
+  background: #fff;
+  color: #7451FC !important;
+  text-decoration: none !important;
+  font: 700 14px/1.2 Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.demo-menu-btn,
+.demo-menu-panel,
+.demo-mobile-bar {
+  display: none;
+}
+
+.evle-pied {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 32px 20px 88px;
+  margin: 32px 0 0;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  font: 400 15px/1.55 Arial, Helvetica, sans-serif;
+}
+
+footer[hidden] {
+  display: none !important;
+}
+
+.evle-pied p {
+  margin: 0 0 12px;
+  color: #e5e7eb;
+}
+
+.evle-pied a {
+  color: #fff;
+  font-weight: 700;
+}
+
+.appel-sticky {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border-radius: 999px;
+  background: var(--accent, #111);
+  color: var(--accent-ink, #fff) !important;
+  text-decoration: none !important;
+  font: 800 16px/1.2 Arial, sans-serif;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.appel-sticky:hover,
+.appel-sticky:focus {
+  transform: translateY(-2px) scale(1.04);
+}
+
+.appel-hero,
+.appel-bandeau a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: var(--accent, #111);
+  color: var(--accent-ink, #fff) !important;
+  text-decoration: none !important;
+  font: 800 16px/1.2 Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.appel-bandeau {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto 12px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.appel-bandeau p {
+  margin: 0;
+  font: 700 15px/1.4 Arial, sans-serif;
+}
+
+.appel-bandeau a {
+  margin-top: 0;
+  background: #7451FC;
+}
+
+.appel-marquee {
+  overflow: hidden;
+  border-block: 1px solid rgba(27, 27, 27, 0.12);
+  background: var(--card, #fff);
+  color: var(--ink, #1b1b1b);
+  margin: 0 0 18px;
+}
+
+.appel-marquee-piste {
+  display: block;
+  padding: 10px 16px;
+  text-align: center;
+  font: 800 13px/1.3 Arial, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.demo-avis {
+  width: min(1120px, calc(100% - 32px));
+  margin: 12px auto;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: #111;
+  color: #fff;
+  font: 700 15px/1.4 Arial, sans-serif;
+}
+
+html,
+body {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.evle-pied {
+  margin-bottom: 0;
+}
+
+.appel-sticky-cache {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.reveal-ready .reveal-item {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal-ready .reveal-item.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.hero-photo {
+  overflow: hidden;
+}
+
+.hero-photo img {
+  transform-origin: center;
+}
+
+.appel-voile {
+  display: none !important;
+}
+
+@keyframes appel-page-fade {
+  from { opacity: 0.82; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.page-enter body {
+    animation: appel-page-fade 0.28s ease-out both;
+  }
+}
+
+.carte,
+.card,
+.formation-carte,
+.fiche {
+  transition: transform 0.2s ease;
+}
+
+.carte img,
+.formation-carte img,
+.fiche img {
+  transition: transform 0.55s ease;
+}
+
+.carte:active,
+.card:active,
+.formation-carte:active,
+.fiche:active {
+  transform: scale(0.985);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .carte:hover,
+  .card:hover,
+  .formation-carte:hover,
+  .fiche:hover {
+    transform: translateY(-4px);
+  }
+
+  .carte:hover img,
+  .formation-carte:hover img,
+  .fiche:hover img {
+    transform: scale(1.08);
+  }
+}
+
+.choix button,
+.puce,
+.btn,
+.plat,
+.fiche {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.choix button:active,
+.puce:active,
+.btn:active,
+.plat:active,
+.demo-mobile-tel:active,
+.demo-menu-btn:active,
+.appel-sticky:active,
+.appel-hero:active,
+.tel-lien:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .choix button:hover,
+  .puce:hover,
+  .btn:hover,
+  .plat:hover,
+  .demo-mobile-tel:hover,
+  .tel-lien:hover,
+  .appel-hero:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.resultat.is-live {
+  animation: appel-pop 0.45s ease;
+}
+
+@keyframes appel-pop {
+  from { transform: translateY(10px) scale(0.98); opacity: 0.2; }
+  to { transform: none; opacity: 1; }
+}
+
+.SliderContainer .reveal-item,
+.carousel .reveal-item,
+.SlideCard.reveal-item,
+#banner .reveal-item {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes appel-defile {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 1024px) {
+  .appel-sticky {
+    display: none;
+  }
+
+  body {
+    padding-bottom: 0;
+    padding-top: 58px;
+  }
+
+  .demo-retour,
+  header,
+  .site-header,
+  .header,
+  .top-header,
+  body > header,
+  header nav,
+  header .tel-lien,
+  header .demo-retour {
+    display: none !important;
+  }
+
+  .demo-mobile-bar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10050;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    padding: 8px 10px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+  }
+
+  .demo-mobile-retour,
+  .demo-mobile-accueil {
+    padding: 8px 10px;
+    font-size: 13px;
+    flex: 0 0 auto;
+  }
+
+  .demo-mobile-marque {
+    margin-right: auto;
+    min-width: 0;
+    max-width: none;
+    flex: 1 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #1a1a1a !important;
+    text-decoration: none !important;
+    font: 800 13px/1.2 Arial, sans-serif;
+  }
+
+  .demo-mobile-tel {
+    margin-left: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border-radius: 999px;
+    background: #1a1a1a;
+    color: #fff !important;
+    text-decoration: none !important;
+    font: 700 13px/1.2 Arial, sans-serif;
+    white-space: nowrap;
+  }
+
+  .demo-menu-btn {
+    display: flex;
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    z-index: 10051;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border: 1px solid #e5e7eb;
+    border-radius: 999px;
+    background: #fff;
+    color: #1a1a1a;
+    font: 700 22px/1 Arial, sans-serif;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+  }
+
+  .demo-menu-panel {
+    position: fixed;
+    top: 62px;
+    left: 12px;
+    right: 12px;
+    z-index: 10050;
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    padding: 8px;
+    max-height: min(70vh, 28rem);
+    overflow: auto;
+  }
+
+  .demo-menu-panel.is-open {
+    display: block;
+  }
+
+  .demo-menu-panel a {
+    display: block;
+    padding: 12px 14px;
+    color: #1a1a1a;
+    text-decoration: none;
+    font: 600 16px/1.3 Arial, sans-serif;
+    border-radius: 999px;
+  }
+
+  .demo-menu-voile {
+    position: fixed;
+    inset: 0;
+    z-index: 10040;
+    background: rgba(0, 0, 0, 0.28);
+  }
+}
+
+.carte,
+.fiche,
+.formation-carte,
+article.carte {
+  overflow: hidden;
+}
+
+.carte img,
+.fiche img,
+.formation-carte img,
+.galerie img,
+.carte-photo img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  object-fit: cover;
+  opacity: 1;
+  visibility: visible;
+}
+
+.carte img,
+.fiche img,
+.formation-carte img,
+.carte-photo img {
+  height: 160px;
+  min-height: 160px;
+}
+
+.carte h3,
+.fiche h3,
+.formation-carte h3,
+.carte > div,
+.fiche > div {
+  position: relative;
+  z-index: 3;
+  opacity: 1;
+  visibility: visible;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 1024px) {
+  .reveal-ready .reveal-item,
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+  .carte h3,
+  .fiche h3,
+  .formation-carte h3 {
+    display: block;
+    font-size: 1.15rem;
+    line-height: 1.35;
+    color: inherit;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appel-sticky,
+  .appel-hero,
+  .appel-bandeau a,
+  .appel-marquee-piste,
+  .reveal-ready .reveal-item,
+  .carte,
+  .card,
+  article,
+  .formation-carte,
+  .fiche,
+  .appel-voile,
+  .resultat.is-live,
+  html.page-enter body {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

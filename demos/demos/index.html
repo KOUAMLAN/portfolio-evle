@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index des sites TPE et plateforme formateur | EVLE-Création</title>
+  <meta name="description" content="Index des sites métier EVLE-Création : TPE, artisans, commerçants, restaurant, nettoyage, photographe, catalogue, reprise et plateforme de formation. Appelez le 07 46 19 64 09.">
+  <meta property="og:title" content="Index des sites TPE et plateforme formateur | EVLE-Création">
+  <meta property="og:description" content="Ouvrez un site TPE ou la plateforme formateur, puis appelez le 07 46 19 64 09.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="./metiers/animations/appel.css">
+  <style>
+    :root {
+      --violet: #7451FC;
+      --encre: #1A1A1A;
+      --fond: #f7f7f8;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding-bottom: 0;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--encre);
+      background: #fff;
+      line-height: 1.55;
+    }
+    header, main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      border-bottom: 1px solid #ececec;
+      padding: 14px 20px;
+    }
+    .marque {
+      font-weight: 800;
+      color: var(--encre);
+      text-decoration: none;
+    }
+    .demo-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .demo-nav a {
+      color: var(--encre);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .tel-lien, .btn, .btn-clair {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .tel-lien {
+      background: var(--encre);
+      color: #fff;
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; }
+    .intro { color: #4b5563; max-width: 42rem; }
+    .grille {
+      display: grid;
+      gap: 16px;
+      margin: 28px 0;
+    }
+    @media (min-width: 720px) {
+      .grille { grid-template-columns: 1fr 1fr; }
+    }
+    article {
+      background: var(--fond);
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      padding: 0 0 20px;
+      overflow: hidden;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    article:active,
+    article:focus-within {
+      transform: scale(0.985);
+      box-shadow: 0 10px 24px rgba(116, 81, 252, 0.14);
+    }
+    .btn:active,
+    .btn-clair:active,
+    .tel-lien:active,
+    .demo-nav a:active {
+      transform: scale(0.97);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      article:hover,
+      article:focus-within {
+        transform: translateY(-4px);
+        box-shadow: 0 18px 36px rgba(26, 26, 26, 0.12);
+      }
+      .btn:hover,
+      .btn-clair:hover,
+      .tel-lien:hover {
+        transform: translateY(-2px);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      article,
+      article:hover,
+      article:active,
+      .btn,
+      .btn:hover,
+      .btn:active,
+      .btn-clair,
+      .tel-lien {
+        transform: none;
+        transition: none;
+      }
+    }
+    .carte-photo {
+      display: block;
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    article .metier,
+    article h2,
+    article p,
+    article .actions,
+    article .btn {
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+    article .metier { margin-top: 16px; }
+    .metier {
+      color: var(--violet);
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin: 0 0 8px;
+    }
+    h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    article p { margin: 0 0 16px; color: #374151; }
+    .btn {
+      background: var(--violet);
+      color: #fff;
+    }
+    .btn-clair {
+      background: #fff;
+      color: var(--violet);
+      border: 1px solid var(--violet);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="marque" href="/">EVLE-Création</a>
+    <nav class="demo-nav" aria-label="Navigation des démonstrations">
+      <a href="/">Accueil</a>
+      <a href="/tarifs">Tarifs</a>
+    </nav>
+    <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+  </header>
+  <main>
+    <p class="metier">Démonstrations</p>
+    <h1>Démonstrations de métier</h1>
+    <p class="intro">Chaque démonstration présente un métier. Une démonstration n’est pas une commande client.</p>
+
+    <section class="grille" aria-label="Sites métier">
+      <article>
+        <a href="./metiers/formateur/index.html"><img class="carte-photo" src="./metiers/formateur/assets/images/photo-reelle.jpg" alt="Formatrice avec un groupe d’adultes" width="800" height="450" decoding="async" fetchpriority="high"></a>
+        <p class="metier">Formateur</p>
+        <h2>Démonstration formateur</h2>
+        <p>Deux questions orientent le visiteur. Les inscriptions, l’espace apprenant, le paiement et les replays dépendent du projet.</p>
+        <div class="actions">
+          <a class="btn" href="./metiers/formateur/index.html">Ouvrir la plateforme</a>
+          <a class="btn-clair" href="./metiers/formateur/inscription.html">Inscription</a>
+          <a class="btn-clair" href="./metiers/formateur/espace.html">Espace</a>
+        </div>
+      </article>
+      <article>
+        <a href="./metiers/artisan/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/artisan/images/photo-reelle.jpg" alt="Plombier en intervention sous un évier"></a>
+        <p class="metier">Exemple · Artisan</p>
+        <h2>Artisan Rive</h2>
+        <p>Le visiteur dit son besoin, voit l’avant / après, puis appelle ou demande un devis.</p>
+        <a class="btn" href="./metiers/artisan/index.html">Ouvrir le site artisan</a>
+      </article>
+      <article>
+        <a href="./metiers/restaurant/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/restaurant/assets/images/photo-reelle.jpg" alt="Plat servi dans un restaurant"></a>
+        <p class="metier">Restaurant</p>
+        <h2>Table des Halles</h2>
+        <p>Le client compose le repas, lit la carte, puis réserve par téléphone.</p>
+        <a class="btn" href="./metiers/restaurant/index.html">Ouvrir le site restaurant</a>
+      </article>
+      <article>
+        <a href="./metiers/commercant/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/commercant/assets/images/photo-reelle.jpg" alt="Comptoir d’une imprimerie"></a>
+        <p class="metier">Exemple · Commerçant</p>
+        <h2>Imprimerie Ligne</h2>
+        <p>Le client configure l’impression, puis appelle pour le devis.</p>
+        <a class="btn" href="./metiers/commercant/index.html">Ouvrir le site commerçant</a>
+      </article>
+      <article>
+        <a href="./metiers/nettoyage/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/nettoyage/images/photo-reelle.jpg" alt="Agent de nettoyage essuyant un bureau"></a>
+        <p class="metier">Démonstration · Nettoyage</p>
+        <h2>Nettoyage Clair</h2>
+        <p>Démonstration : lieu, surface, puis devis. Ce n’est pas le site client livré. Le formulaire n’envoie pas de vraie demande.</p>
+        <a class="btn" href="./metiers/nettoyage/index.html">Ouvrir la démonstration</a>
+      </article>
+      <article>
+        <a href="./metiers/photographe/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/photographe/images/photo-reelle.jpg" alt="Photographe réglant son appareil"></a>
+        <p class="metier">Photographe</p>
+        <h2>Studio Cadre</h2>
+        <p>Le visiteur prépare le brief de séance, voit la galerie, puis appelle.</p>
+        <a class="btn" href="./metiers/photographe/index.html">Ouvrir le site photographe</a>
+      </article>
+      <article>
+        <a href="./metiers/catalogue/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/catalogue/images/photo-reelle.jpg" alt="Intérieur meublé présenté au catalogue"></a>
+        <p class="metier">Exemple · Catalogue TPE</p>
+        <h2>Catalogue Habitat</h2>
+        <p>Le visiteur filtre les fiches, compare deux choix, puis appelle.</p>
+        <a class="btn" href="./metiers/catalogue/index.html">Ouvrir le catalogue</a>
+      </article>
+      <article>
+        <a href="./metiers/reprise/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./metiers/reprise/images/photo-reelle.jpg" alt="Commerçante regardant son téléphone au comptoir"></a>
+        <p class="metier">Reprise TPE / PME</p>
+        <h2>Reprise de site</h2>
+        <p>L’avant / après montre le téléphone remis en évidence pour ramener des appels.</p>
+        <a class="btn" href="./metiers/reprise/index.html">Ouvrir la reprise de site</a>
+      </article>
+    </section>
+
+    <section class="grille" aria-label="Démonstrations de pages de formation" style="margin-top:8px;">
+      <article>
+        <a href="./projets/booki/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./projets/booki/images/hebergements/fred-kleber.jpg" alt="Chambre d’hôtel présentée sur la page Booki"></a>
+        <p class="metier">Projet de formation</p>
+        <h2>Booki</h2>
+        <p>Maquette de formation. Ce n’est pas un site client livré.</p>
+        <a class="btn" href="./projets/booki/index.html">Ouvrir le projet Booki</a>
+      </article>
+      <article>
+        <a href="./projets/riding-cities/index.html"><img class="carte-photo" width="800" height="450" loading="lazy" decoding="async" src="./projets/riding-cities/images/header.png" alt="Skateboard rouge sur un passage piéton, visuel Riding Cities"></a>
+        <p class="metier">Projet de formation</p>
+        <h2>Riding Cities</h2>
+        <p>Maquette de formation. Ce n’est pas un site client livré.</p>
+        <a class="btn" href="./projets/riding-cities/index.html">Ouvrir le projet Riding Cities</a>
+      </article>
+    </section>
+
+  </main>
+  <script src="./metiers/animations/appel.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+@import url("./innovation.css");
+:root {
+  --bg: #f7f4ef;
+  --ink: #2b241c;
+  --muted: #6a5d50;
+  --card: #fff;
+  --accent: #c45c26;
+  --accent-ink: #fff;
+}
+.fiche.actif { outline: 3px solid var(--accent); }

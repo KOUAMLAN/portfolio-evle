@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Cadre - Séance photo et brief</title>
+  <meta name="description" content="Site de photographe avec brief de séance, galerie, téléphone et demande de diagnostic.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+  <link rel="stylesheet" href="/demos/galerie.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Studio Cadre</a>
+    <nav>
+      <a href="#innovation">Brief</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+      <a class="tel-lien" href="tel:+33746196409">EVLE-Création 07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="kicker">Photographe · Bordeaux</p>
+        <h1>Le brief se prépare avant la séance.</h1>
+        <p>Le visiteur choisit le type de photo et la lumière, regarde la galerie, puis appelle. Aucune adresse de rue n’est publiée.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="./images/photo-reelle.jpg" alt="Photographe réglant son appareil">
+      </div>
+    </section>
+
+    <section class="innovation" id="innovation">
+      <p class="kicker">Innovation avant le cahier des charges</p>
+      <h2>Composer le brief en deux choix.</h2>
+      <p>Un cahier des charges demande souvent une galerie et un formulaire. Ici, le visiteur prépare sa séance avant d’appeler.</p>
+      <div class="choix">
+        <button type="button" data-type="portrait">Portrait</button>
+        <button type="button" data-type="mariage">Mariage</button>
+        <button type="button" data-type="entreprise">Entreprise</button>
+      </div>
+      <div class="choix">
+        <button type="button" data-lumiere="naturelle">Lumière naturelle</button>
+        <button type="button" data-lumiere="studio">Studio</button>
+        <button type="button" data-lumiere="soir">Soir</button>
+      </div>
+      <p class="resultat" id="brief-resultat"></p>
+      <p><a class="btn btn-plein" href="tel:+33746196409">Appeler pour la séance</a></p>
+    </section>
+
+    <section class="bloc" id="galerie">
+      <h2>Galerie</h2>
+      <p>Touchez une photo pour l’agrandir, puis passez à la précédente ou à la suivante.</p>
+      <div class="galerie">
+        <img src="./images/aaron-paul-wnX-fXzB6Cw-unsplash.jpg" alt="Concert, ambiance scène" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/hannah-busing-RvF2R_qMpRk-unsplash.jpg" alt="Photo de mariage" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/jason-goodman-tHO1_OuKbg0-unsplash.jpg" alt="Réunion d’équipe en entreprise" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/ade-tunji-rVkhWWZFAtQ-unsplash.jpg" alt="Portrait en lumière naturelle" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/mateus-campos-felipe-Fsgzm8N0hIY-unsplash.jpg" alt="Portrait d’entreprise" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/ali-morshedlou-WMD64tMfc4k-unsplash.jpg" alt="Portrait professionnel en entreprise" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/nino-van-prattenburg--443cl1uR_8-unsplash.jpg" alt="Portrait en noir et blanc" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/austin-neill-hgO1wFPXl3I-unsplash.jpg" alt="Scène de concert" width="800" height="600" loading="lazy" decoding="async">
+        <img src="./images/nicholas-green-nPz8akkUmDI-unsplash.jpg" alt="Scène de mariage en extérieur" width="800" height="600" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="bloc" id="contact">
+      <h2>Contact et diagnostic</h2>
+      <p>Photographe à Bordeaux. Aucune adresse de rue n’est publiée.</p>
+      <p>Diagnostic ciblé : 150 € TTC. Les corrections se chiffrent ensuite.</p>
+      <p>Formulaire d’exemple : cette démonstration n’envoie aucune demande.</p>
+      <form class="formulaire" id="formulaire-devis">
+        <label>Nom <input name="nom" required></label>
+        <label>Téléphone <input name="telephone" required></label>
+        <label>Votre demande <textarea name="message" required></textarea></label>
+        <button class="btn btn-plein" type="submit">Envoyer la demande de devis</button>
+      </form>
+      <p id="form-ok" class="resultat" hidden>Exemple uniquement : aucune demande n’a été envoyée.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Studio Cadre · Bordeaux · <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p>Diagnostic ciblé 150 € TTC. Les corrections se chiffrent ensuite.</p>
+  </footer>
+  <script src="./script.js"></script>
+  <script src="./animations/appel.js"></script>
+  <script src="/demos/galerie.js"></script>
+</body>
+</html>

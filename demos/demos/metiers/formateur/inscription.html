@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - Démonstration formateur</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Démonstration formateur</a>
+    <nav>
+      <a href="./index.html">Formations</a>
+      <a href="./inscription.html">Inscription</a>
+      <a class="tel-lien" href="tel:+33746196409">EVLE-Création 07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <p class="demo-avis">Démonstration EVLE-Création. Les inscriptions, l’espace apprenant, le paiement et les replays dépendent du projet.</p>
+    <section class="bloc" id="contact">
+      <h1>Inscription</h1>
+      <p>Inscription d’exemple. Sur un vrai projet, l’inscription dépend du devis.</p>
+      <p>Formulaire d’exemple : cette démonstration n’envoie aucune demande.</p>
+      <form class="formulaire" onsubmit="return false;">
+        <label>Nom <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Formation <input type="text" name="formation" required></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <button class="btn btn-plein" type="submit">Envoyer l’inscription</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p><a href="./espace.html">Espace apprenant : selon le projet</a></p></footer>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>

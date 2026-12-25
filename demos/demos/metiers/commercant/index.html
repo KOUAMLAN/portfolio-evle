@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imprimerie Ligne - Configurer une impression</title>
+  <meta name="description" content="Site de commerçant avec configurateur d’impression, produits, horaires et téléphone.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Imprimerie Ligne</a>
+    <nav>
+      <a href="#innovation">Configurer</a>
+      <a href="#produits">Produits</a>
+      <a href="#contact">Contact</a>
+      <a class="tel-lien" href="tel:+33746196409">EVLE-Création 07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="kicker">Démonstration · Commerçant</p>
+        <h1>Le client configure. Puis il appelle pour le devis.</h1>
+        <p>Flyers, cartes, affiches : le besoin se précise avant l’appel.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="./assets/images/photo-reelle.jpg" alt="Comptoir d’une imprimerie">
+      </div>
+    </section>
+
+    <section class="innovation" id="innovation">
+      <p class="kicker">Innovation avant le cahier des charges</p>
+      <h2>Un configurateur avant le devis.</h2>
+      <p>Un cahier des charges demande souvent une liste de produits. Ici, le visiteur choisit le format, la quantité et l’usage. Le site prépare la demande.</p>
+      <form class="formulaire" onsubmit="return false;">
+        <label>Format
+          <select id="format">
+            <option>Flyer A5</option>
+            <option>Carte de visite</option>
+            <option>Affiche A3</option>
+            <option>Brochure</option>
+          </select>
+        </label>
+        <label>Quantité
+          <input id="quantite" type="number" min="50" step="50" value="250">
+        </label>
+        <label>Usage
+          <select id="usage">
+            <option>une boutique</option>
+            <option>un événement</option>
+            <option>une entreprise</option>
+          </select>
+        </label>
+      </form>
+      <p class="resultat" id="config-resultat"></p>
+      <p><a class="btn btn-plein" href="tel:+33746196409">Appeler pour le devis</a></p>
+    </section>
+
+    <section class="bloc" id="produits">
+      <h2>Produits</h2>
+      <div class="grille">
+        <article class="carte"><img src="./assets/images/slideshow/slide1.jpg" alt="Presse d’imprimerie en fonctionnement" width="800" height="450" loading="lazy" decoding="async"><div><h3>Grand format</h3><p>Affiches et supports de vitrine.</p></div></article>
+        <article class="carte"><img src="./assets/images/slideshow/slide3.jpg" alt="Nuanciers de couleurs pour l’impression" width="800" height="450" loading="lazy" decoding="async"><div><h3>Couleurs</h3><p>Choix du papier et de la finition.</p></div></article>
+        <article class="carte"><img src="./assets/images/yellow-book.jpg" alt="Brochure imprimée ouverte" width="800" height="450" loading="lazy" decoding="async"><div><h3>Brochures</h3><p>Documents pour présenter l’activité.</p></div></article>
+      </div>
+    </section>
+
+    <section class="bloc" id="contact">
+      <h2>Venir ou appeler</h2>
+      <p>Le commerce est à Nevers. Aucune adresse de rue n’est publiée.</p>
+      <p>Horaires : du lundi au vendredi, sur place ou par téléphone.</p>
+    </section>
+
+    <section class="bloc" id="devis">
+      <h2>Demande de devis ou de commande</h2>
+      <p>Formulaire d’exemple : cette démonstration n’envoie aucune demande.</p>
+      <form class="formulaire" id="formulaire-devis">
+        <label>Nom <input name="nom" required></label>
+        <label>Téléphone <input name="telephone" required></label>
+        <label>Votre demande <textarea name="message" required></textarea></label>
+        <button class="btn btn-plein" type="submit">Envoyer la demande</button>
+      </form>
+      <p id="form-ok" class="resultat" hidden>Exemple uniquement : aucune demande n’a été envoyée.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Imprimerie Ligne · <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p>Site vitrine à partir de 500 € TTC. Mise en ligne après validation.</p>
+    <p>Boutique à partir de 1 200 € TTC si un catalogue en ligne est nécessaire. Cette vitrine n’est pas une boutique.</p>
+    <p>Non inclus ici : paiement en ligne, maintenance mensuelle, photos professionnelles et publicité payante.</p>
+  </footer>
+  <script src="./script.js"></script>
+  <script src="./animations/appel.js"></script>
+</body>
+</html>
