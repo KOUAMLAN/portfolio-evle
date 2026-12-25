@@ -60,7 +60,7 @@ const Navbar: React.FC = () => {
     { name: "Tarifs", href: "/tarifs/" },
     { name: "Questions", href: "/questions/" },
     { name: "Contact", href: "/#contact" },
-    { name: "Devis", href: "#devis" },
+    { name: "Devis", href: currentPath === "/creation-de-site-internet-pour-commercants" ? "#commander" : "#devis" },
   ];
 
   return (

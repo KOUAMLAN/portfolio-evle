@@ -54,8 +54,9 @@ function requiredMessage(value: string, label: string) {
   return value.trim() ? "" : `${label} est obligatoire.`;
 }
 
-const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
+const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
   compact = false,
+  showDevis = true,
   showDiagnostic = true,
   showCallback = true,
 }) => {
@@ -80,6 +81,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
 
   return (
     <div className="mt-10 grid gap-8 w-full max-w-xl mx-auto text-left">
+      {showDevis ? (
       <form
         id="devis"
         noValidate
@@ -153,10 +155,11 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
           {devisSendError && <p className="text-sm text-red-700" role="alert">{devisSendError}</p>}
         </div>
       </form>
+      ) : null}
 
       {showDiagnostic ? (
       <form
-        id="audit"
+        id={showDevis ? "audit" : "devis"}
         noValidate
         className="quote-form site-card scroll-mt-28"
         onSubmit={async (event) => {

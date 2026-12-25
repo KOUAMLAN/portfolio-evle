@@ -1,10 +1,7 @@
 import React, { useEffect } from "react";
 import { QUOTE_EXAMPLES } from "../constants";
-import { photosForPath } from "../pagePhotos";
 import Contact from "./Contact";
 import Footer from "./Footer";
-import PageLinks from "./PageLinks";
-import PhotoGallery from "./PhotoGallery";
 
 const TarifsPage: React.FC = () => {
   useEffect(() => {
@@ -49,11 +46,9 @@ const TarifsPage: React.FC = () => {
                 </section>
               ))}
             </div>
-            <PageLinks current="/tarifs/" />
           </div>
         </article>
-        <PhotoGallery photos={photosForPath("/tarifs")} note="Touchez une photo pour l’agrandir." />
-        <Contact compact showDiagnostic={false} showCallback={false} />
+        <Contact compact showDevis showDiagnostic={false} showCallback={false} />
       </main>
       <Footer />
     </div>

@@ -4,8 +4,9 @@ import QuoteForm from './QuoteForm';
 import { motion } from 'framer-motion';
 
 
-const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
+const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
   compact = false,
+  showDevis = true,
   showDiagnostic = true,
   showCallback = true,
 }) => {
@@ -152,7 +153,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
 
         >
 
-          {compact ? "Contact" : "Demander un devis"}
+          {compact ? (showDiagnostic && !showDevis ? "Demander un diagnostic ciblé" : "Contact") : "Demander un devis"}
 
         </motion.h2>
 
@@ -199,7 +200,9 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
         >
 
           {compact
-            ? "Décrivez le projet."
+            ? showDiagnostic && !showDevis
+              ? "Indiquez le site à vérifier."
+              : "Décrivez le projet."
             : "Décrivez le projet, ou utilisez le numéro affiché en haut de page."}
 
         </motion.p>
@@ -372,7 +375,7 @@ const Contact: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCallb
         </div>
         )}
 
-        <QuoteForm compact={compact} showDiagnostic={showDiagnostic} showCallback={showCallback} />
+        <QuoteForm compact={compact} showDevis={showDevis} showDiagnostic={showDiagnostic} showCallback={showCallback} />
 
 
 

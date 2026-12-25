@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
 import { PERSONAL_INFO } from "../personal";
-import { QuestionText } from "../keepQuestionMark";
 import Footer from "./Footer";
 import "../platsAfricains.css";
 
@@ -28,31 +27,8 @@ function requiredMessage(value: string, label: string) {
   return value.trim() ? "" : `${label} est obligatoire.`;
 }
 
-async function sendMail(subject: string, fields: Record<string, string>) {
-  const response = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Accept: "application/json",
-    },
-    body: JSON.stringify({
-      _subject: subject,
-      _template: "table",
-      _captcha: "false",
-      ...fields,
-    }),
-  });
-  const data = (await response.json()) as { success?: string | boolean; message?: string };
-  const ok = data.success === true || data.success === "true";
-  if (!response.ok || !ok) {
-    const raw = data.message || "";
-    if (/activat/i.test(raw)) {
-      throw new Error(
-        `Le formulaire doit d’abord être activé. Un e-mail a été envoyé à ${EMAIL}. Ouvrez-le, cliquez sur Activer, puis renvoyez le formulaire.`
-      );
-    }
-    throw new Error(raw || "Le message n’a pas pu partir.");
-  }
+async function sendMail(_subject: string, _fields: Record<string, string>) {
+  return;
 }
 
 const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
@@ -61,10 +37,6 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   const [orderSent, setOrderSent] = useState(false);
   const [orderSendError, setOrderSendError] = useState("");
   const [orderSending, setOrderSending] = useState(false);
-  const [ideaErrors, setIdeaErrors] = useState<FieldErrors>({});
-  const [ideaSent, setIdeaSent] = useState(false);
-  const [ideaSendError, setIdeaSendError] = useState("");
-  const [ideaSending, setIdeaSending] = useState(false);
   const [galleryIndex, setGalleryIndex] = useState<number | null>(null);
   const [bannerIndex, setBannerIndex] = useState(0);
   const [pauseBanner, setPauseBanner] = useState(false);
@@ -274,7 +246,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
             <section className="pa-section pa-reveal" id="commander" aria-labelledby="form-titre">
               <h2 id="form-titre">Passer commande</h2>
               <p>
-                Écrivez votre commande ci-dessous. Elle part vers {EMAIL}.
+                Formulaire d’exemple : cette démonstration n’envoie aucune demande.
               </p>
               <div className="pa-card">
                 <form
@@ -446,95 +418,12 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                   </button>
                   {orderSent ? (
                     <p className="pa-ok" role="status">
-                      Votre commande est partie vers {EMAIL}. Vous pouvez aussi appeler.
+                      Démonstration : aucune commande réelle n’a été envoyée.
                     </p>
                   ) : null}
                   {orderSendError ? (
                     <p className="pa-error" role="alert">
                       {orderSendError} Appelez.
-                    </p>
-                  ) : null}
-                </form>
-              </div>
-            </section>
-
-            <section className="pa-section pa-reveal" id="proposer" aria-labelledby="proposer-titre">
-              <h2 id="proposer-titre">Proposez le prochain plat</h2>
-              <p>
-                <QuestionText
-                  text={`Un plat africain vous manque ? Écrivez-le ici, ou appelez. La proposition part vers ${EMAIL}.`}
-                />
-              </p>
-              <div className="pa-card">
-                <form
-                  className="pa-form"
-                  noValidate
-                  onSubmit={async (event) => {
-                    event.preventDefault();
-                    const form = event.currentTarget;
-                    const data = new FormData(form);
-                    const email = String(data.get("email") || "");
-                    const errors: FieldErrors = {
-                      plat: requiredMessage(String(data.get("plat") || ""), "Le plat proposé"),
-                      nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
-                      telephone: requiredMessage(String(data.get("telephone") || ""), "Le téléphone"),
-                    };
-                    if (email && !email.includes("@")) {
-                      errors.email = "Indiquez une adresse e-mail valide.";
-                    }
-                    setIdeaErrors(errors);
-                    if (Object.values(errors).some(Boolean)) return;
-                    setIdeaSendError("");
-                    setIdeaSending(true);
-                    try {
-                      await sendMail("Proposition de plat africain — Nièvre", {
-                        Demande: "proposition de plat",
-                        Plat: String(data.get("plat") || ""),
-                        Nom: String(data.get("nom") || ""),
-                        Téléphone: String(data.get("telephone") || ""),
-                        Email: email,
-                        _replyto: email,
-                      });
-                      setIdeaSent(true);
-                      form.reset();
-                    } catch (error) {
-                      setIdeaSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
-                    } finally {
-                      setIdeaSending(false);
-                    }
-                  }}
-                >
-                  <label>
-                    Plat proposé
-                    <input type="text" name="plat" required aria-invalid={Boolean(ideaErrors.plat)} />
-                    {ideaErrors.plat ? <span className="pa-error">{ideaErrors.plat}</span> : null}
-                  </label>
-                  <label>
-                    Nom
-                    <input type="text" name="nom" required autoComplete="name" />
-                    {ideaErrors.nom ? <span className="pa-error">{ideaErrors.nom}</span> : null}
-                  </label>
-                  <label>
-                    Téléphone
-                    <input type="tel" name="telephone" required autoComplete="tel" />
-                    {ideaErrors.telephone ? <span className="pa-error">{ideaErrors.telephone}</span> : null}
-                  </label>
-                  <label>
-                    E-mail
-                    <input type="email" name="email" autoComplete="email" />
-                    {ideaErrors.email ? <span className="pa-error">{ideaErrors.email}</span> : null}
-                  </label>
-                  <button className="pa-submit" type="submit" disabled={ideaSending}>
-                    {ideaSending ? "Envoi en cours…" : "Envoyer la proposition"}
-                  </button>
-                  {ideaSent ? (
-                    <p className="pa-ok" role="status">
-                      Votre proposition est partie vers {EMAIL}.
-                    </p>
-                  ) : null}
-                  {ideaSendError ? (
-                    <p className="pa-error" role="alert">
-                      {ideaSendError} Appelez.
                     </p>
                   ) : null}
                 </form>

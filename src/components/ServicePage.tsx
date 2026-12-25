@@ -1,12 +1,9 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
-import { photosForPath } from "../pagePhotos";
 import { QuestionText } from "../keepQuestionMark";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Contact from "./Contact";
 import Footer from "./Footer";
-import PageLinks from "./PageLinks";
-import PhotoGallery from "./PhotoGallery";
 
 const SHORT_OFFER_PATHS = new Set([
   "/creation",
@@ -26,6 +23,7 @@ const SHORT_OFFER_PATHS = new Set([
 
 const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
   const shortOffer = SHORT_OFFER_PATHS.has(page.path);
+  const diagnosticPage = page.path === "/securite";
 
   useEffect(() => {
     document.getElementById("lcp-hero")?.remove();
@@ -68,7 +66,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 href="#devis"
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
               >
-                Écrire le projet
+                {diagnosticPage ? "Demander le diagnostic" : "Écrire le projet"}
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true" />
               </a>
             </div>
@@ -141,14 +139,14 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </a>
             </div>
             )}
-            <PageLinks current={`${page.path}/`} />
           </div>
         </article>
-        <PhotoGallery
-          photos={photosForPath(page.path)}
-          note={shortOffer ? "Touchez une photo pour l’agrandir." : undefined}
+        <Contact
+          compact
+          showDevis={!diagnosticPage}
+          showDiagnostic={diagnosticPage}
+          showCallback={false}
         />
-        <Contact compact showDiagnostic={page.path === "/securite"} />
       </main>
       <Footer />
     </div>
