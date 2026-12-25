@@ -1,1 +1,0 @@
-import{u}from"./index-Dpdv6R7t.js";function i(e){return e.replace(/[ \u202F](?=\?)/g," ")}function a({text:e}){const n=i(e),r=n.split(/(\S+\u00A0\?)/g);return r.length===1?n:r.map((t,s)=>/\S+\u00A0\?$/.test(t)?u("span",{className:"keep-question-mark",children:t},s):t)}export{a as Q};
