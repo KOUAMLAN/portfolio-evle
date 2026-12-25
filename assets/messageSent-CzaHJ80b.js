@@ -1,1 +1,0 @@
-const s="/message-envoye/",t="evle-message-sent";function o(n){const e={...n,at:Date.now()};try{sessionStorage.setItem(t,JSON.stringify(e))}catch{}}function a(){try{const n=sessionStorage.getItem(t);if(!n)return null;const e=JSON.parse(n);return!e||typeof e!="object"||!e.kind?null:e}catch{return null}}function r(){window.location.assign(s)}export{o as a,r as g,a as r};
