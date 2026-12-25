@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useRef } from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
+import { PERSONAL_INFO } from "../personal";
 
 const Hero: React.FC = () => {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -45,6 +46,24 @@ const Hero: React.FC = () => {
 
             <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
               Sites pour artisans, commerçants, petites entreprises et formateurs. Site vitrine à partir de 500 € TTC.
+            </p>
+            <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+              EVLE-Création conçoit des sites vitrines, des boutiques en ligne, des reprises de sites et des sites de formation. Les sites sont adaptés au mobile et à tous les écrans, pour les appels et les devis.
+            </p>
+            <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+              Téléphone{" "}
+              <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
+                {PERSONAL_INFO.phone}
+              </a>
+              {" · "}
+              e-mail{" "}
+              <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
+                {PERSONAL_INFO.email}
+              </a>
+              {" · "}
+              <a href="https://evle-dev.fr/" className="text-primary font-semibold">
+                evle-dev.fr
+              </a>
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">

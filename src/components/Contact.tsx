@@ -153,7 +153,7 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
 
         >
 
-          {compact ? (showDiagnostic && !showDevis ? "Demander un diagnostic ciblé" : "Contact") : "Demander un devis"}
+          {compact ? (showDiagnostic && !showDevis ? "Demander un diagnostic ciblé" : "Contact") : "Contact"}
 
         </motion.h2>
 
@@ -203,9 +203,29 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             ? showDiagnostic && !showDevis
               ? "Indiquez le site à vérifier."
               : "Décrivez le projet."
-            : "Décrivez le projet, ou utilisez le numéro affiché en haut de page."}
+            : "EVLE-Création conçoit des sites vitrines, des boutiques en ligne, des reprises de sites et des sites de formation, adaptés au mobile et à tous les écrans, pour les appels et les devis."}
 
         </motion.p>
+
+        <p className="text-secondary font-semibold mb-1">EVLE-Création</p>
+        <p className="text-gray-700 mb-1">
+          Téléphone{" "}
+          <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
+            {PERSONAL_INFO.phone}
+          </a>
+        </p>
+        <p className="text-gray-700 mb-1">
+          E-mail{" "}
+          <a href={mailLink} className="text-primary font-semibold">
+            {email}
+          </a>
+        </p>
+        <p className="text-gray-700 mb-3">
+          Site{" "}
+          <a href="https://evle-dev.fr/" className="text-primary font-semibold">
+            evle-dev.fr
+          </a>
+        </p>
 
 
 

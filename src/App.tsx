@@ -39,7 +39,7 @@ function afterIdleInteraction(callback: () => void, delayMs: number) {
 
 const HOME_TITLE = "EVLE-Création | création de site internet, création de site web, création de site vitrine";
 const HOME_DESCRIPTION =
-  "EVLE-Création : création de site internet, création de site web et création de site vitrine pour plus d’appels et de devis. Appelez le 07 46 19 64 09.";
+  "EVLE-Création conçoit des sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans. 07 46 19 64 09.";
 
 function readPath() {
   return window.location.pathname.replace(/\/index\.html$/, "").replace(/\.html$/, "").replace(/\/$/, "") || "/";
@@ -308,10 +308,21 @@ const App: React.FC = () => {
               <Suspense
                 fallback={
                   <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
-                    <p className="text-secondary font-semibold">Demander un devis</p>
+                    <p className="text-secondary font-semibold">Contact</p>
+                    <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
                     <p className="mt-2">
                       <a href="tel:+33746196409" className="text-primary font-semibold">
-                        Appeler le 07 46 19 64 09
+                        07 46 19 64 09
+                      </a>
+                    </p>
+                    <p className="mt-1">
+                      <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold">
+                        williams@evle-dev.fr
+                      </a>
+                    </p>
+                    <p className="mt-1">
+                      <a href="https://evle-dev.fr/" className="text-primary font-semibold">
+                        evle-dev.fr
                       </a>
                     </p>
                     <div id="devis" className="scroll-mt-28 min-h-[12rem]" />
@@ -322,13 +333,24 @@ const App: React.FC = () => {
               </Suspense>
             ) : (
               <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
-                <p className="text-secondary font-semibold">Demander un devis</p>
+                <p className="text-secondary font-semibold">Contact</p>
+                <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
                 <p className="mt-2 text-gray-600">
-                  Décrivez votre activité et le site souhaité.
+                  Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans, pour les appels et les devis.
                 </p>
                 <p className="mt-3">
                   <a href="tel:+33746196409" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
-                    Appeler le 07 46 19 64 09
+                    07 46 19 64 09
+                  </a>
+                </p>
+                <p className="mt-2">
+                  <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold">
+                    williams@evle-dev.fr
+                  </a>
+                </p>
+                <p className="mt-1">
+                  <a href="https://evle-dev.fr/" className="text-primary font-semibold">
+                    evle-dev.fr
                   </a>
                 </p>
                 <div id="devis" className="scroll-mt-28 min-h-[8rem]" />

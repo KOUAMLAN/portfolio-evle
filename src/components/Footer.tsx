@@ -7,7 +7,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div className="text-slate-200 text-sm">
-            EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans
+            EVLE-Création — sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans
             <p className="mt-2">
               {compact ? null : (
                 <>
@@ -33,8 +33,18 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
           
           <div className="text-center md:text-right space-y-2">
             <p className="text-slate-300 text-sm">
+              <a href={PERSONAL_INFO.phoneHref} className="hover:text-white">
+                {PERSONAL_INFO.phone}
+              </a>
+            </p>
+            <p className="text-slate-300 text-sm">
               <a href={`mailto:${PERSONAL_INFO.email}`} className="hover:text-white">
                 {PERSONAL_INFO.email}
+              </a>
+            </p>
+            <p className="text-slate-300 text-sm">
+              <a href="https://evle-dev.fr/" className="hover:text-white">
+                evle-dev.fr
               </a>
             </p>
             <p className="text-slate-200 text-sm font-sans">

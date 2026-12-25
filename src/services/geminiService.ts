@@ -23,11 +23,10 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       }
 
       // 3. Projets / portfolio
-      if (lower.includes('projet') || lower.includes('portfolio') || lower.includes('site')) {
+      if (lower.includes('projet') || lower.includes('portfolio') || lower.includes('réalisation') || lower.includes('realisation') || lower.includes('démonstration') || lower.includes('demonstration') || lower.includes('exemple')) {
         resolve(
-          "Son portfolio présente plusieurs projets : une application bancaire front-end, " +
-          "un site vitrine responsive et ce portfolio React avec un assistant IA. " +
-          "Chaque projet met en avant le code propre, l'accessibilité et le responsive."
+          "EVLE-Création a livré un site pour une entreprise de nettoyage. Le site evle-dev.fr est le site public de cette activité. " +
+          "Les autres cartes sont des démonstrations : ce ne sont pas des projets clients livrés."
         );
         return;
       }
@@ -54,16 +53,15 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 6. Contact
       if (lower.includes('contact') || lower.includes('email') || lower.includes('mail') || lower.includes('joindre')) {
         resolve(
-          "Appelez le 07 46 19 64 09, ou écrivez à williams@evle-dev.fr. " +
-          "On parle de votre site tout de suite."
+          "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, ou formulaire de devis."
         );
         return;
       }
 
       // 7. Question générale
       resolve(
-        "Je suis l’assistant d’EVLE-Création. Vous pouvez me poser des questions sur la création, la reprise, " +
-        "la sécurité, la maintenance ou les tarifs. Pour un devis, appelez le 07 46 19 64 09."
+        "Je suis l’assistant d’EVLE-Création. Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans. " +
+        "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr."
       );
     }, 1200); // délai réaliste
   });

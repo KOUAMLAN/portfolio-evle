@@ -5,8 +5,13 @@ import Footer from "./Footer";
 
 const QUESTIONS = [
   {
+    question: "Quels types de sites conçoit EVLE-Création ?",
+    reponse:
+      "Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, y compris les plateformes de formation. Pour artisans, commerçants, formateurs et petites entreprises. Les sites sont adaptés au mobile et à tous les écrans, pour les appels et les devis.",
+  },
+  {
     question: "Que propose EVLE-Création ?",
-    reponse: "Création de site, boutique, reprise, maintenance et diagnostic.",
+    reponse: "Création de site, boutique, reprise, maintenance, diagnostic ciblé et référencement.",
   },
   {
     question: "À qui s’adresse ce travail ?",
@@ -18,13 +23,13 @@ const QUESTIONS = [
       "Prix TTC. Vitrine, y compris site formateur : à partir de 500 € TTC. Boutique : à partir de 1 200 € TTC. Plateforme de formation : à partir de 1 290 € TTC. Reprise : 250 € TTC. Diagnostic : 150 € TTC. Maintenance : à partir de 49 € TTC / mois.",
   },
   {
-    question: "Quelle est la différence entre un site livré et un exemple ?",
+    question: "Quelle est la différence entre un site livré et une démonstration ?",
     reponse:
-      "Un site livré est une réalisation pour une entreprise. Un exemple montre un parcours possible.",
+      "Un site livré est une réalisation pour une entreprise. Une démonstration montre un parcours possible. Le site EVLE-Création est le site public de cette activité.",
   },
   {
     question: "Comment vous contacter ?",
-    reponse: "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, ou formulaire de devis.",
+    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, ou formulaire de devis.",
   },
   {
     question: "Le site fonctionne-t-il sur téléphone ?",

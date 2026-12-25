@@ -67,7 +67,7 @@ const HomeServices: React.FC = () => {
             Ce que je propose
           </h2>
           <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-            Création, boutique, reprise et suivi.
+            Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans. Maintenance, diagnostic ciblé et référencement. Objectif : les appels et les devis.
           </p>
           <div className="card-grid mb-4">
             {CREATIONS.map((bloc) => (
