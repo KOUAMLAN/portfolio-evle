@@ -204,24 +204,27 @@
   }
 
   function start() {
+    annotateForms();
     enhanceChrome();
-    addMaquetteBanner();
-    addMobileBar();
-    watchForms();
-    var root = document.getElementById("root");
-    if (!root) {
-      addEvleFooter();
-      return;
-    }
-    var tries = 0;
-    var timer = setInterval(function () {
-      tries += 1;
-      if (root.children.length > 0 || tries > 40) {
-        clearInterval(timer);
-        annotateForms();
+    window.setTimeout(function () {
+      addMaquetteBanner();
+      addMobileBar();
+      watchForms();
+      var root = document.getElementById("root");
+      if (!root) {
         addEvleFooter();
+        return;
       }
-    }, 50);
+      var tries = 0;
+      var timer = setInterval(function () {
+        tries += 1;
+        if (root.children.length > 0 || tries > 40) {
+          clearInterval(timer);
+          annotateForms();
+          addEvleFooter();
+        }
+      }, 50);
+    }, 0);
   }
 
   if (document.body) start();
