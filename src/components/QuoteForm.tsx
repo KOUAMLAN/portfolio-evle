@@ -1,5 +1,6 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { PERSONAL_INFO } from "../personal";
+import { goToConfirmation, rememberSuccessfulSend } from "../messageSent";
 
 async function sendMail(subject: string, fields: Record<string, string>) {
   const controller = new AbortController();
@@ -24,11 +25,16 @@ async function sendMail(subject: string, fields: Record<string, string>) {
     if (error instanceof DOMException && error.name === "AbortError") {
       throw new Error("Le message n’a pas pu partir. Réessayez, ou écrivez à " + PERSONAL_INFO.email + ".");
     }
-    throw error;
+    throw new Error("Le message n’a pas pu partir.");
   } finally {
     window.clearTimeout(timeoutId);
   }
-  const data = (await response.json()) as { success?: string | boolean; message?: string };
+  let data: { success?: string | boolean; message?: string } = {};
+  try {
+    data = (await response.json()) as { success?: string | boolean; message?: string };
+  } catch {
+    throw new Error("Le message n’a pas pu partir.");
+  }
   const ok = data.success === true || data.success === "true";
   if (!response.ok || !ok) {
     const raw = data.message || "";
@@ -53,15 +59,24 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
   showDiagnostic = true,
   showCallback = true,
 }) => {
-  const [devisSent, setDevisSent] = useState(false);
-  const [auditSent, setAuditSent] = useState(false);
-  const [callSent, setCallSent] = useState(false);
   const [devisErrors, setDevisErrors] = useState<FieldErrors>({});
   const [auditErrors, setAuditErrors] = useState<FieldErrors>({});
   const [callErrors, setCallErrors] = useState<FieldErrors>({});
   const [devisSendError, setDevisSendError] = useState("");
   const [auditSendError, setAuditSendError] = useState("");
   const [callSendError, setCallSendError] = useState("");
+  const [devisSending, setDevisSending] = useState(false);
+  const [auditSending, setAuditSending] = useState(false);
+  const [callSending, setCallSending] = useState(false);
+
+  useEffect(() => {
+    const resetFilledForms = (event: PageTransitionEvent) => {
+      if (!event.persisted) return;
+      document.querySelectorAll<HTMLFormElement>("form.quote-form").forEach((form) => form.reset());
+    };
+    window.addEventListener("pageshow", resetFilledForms);
+    return () => window.removeEventListener("pageshow", resetFilledForms);
+  }, []);
 
   return (
     <div className="mt-10 grid gap-8 w-full max-w-xl mx-auto text-left">
@@ -73,31 +88,35 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
           event.preventDefault();
           const form = event.currentTarget;
           const data = new FormData(form);
+          const email = String(data.get("email") || "").trim();
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
-            email: requiredMessage(String(data.get("email") || ""), "L’e-mail"),
+            email: requiredMessage(email, "L’e-mail"),
             activite: requiredMessage(String(data.get("activite") || ""), "L’activité"),
             message: requiredMessage(String(data.get("message") || ""), "Le projet"),
           };
-          if (errors.email === "" && !String(data.get("email") || "").includes("@")) {
+          if (errors.email === "" && !email.includes("@")) {
             errors.email = "Indiquez une adresse e-mail valide.";
           }
           setDevisErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
           setDevisSendError("");
+          setDevisSending(true);
           try {
             await sendMail("EVLE-Création — Demande de devis", {
               Demande: "devis",
               Nom: String(data.get("nom") || ""),
-              Email: String(data.get("email") || ""),
+              Email: email,
               Activité: String(data.get("activite") || ""),
               Projet: String(data.get("message") || ""),
-              _replyto: String(data.get("email") || ""),
+              _replyto: email,
             });
-            setDevisSent(true);
             form.reset();
+            rememberSuccessfulSend({ email, kind: "devis" });
+            goToConfirmation();
           } catch (error) {
             setDevisSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
+            setDevisSending(false);
           }
         }}
       >
@@ -128,10 +147,9 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
             <textarea id="devis-message" name="message" required rows={3} aria-invalid={Boolean(devisErrors.message)} aria-describedby={devisErrors.message ? "devis-message-erreur" : undefined} className={fieldClass} />
             {devisErrors.message && <p id="devis-message-erreur" className="font-normal text-red-700">{devisErrors.message}</p>}
           </div>
-          <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">
-            Envoyer le devis
+          <button type="submit" disabled={devisSending} className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold disabled:opacity-70">
+            {devisSending ? "Envoi en cours…" : "Envoyer le devis"}
           </button>
-          {devisSent && <p className="text-sm text-gray-700" role="status">La demande de devis est partie vers {PERSONAL_INFO.email}.</p>}
           {devisSendError && <p className="text-sm text-red-700" role="alert">{devisSendError}</p>}
         </div>
       </form>
@@ -145,31 +163,35 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
           event.preventDefault();
           const form = event.currentTarget;
           const data = new FormData(form);
+          const email = String(data.get("email") || "").trim();
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
-            email: requiredMessage(String(data.get("email") || ""), "L’e-mail"),
+            email: requiredMessage(email, "L’e-mail"),
             site: requiredMessage(String(data.get("site") || ""), "L’adresse du site"),
             probleme: requiredMessage(String(data.get("probleme") || ""), "Ce qu’il faut vérifier"),
           };
-          if (errors.email === "" && !String(data.get("email") || "").includes("@")) {
+          if (errors.email === "" && !email.includes("@")) {
             errors.email = "Indiquez une adresse e-mail valide.";
           }
           setAuditErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
           setAuditSendError("");
+          setAuditSending(true);
           try {
             await sendMail("EVLE-Création — Demande de diagnostic ciblé", {
               Demande: "diagnostic ciblé",
               Nom: String(data.get("nom") || ""),
-              Email: String(data.get("email") || ""),
+              Email: email,
               Site: String(data.get("site") || ""),
               Problème: String(data.get("probleme") || ""),
-              _replyto: String(data.get("email") || ""),
+              _replyto: email,
             });
-            setAuditSent(true);
             form.reset();
+            rememberSuccessfulSend({ email, kind: "diagnostic" });
+            goToConfirmation();
           } catch (error) {
             setAuditSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
+            setAuditSending(false);
           }
         }}
       >
@@ -202,10 +224,9 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
             <textarea id="audit-probleme" name="probleme" required rows={4} aria-invalid={Boolean(auditErrors.probleme)} aria-describedby={auditErrors.probleme ? "audit-probleme-erreur" : undefined} className={fieldClass} />
             {auditErrors.probleme && <p id="audit-probleme-erreur" className="font-normal text-red-700">{auditErrors.probleme}</p>}
           </div>
-          <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold">
-            Envoyer le diagnostic
+          <button type="submit" disabled={auditSending} className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold disabled:opacity-70">
+            {auditSending ? "Envoi en cours…" : "Envoyer le diagnostic"}
           </button>
-          {auditSent && <p className="text-sm text-gray-700" role="status">La demande de diagnostic est partie vers {PERSONAL_INFO.email}.</p>}
           {auditSendError && <p className="text-sm text-red-700" role="alert">{auditSendError}</p>}
         </div>
       </form>
@@ -220,25 +241,29 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
           event.preventDefault();
           const form = event.currentTarget;
           const data = new FormData(form);
+          const telephone = String(data.get("telephone") || "").trim();
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
-            telephone: requiredMessage(String(data.get("telephone") || ""), "Le numéro à appeler"),
+            telephone: requiredMessage(telephone, "Le numéro à appeler"),
             moment: requiredMessage(String(data.get("moment") || ""), "Le moment pour l’appel"),
           };
           setCallErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
           setCallSendError("");
+          setCallSending(true);
           try {
             await sendMail("EVLE-Création — Demande d'appel", {
               Demande: "appel",
               Nom: String(data.get("nom") || ""),
-              Téléphone: String(data.get("telephone") || ""),
+              Téléphone: telephone,
               Moment: String(data.get("moment") || ""),
             });
-            setCallSent(true);
             form.reset();
+            rememberSuccessfulSend({ phone: telephone, kind: "appel" });
+            goToConfirmation();
           } catch (error) {
             setCallSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
+            setCallSending(false);
           }
         }}
       >
@@ -263,10 +288,9 @@ const QuoteForm: React.FC<{ compact?: boolean; showDiagnostic?: boolean; showCal
             <input id="appel-moment" name="moment" required placeholder="Aujourd’hui, en fin de journée" aria-invalid={Boolean(callErrors.moment)} aria-describedby={callErrors.moment ? "appel-moment-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base" />
             {callErrors.moment && <p id="appel-moment-erreur" className="font-normal text-red-200">{callErrors.moment}</p>}
           </div>
-          <button type="submit" className="btn-anim px-5 py-3 rounded-full bg-white text-secondary font-semibold">
-            Demander l’appel
+          <button type="submit" disabled={callSending} className="btn-anim px-5 py-3 rounded-full bg-white text-secondary font-semibold disabled:opacity-70">
+            {callSending ? "Envoi en cours…" : "Demander l’appel"}
           </button>
-          {callSent && <p className="text-sm text-white" role="status">La demande d’appel est partie vers {PERSONAL_INFO.email}.</p>}
           {callSendError && <p className="text-sm text-red-200" role="alert">{callSendError}</p>}
         </div>
       </form>

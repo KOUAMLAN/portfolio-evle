@@ -7,7 +7,6 @@ import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
 import HomeServices from './components/HomeServices';
-import Contact from './components/Contact';
 import Footer from './components/Footer';
 import NotFound from './components/NotFound';
 
@@ -15,7 +14,28 @@ const ServicePage = lazy(() => import('./components/ServicePage'));
 const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
 const TarifsPage = lazy(() => import('./components/TarifsPage'));
 const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
+const MessageSentPage = lazy(() => import('./components/MessageSentPage'));
 const AIChat = lazy(() => import('./components/AIChat'));
+const Contact = lazy(() => import('./components/Contact'));
+
+function afterIdleInteraction(callback: () => void, delayMs: number) {
+  let done = false;
+  const events: Array<keyof WindowEventMap> = ["pointerdown", "keydown", "scroll", "touchstart"];
+  const run = () => {
+    if (done) return;
+    done = true;
+    events.forEach((event) => window.removeEventListener(event, run));
+    window.clearTimeout(timeoutId);
+    callback();
+  };
+  events.forEach((event) => window.addEventListener(event, run, { once: true, passive: true }));
+  const timeoutId = window.setTimeout(run, delayMs);
+  return () => {
+    done = true;
+    events.forEach((event) => window.removeEventListener(event, run));
+    window.clearTimeout(timeoutId);
+  };
+}
 
 const HOME_TITLE = "EVLE-Création | création de site internet, création de site web, création de site vitrine";
 const HOME_DESCRIPTION =
@@ -78,30 +98,27 @@ const App: React.FC = () => {
   const [path, setPath] = useState(readPath);
   const [foldStep, setFoldStep] = useState(0);
   const page = SERVICE_PAGES.find((item) => item.path === path);
-  const missing = path !== "/" && !page;
+  const confirmation = path === "/message-envoye";
+  const missing = path !== "/" && !page && !confirmation;
   const skipFirstPageView = useRef(true);
   const [chatReady, setChatReady] = useState(false);
+  const [contactReady, setContactReady] = useState(() => {
+    if (typeof window === "undefined") return false;
+    const hash = window.location.hash;
+    return hash === "#devis" || hash === "#contact";
+  });
 
   useEffect(() => {
-    let idleId = 0;
-    let timeoutId = 0;
-    const showChat = () => setChatReady(true);
-    const start = () => {
-      window.requestAnimationFrame(() => {
-        if (typeof window.requestIdleCallback === "function") {
-          idleId = window.requestIdleCallback(showChat, { timeout: 2800 });
-        } else {
-          timeoutId = window.setTimeout(showChat, 1200);
-        }
-      });
-    };
-    if (document.readyState === "complete") start();
-    else window.addEventListener("load", start, { once: true });
-    return () => {
-      window.removeEventListener("load", start);
-      if (idleId) window.cancelIdleCallback(idleId);
-      if (timeoutId) window.clearTimeout(timeoutId);
-    };
+    const hash = window.location.hash;
+    if (hash === "#devis" || hash === "#contact" || readPath() === "/message-envoye") {
+      setContactReady(true);
+      setChatReady(true);
+      return;
+    }
+    return afterIdleInteraction(() => {
+      setContactReady(true);
+      setChatReady(true);
+    }, 12000);
   }, []);
 
   useEffect(() => {
@@ -147,6 +164,7 @@ const App: React.FC = () => {
       if (href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("http")) return;
       if (href.startsWith("#")) {
         event.preventDefault();
+        if (href === "#devis" || href === "#contact") setContactReady(true);
         setFoldStep(8);
         window.history.pushState({}, "", href);
         scrollToHash(href);
@@ -165,6 +183,7 @@ const App: React.FC = () => {
       window.history.pushState({}, "", `${nextPath}${url.search}${url.hash}`);
       setPath(readPath());
       if (url.hash) {
+        if (url.hash === "#devis" || url.hash === "#contact") setContactReady(true);
         setFoldStep(8);
         scrollToHash(url.hash);
       } else {
@@ -184,6 +203,13 @@ const App: React.FC = () => {
     if (page) {
       setMeta(page.title, page.description, page.path);
       setRobots(null);
+    } else if (confirmation) {
+      setMeta(
+        "Message envoyé | EVLE-Création",
+        "Confirmation d’envoi d’une demande à EVLE-Création.",
+        "/message-envoye"
+      );
+      setRobots("noindex, follow");
     } else if (missing) {
       setMeta(
         "Page introuvable | EVLE-Création",
@@ -200,7 +226,7 @@ const App: React.FC = () => {
       skipFirstPageView.current = false;
       return;
     }
-    const pagePath = page ? `${page.path}/` : missing ? `${path}/` : "/";
+    const pagePath = page ? `${page.path}/` : confirmation ? "/message-envoye/" : missing ? `${path}/` : "/";
     const pageLocation = `https://evle-dev.fr${pagePath === "/" ? "/" : pagePath}`;
     const dataLayer = (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer;
     dataLayer?.push({
@@ -216,7 +242,7 @@ const App: React.FC = () => {
       page_location: pageLocation,
       page_path: pagePath,
     });
-  }, [page, missing, path]);
+  }, [page, missing, confirmation, path]);
 
   useEffect(() => {
     if (foldStep < 8 || page) return;
@@ -227,31 +253,15 @@ const App: React.FC = () => {
 
   useEffect(() => {
     let cancelled = false;
-    let idleId = 0;
-    let timeoutId = 0;
     const startMotion = () => {
       import("./motion").then((mod) => {
         if (!cancelled) mod.playSiteMotion();
       });
     };
-    const schedule = () => {
-      window.requestAnimationFrame(() => {
-        window.requestAnimationFrame(() => {
-          if (typeof window.requestIdleCallback === "function") {
-            idleId = window.requestIdleCallback(startMotion, { timeout: 2200 });
-          } else {
-            timeoutId = window.setTimeout(startMotion, 900);
-          }
-        });
-      });
-    };
-    if (document.readyState === "complete") schedule();
-    else window.addEventListener("load", schedule, { once: true });
+    const stop = afterIdleInteraction(startMotion, 12000);
     return () => {
       cancelled = true;
-      window.removeEventListener("load", schedule);
-      if (idleId) window.cancelIdleCallback(idleId);
-      if (timeoutId) window.clearTimeout(timeoutId);
+      stop();
     };
   }, [foldStep, page]);
 
@@ -262,7 +272,11 @@ const App: React.FC = () => {
       </a>
       <Navbar />
       <CookieConsent />
-      {page ? (
+      {confirmation ? (
+        <Suspense fallback={<div className="min-h-screen bg-white" />}>
+          <MessageSentPage />
+        </Suspense>
+      ) : page ? (
         <Suspense fallback={<div className="min-h-screen bg-white" />}>
           {page.path === "/creation-de-site-internet-pour-commercants" ? (
             <RestaurantDemoPage page={page} />
@@ -283,7 +297,36 @@ const App: React.FC = () => {
             <HomeMenu />
             <HomeServices />
             <Realisations />
-            <Contact showDiagnostic={false} showCallback={false} />
+            {contactReady ? (
+              <Suspense
+                fallback={
+                  <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
+                    <p className="text-secondary font-semibold">Demander un devis</p>
+                    <p className="mt-2">
+                      <a href="tel:+33746196409" className="text-primary font-semibold">
+                        Appeler le 07 46 19 64 09
+                      </a>
+                    </p>
+                    <div id="devis" className="scroll-mt-28 min-h-[12rem]" />
+                  </section>
+                }
+              >
+                <Contact showDiagnostic={false} showCallback={false} />
+              </Suspense>
+            ) : (
+              <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
+                <p className="text-secondary font-semibold">Demander un devis</p>
+                <p className="mt-2 text-gray-600">
+                  Décrivez votre activité et le site souhaité.
+                </p>
+                <p className="mt-3">
+                  <a href="tel:+33746196409" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
+                    Appeler le 07 46 19 64 09
+                  </a>
+                </p>
+                <div id="devis" className="scroll-mt-28 min-h-[8rem]" />
+              </section>
+            )}
             <Footer />
           </main>
         </div>

@@ -25,6 +25,9 @@ function servicePages(): Plugin {
           (page) => url === page.path || url === `${page.path}/` || url === `${page.path}.html`
         );
         if (match) req.url = "/";
+        if (url === "/message-envoye" || url === "/message-envoye/" || url === "/message-envoye.html") {
+          req.url = "/";
+        }
         if (url.startsWith("/demos/") && url.endsWith("/")) {
           const demoIndex = path.resolve(rootDir, "public", `.${url}index.html`);
           if (fs.existsSync(demoIndex)) req.url = `${url}index.html`;
@@ -130,6 +133,48 @@ function servicePages(): Plugin {
         fs.writeFileSync(path.join(folder, "index.html"), html);
         fs.writeFileSync(path.resolve(rootDir, "dist", `${slug}.html`), html);
       }
+      const confirmationHtml = index
+        .replace(/<title>[\s\S]*?<\/title>/, "<title>Message envoyé | EVLE-Création</title>")
+        .replace(
+          /<meta name="description" content="[^"]*"\s*\/?>/,
+          `<meta name="description" content="Confirmation d’envoi d’une demande à EVLE-Création." />`
+        )
+        .replace(
+          /<meta property="og:title" content="[^"]*"\s*\/?>/,
+          `<meta property="og:title" content="Message envoyé | EVLE-Création" />`
+        )
+        .replace(
+          /<meta property="og:description" content="[^"]*"\s*\/?>/,
+          `<meta property="og:description" content="Confirmation d’envoi d’une demande à EVLE-Création." />`
+        )
+        .replace(
+          /<meta name="twitter:title" content="[^"]*"\s*\/?>/,
+          `<meta name="twitter:title" content="Message envoyé | EVLE-Création" />`
+        )
+        .replace(
+          /<meta name="twitter:description" content="[^"]*"\s*\/?>/,
+          `<meta name="twitter:description" content="Confirmation d’envoi d’une demande à EVLE-Création." />`
+        )
+        .replace(
+          /<meta property="og:url" content="[^"]*"\s*\/?>/,
+          `<meta property="og:url" content="https://evle-dev.fr/message-envoye/" />`
+        )
+        .replace(
+          /<link rel="canonical" href="[^"]*"\s*\/?>/,
+          `<link rel="canonical" href="https://evle-dev.fr/message-envoye/" />`
+        )
+        .replace(/<link\s+rel="preload"\s+as="image"[\s\S]*?\/>\s*/, "")
+        .replace(/<img[\s\S]*?id="lcp-hero"[\s\S]*?\/>\s*/, "")
+        .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
+        .replace(
+          /<div id="root"><\/div>/,
+          `<div id="root"><main><p>EVLE-Création</p><h1>Confirmation d’envoi</h1><p>Cette page s’affiche après l’envoi d’une demande. EVLE-Création vous répondra. Vous pouvez aussi appeler le <a href="tel:+33746196409">07 46 19 64 09</a>.</p></main></div>`
+        )
+        .replace("</title>", `</title>\n    <meta name="robots" content="noindex, follow" />`);
+      const confirmationFolder = path.resolve(rootDir, "dist", "message-envoye");
+      fs.mkdirSync(confirmationFolder, { recursive: true });
+      fs.writeFileSync(path.join(confirmationFolder, "index.html"), confirmationHtml);
+      fs.writeFileSync(path.resolve(rootDir, "dist", "message-envoye.html"), confirmationHtml);
     },
   };
 }

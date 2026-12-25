@@ -703,6 +703,8 @@ footer{
   width:14px;
   height:14px;
   flex-shrink:0;
+}
+html.evle-motion .btn-arrow{
   animation:btn-arrow-nudge 1.6s ease-in-out infinite;
 }
 @keyframes btn-arrow-nudge{
@@ -900,6 +902,56 @@ button:active,
   }
   .resto-defile{
     overflow-x:auto;
+  }
+}
+
+.message-sent-check{
+  width:64px;
+  height:64px;
+  margin:0 0 1rem;
+}
+.message-sent-check svg{
+  display:block;
+}
+.message-sent-check-circle{
+  stroke:#00bc77;
+  stroke-width:2.5;
+  stroke-dasharray:151;
+  stroke-dashoffset:151;
+  animation:message-sent-circle .45s ease forwards;
+}
+.message-sent-check-mark{
+  stroke:#00bc77;
+  stroke-width:3;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-dasharray:36;
+  stroke-dashoffset:36;
+  animation:message-sent-mark .28s .28s ease forwards;
+}
+.message-sent h1,
+.message-sent p{
+  animation:message-sent-fade .35s ease both;
+}
+@keyframes message-sent-circle{
+  to{ stroke-dashoffset:0; }
+}
+@keyframes message-sent-mark{
+  to{ stroke-dashoffset:0; }
+}
+@keyframes message-sent-fade{
+  from{ opacity:0; transform:translateY(6px); }
+  to{ opacity:1; transform:none; }
+}
+@media (prefers-reduced-motion: reduce){
+  .message-sent-check-circle,
+  .message-sent-check-mark,
+  .message-sent h1,
+  .message-sent p{
+    animation:none;
+    stroke-dashoffset:0;
+    opacity:1;
+    transform:none;
   }
 }
 
