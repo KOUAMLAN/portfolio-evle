@@ -134,6 +134,7 @@ const App: React.FC = () => {
       setFoldStep(8);
       return;
     }
+    setFoldStep(8);
     if (document.readyState === "complete") start();
     else window.addEventListener("load", start, { once: true });
     return () => {

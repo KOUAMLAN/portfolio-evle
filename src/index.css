@@ -568,6 +568,16 @@ main > section{
   contain-intrinsic-size:none;
 }
 
+main > section:not(#hero){
+  content-visibility:auto;
+  contain-intrinsic-size:auto 28rem;
+}
+
+.site-footer{
+  content-visibility:auto;
+  contain-intrinsic-size:auto 16rem;
+}
+
 #hero{
   animation:none;
 }
