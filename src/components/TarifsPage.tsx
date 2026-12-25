@@ -18,7 +18,7 @@ const TarifsPage: React.FC = () => {
               Tarifs
             </h1>
             <p className="text-base text-gray-600 leading-7 mb-4">
-              Prix TTC, points de départ. Les sites sont adaptés au mobile et à tous les écrans. Délai, remise et suppléments : dans le devis.
+              Prix TTC, points de départ. Délai, remise et suppléments : dans le devis.
             </p>
 
             <div className="space-y-3">

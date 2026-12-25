@@ -370,9 +370,6 @@ const App: React.FC = () => {
               <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
                 <p className="text-secondary font-semibold">Contact</p>
                 <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
-                <p className="mt-2 text-gray-600">
-                  EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
-                </p>
                 <p className="mt-3">
                   <a href="tel:+33746196409" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
                     07 46 19 64 09

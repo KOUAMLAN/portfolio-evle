@@ -7,7 +7,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div className="text-slate-200 text-sm">
-            EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
+            <p className="font-semibold text-white">EVLE-Création</p>
             <p className="mt-2">
               {compact ? null : (
                 <>

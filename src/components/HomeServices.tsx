@@ -66,9 +66,6 @@ const HomeServices: React.FC = () => {
           <h2 id="services-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
             Ce que je propose
           </h2>
-          <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-            EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
-          </p>
           <div className="card-grid mb-4">
             {CREATIONS.map((bloc) => (
               <article key={bloc.titre} className="site-card text-center">

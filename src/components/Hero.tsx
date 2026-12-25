@@ -45,15 +45,23 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              EVLE-Création crée des sites vitrines et des boutiques en ligne pour les artisans, les commerçants, les formateurs et les petites entreprises. Chaque site est adapté aux mobiles et aide tes visiteurs à comprendre tes services, puis à t’appeler, demander un devis, s’inscrire ou acheter.
-            </p>
-            <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Tu as déjà un site ? Je peux aussi le reprendre ou le refondre, assurer sa maintenance, travailler son référencement ou réaliser un diagnostic ciblé de sécurité.
+              Sites vitrines et boutiques en ligne pour artisans, commerçants, formateurs et petites entreprises. Site vitrine à partir de 500 € TTC.
             </p>
             <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Un projet de site web ? Parlons de tes besoins et du résultat que tu veux obtenir.
-            </p>
-            <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+              Téléphone{" "}
+              <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
+                {PERSONAL_INFO.phone}
+              </a>
+              {" · "}
+              e-mail{" "}
+              <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
+                {PERSONAL_INFO.email}
+              </a>
+              {" · "}
+              <a href="https://evle-dev.fr/" className="text-primary font-semibold">
+                evle-dev.fr
+              </a>
+              {" · "}
               <a
                 href={PERSONAL_INFO.googleMaps}
                 className="text-primary font-semibold"
