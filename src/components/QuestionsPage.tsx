@@ -7,7 +7,7 @@ const QUESTIONS = [
   {
     question: "Quels types de sites conçoit EVLE-Création ?",
     reponse:
-      "Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, y compris les plateformes de formation. Pour artisans, commerçants, formateurs et petites entreprises. Les sites sont adaptés au mobile et à tous les écrans, pour les appels et les devis.",
+      "EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.",
   },
   {
     question: "Que propose EVLE-Création ?",

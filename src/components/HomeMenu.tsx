@@ -4,6 +4,7 @@ const LIENS = [
   { href: "#services", label: "Ce que je propose" },
   { href: "#pour-qui", label: "À qui je m’adresse" },
   { href: "#realisations", label: "Réalisations" },
+  { href: "#avis", label: "Avis clients" },
   { href: "/tarifs/", label: "Tarifs" },
   { href: "/questions/", label: "Questions" },
   { href: "#contact", label: "Contact" },

@@ -48,7 +48,7 @@ const Hero: React.FC = () => {
               Sites pour artisans, commerçants, petites entreprises et formateurs. Site vitrine à partir de 500 € TTC.
             </p>
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              EVLE-Création conçoit des sites vitrines, des boutiques en ligne, des reprises de sites et des sites de formation. Les sites sont adaptés au mobile et à tous les écrans, pour les appels et les devis.
+              EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
             </p>
             <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
               Téléphone{" "}

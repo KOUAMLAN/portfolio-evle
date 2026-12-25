@@ -7,7 +7,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div className="text-slate-200 text-sm">
-            EVLE-Création — sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans
+            EVLE-Création — sites internet vitrine et boutiques en ligne pour artisans, commerçants, petites entreprises et formateurs
             <p className="mt-2">
               {compact ? null : (
                 <>

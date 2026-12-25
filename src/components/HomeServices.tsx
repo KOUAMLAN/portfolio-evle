@@ -67,7 +67,7 @@ const HomeServices: React.FC = () => {
             Ce que je propose
           </h2>
           <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-            Sites vitrines, boutiques en ligne, reprises de sites et sites de formation, adaptés au mobile et à tous les écrans. Maintenance, diagnostic ciblé et référencement. Objectif : les appels et les devis.
+            EVLE-Création conçoit des sites internet vitrine et des boutiques en ligne pour les artisans, commerçants, petites entreprises et formateurs. J’interviens aussi pour la reprise et la refonte de sites, la maintenance, le référencement et les diagnostics ciblés de sécurité. Chaque site est pensé pour le mobile et pour faciliter les appels, les demandes de devis, les inscriptions ou les ventes.
           </p>
           <div className="card-grid mb-4">
             {CREATIONS.map((bloc) => (
