@@ -267,10 +267,24 @@ const App: React.FC = () => {
         if (!cancelled) mod.playSiteMotion();
       });
     };
-    const stop = afterIdleInteraction(startMotion, 12000);
+    let done = false;
+    const run = () => {
+      if (done) return;
+      done = true;
+      window.removeEventListener("pointerdown", run);
+      window.removeEventListener("keydown", run);
+      window.clearTimeout(timeoutId);
+      startMotion();
+    };
+    window.addEventListener("pointerdown", run, { once: true, passive: true });
+    window.addEventListener("keydown", run, { once: true });
+    const timeoutId = window.setTimeout(run, 12000);
     return () => {
       cancelled = true;
-      stop();
+      done = true;
+      window.removeEventListener("pointerdown", run);
+      window.removeEventListener("keydown", run);
+      window.clearTimeout(timeoutId);
     };
   }, [foldStep, page]);
 

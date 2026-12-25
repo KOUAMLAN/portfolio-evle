@@ -66,10 +66,10 @@ const Navbar: React.FC = () => {
   return (
     <header
       ref={headerRef}
-      className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 ${
+      className={`site-header fixed top-0 left-0 right-0 w-full z-50 py-3 sm:py-4 ${
         scrolled
-          ? "bg-white/95 backdrop-blur-md shadow-sm py-2 sm:py-3"
-          : "bg-white/80 backdrop-blur-sm py-3 sm:py-4"
+          ? "bg-white/95 backdrop-blur-md shadow-sm"
+          : "bg-white/80 backdrop-blur-sm"
       }`}
     >
       <nav className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 w-full box-border" aria-label="Navigation principale">

@@ -329,6 +329,25 @@ main ol{
   }
 }
 
+.realisation-grid-proof{
+  grid-template-columns:minmax(0, 1fr);
+}
+
+@media (max-width:767px){
+  .realisation-grid-proof .site-card:nth-child(2n){
+    padding-right:0;
+  }
+  .realisation-grid-proof .site-card-photo{
+    max-height:11rem;
+  }
+}
+
+@media (min-width:768px){
+  .realisation-grid-proof{
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+  }
+}
+
 .pair-grid{
   grid-template-columns:minmax(0, 1fr);
 }
@@ -998,4 +1017,52 @@ button:active,
     transform: none;
     transition: none;
   }
+}
+
+.home-focus #hero,
+.home-focus #menu-sections,
+.home-focus #services,
+.home-focus #pour-qui,
+.home-focus #realisations,
+.home-focus #contact{
+  display:none;
+}
+.home-focus[data-home-focus="services"] #services,
+.home-focus[data-home-focus="pour-qui"] #pour-qui,
+.home-focus[data-home-focus="realisations"] #realisations,
+.home-focus[data-home-focus="contact"] #contact{
+  display:block;
+}
+.home-focus main{
+  padding-top:5.5rem;
+}
+.page-focus-contact article,
+.page-focus-contact .pb-gallery{
+  display:none;
+}
+.page-focus-contact main{
+  padding-top:5.5rem;
+}
+.question-toggle{
+  width:100%;
+  text-align:left;
+  background:transparent;
+  border:0;
+  padding:0;
+  cursor:pointer;
+}
+
+.site-header{
+  transition:none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.evle-motion #hero h1{
+    animation: evle-hero-in .65s ease-out both;
+  }
+}
+
+@keyframes evle-hero-in{
+  from { transform: translateY(18px); }
+  to { transform: none; }
 }

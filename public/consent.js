@@ -78,8 +78,11 @@
     loadScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
     gtag("js", new Date());
-    gtag("config", GA_ID);
-    gtag("config", ADS_ID);
+    gtag("config", GA_ID, { anonymize_ip: true });
+    gtag("config", ADS_ID, {
+      allow_ad_personalization_signals: false,
+      restricted_data_processing: true,
+    });
   };
 
   window.evleGrantAnalyticsConsent = function () {
@@ -107,9 +110,8 @@
       loaded = true;
       window.evleLoadGoogleTags();
     };
-    ["pointerdown", "keydown", "scroll", "touchstart"].forEach(function (eventName) {
+    ["pointerdown", "keydown"].forEach(function (eventName) {
       window.addEventListener(eventName, startTags, { once: true, passive: true });
     });
-    window.setTimeout(startTags, 12000);
   }
 })();
