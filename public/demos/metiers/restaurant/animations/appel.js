@@ -200,6 +200,7 @@
     document.body.appendChild(footer);
   }
 
+
   function startChrome() {
     if (window.__evleDemoChrome) return;
     window.__evleDemoChrome = true;
@@ -252,6 +253,14 @@
   function keepCallReachable() {
     var btn = document.querySelector(".appel-sticky");
     if (!btn) return;
+    if (window.matchMedia("(max-width: 1024px)").matches) {
+      window.addEventListener("resize", function onWide() {
+        if (window.matchMedia("(max-width: 1024px)").matches) return;
+        window.removeEventListener("resize", onWide);
+        keepCallReachable();
+      });
+      return;
+    }
     function overlaps(a, b) {
       return !(a.right < b.left || a.left > b.right || a.bottom < b.top || a.top > b.bottom);
     }
