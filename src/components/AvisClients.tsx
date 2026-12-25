@@ -9,7 +9,7 @@ const AvisClients: React.FC = () => {
           Avis clients
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-          Consultez EVLE-Création sur Google. Après un travail ensemble, vous pourrez y laisser votre avis.
+          Après avoir travaillé ensemble, vous pourrez laisser un avis sur ma fiche Google.
         </p>
         <p className="text-center">
           <a

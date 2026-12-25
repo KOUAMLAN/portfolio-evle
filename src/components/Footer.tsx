@@ -3,90 +3,75 @@ import { PERSONAL_INFO } from '../constants';
 
 const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   return (
-    <footer className="bg-[#1a1a1a] border-t border-black py-4 text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 gap-4 mb-4">
-            <div className="text-slate-200 text-sm">
-            <p className="font-semibold text-white">EVLE-Création</p>
-            <p className="mt-2">
+    <footer className="site-footer bg-[#1a1a1a] border-t border-black text-white">
+      <div className="site-footer-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="site-footer-grid">
+          <div className="site-footer-brand">
+            <p className="site-footer-name">EVLE-Création</p>
+            <nav className="site-footer-nav" aria-label="Liens du pied de page">
               {compact ? null : (
                 <>
-                  <a href="/tarifs/" className="underline hover:text-white">
-                    Voir le détail des tarifs
-                  </a>
-                  {" · "}
-                  <a href="/questions/" className="underline hover:text-white">
-                    Questions fréquentes
-                  </a>
-                  {" · "}
+                  <a href="/tarifs/">Voir le détail des tarifs</a>
+                  <a href="/questions/">Questions fréquentes</a>
                 </>
               )}
               <button
                 type="button"
-                className="underline hover:text-white"
                 onClick={() => window.dispatchEvent(new Event("evle-open-consent"))}
               >
                 Cookies
               </button>
-            </p>
+            </nav>
           </div>
-          
-          <div className="text-center md:text-right space-y-2">
-            <p className="text-slate-300 text-sm">
-              <a href={PERSONAL_INFO.phoneHref} className="hover:text-white">
-                {PERSONAL_INFO.phone}
-              </a>
+
+          <div className="site-footer-contact">
+            <p>
+              <a href={PERSONAL_INFO.phoneHref}>{PERSONAL_INFO.phone}</a>
             </p>
-            <p className="text-slate-300 text-sm">
-              <a href={`mailto:${PERSONAL_INFO.email}`} className="hover:text-white">
-                {PERSONAL_INFO.email}
-              </a>
+            <p>
+              <a href={`mailto:${PERSONAL_INFO.email}`}>{PERSONAL_INFO.email}</a>
             </p>
-            <p className="text-slate-300 text-sm">
-              <a href="https://evle-dev.fr/" className="hover:text-white">
-                evle-dev.fr
-              </a>
+            <p>
+              <a href="https://evle-dev.fr/">evle-dev.fr</a>
             </p>
-            <p className="text-slate-300 text-sm">
+            <p className="site-footer-maps">
               <a
                 href={PERSONAL_INFO.googleMaps}
-                className="hover:text-white underline"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Voir la fiche Google
               </a>
-              {" · "}
               <a
                 href={PERSONAL_INFO.googleMaps}
-                className="hover:text-white underline"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Voir sur Google Maps
               </a>
             </p>
-            <p className="text-slate-200 text-sm font-sans">
-              © {new Date().getFullYear()}{" "}
-              <a href="/" className="hover:text-primary font-semibold">EVLE-Création</a>
-              . Tous droits réservés.
-            </p>
           </div>
         </div>
 
-        <div className="flex justify-center md:justify-end gap-4 pb-2 pt-3 border-t border-slate-800">
-          {PERSONAL_INFO.socials.map((social, index) => (
-            <a 
-              key={index}
-              href={social.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-200 hover:text-white transition-colors p-2 hover:bg-white/10 rounded-lg group"
-              aria-label={`Visiter mon profil ${social.name}`}
-            >
-              <social.icon size={20} className="group-hover:scale-110 transition-transform" />
-            </a>
-          ))}
+        <div className="site-footer-bottom">
+          <p className="site-footer-copy">
+            © {new Date().getFullYear()}{" "}
+            <a href="/">EVLE-Création</a>
+            . Tous droits réservés.
+          </p>
+          <div className="site-footer-socials">
+            {PERSONAL_INFO.socials.map((social, index) => (
+              <a
+                key={index}
+                href={social.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visiter mon profil ${social.name}`}
+              >
+                <social.icon size={20} aria-hidden="true" />
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </footer>
