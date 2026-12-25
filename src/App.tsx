@@ -334,8 +334,8 @@ const App: React.FC = () => {
                 <div id="devis" className="scroll-mt-28 min-h-[8rem]" />
               </section>
             )}
-            <Footer />
           </main>
+          <Footer />
         </div>
       )}
       {chatReady ? (
