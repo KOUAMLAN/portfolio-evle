@@ -208,19 +208,11 @@
     document.body.appendChild(footer);
   }
 
-  function loadSectionFocus() {
-    if (window.__evleFocus || document.querySelector('script[src="/demos/focus.js"]')) return;
-    var script = document.createElement("script");
-    script.src = "/demos/focus.js";
-    script.defer = true;
-    document.head.appendChild(script);
-  }
 
   function startChrome() {
     injectStyles();
     addTopReturn();
     addMobileMenu();
-    loadSectionFocus();
     var root = document.getElementById("root");
     if (!root) {
       addEvleFooter();
