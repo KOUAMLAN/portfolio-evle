@@ -4,7 +4,7 @@ import { goToConfirmation, rememberSuccessfulSend } from "../messageSent";
 
 async function sendMail(subject: string, fields: Record<string, string>) {
   const controller = new AbortController();
-  const timeoutId = window.setTimeout(() => controller.abort(), 15000);
+  const timeoutId = window.setTimeout(() => controller.abort(), 8000);
   let response: Response;
   try {
     response = await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {

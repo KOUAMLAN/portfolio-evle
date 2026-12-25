@@ -30,5 +30,10 @@ export function readSuccessfulSend(): MessageSentRecord | null {
 }
 
 export function goToConfirmation() {
-  window.location.assign(MESSAGE_SENT_PATH);
+  const current = window.location.pathname.replace(/\/index\.html$/, "").replace(/\.html$/, "").replace(/\/$/, "") || "/";
+  if (current !== "/message-envoye") {
+    window.history.pushState({}, "", MESSAGE_SENT_PATH);
+  }
+  window.scrollTo(0, 0);
+  window.dispatchEvent(new Event("evle-navigate"));
 }

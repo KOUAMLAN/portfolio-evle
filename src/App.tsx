@@ -9,12 +9,12 @@ import { SERVICE_PAGES } from './servicePages';
 import HomeServices from './components/HomeServices';
 import Footer from './components/Footer';
 import NotFound from './components/NotFound';
+import MessageSentPage from './components/MessageSentPage';
 
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
 const TarifsPage = lazy(() => import('./components/TarifsPage'));
 const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
-const MessageSentPage = lazy(() => import('./components/MessageSentPage'));
 const AIChat = lazy(() => import('./components/AIChat'));
 const Contact = lazy(() => import('./components/Contact'));
 
@@ -151,7 +151,14 @@ const App: React.FC = () => {
   }, [foldStep]);
 
   useEffect(() => {
-    const syncPath = () => setPath(readPath());
+    const syncPath = () => {
+      const next = readPath();
+      setPath(next);
+      if (next === "/message-envoye") {
+        setChatReady(true);
+        window.scrollTo(0, 0);
+      }
+    };
 
     const onClick = (event: MouseEvent) => {
       if (event.defaultPrevented || event.button !== 0) return;
@@ -192,9 +199,11 @@ const App: React.FC = () => {
     };
 
     window.addEventListener("popstate", syncPath);
+    window.addEventListener("evle-navigate", syncPath);
     document.addEventListener("click", onClick);
     return () => {
       window.removeEventListener("popstate", syncPath);
+      window.removeEventListener("evle-navigate", syncPath);
       document.removeEventListener("click", onClick);
     };
   }, []);
@@ -273,9 +282,7 @@ const App: React.FC = () => {
       <Navbar />
       <CookieConsent />
       {confirmation ? (
-        <Suspense fallback={<div className="min-h-screen bg-white" />}>
-          <MessageSentPage />
-        </Suspense>
+        <MessageSentPage />
       ) : page ? (
         <Suspense fallback={<div className="min-h-screen bg-white" />}>
           {page.path === "/creation-de-site-internet-pour-commercants" ? (
