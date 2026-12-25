@@ -3,6 +3,7 @@
   var GA_ID = "G-P6RRXNJ6B3";
   var GTM_ID = "GTM-PRRVWMCQ";
   var GTM_GA_ID = "G-CL67LDGRDK";
+  var ADS_ID = "AW-18078712899";
 
   window.dataLayer = window.dataLayer || [];
   function gtag() {
@@ -78,6 +79,7 @@
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
     gtag("js", new Date());
     gtag("config", GA_ID);
+    gtag("config", ADS_ID);
   };
 
   window.evleGrantAnalyticsConsent = function () {
