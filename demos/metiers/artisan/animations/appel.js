@@ -199,6 +199,14 @@
     document.body.appendChild(footer);
   }
 
+  function loadSectionFocus() {
+    if (window.__evleFocus || document.querySelector('script[src="/demos/focus.js"]')) return;
+    var script = document.createElement("script");
+    script.src = "/demos/focus.js";
+    script.defer = true;
+    document.head.appendChild(script);
+  }
+
   function startChrome() {
     if (window.__evleDemoChrome) return;
     window.__evleDemoChrome = true;
@@ -206,6 +214,7 @@
     addTopReturn();
     addMobileMenu();
     addEvleFooter();
+    loadSectionFocus();
   }
 
   function addTopReturn() {

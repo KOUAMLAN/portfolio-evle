@@ -3,9 +3,22 @@
   var format = "";
   var sortie = document.getElementById("finder-resultat");
   var lien = document.getElementById("finder-lien");
+  var cartes = {
+    objet: "Formation Objets",
+    lieu: "Formation Appartements",
+    accueil: "Formation Hôtels et restaurants"
+  };
+  function filtrer() {
+    var nom = cartes[publicCible];
+    document.querySelectorAll(".formation-carte").forEach(function (carte) {
+      var titre = carte.querySelector("h3");
+      carte.hidden = Boolean(nom) && (!titre || titre.textContent !== nom);
+    });
+  }
   function maj() {
     if (!publicCible || !format) {
       sortie.textContent = "Répondez aux deux questions pour voir la formation conseillée.";
+      filtrer();
       return;
     }
     var page = "./formation-objets.html";
@@ -21,6 +34,7 @@
     sortie.textContent = "Formation conseillée : " + nom + ", " + format + ". Dates et places : définies avec le formateur, selon le projet.";
     lien.href = page;
     lien.hidden = false;
+    filtrer();
   }
   document.querySelectorAll("[data-public]").forEach(function (btn) {
     btn.addEventListener("click", function () {
