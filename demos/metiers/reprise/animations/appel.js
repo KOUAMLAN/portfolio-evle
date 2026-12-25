@@ -200,7 +200,6 @@
     document.body.appendChild(footer);
   }
 
-
   function startChrome() {
     if (window.__evleDemoChrome) return;
     window.__evleDemoChrome = true;

@@ -35,7 +35,6 @@ function displayWorks(works, filterId = null) {
     let figure = document.createElement("figure");
     let figCaption = document.createElement("figCaption");
     image.src = work.imageUrl;
-    image.alt = work.title;
     image.setAttribute("crossorigin", "anonymous");
     figCaption.innerText = work.title;
     figure.appendChild(image);
@@ -48,7 +47,6 @@ function displayWorks(works, filterId = null) {
     let figureModal = document.createElement("figure");
     let imageModal = document.createElement("img");
     imageModal.src = work.imageUrl;
-    imageModal.alt = work.title;
     imageModal.setAttribute("crossorigin", "anonymous");
     imageModal.style.height = "100px";
     figureModal.appendChild(imageModal);

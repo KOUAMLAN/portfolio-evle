@@ -208,7 +208,6 @@
     document.body.appendChild(footer);
   }
 
-
   function startChrome() {
     injectStyles();
     addTopReturn();
