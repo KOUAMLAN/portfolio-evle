@@ -110,7 +110,7 @@ const Hero: React.FC = () => {
                 </span>
               </div>
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-green-100 flex items-center gap-2">
-                <div className="text-green-600 bg-green-50 p-2 rounded-lg">
+                <div className="text-green-800 bg-green-50 p-2 rounded-lg">
                   <span className="font-bold">Aa</span>
                 </div>
                 <span className="font-bold text-secondary text-xs sm:text-sm">
