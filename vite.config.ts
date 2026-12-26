@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { SERVICE_PAGES } from "./src/servicePages";
+import { PRIVACY_SECTIONS } from "./src/privacy";
 
 function keepQuestionHtml(value: string) {
   return value.replace(/(\S+) \?/g, '<span class="keep-question-mark">$1&nbsp;?</span>');
@@ -58,6 +59,8 @@ function servicePages(): Plugin {
         fs.writeFileSync(indexPath, index);
       }
       for (const page of SERVICE_PAGES) {
+        const sections =
+          page.path === "/confidentialite" ? PRIVACY_SECTIONS : page.sections || [];
         const html = index
           .replace(/<title>[\s\S]*?<\/title>/, `<title>${page.title}</title>`)
           .replace(
@@ -106,7 +109,7 @@ function servicePages(): Plugin {
                     .join("")}</ol>`
                 : ""
             }${
-              (page.sections || [])
+              sections
                 .map(
                   (section) =>
                     `<h2>${keepQuestionHtml(section.heading)}</h2>${section.text

@@ -339,4 +339,14 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
   },
+  {
+    path: "/confidentialite",
+    title: "Confidentialité | EVLE-Création",
+    description:
+      "Politique de confidentialité d’EVLE-Création : données des formulaires, cookies, mesure d’audience et droits des personnes.",
+    heading: "Politique de confidentialité",
+    intro:
+      "Cette page indique quelles données le site evle-dev.fr traite, pourquoi, et comment exercer vos droits.",
+    points: [],
+  },
 ];

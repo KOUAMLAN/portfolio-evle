@@ -33,8 +33,13 @@ const CookieConsent: React.FC = () => {
     return () => {
       window.clearTimeout(retryId);
       window.removeEventListener("evle-open-consent", open);
+      document.body.classList.remove("cookie-banner-open");
     };
   }, []);
+
+  useEffect(() => {
+    document.body.classList.toggle("cookie-banner-open", visible);
+  }, [visible]);
 
   if (!visible) return null;
 
@@ -79,7 +84,8 @@ const CookieConsent: React.FC = () => {
         Google Analytics, Tag Manager et la balise Google Ads ne se chargent
         qu’avec votre accord. Ils aident à comprendre les visites et à mesurer
         les demandes envoyées depuis les annonces. L’appel et le devis restent
-        disponibles sans accepter.
+        disponibles sans accepter.{" "}
+        <a href="/confidentialite/">Politique de confidentialité</a>
       </p>
       <div className="cookie-banner-actions">
         <button type="button" className="cookie-banner-accept" onClick={accept}>

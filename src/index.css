@@ -59,6 +59,23 @@ html{
   line-height:1.5;
 }
 
+.cookie-banner-text a{
+  color:#1A1A1A;
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+
+body.cookie-banner-open .privacy-page article{
+  padding-top:16.5rem;
+}
+
+@media (min-width:641px){
+  body.cookie-banner-open .privacy-page article{
+    padding-top:15.5rem;
+  }
+}
+
 .cookie-banner-actions{
   display:flex;
   flex-wrap:wrap;

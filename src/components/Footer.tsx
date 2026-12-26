@@ -13,6 +13,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
                 <>
                   <a href="/tarifs/">Voir le détail des tarifs</a>
                   <a href="/questions/">Questions fréquentes</a>
+                  <a href="/confidentialite/">Confidentialité</a>
                 </>
               )}
               <button
