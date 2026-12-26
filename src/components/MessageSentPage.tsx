@@ -14,6 +14,24 @@ const MessageSentPage: React.FC = () => {
     document.getElementById("static-mobile-nav")?.remove();
   }, []);
 
+  useEffect(() => {
+    if (!record) return;
+    const conversionId = String(record.at);
+    const sendConversion = () => {
+      const track = (
+        window as Window & {
+          evleTrackContactConversion?: (conversionId?: string) => void;
+        }
+      ).evleTrackContactConversion;
+      if (!track) return false;
+      track(conversionId);
+      return true;
+    };
+    if (sendConversion()) return;
+    const retryId = window.setTimeout(sendConversion, 50);
+    return () => window.clearTimeout(retryId);
+  }, [record]);
+
   const email = record?.email?.trim() || "";
   const phone = record?.phone?.trim() || "";
   const sent = Boolean(record);

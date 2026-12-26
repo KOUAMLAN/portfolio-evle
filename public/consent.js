@@ -4,6 +4,8 @@
   var GTM_ID = "GTM-PRRVWMCQ";
   var GTM_GA_ID = "G-CL67LDGRDK";
   var ADS_ID = "AW-18078712899";
+  var ADS_CONTACT_CONVERSION = "AW-18078712899/ELGwCNeAotQdEMOIzaxD";
+  var CONVERSION_KEY = "evle-ads-contact-conversion";
 
   window.dataLayer = window.dataLayer || [];
   function gtag() {
@@ -65,8 +67,8 @@
     window["ga-disable-" + GA_ID] = false;
 
     gtag("consent", "update", {
-      ad_storage: "denied",
-      ad_user_data: "denied",
+      ad_storage: "granted",
+      ad_user_data: "granted",
       ad_personalization: "denied",
       analytics_storage: "granted",
     });
@@ -83,6 +85,30 @@
       allow_ad_personalization_signals: false,
       restricted_data_processing: true,
     });
+    if (window.__evlePendingContactConversion) {
+      window.evleTrackContactConversion(window.__evlePendingContactConversion);
+    }
+  };
+
+  window.evleTrackContactConversion = function (conversionId) {
+    var stamp = String(conversionId || Date.now());
+    try {
+      if (sessionStorage.getItem(CONVERSION_KEY) === stamp) return;
+    } catch (error) {}
+    if (readConsent() !== "granted") {
+      window.__evlePendingContactConversion = stamp;
+      return;
+    }
+    if (!window.__evleGoogleLoaded) {
+      window.__evlePendingContactConversion = stamp;
+      window.evleLoadGoogleTags();
+      return;
+    }
+    gtag("event", "conversion", { send_to: ADS_CONTACT_CONVERSION });
+    window.__evlePendingContactConversion = "";
+    try {
+      sessionStorage.setItem(CONVERSION_KEY, stamp);
+    } catch (error) {}
   };
 
   window.evleGrantAnalyticsConsent = function () {
@@ -92,6 +118,7 @@
 
   window.evleDenyAnalyticsConsent = function () {
     writeConsent("denied");
+    window.__evlePendingContactConversion = "";
     window["ga-disable-" + GA_ID] = true;
     window["ga-disable-" + GTM_GA_ID] = true;
     gtag("consent", "update", {

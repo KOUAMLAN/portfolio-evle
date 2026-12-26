@@ -77,8 +77,9 @@ const CookieConsent: React.FC = () => {
       </p>
       <p id="cookie-banner-text" className="cookie-banner-text">
         Google Analytics, Tag Manager et la balise Google Ads ne se chargent
-        qu’avec votre accord. Ils aident à comprendre les visites. L’appel et le
-        devis restent disponibles sans accepter.
+        qu’avec votre accord. Ils aident à comprendre les visites et à mesurer
+        les demandes envoyées depuis les annonces. L’appel et le devis restent
+        disponibles sans accepter.
       </p>
       <div className="cookie-banner-actions">
         <button type="button" className="cookie-banner-accept" onClick={accept}>
