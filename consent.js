@@ -79,12 +79,11 @@
     });
     loadScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
+    loadScript("https://www.googletagmanager.com/gtm.js?id=" + ADS_ID);
+    gtag("set", "allow_ad_personalization_signals", false);
+    gtag("set", "restricted_data_processing", true);
     gtag("js", new Date());
     gtag("config", GA_ID, { anonymize_ip: true });
-    gtag("config", ADS_ID, {
-      allow_ad_personalization_signals: false,
-      restricted_data_processing: true,
-    });
     if (window.__evlePendingContactConversion) {
       window.evleTrackContactConversion(window.__evlePendingContactConversion);
     }
