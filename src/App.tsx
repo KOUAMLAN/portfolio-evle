@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import HomeMenu from './components/HomeMenu';
 import Realisations from './components/Realisations';
 import AvisClients from './components/AvisClients';
+import HomeVideo from './components/HomeVideo';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
@@ -324,6 +325,7 @@ const App: React.FC = () => {
             <HomeServices />
             <Realisations />
             <AvisClients />
+            <HomeVideo />
             {contactReady ? (
               <Suspense
                 fallback={
