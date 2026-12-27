@@ -8,26 +8,20 @@ const AvisClients: React.FC = () => {
         <h2 id="avis-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
           Avis clients
         </h2>
+        <p className="text-secondary font-semibold text-center max-w-2xl mx-auto leading-relaxed mb-2">
+          Vous avez travaillé avec EVLE-Création ?
+        </p>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-          Après avoir travaillé ensemble, vous pourrez laisser un avis sur ma fiche Google.
+          Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google.
         </p>
         <p className="text-center">
           <a
             href={PERSONAL_INFO.googleMaps}
-            className="text-primary font-semibold underline"
+            className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Voir la fiche Google
-          </a>
-          {" · "}
-          <a
-            href={PERSONAL_INFO.googleMaps}
-            className="text-primary font-semibold underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Voir sur Google Maps
+            Laisser un avis sur Google
           </a>
         </p>
       </div>

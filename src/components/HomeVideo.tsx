@@ -67,6 +67,17 @@ const HomeVideo: React.FC = () => {
           </button>
         )}
       </div>
+      {playing ? null : (
+        <p className="hero-video-watch">
+          <button
+            type="button"
+            className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold"
+            onClick={() => setPlaying(true)}
+          >
+            Regarder la vidéo
+          </button>
+        </p>
+      )}
     </div>
   );
 };

@@ -1281,6 +1281,13 @@ button:active,
 #video{
   padding-bottom:1.25rem;
 }
+.hero-video-watch{
+  margin:.85rem 0 0;
+}
+.hero-video-watch button:focus-visible{
+  outline:3px solid #7451FC;
+  outline-offset:3px;
+}
 
 .site-header{
   transition:none;
