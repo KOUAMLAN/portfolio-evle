@@ -22,6 +22,17 @@ function servicePages(): Plugin {
           res.end();
           return;
         }
+        if (
+          url === "/creation-de-site-internet-pour-commercants" ||
+          url === "/creation-de-site-internet-pour-commercants/" ||
+          url === "/creation-de-site-internet-pour-commercants.html" ||
+          url === "/creation-de-site-internet-pour-commercants/index.html"
+        ) {
+          res.statusCode = 301;
+          res.setHeader("Location", "/site-internet-commercant/");
+          res.end();
+          return;
+        }
         const match = SERVICE_PAGES.some(
           (page) => url === page.path || url === `${page.path}/` || url === `${page.path}.html`
         );
@@ -42,6 +53,17 @@ function servicePages(): Plugin {
         if (url === "/artisans" || url === "/artisans/" || url === "/artisans.html" || url === "/artisans/index.html") {
           res.statusCode = 301;
           res.setHeader("Location", "/creation-de-site-internet-pour-artisans/");
+          res.end();
+          return;
+        }
+        if (
+          url === "/creation-de-site-internet-pour-commercants" ||
+          url === "/creation-de-site-internet-pour-commercants/" ||
+          url === "/creation-de-site-internet-pour-commercants.html" ||
+          url === "/creation-de-site-internet-pour-commercants/index.html"
+        ) {
+          res.statusCode = 301;
+          res.setHeader("Location", "/site-internet-commercant/");
           res.end();
           return;
         }
@@ -97,7 +119,7 @@ function servicePages(): Plugin {
           .replace(
             /<div id="root"><\/div>/,
             `<div id="root"><main>${
-              page.path === "/creation-de-site-internet-pour-commercants"
+              page.path === "/demos/page-de-commande"
                 ? ""
                 : `<p><a href="/">Retour à l’accueil</a></p>`
             }<h1>${keepQuestionHtml(page.heading)}</h1>${
@@ -178,6 +200,26 @@ function servicePages(): Plugin {
       fs.mkdirSync(confirmationFolder, { recursive: true });
       fs.writeFileSync(path.join(confirmationFolder, "index.html"), confirmationHtml);
       fs.writeFileSync(path.resolve(rootDir, "dist", "message-envoye.html"), confirmationHtml);
+      const merchantRedirectHtml = `<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Création de site internet pour commerçants | EVLE-Création</title>
+    <meta name="description" content="Création de site internet pour commerçants : site vitrine adapté au mobile. Site vitrine à partir de 500 € TTC." />
+    <link rel="canonical" href="https://evle-dev.fr/site-internet-commercant/" />
+    <meta http-equiv="refresh" content="0; url=https://evle-dev.fr/site-internet-commercant/" />
+    <meta name="robots" content="noindex, follow" />
+    <script>location.replace("/site-internet-commercant/");</script>
+  </head>
+  <body>
+    <p><a href="/site-internet-commercant/">Création de site internet pour commerçants</a></p>
+  </body>
+</html>
+`;
+      const merchantRedirectFolder = path.resolve(rootDir, "dist", "creation-de-site-internet-pour-commercants");
+      fs.mkdirSync(merchantRedirectFolder, { recursive: true });
+      fs.writeFileSync(path.join(merchantRedirectFolder, "index.html"), merchantRedirectHtml);
+      fs.writeFileSync(path.resolve(rootDir, "dist", "creation-de-site-internet-pour-commercants.html"), merchantRedirectHtml);
     },
   };
 }

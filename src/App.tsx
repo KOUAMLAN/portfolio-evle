@@ -51,6 +51,9 @@ function readPath() {
 if (typeof window !== "undefined" && readPath() === "/artisans") {
   window.location.replace("/creation-de-site-internet-pour-artisans/");
 }
+if (typeof window !== "undefined" && readPath() === "/creation-de-site-internet-pour-commercants") {
+  window.location.replace("/site-internet-commercant/");
+}
 
 function scrollToHash(hash: string) {
   let tries = 0;
@@ -302,7 +305,7 @@ const App: React.FC = () => {
         <MessageSentPage />
       ) : page ? (
         <Suspense fallback={<div className="min-h-screen bg-white" />}>
-          {page.path === "/creation-de-site-internet-pour-commercants" ? (
+          {page.path === "/demos/page-de-commande" ? (
             <RestaurantDemoPage page={page} />
           ) : page.path === "/tarifs" ? (
             <TarifsPage />

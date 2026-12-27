@@ -251,7 +251,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
-    path: "/creation-de-site-internet-pour-commercants",
+    path: "/demos/page-de-commande",
     title: "Démonstration d’une page de commande | EVLE-Création",
     description:
       "Démonstration d’une page de commande de plats dans la Nièvre. Cette page n’est pas l’offre de création de site internet pour commerçants.",
