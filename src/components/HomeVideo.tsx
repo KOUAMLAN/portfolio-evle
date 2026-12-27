@@ -1,64 +1,73 @@
-import React, { useEffect, useState } from "react";
-import { PERSONAL_INFO } from "../personal";
+import React, { useLayoutEffect, useRef, useState } from "react";
 
 const VIDEO_ID = "Ubrcg7VKsSY";
 const VIDEO_SRC = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&playsinline=1`;
+export const VIDEO_TITLE = "Un site web qui transforme tes visiteurs en clients";
+const POSTER_SRC = "/image/video-lcp-640.webp";
+const POSTER_SRCSET = "/image/video-lcp-480.webp 480w, /image/video-lcp-640.webp 640w";
+const POSTER_SIZES = "(min-width: 1024px) 32rem, (min-width: 640px) 28rem, min(22rem, 90vw)";
+const POSTER_ALT = `Aperçu : ${VIDEO_TITLE}`;
 
-const HomeVideo: React.FC<{ startPlaying?: boolean }> = ({ startPlaying = false }) => {
-  const [playing, setPlaying] = useState(startPlaying);
+function ensurePoster() {
+  let img = document.getElementById("lcp-hero");
+  if (!(img instanceof HTMLImageElement)) {
+    const created = document.createElement("img");
+    created.id = "lcp-hero";
+    created.src = POSTER_SRC;
+    created.srcset = POSTER_SRCSET;
+    created.sizes = POSTER_SIZES;
+    created.alt = POSTER_ALT;
+    created.width = 640;
+    created.height = 360;
+    created.fetchPriority = "high";
+    created.decoding = "sync";
+    img = created;
+  }
+  img.classList.remove("lcp-pending");
+  img.classList.add("home-video-poster");
+  return img;
+}
 
-  useEffect(() => {
-    if (startPlaying) setPlaying(true);
-  }, [startPlaying]);
+const HomeVideo: React.FC = () => {
+  const [playing, setPlaying] = useState(false);
+  const playRef = useRef<HTMLButtonElement>(null);
+
+  useLayoutEffect(() => {
+    if (playing) return;
+    const button = playRef.current;
+    if (!button) return;
+    document.getElementById("lcp-copy")?.remove();
+    button.prepend(ensurePoster());
+  }, [playing]);
 
   return (
-    <section id="video" aria-labelledby="video-title" className="scroll-mt-28 py-4 sm:py-8 bg-white">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 id="video-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-3">
-          Voir la vidéo
-        </h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          Lancez la vidéo, puis appelez pour parler de votre site.
-        </p>
-        <div className="home-video-frame">
-          {playing ? (
-            <iframe
-              className="home-video-iframe"
-              src={VIDEO_SRC}
-              title="Vidéo EVLE-Création"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-          ) : (
-            <button
-              type="button"
-              className="home-video-play"
-              onClick={() => setPlaying(true)}
-              aria-label="Lire la vidéo"
-            >
-              <img
-                src="/image/video-pub.jpg"
-                alt="Aperçu de la vidéo EVLE-Création"
-                width={640}
-                height={360}
-                loading="lazy"
-                decoding="async"
-              />
-              <span className="home-video-play-icon" aria-hidden="true" />
-            </button>
-          )}
-        </div>
-        <p className="mt-5 mb-1">
-          <a
-            href={PERSONAL_INFO.phoneHref}
-            className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary hover:bg-black font-semibold whitespace-nowrap"
+    <div id="video" className="hero-video scroll-mt-28">
+      <h2 id="video-title" className="hero-video-title">
+        {VIDEO_TITLE}
+      </h2>
+      <div className="hero-frame home-video-frame relative w-full max-w-[20rem] min-[360px]:max-w-[22rem] sm:max-w-[28rem] md:max-w-[32rem] aspect-[16/9] mx-auto">
+        {playing ? (
+          <iframe
+            className="home-video-iframe"
+            src={VIDEO_SRC}
+            title={VIDEO_TITLE}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
+        ) : (
+          <button
+            ref={playRef}
+            type="button"
+            className="home-video-play"
+            onClick={() => setPlaying(true)}
+            aria-label={`Lire la vidéo : ${VIDEO_TITLE}`}
           >
-            Appeler le {PERSONAL_INFO.phone}
-          </a>
-        </p>
+            <span className="home-video-play-icon" aria-hidden="true" />
+          </button>
+        )}
       </div>
-    </section>
+    </div>
   );
 };
 

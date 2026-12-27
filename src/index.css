@@ -1222,11 +1222,36 @@ button:active,
   cursor:pointer;
   background:#111;
 }
-.home-video-play img{
+.home-video-play img,
+.home-video-poster{
   display:block;
   width:100%;
   height:100%;
   object-fit:cover;
+}
+.hero-video{
+  width:100%;
+  text-align:center;
+}
+.hero-video-title{
+  margin:0 0 .75rem;
+  font-family:inherit;
+  font-weight:800;
+  color:#1A1A1A;
+  line-height:1.25;
+  font-size:1.15rem;
+}
+@media (min-width:640px){
+  .hero-video-title{
+    font-size:1.35rem;
+  }
+}
+.hero .home-video-frame{
+  max-width:none;
+  background:#111;
+  border-radius:1.5rem;
+  border:4px solid #fff;
+  box-shadow:0 25px 50px -12px rgb(0 0 0 / .25);
 }
 .home-video-play:focus-visible{
   outline:3px solid #7451FC;

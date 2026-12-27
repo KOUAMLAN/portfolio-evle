@@ -1,33 +1,10 @@
-import React, { useLayoutEffect, useRef } from "react";
+import React from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
 import { PERSONAL_INFO } from "../personal";
+import HomeVideo from "./HomeVideo";
 
 const Hero: React.FC = () => {
-  const frameRef = useRef<HTMLDivElement>(null);
-
-  useLayoutEffect(() => {
-    const frame = frameRef.current;
-    if (!frame) return;
-    document.getElementById("lcp-copy")?.remove();
-    let img = document.getElementById("lcp-hero");
-    if (!(img instanceof HTMLImageElement)) {
-      const created = document.createElement("img");
-      created.id = "lcp-hero";
-      created.src = "/image/hero-lcp-800.webp";
-      created.srcset = "/image/hero-lcp-480.webp 480w, /image/hero-lcp-800.webp 800w, /image/hero-lcp-1024.webp 1024w";
-      created.sizes = "(min-width: 1024px) 32rem, (min-width: 640px) 28rem, min(22rem, 90vw)";
-      created.alt = "Artisan dans son atelier, au téléphone avec un client";
-      created.width = 800;
-      created.height = 450;
-      created.fetchPriority = "high";
-      img = created;
-    }
-    img.className =
-      "relative w-full h-full object-cover object-center rounded-3xl border-4 border-white shadow-2xl z-10 bg-[#f7f7f8]";
-    frame.prepend(img);
-  }, []);
-
   return (
     <section
       id="hero"
@@ -84,21 +61,7 @@ const Hero: React.FC = () => {
           </div>
 
           <div className="lg:w-1/2 w-full flex flex-col items-center relative py-4 sm:py-8 lg:py-0">
-            <div
-              ref={frameRef}
-              className="
-                hero-frame
-                relative
-                w-full
-                max-w-[20rem]
-                min-[360px]:max-w-[22rem]
-                sm:max-w-[28rem]
-                md:max-w-[32rem]
-                aspect-[16/9]
-                mx-auto
-              "
-            >
-            </div>
+            <HomeVideo />
 
             <div className="mt-4 hidden sm:flex flex-wrap justify-center gap-2 w-full max-w-[32rem]">
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-blue-100 flex items-center gap-2">

@@ -8,11 +8,11 @@ import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
 import HomeServices from './components/HomeServices';
+import HomePhoto from './components/HomePhoto';
 import Footer from './components/Footer';
 import NotFound from './components/NotFound';
 import MessageSentPage from './components/MessageSentPage';
 
-const HomeVideo = lazy(() => import('./components/HomeVideo'));
 const ServicePage = lazy(() => import('./components/ServicePage'));
 const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
 const TarifsPage = lazy(() => import('./components/TarifsPage'));
@@ -110,25 +110,16 @@ const App: React.FC = () => {
     const hash = window.location.hash;
     return hash === "#devis" || hash === "#contact";
   });
-  const [videoReady, setVideoReady] = useState(() => {
-    if (typeof window === "undefined") return false;
-    return window.location.hash === "#video";
-  });
-  const [videoStart, setVideoStart] = useState(false);
-
   useEffect(() => {
     const hash = window.location.hash;
     if (hash === "#devis" || hash === "#contact" || readPath() === "/message-envoye") {
       setContactReady(true);
       setChatReady(true);
-      setVideoReady(true);
       return;
     }
-    if (hash === "#video") setVideoReady(true);
     return afterIdleInteraction(() => {
       setContactReady(true);
       setChatReady(true);
-      setVideoReady(true);
     }, 12000);
   }, []);
 
@@ -333,90 +324,7 @@ const App: React.FC = () => {
             <HomeServices />
             <Realisations />
             <AvisClients />
-            {videoReady ? (
-              <Suspense
-                fallback={
-                  <section id="video" aria-labelledby="video-title" className="scroll-mt-28 py-4 sm:py-8 bg-white">
-                    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                      <h2 id="video-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-3">
-                        Voir la vidéo
-                      </h2>
-                      <p className="text-gray-600 leading-relaxed mb-4">
-                        Lancez la vidéo, puis appelez pour parler de votre site.
-                      </p>
-                      <div className="home-video-frame">
-                        <button
-                          type="button"
-                          className="home-video-play"
-                          onClick={() => setVideoStart(true)}
-                          aria-label="Lire la vidéo"
-                        >
-                          <img
-                            src="/image/video-pub.jpg"
-                            alt="Aperçu de la vidéo EVLE-Création"
-                            width={640}
-                            height={360}
-                            loading="lazy"
-                            decoding="async"
-                          />
-                          <span className="home-video-play-icon" aria-hidden="true" />
-                        </button>
-                      </div>
-                      <p className="mt-5 mb-1">
-                        <a
-                          href="tel:+33746196409"
-                          className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary hover:bg-black font-semibold whitespace-nowrap"
-                        >
-                          Appeler le 07 46 19 64 09
-                        </a>
-                      </p>
-                    </div>
-                  </section>
-                }
-              >
-                <HomeVideo startPlaying={videoStart} />
-              </Suspense>
-            ) : (
-              <section id="video" aria-labelledby="video-title" className="scroll-mt-28 py-4 sm:py-8 bg-white">
-                <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                  <h2 id="video-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary mb-3">
-                    Voir la vidéo
-                  </h2>
-                  <p className="text-gray-600 leading-relaxed mb-4">
-                    Lancez la vidéo, puis appelez pour parler de votre site.
-                  </p>
-                  <div className="home-video-frame">
-                    <button
-                      type="button"
-                      className="home-video-play"
-                      onClick={() => {
-                        setVideoStart(true);
-                        setVideoReady(true);
-                      }}
-                      aria-label="Lire la vidéo"
-                    >
-                      <img
-                        src="/image/video-pub.jpg"
-                        alt="Aperçu de la vidéo EVLE-Création"
-                        width={640}
-                        height={360}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                      <span className="home-video-play-icon" aria-hidden="true" />
-                    </button>
-                  </div>
-                  <p className="mt-5 mb-1">
-                    <a
-                      href="tel:+33746196409"
-                      className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary hover:bg-black font-semibold whitespace-nowrap"
-                    >
-                      Appeler le 07 46 19 64 09
-                    </a>
-                  </p>
-                </div>
-              </section>
-            )}
+            <HomePhoto />
             {contactReady ? (
               <Suspense
                 fallback={
