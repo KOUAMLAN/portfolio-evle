@@ -64,6 +64,7 @@ const HomeVideo: React.FC = () => {
             autoPlay
             preload="auto"
             aria-label={VIDEO_TITLE}
+            onEnded={() => setPlaying(false)}
           />
         ) : (
           <button
