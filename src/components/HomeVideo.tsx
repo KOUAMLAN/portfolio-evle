@@ -1,11 +1,15 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { PERSONAL_INFO } from "../personal";
 
 const VIDEO_ID = "Ubrcg7VKsSY";
 const VIDEO_SRC = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&playsinline=1`;
 
-const HomeVideo: React.FC = () => {
-  const [playing, setPlaying] = useState(false);
+const HomeVideo: React.FC<{ startPlaying?: boolean }> = ({ startPlaying = false }) => {
+  const [playing, setPlaying] = useState(startPlaying);
+
+  useEffect(() => {
+    if (startPlaying) setPlaying(true);
+  }, [startPlaying]);
 
   return (
     <section id="video" aria-labelledby="video-title" className="scroll-mt-28 py-4 sm:py-8 bg-white">
