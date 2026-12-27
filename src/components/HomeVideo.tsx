@@ -1,7 +1,7 @@
 import React, { useLayoutEffect, useRef, useState } from "react";
 
 const VIDEO_ID = "Ubrcg7VKsSY";
-const VIDEO_SRC = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&playsinline=1`;
+const VIDEO_SRC = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&playsinline=1&modestbranding=1&iv_load_policy=3&fs=0`;
 export const VIDEO_TITLE = "Un site web qui transforme tes visiteurs en clients";
 const POSTER_SRC = "/image/video-lcp-640.webp";
 const POSTER_SRCSET = "/image/video-lcp-480.webp 480w, /image/video-lcp-640.webp 640w";
@@ -52,7 +52,6 @@ const HomeVideo: React.FC = () => {
             src={VIDEO_SRC}
             title={VIDEO_TITLE}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
           />
         ) : (
