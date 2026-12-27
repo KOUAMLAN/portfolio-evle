@@ -1209,7 +1209,7 @@ button:active,
   overflow:hidden;
 }
 .home-video-play,
-.home-video-iframe{
+.home-video-player{
   position:absolute;
   inset:0;
   width:100%;
@@ -1217,9 +1217,10 @@ button:active,
   border:0;
   padding:0;
 }
-.home-video-iframe{
-  transform:scale(1.34);
-  transform-origin:center bottom;
+.home-video-player{
+  display:block;
+  object-fit:contain;
+  background:#111;
 }
 .home-video-play{
   display:block;

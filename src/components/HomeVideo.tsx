@@ -1,7 +1,6 @@
 import React, { useLayoutEffect, useRef, useState } from "react";
 
-const VIDEO_ID = "Ubrcg7VKsSY";
-const VIDEO_SRC = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&playsinline=1&modestbranding=1&iv_load_policy=3&fs=0`;
+const VIDEO_SRC = "/video/accueil.mp4";
 export const VIDEO_TITLE = "Un site web qui transforme tes visiteurs en clients";
 const POSTER_SRC = "/image/video-lcp-640.webp";
 const POSTER_SRCSET = "/image/video-lcp-480.webp 480w, /image/video-lcp-640.webp 640w";
@@ -31,9 +30,17 @@ function ensurePoster() {
 const HomeVideo: React.FC = () => {
   const [playing, setPlaying] = useState(false);
   const playRef = useRef<HTMLButtonElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
 
   useLayoutEffect(() => {
-    if (playing) return;
+    if (playing) {
+      const video = videoRef.current;
+      if (!video) return;
+      void video.play().catch(() => {
+        video.controls = true;
+      });
+      return;
+    }
     const button = playRef.current;
     if (!button) return;
     document.getElementById("lcp-copy")?.remove();
@@ -47,12 +54,16 @@ const HomeVideo: React.FC = () => {
       </h2>
       <div className="hero-frame home-video-frame relative w-full max-w-[20rem] min-[360px]:max-w-[22rem] sm:max-w-[28rem] md:max-w-[32rem] aspect-[16/9] mx-auto">
         {playing ? (
-          <iframe
-            className="home-video-iframe"
+          <video
+            ref={videoRef}
+            className="home-video-player"
             src={VIDEO_SRC}
-            title={VIDEO_TITLE}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
+            poster={POSTER_SRC}
+            controls
+            playsInline
+            autoPlay
+            preload="auto"
+            aria-label={VIDEO_TITLE}
           />
         ) : (
           <button

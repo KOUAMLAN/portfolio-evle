@@ -118,7 +118,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Un site livré pour une entreprise de nettoyage, et ce site EVLE-Création. Chaque carte indique le besoin et le résultat.
+          Voici un site professionnel livré pour une entreprise de nettoyage, ainsi que ce site EVLE-Création. Chaque carte présente le besoin de départ et le résultat obtenu.
         </p>
 
         <CardGrid items={REALISATIONS} proof />

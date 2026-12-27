@@ -29,7 +29,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Cookies et mesure d’audience",
-    text: "Le choix cookies est enregistré dans le navigateur, sous la clé evle-analytics-consent. Google Analytics, Google Tag Manager et la balise Google Ads ne se chargent qu’après acceptation. Ils servent à comprendre les visites et à mesurer les demandes envoyées depuis les annonces. Vous pouvez accepter ou refuser, puis modifier ce choix avec le bouton Cookies en pied de page. L’appel et le devis restent disponibles sans accepter. La vidéo de l’accueil reste une image locale tant que vous n’appuyez pas sur Lecture. YouTube ne se charge qu’après ce clic, via youtube-nocookie.com.",
+    text: "Le choix cookies est enregistré dans le navigateur, sous la clé evle-analytics-consent. Google Analytics, Google Tag Manager et la balise Google Ads ne se chargent qu’après acceptation. Ils servent à comprendre les visites et à mesurer les demandes envoyées depuis les annonces. Vous pouvez accepter ou refuser, puis modifier ce choix avec le bouton Cookies en pied de page. L’appel et le devis restent disponibles sans accepter. La vidéo de l’accueil reste une image locale tant que vous n’appuyez pas sur Lecture. Le fichier vidéo se charge ensuite depuis ce site.",
   },
   {
     heading: "Assistant du site",
