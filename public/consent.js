@@ -77,9 +77,9 @@
       "gtm.start": new Date().getTime(),
       event: "gtm.js",
     });
+    loadScript("https://www.googletagmanager.com/gtm.js?id=" + ADS_ID);
     loadScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
-    loadScript("https://www.googletagmanager.com/gtm.js?id=" + ADS_ID);
     gtag("set", "allow_ad_personalization_signals", false);
     gtag("set", "restricted_data_processing", true);
     gtag("js", new Date());
