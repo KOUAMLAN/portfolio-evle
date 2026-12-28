@@ -228,5 +228,10 @@ section.bloc h2 { font-size: 1.8rem; }
 @media (max-width: 800px) {
   .hero, .grille, .duo { grid-template-columns: 1fr; }
   .site-header { align-items: flex-start; flex-direction: column; }
-  .innovation { padding: 18px; }
+  .innovation { padding: 14px; margin-bottom: 20px; }
+  .hero-photo, .hero-photo img { min-height: 168px; }
+  .hero-photo img { height: 168px; }
+  .carte img, .carte-photo img { height: 112px; min-height: 112px; flex-basis: 112px; }
+  .ecran { min-height: 0; }
+  .avant-apres, .avant-apres img { min-height: 0; height: 180px; }
 }

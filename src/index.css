@@ -355,7 +355,7 @@ main ol{
     padding-right:0;
   }
   .realisation-grid-proof .site-card-photo{
-    max-height:11rem;
+    max-height:7.25rem;
   }
 }
 
@@ -366,7 +366,7 @@ main ol{
 }
 
 .pair-grid{
-  grid-template-columns:minmax(0, 1fr);
+  grid-template-columns:repeat(2, minmax(0, 1fr));
 }
 
 .card-grid .site-card,
@@ -595,6 +595,16 @@ main > section:not(#hero){
   contain-intrinsic-size:auto 16rem;
 }
 
+@media (max-width:767px){
+  main > section,
+  main > section:not(#hero),
+  .site-footer,
+  footer{
+    content-visibility:visible;
+    contain-intrinsic-size:none;
+  }
+}
+
 #hero{
   animation:none;
 }
@@ -624,57 +634,92 @@ main > section:not(#hero){
 }
 
 @media (max-width:767px){
+  #hero{
+    padding-top:4.6rem;
+  }
+  main article{
+    padding-top:4.6rem;
+    padding-bottom:.75rem;
+  }
+  .site-card,
   .site-card:not(.quote-form){
-    padding:1.05rem 1.05rem 1.15rem;
+    padding:.7rem .75rem .8rem;
+  }
+  .site-card-media > .p-5,
+  .site-card-media .p-4,
+  .site-card-media .p-5{
+    padding:.5rem .6rem .65rem;
+  }
+  .site-card-photo{
+    max-height:4.75rem;
   }
   .site-card:not(.quote-form) h2,
   .site-card:not(.quote-form) h3{
     font-family:'Poppins',sans-serif;
     font-weight:700;
-    font-size:1.125rem;
-    line-height:1.35;
+    font-size:1.05rem;
+    line-height:1.3;
     letter-spacing:-0.015em;
     color:#1A1A1A;
   }
   .site-card:not(.quote-form) p,
   .site-card:not(.quote-form) li{
-    font-size:.95rem;
-    line-height:1.55;
+    font-size:.9rem;
+    line-height:1.45;
     letter-spacing:.005em;
     color:#1f2937;
   }
   .site-card-media p:first-child{
-    font-size:.72rem;
+    font-size:.7rem;
     font-weight:700;
     letter-spacing:.06em;
     text-transform:uppercase;
-    line-height:1.3;
+    line-height:1.25;
     color:#7451FC;
-    margin-bottom:.35rem;
+    margin-bottom:.2rem;
   }
   .site-card-media h3{
-    font-size:1.15rem;
-    margin-bottom:.45rem;
+    font-size:1.02rem;
+    margin-bottom:.25rem;
   }
   .site-card-media p:nth-of-type(2){
-    font-size:.95rem;
-    line-height:1.55;
+    font-size:.86rem;
+    line-height:1.4;
     color:#1f2937;
-    margin-bottom:.85rem;
+    margin-bottom:.45rem;
+  }
+  .site-card-actions{
+    gap:.4rem;
   }
   .site-card-actions a,
   .site-card:not(.quote-form) a.font-semibold{
-    font-size:.95rem;
+    font-size:.88rem;
     font-weight:700;
     letter-spacing:.01em;
-    line-height:1.4;
+    line-height:1.35;
   }
   .realisation-grid .site-card h3{
-    font-size:1.02rem;
+    font-size:.98rem;
   }
   .realisation-grid .site-card-media p:nth-of-type(2){
-    font-size:.88rem;
-    line-height:1.5;
+    font-size:.82rem;
+    line-height:1.4;
+  }
+  .card-grid,
+  .realisation-grid,
+  .pair-grid{
+    gap:.5rem;
+  }
+  #services h2,
+  #realisations h2,
+  #avis h2,
+  #atelier h2{
+    font-size:1.45rem;
+    margin-bottom:.5rem;
+  }
+  #atelier img{
+    max-height:11.5rem;
+    object-fit:cover;
   }
 }
 
@@ -813,19 +858,20 @@ footer,
 
 @media (max-width:767px){
   html{
-    scroll-padding-bottom:6.25rem;
+    scroll-padding-bottom:4.75rem;
+    scroll-padding-top:4.75rem;
   }
   main{
-    padding-bottom:6.25rem;
+    padding-bottom:4.75rem;
     box-sizing:border-box;
   }
   .quote-form{
-    padding-bottom:6.25rem;
+    padding-bottom:4.75rem;
     padding-right:3.6rem;
   }
   .card-grid .site-card:nth-child(2n),
   .realisation-grid .site-card:nth-child(2n){
-    padding-right:1.7rem;
+    padding-right:1.15rem;
   }
   footer .max-w-7xl,
   .site-footer-inner{
@@ -842,12 +888,13 @@ footer,
   .pb-gallery__item,
   footer a,
   footer button{
-    scroll-margin-bottom:6.25rem;
-    scroll-margin-top:5.5rem;
+    scroll-margin-bottom:4.75rem;
+    scroll-margin-top:4.75rem;
   }
   footer,
   .site-footer{
-    padding-bottom:6.5rem;
+    padding-top:1.15rem;
+    padding-bottom:5.25rem;
   }
   .chat-launch{
     right:10px;

@@ -483,6 +483,16 @@ article.carte {
   }
 }
 
+@media (max-width: 800px) {
+  .carte img,
+  .fiche img,
+  .formation-carte img,
+  .carte-photo img {
+    height: 112px;
+    min-height: 112px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .appel-sticky,
   .appel-hero,
