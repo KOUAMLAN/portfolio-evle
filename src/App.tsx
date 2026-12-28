@@ -17,6 +17,7 @@ const ServicePage = lazy(() => import('./components/ServicePage'));
 const RestaurantDemoPage = lazy(() => import('./components/RestaurantDemoPage'));
 const TarifsPage = lazy(() => import('./components/TarifsPage'));
 const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
+const AvisPage = lazy(() => import('./components/AvisPage'));
 const PrivacyPage = lazy(() => import('./components/PrivacyPage'));
 const AIChat = lazy(() => import('./components/AIChat'));
 const Contact = lazy(() => import('./components/Contact'));
@@ -324,6 +325,8 @@ const App: React.FC = () => {
             <TarifsPage />
           ) : page.path === "/questions" ? (
             <QuestionsPage />
+          ) : page.path === "/avis" ? (
+            <AvisPage />
           ) : page.path === "/confidentialite" ? (
             <PrivacyPage />
           ) : (

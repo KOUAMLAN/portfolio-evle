@@ -32,6 +32,11 @@ const QUESTIONS = [
     reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis.",
   },
   {
+    question: "Où lire les avis clients ?",
+    reponse:
+      "Les avis Google sont sur la page Avis clients et coordonnées, et sur la fiche Evle-Créations : 5,0 sur 5, 3 avis. Dylan, Yan Fabrice Nyimgnia nyaheu et Luc Antoine ont chacun mis 5 étoiles.",
+  },
+  {
     question: "Le site fonctionne-t-il sur téléphone ?",
     reponse: "Oui. Ordinateur, tablette et mobile, avec le numéro cliquable.",
   },
@@ -75,6 +80,10 @@ const QuestionsPage: React.FC = () => {
             <p className="mt-5">
               <a href="/tarifs/" className="text-primary font-semibold underline">
                 Voir le détail des tarifs
+              </a>
+              {" · "}
+              <a href="/avis/" className="text-primary font-semibold underline">
+                Avis clients et coordonnées
               </a>
             </p>
           </div>

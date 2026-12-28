@@ -365,6 +365,43 @@ main ol{
   }
 }
 
+.avis-summary{
+  text-align:center;
+  margin:0 auto 0.75rem;
+}
+.avis-score{
+  margin:0;
+  font-size:1.75rem;
+  font-weight:800;
+  line-height:1.1;
+  color:#1A1A1A;
+}
+.avis-stars{
+  margin:0.15rem 0 0.35rem;
+  letter-spacing:0.08em;
+  line-height:1;
+}
+.avis-star{
+  color:#d1d5db;
+  font-size:1.15rem;
+}
+.avis-star.is-on{
+  color:#f5b301;
+}
+.avis-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0.65rem;
+}
+.avis-card{
+  text-align:left;
+}
+@media (min-width:768px){
+  .avis-grid{
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+  }
+}
+
 .pair-grid{
   grid-template-columns:repeat(2, minmax(0, 1fr));
 }
@@ -668,6 +705,15 @@ main > section:not(#hero){
     line-height:1.45;
     letter-spacing:.005em;
     color:#1f2937;
+  }
+  .avis-score{
+    font-size:1.45rem;
+  }
+  .avis-star{
+    font-size:1.05rem;
+  }
+  #avis .btn-anim{
+    min-height:44px;
   }
   .site-card-media p:first-child{
     font-size:.7rem;
