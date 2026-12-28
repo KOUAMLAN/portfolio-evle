@@ -2,7 +2,6 @@ import React from "react";
 
 const LIENS = [
   { href: "#services", label: "Ce que je propose" },
-  { href: "#pour-qui", label: "À qui je m’adresse" },
   { href: "#realisations", label: "Réalisations" },
   { href: "#avis", label: "Avis clients" },
   { href: "#video", label: "Vidéo" },

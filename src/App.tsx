@@ -177,6 +177,11 @@ const App: React.FC = () => {
       if (href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("http")) return;
       if (href.startsWith("#")) {
         event.preventDefault();
+        if (href === "#pour-qui") {
+          window.history.replaceState({}, "", window.location.pathname + window.location.search);
+          window.scrollTo(0, 0);
+          return;
+        }
         if (href === "#devis" || href === "#contact") setContactReady(true);
         setFoldStep(8);
         window.history.pushState({}, "", href);
@@ -195,7 +200,10 @@ const App: React.FC = () => {
           : url.pathname;
       window.history.pushState({}, "", `${nextPath}${url.search}${url.hash}`);
       setPath(readPath());
-      if (url.hash) {
+      if (url.hash === "#pour-qui") {
+        window.history.replaceState({}, "", `${nextPath}${url.search}`);
+        window.scrollTo(0, 0);
+      } else if (url.hash) {
         if (url.hash === "#devis" || url.hash === "#contact") setContactReady(true);
         setFoldStep(8);
         scrollToHash(url.hash);
@@ -263,6 +271,11 @@ const App: React.FC = () => {
     if (foldStep < 8 || page) return;
     const hash = window.location.hash;
     if (!hash) return;
+    if (hash === "#pour-qui") {
+      window.history.replaceState({}, "", window.location.pathname + window.location.search);
+      window.scrollTo(0, 0);
+      return;
+    }
     scrollToHash(hash);
   }, [foldStep, page]);
 

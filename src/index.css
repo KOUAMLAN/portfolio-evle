@@ -1168,13 +1168,11 @@ button:active,
 .home-focus #hero,
 .home-focus #menu-sections,
 .home-focus #services,
-.home-focus #pour-qui,
 .home-focus #realisations,
 .home-focus #contact{
   display:none;
 }
 .home-focus[data-home-focus="services"] #services,
-.home-focus[data-home-focus="pour-qui"] #pour-qui,
 .home-focus[data-home-focus="realisations"] #realisations,
 .home-focus[data-home-focus="contact"] #contact{
   display:block;
