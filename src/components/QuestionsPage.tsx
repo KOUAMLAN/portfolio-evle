@@ -34,7 +34,7 @@ const QUESTIONS = [
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Les avis Google sont sur la page Avis clients et coordonnées, et sur la fiche Evle-Créations : 5,0 sur 5, 3 avis. Dylan, Yan Fabrice Nyimgnia nyaheu et Luc Antoine ont chacun mis 5 étoiles.",
+      "Les avis clients se lisent sur la fiche Google. Ils ne sont pas recopiés sur ce site.",
   },
   {
     question: "Le site fonctionne-t-il sur téléphone ?",

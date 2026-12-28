@@ -308,9 +308,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/avis",
     title: "Avis clients et coordonnées | EVLE-Création",
     description:
-      "Avis Google d’EVLE-Création, note 5,0 sur 3 avis, téléphone 07 46 19 64 09 et e-mail williams@evle-dev.fr.",
+      "Coordonnées d’EVLE-Création, téléphone 07 46 19 64 09 et e-mail williams@evle-dev.fr. Les avis se lisent sur la fiche Google.",
     heading: "Avis clients et coordonnées",
-    intro: "Coordonnées EVLE-Création et avis Google.",
+    intro: "Coordonnées EVLE-Création. Les avis se lisent sur la fiche Google.",
     points: [
       "Téléphone 07 46 19 64 09",
       "E-mail williams@evle-dev.fr",
@@ -320,7 +320,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Fiche Evle-Créations : 5,0 sur 5, 3 avis.\n\nDylan, 5 étoiles, il y a 6 jours : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu, 5 étoiles, il y a 8 mois : Création des meubles maison\n\nLuc Antoine, 5 étoiles, il y a 10 mois : Top. Avis publié en anglais. Google l’affiche en français sous la forme « Haut ».",
+        text: "Les avis clients se lisent sur la fiche Google. Ils ne sont pas recopiés sur ce site.",
       },
       {
         heading: "Laisser un avis",
@@ -363,7 +363,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Les avis Google sont sur la page Avis clients et coordonnées, et sur la fiche Evle-Créations : 5,0 sur 5, 3 avis.",
+        text: "Les avis clients se lisent sur la fiche Google. Ils ne sont pas recopiés sur ce site.",
       },
     ],
   },
