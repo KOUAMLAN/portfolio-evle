@@ -68,7 +68,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
 
       // 7. Question générale
       resolve(
-        "Je suis l’assistant d’EVLE-Création. Sites vitrines et boutiques en ligne pour artisans, commerçants, formateurs et petites entreprises. " +
+        "Je suis l’assistant d’EVLE-Création. Des sites pour artisans, commerçants, formateurs et petites entreprises. " +
         "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275."
       );
     }, 1200); // délai réaliste

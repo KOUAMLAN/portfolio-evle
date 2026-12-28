@@ -22,7 +22,11 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Sites vitrines et boutiques en ligne pour artisans, commerçants, formateurs et petites entreprises. Site vitrine à partir de 500 € TTC.
+              Des sites pour artisans, commerçants, formateurs et petites entreprises : présentation, boutique en ligne, formation ou reprise. À partir de 500 € TTC.{" "}
+              <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
+                Appelez le {PERSONAL_INFO.phone}
+              </a>
+              {" "}pour en parler.
             </p>
             <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
               Téléphone{" "}
@@ -77,7 +81,7 @@ const Hero: React.FC = () => {
                   <span className="font-bold">Aa</span>
                 </div>
                 <span className="font-bold text-secondary text-xs sm:text-sm">
-                  Site vitrine
+                  Des sites
                 </span>
               </div>
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-gray-100 flex items-center gap-2">
