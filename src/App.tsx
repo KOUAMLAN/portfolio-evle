@@ -342,8 +342,8 @@ const App: React.FC = () => {
             <HomeMenu />
             <HomeServices />
             <Realisations />
-            <AvisClients />
             <HomePhoto />
+            <AvisClients />
             {contactReady ? (
               <Suspense
                 fallback={
@@ -367,7 +367,7 @@ const App: React.FC = () => {
                     </p>
                     <p className="mt-1">
                       <a
-                        href="https://maps.google.com/maps?cid=7825251210524493275"
+                        href="https://maps.google.com/maps?cid=15145187194798551573"
                         className="text-primary font-semibold"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -376,7 +376,7 @@ const App: React.FC = () => {
                       </a>
                       {" · "}
                       <a
-                        href="https://maps.google.com/maps?cid=7825251210524493275"
+                        href="https://maps.google.com/maps?cid=15145187194798551573"
                         className="text-primary font-semibold"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -411,7 +411,7 @@ const App: React.FC = () => {
                 </p>
                 <p className="mt-1">
                   <a
-                    href="https://maps.google.com/maps?cid=7825251210524493275"
+                    href="https://maps.google.com/maps?cid=15145187194798551573"
                     className="text-primary font-semibold"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -420,7 +420,7 @@ const App: React.FC = () => {
                   </a>
                   {" · "}
                   <a
-                    href="https://maps.google.com/maps?cid=7825251210524493275"
+                    href="https://maps.google.com/maps?cid=15145187194798551573"
                     className="text-primary font-semibold"
                     target="_blank"
                     rel="noopener noreferrer"

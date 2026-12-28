@@ -29,12 +29,12 @@ const QUESTIONS = [
   },
   {
     question: "Comment vous contacter ?",
-    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis.",
+    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=15145187194798551573, ou formulaire de devis.",
   },
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Les avis clients se lisent sur la fiche Google Evle-Créations : https://maps.google.com/maps?cid=15145187194798551573",
+      "Les avis Google sont sur la page Avis clients et coordonnées, et sur la fiche Evle-Créations : 5,0 sur 5, 3 avis. Dylan, Yan Fabrice Nyimgnia nyaheu et Luc Antoine ont chacun mis 5 étoiles.",
   },
   {
     question: "Le site fonctionne-t-il sur téléphone ?",
