@@ -4,11 +4,12 @@ import QuoteForm from './QuoteForm';
 import { motion } from 'framer-motion';
 
 
-const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
+const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic?: boolean; showCallback?: boolean; showDetails?: boolean }> = ({
   compact = false,
   showDevis = true,
   showDiagnostic = true,
   showCallback = true,
+  showDetails = true,
 }) => {
 
 
@@ -207,6 +208,8 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
 
         </motion.p>
 
+        {showDetails ? (
+        <>
         <p className="text-secondary font-semibold mb-1">EVLE-Création</p>
         <p className="text-gray-700 mb-1">
           Téléphone{" "}
@@ -245,6 +248,8 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             Voir sur Google Maps
           </a>
         </p>
+        </>
+        ) : null}
 
 
 
@@ -254,6 +259,7 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
 
 
 
+        {showDetails ? (
         <motion.div
 
 
@@ -364,6 +370,7 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
 
 
         </motion.div>
+        ) : null}
 
 
 

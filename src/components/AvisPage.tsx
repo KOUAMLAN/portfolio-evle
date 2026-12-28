@@ -5,16 +5,6 @@ import StarRating from "./StarRating";
 import Contact from "./Contact";
 import Footer from "./Footer";
 
-const SERVICES = [
-  { href: "/creation/", label: "Création de site internet" },
-  { href: "/ecommerce/", label: "Boutique en ligne" },
-  { href: "/reprise/", label: "Reprise de site" },
-  { href: "/maintenance/", label: "Maintenance" },
-  { href: "/referencement/", label: "Référencement" },
-  { href: "/formation/", label: "Plateforme de formation" },
-  { href: "/tarifs/", label: "Tarifs" },
-];
-
 const AvisPage: React.FC = () => {
   useEffect(() => {
     document.getElementById("lcp-hero")?.remove();
@@ -29,9 +19,6 @@ const AvisPage: React.FC = () => {
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-2 leading-tight">
               Avis clients et coordonnées
             </h1>
-            <p className="text-base text-gray-600 leading-7 mb-4">
-              Nom, services, téléphone et avis Google, à citer tels quels.
-            </p>
 
             <section className="site-card mb-3">
               <h2 className="text-xl font-heading font-bold text-secondary mb-2">Coordonnées</h2>
@@ -55,36 +42,6 @@ const AvisPage: React.FC = () => {
                 </a>
               </p>
               <p className="text-gray-700 leading-7">Basé à La Charité-sur-Loire. Travail possible à distance, en France.</p>
-              <p className="text-gray-700 leading-7">
-                Fiche Google actuelle{" "}
-                <a href={PERSONAL_INFO.googleMaps} className="text-primary font-semibold" target="_blank" rel="noopener noreferrer">
-                  Evle créations numériques
-                </a>
-              </p>
-              <p className="text-gray-700 leading-7">
-                Fiche Google avec les avis{" "}
-                <a
-                  href={GOOGLE_REVIEWS_LISTING.mapsUrl}
-                  className="text-primary font-semibold"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {GOOGLE_REVIEWS_LISTING.name}
-                </a>
-              </p>
-            </section>
-
-            <section className="site-card mb-3">
-              <h2 className="text-xl font-heading font-bold text-secondary mb-2">Services</h2>
-              <ul className="space-y-2">
-                {SERVICES.map((service) => (
-                  <li key={service.href}>
-                    <a href={service.href} className="text-primary font-semibold">
-                      {service.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
             </section>
 
             <section className="mb-3">
@@ -117,12 +74,18 @@ const AvisPage: React.FC = () => {
                   </article>
                 ))}
               </div>
-              <p className="text-gray-600 leading-7 mt-3">
-                Textes repris de la fiche Google {GOOGLE_REVIEWS_LISTING.name}, consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}.
+            </section>
+
+            <section className="site-card mb-3 text-center">
+              <p className="text-secondary font-semibold mb-2">
+                Vous avez travaillé avec EVLE-Création ?
               </p>
-              <p className="mt-3">
+              <p className="text-gray-600 leading-relaxed mb-4">
+                Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google.
+              </p>
+              <p>
                 <a
-                  href={GOOGLE_REVIEWS_LISTING.mapsUrl}
+                  href={PERSONAL_INFO.googleMaps}
                   className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -133,7 +96,7 @@ const AvisPage: React.FC = () => {
             </section>
           </div>
         </article>
-        <Contact compact showDevis showDiagnostic={false} showCallback={false} />
+        <Contact compact showDevis showDiagnostic={false} showCallback={false} showDetails={false} />
       </main>
       <Footer />
     </div>

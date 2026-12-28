@@ -308,9 +308,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/avis",
     title: "Avis clients et coordonnées | EVLE-Création",
     description:
-      "Avis Google d’EVLE-Création, note 5,0 sur 3 avis, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr et services : création, boutique, reprise, maintenance, référencement.",
+      "Avis Google d’EVLE-Création, note 5,0 sur 3 avis, téléphone 07 46 19 64 09 et e-mail williams@evle-dev.fr.",
     heading: "Avis clients et coordonnées",
-    intro: "Nom, services, téléphone et avis Google, à citer tels quels.",
+    intro: "Coordonnées EVLE-Création et avis Google.",
     points: [
       "Téléphone 07 46 19 64 09",
       "E-mail williams@evle-dev.fr",
@@ -319,12 +319,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     sections: [
       {
-        heading: "Services",
-        text: "Création de site internet, boutique en ligne, reprise de site, maintenance, référencement et plateforme de formation. Les tarifs sont sur la page Tarifs.",
+        heading: "Avis Google",
+        text: "Fiche Evle-Créations : 5,0 sur 5, 3 avis.\n\nDylan, 5 étoiles, il y a 6 jours : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu, 5 étoiles, il y a 8 mois : Création des meubles maison\n\nLuc Antoine, 5 étoiles, il y a 10 mois : Top. Avis publié en anglais. Google l’affiche en français sous la forme « Haut ».",
       },
       {
-        heading: "Avis Google",
-        text: "Fiche Evle-Créations : 5,0 sur 5, 3 avis, consultée le 28 décembre 2026.\n\nDylan, 5 étoiles, il y a 6 jours : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu, 5 étoiles, il y a 8 mois : Création des meubles maison\n\nLuc Antoine, 5 étoiles, il y a 10 mois : Top. Avis publié en anglais. Google l’affiche en français sous la forme « Haut ».",
+        heading: "Laisser un avis",
+        text: "Vous avez travaillé avec EVLE-Création ? Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google : https://maps.google.com/maps?cid=7825251210524493275",
       },
     ],
   },
