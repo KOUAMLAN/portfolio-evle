@@ -34,7 +34,7 @@ const QUESTIONS = [
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Les avis clients se lisent sur la fiche Google. Ils ne sont pas recopiés sur ce site.",
+      "Les avis clients se lisent sur la fiche Google Evle-Créations : https://maps.google.com/maps?cid=15145187194798551573",
   },
   {
     question: "Le site fonctionne-t-il sur téléphone ?",

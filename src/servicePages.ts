@@ -320,11 +320,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Les avis clients se lisent sur la fiche Google. Ils ne sont pas recopiés sur ce site.",
+        text: "Les avis clients se lisent sur la fiche Google Evle-Créations : https://maps.google.com/maps?cid=15145187194798551573",
       },
       {
         heading: "Laisser un avis",
-        text: "Vous avez travaillé avec EVLE-Création ? Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google : https://maps.google.com/maps?cid=7825251210524493275",
+        text: "Vous avez travaillé avec EVLE-Création ? Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google : https://maps.google.com/maps?cid=15145187194798551573",
       },
     ],
   },
@@ -363,7 +363,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Les avis clients se lisent sur la fiche Google. Ils ne sont pas recopiés sur ce site.",
+        text: "Les avis clients se lisent sur la fiche Google Evle-Créations : https://maps.google.com/maps?cid=15145187194798551573",
       },
     ],
   },

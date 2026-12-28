@@ -3,7 +3,7 @@ export const GOOGLE_REVIEWS_LISTING = {
   category: "Concepteur de sites Web",
   ratingLabel: "5,0",
   reviewCount: 3,
-  mapsUrl: "https://maps.google.com/maps?cid=7825251210524493275",
+  mapsUrl: "https://maps.google.com/maps?cid=15145187194798551573",
   consultedOn: "28 décembre 2026",
 };
 

@@ -16,7 +16,7 @@ const AvisClients: React.FC = () => {
         </p>
         <p>
           <a
-            href={PERSONAL_INFO.googleMaps}
+            href={PERSONAL_INFO.googleReviews}
             className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold"
             target="_blank"
             rel="noopener noreferrer"
