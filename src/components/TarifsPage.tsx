@@ -18,7 +18,7 @@ const TarifsPage: React.FC = () => {
               Tarifs
             </h1>
             <p className="text-base text-gray-600 leading-7 mb-4">
-              Prix TTC, points de départ. Délai, remise et suppléments : dans le devis.
+              Prix TTC, points de départ. Délai, remise et suppléments : dans le devis. L’hébergement et le nom de domaine ne sont pas inclus, sauf s’ils figurent au devis. Aucun tarif d’hébergement n’est indiqué ici.
             </p>
 
             <div className="space-y-3">

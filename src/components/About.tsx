@@ -1,209 +1,43 @@
-
-import React from 'react';
-import { ABOUT_DATA } from '../constants';
-import BookOpen from 'lucide-react/dist/esm/icons/book-open';
-import Code from 'lucide-react/dist/esm/icons/code';
-import Lightbulb from 'lucide-react/dist/esm/icons/lightbulb';
-import Rocket from 'lucide-react/dist/esm/icons/rocket';
-import { motion } from 'framer-motion';
+import React from "react";
+import { PERSONAL_INFO } from "../personal";
 
 const About: React.FC = () => {
   return (
-    <section id="about" className="py-10 sm:py-12 bg-[#f7f7f8]">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        <motion.div
-          initial={{ opacity: 1, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{
-            once: true,
-            amount: 0.2
-          }}
-          className="text-center mb-8"
-        >
-          <h2 className="text-3xl font-heading font-bold text-secondary mb-4">
-            EVLE-Création
-          </h2>
-
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
-        </motion.div>
-
-
-
-        <div className="grid gap-8">
-
-
-          <motion.div
-            initial={{ opacity: 1, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{
-              once: true,
-              amount: 0.2
-            }}
-            transition={{ delay: 0.2 }}
-            className="bg-blue-50 p-8 rounded-2xl border-l-4 border-primary shadow-sm hover:shadow-md transition-shadow"
-          >
-
-            <div className="flex items-start gap-4">
-
-              <div className="p-3 bg-white rounded-lg text-primary shadow-sm hidden sm:block">
-                <BookOpen size={24}/>
-              </div>
-
-
-              <div>
-
-                <h3 className="text-xl font-bold text-primary mb-3 font-heading">
-                  Plus d’appels, de devis et de ventes
-                </h3>
-
-                <p className="mb-4 font-medium text-secondary text-lg">
-                  {ABOUT_DATA.act1_identity}
-                </p>
-
-                <p className="text-gray-600 leading-relaxed">
-                  {ABOUT_DATA.act2_journey}
-                </p>
-
-              </div>
-
-            </div>
-
-          </motion.div>
-
-
-
-
-
-          <div className="grid md:grid-cols-2 gap-8">
-
-
-            <motion.div
-              initial={{ opacity: 1, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{
-                once: true,
-                amount: 0.2
-              }}
-              transition={{ delay: 0.3 }}
-              className="bg-white border border-gray-100 p-6 rounded-xl shadow-sm hover:border-primary/30 transition-colors"
-            >
-
-              <div className="flex items-center gap-3 mb-4 text-accent">
-
-                <Code size={24}/>
-
-                <h3 className="text-lg font-bold text-secondary">
-                  Pas encore de site
-                </h3>
-
-              </div>
-
-
-              <p className="text-gray-600 leading-relaxed">
-                {ABOUT_DATA.act3_stack}
-              </p>
-
-            </motion.div>
-
-
-
-
-            <motion.div
-              initial={{ opacity: 1, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{
-                once: true,
-                amount: 0.2
-              }}
-              transition={{ delay: 0.4 }}
-              className="bg-white border border-gray-100 p-6 rounded-xl shadow-sm hover:border-primary/30 transition-colors"
-            >
-
-              <div className="flex items-center gap-3 mb-4 text-green-600">
-
-                <Rocket size={24}/>
-
-                <h3 className="text-lg font-bold text-secondary">
-                  Site déjà en ligne
-                </h3>
-
-              </div>
-
-
-              <p className="text-gray-600 leading-relaxed">
-                {ABOUT_DATA.act4_impact}
-              </p>
-
-            </motion.div>
-
-
-          </div>
-
-
-
-
-
-
-
-          <motion.div
-            initial={{ opacity: 1, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{
-              once: true,
-              amount: 0.2
-            }}
-            transition={{ delay: 0.5 }}
-            className="bg-gray-900 text-white p-8 rounded-2xl shadow-xl relative overflow-hidden"
-          >
-
-            <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2"></div>
-
-
-            <div className="flex items-start gap-4 relative z-10">
-
-
-              <div className="p-3 bg-white/10 rounded-lg text-yellow-300 hidden sm:block">
-
-                <Lightbulb size={24}/>
-
-              </div>
-
-
-
-              <div>
-
-                <h3 className="text-xl font-bold mb-3 font-heading">
-                  Ma Vision
-                </h3>
-
-
-                <p className="mb-4 italic text-gray-300 border-l-2 border-primary pl-4">
-                  "{ABOUT_DATA.act5_approach}"
-                </p>
-
-
-                <p className="font-semibold text-white pt-2">
-                  {ABOUT_DATA.act6_ambition}
-                </p>
-
-
-              </div>
-
-
-            </div>
-
-
-          </motion.div>
-
-
+    <section id="qui-suis-je" aria-labelledby="qui-suis-je-title" className="scroll-mt-28 py-4 sm:py-8 bg-[#f7f7f8]">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 id="qui-suis-je-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
+          Qui suis-je ?
+        </h2>
+        <div className="site-card">
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Je suis {PERSONAL_INFO.name}. J’exerce sous le nom EVLE-Création.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Je conçois, reprends et suis des sites pour les artisans, commerçants, TPE, PME et formateurs.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Basé à La Charité-sur-Loire. Travail possible à distance, en France.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            Téléphone{" "}
+            <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
+              {PERSONAL_INFO.phone}
+            </a>
+            {" · "}
+            e-mail{" "}
+            <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
+              {PERSONAL_INFO.email}
+            </a>
+            {" · "}
+            site{" "}
+            <a href="https://evle-dev.fr/" className="text-primary font-semibold">
+              evle-dev.fr
+            </a>
+          </p>
         </div>
-
-
       </div>
     </section>
   );
 };
-
 
 export default About;

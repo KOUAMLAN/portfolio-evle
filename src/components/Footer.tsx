@@ -15,6 +15,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
                   <a href="/avis/">Avis clients et coordonnées</a>
                   <a href="/questions/">Questions fréquentes</a>
                   <a href="/confidentialite/">Confidentialité</a>
+                  <a href="/mentions-legales/">Mentions légales</a>
                 </>
               )}
               <button
@@ -37,13 +38,6 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
               <a href="https://evle-dev.fr/">evle-dev.fr</a>
             </p>
             <p className="site-footer-maps">
-              <a
-                href={PERSONAL_INFO.googleMaps}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Voir la fiche Google
-              </a>
               <a
                 href={PERSONAL_INFO.googleMaps}
                 target="_blank"

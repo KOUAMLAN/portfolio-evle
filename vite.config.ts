@@ -5,6 +5,7 @@ import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { SERVICE_PAGES } from "./src/servicePages";
 import { PRIVACY_SECTIONS } from "./src/privacy";
+import { MENTIONS_SECTIONS } from "./src/mentions";
 
 function keepQuestionHtml(value: string) {
   return value.replace(/(\S+) \?/g, '<span class="keep-question-mark">$1&nbsp;?</span>');
@@ -82,7 +83,11 @@ function servicePages(): Plugin {
       }
       for (const page of SERVICE_PAGES) {
         const sections =
-          page.path === "/confidentialite" ? PRIVACY_SECTIONS : page.sections || [];
+          page.path === "/confidentialite"
+            ? PRIVACY_SECTIONS
+            : page.path === "/mentions-legales"
+              ? MENTIONS_SECTIONS
+              : page.sections || [];
         const html = index
           .replace(/<title>[\s\S]*?<\/title>/, `<title>${page.title}</title>`)
           .replace(

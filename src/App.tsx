@@ -1,9 +1,10 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import HomeMenu from './components/HomeMenu';
 import Realisations from './components/Realisations';
 import AvisClients from './components/AvisClients';
+import About from './components/About';
+import ProjetsDouze from './components/ProjetsDouze';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
@@ -19,6 +20,7 @@ const TarifsPage = lazy(() => import('./components/TarifsPage'));
 const QuestionsPage = lazy(() => import('./components/QuestionsPage'));
 const AvisPage = lazy(() => import('./components/AvisPage'));
 const PrivacyPage = lazy(() => import('./components/PrivacyPage'));
+const MentionsPage = lazy(() => import('./components/MentionsPage'));
 const AIChat = lazy(() => import('./components/AIChat'));
 const Contact = lazy(() => import('./components/Contact'));
 
@@ -329,6 +331,8 @@ const App: React.FC = () => {
             <AvisPage />
           ) : page.path === "/confidentialite" ? (
             <PrivacyPage />
+          ) : page.path === "/mentions-legales" ? (
+            <MentionsPage />
           ) : (
             <ServicePage page={page} />
           )}
@@ -339,9 +343,10 @@ const App: React.FC = () => {
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">
             <Hero />
-            <HomeMenu />
             <HomeServices />
             <Realisations />
+            <ProjetsDouze />
+            <About />
             <HomePhoto />
             <AvisClients />
             {contactReady ? (
@@ -367,16 +372,7 @@ const App: React.FC = () => {
                     </p>
                     <p className="mt-1">
                       <a
-                        href="https://maps.google.com/maps?cid=15145187194798551573"
-                        className="text-primary font-semibold"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Voir la fiche Google
-                      </a>
-                      {" · "}
-                      <a
-                        href="https://maps.google.com/maps?cid=15145187194798551573"
+                        href="https://maps.google.com/maps?cid=7825251210524493275"
                         className="text-primary font-semibold"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -411,16 +407,7 @@ const App: React.FC = () => {
                 </p>
                 <p className="mt-1">
                   <a
-                    href="https://maps.google.com/maps?cid=15145187194798551573"
-                    className="text-primary font-semibold"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Voir la fiche Google
-                  </a>
-                  {" · "}
-                  <a
-                    href="https://maps.google.com/maps?cid=15145187194798551573"
+                    href="https://maps.google.com/maps?cid=7825251210524493275"
                     className="text-primary font-semibold"
                     target="_blank"
                     rel="noopener noreferrer"

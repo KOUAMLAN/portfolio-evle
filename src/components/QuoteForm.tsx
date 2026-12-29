@@ -150,7 +150,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
             {devisErrors.message && <p id="devis-message-erreur" className="font-normal text-red-700">{devisErrors.message}</p>}
           </div>
           <button type="submit" disabled={devisSending} className="btn-anim px-5 py-3 rounded-full bg-primary text-white font-semibold disabled:opacity-70">
-            {devisSending ? "Envoi en cours…" : "Envoyer le devis"}
+            {devisSending ? "Envoi en cours…" : "Envoyer ma demande de devis"}
           </button>
           {devisSendError && <p className="text-sm text-red-700" role="alert">{devisSendError}</p>}
         </div>

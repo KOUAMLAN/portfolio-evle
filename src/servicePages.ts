@@ -30,7 +30,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
     delivered: "Remis : le site en ligne, les pages convenues, le téléphone et le formulaire.",
-    extra: "Supplément : pages en plus, textes, photos, boutique, ou contenus non fournis.",
+    extra: "Supplément : pages en plus, textes, photos, boutique, ou contenus non fournis. Hébergement et nom de domaine non inclus, sauf s’ils figurent au devis.",
     stepsHeading: "Étapes",
     steps: [
       "Devis, puis réception des textes, photos et accès",
@@ -308,9 +308,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/avis",
     title: "Avis clients et coordonnées | EVLE-Création",
     description:
-      "Avis Google d’EVLE-Création, note 5,0 sur 3 avis, téléphone 07 46 19 64 09 et e-mail williams@evle-dev.fr.",
+      "Avis Google d’EVLE-Création : fiche Evle créations numériques, téléphone 07 46 19 64 09 et e-mail williams@evle-dev.fr.",
     heading: "Avis clients et coordonnées",
-    intro: "Coordonnées EVLE-Création et avis Google.",
+    intro: "Coordonnées EVLE-Création et source des avis Google.",
     points: [
       "Téléphone 07 46 19 64 09",
       "E-mail williams@evle-dev.fr",
@@ -320,11 +320,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Fiche Evle-Créations : 5,0 sur 5, 3 avis.\n\nDylan, 5 étoiles, il y a 6 jours : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu, 5 étoiles, il y a 8 mois : Création des meubles maison\n\nLuc Antoine, 5 étoiles, il y a 10 mois : Top. Avis publié en anglais. Google l’affiche en français sous la forme « Haut ».",
+        text: "Source : fiche Google « Evle créations numériques ». Cette fiche affiche le site evle-dev.fr et le téléphone 07 46 19 64 09. Consultée le 29 décembre 2026. Aucun avis n’était visible sur cette fiche à cette date. Les avis, s’il y en a, se lisent uniquement sur Google.",
       },
       {
         heading: "Laisser un avis",
-        text: "Vous avez travaillé avec EVLE-Création ? Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google : https://maps.google.com/maps?cid=15145187194798551573",
+        text: "Vous avez travaillé avec EVLE-Création ? Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google : https://maps.google.com/maps?cid=7825251210524493275",
       },
     ],
   },
@@ -351,7 +351,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Combien coûte un site ?",
-        text: "Prix TTC. Vitrine, y compris site formateur : à partir de 500 € TTC. Boutique : à partir de 1 200 € TTC. Plateforme de formation : à partir de 1 290 € TTC. Reprise : 250 € TTC. Diagnostic : 150 € TTC. Maintenance : à partir de 49 € TTC / mois.",
+        text: "Prix TTC. Vitrine, y compris site formateur : à partir de 500 € TTC. Boutique : à partir de 1 200 € TTC. Plateforme de formation : à partir de 1 290 € TTC. Reprise : 250 € TTC. Diagnostic : 150 € TTC. Maintenance : à partir de 49 € TTC / mois. L’hébergement et le nom de domaine ne sont pas inclus, sauf s’ils figurent au devis. Aucun tarif d’hébergement n’est publié.",
       },
       {
         heading: "Quelle est la différence entre un site livré et une démonstration ?",
@@ -363,7 +363,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Les avis Google sont sur la page Avis clients et coordonnées, et sur la fiche Evle-Créations : 5,0 sur 5, 3 avis.",
+        text: "Source : fiche Google « Evle créations numériques », avec le site evle-dev.fr et le téléphone 07 46 19 64 09. Les avis, s’il y en a, se lisent sur cette fiche : https://maps.google.com/maps?cid=7825251210524493275",
       },
     ],
   },
@@ -375,6 +375,16 @@ export const SERVICE_PAGES: ServicePage[] = [
     heading: "Politique de confidentialité",
     intro:
       "Cette page indique quelles données le site evle-dev.fr traite, pourquoi, et comment exercer vos droits.",
+    points: [],
+  },
+  {
+    path: "/mentions-legales",
+    title: "Mentions légales | EVLE-Création",
+    description:
+      "Mentions légales d’EVLE-Création : éditeur, contact, hébergeur et limites des informations publiées.",
+    heading: "Mentions légales",
+    intro:
+      "Cette page indique qui édite le site evle-dev.fr, comment le joindre, et qui l’héberge.",
     points: [],
   },
 ];

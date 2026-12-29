@@ -25,7 +25,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 3. Fiche Google
       if (lower.includes('avis') || lower.includes('google') || lower.includes('maps')) {
         resolve(
-          "La fiche Google Evle-Créations affiche 5,0 sur 5 pour 3 avis. Les textes sont sur https://evle-dev.fr/avis/. Pour lire ou laisser un avis : https://maps.google.com/maps?cid=15145187194798551573"
+          "Source : fiche Google Evle créations numériques, site evle-dev.fr, téléphone 07 46 19 64 09. Les avis, s’il y en a, se lisent sur https://maps.google.com/maps?cid=7825251210524493275. Consultée le 29 décembre 2026, aucun avis n’y était visible."
         );
         return;
       }
@@ -42,8 +42,8 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 4. Parcours / expérience
       if (lower.includes('expérience') || lower.includes('parcours') || lower.includes('histoire')) {
         resolve(
-          "Evle a commencé comme formateur de français langue étrangère, puis s'est formé au développement web. " +
-          "EVLE-Création accompagne aujourd'hui les artisans, commerçants et indépendants pour des sites qui génèrent des appels et des demandes de devis."
+          "Kouamlan Evle exerce sous le nom EVLE-Création, basé à La Charité-sur-Loire. " +
+          "EVLE-Création accompagne les artisans, commerçants et indépendants pour des sites qui génèrent des appels et des demandes de devis."
         );
         return;
       }
@@ -61,7 +61,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 6. Contact
       if (lower.includes('contact') || lower.includes('email') || lower.includes('mail') || lower.includes('joindre')) {
         resolve(
-          "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=15145187194798551573, ou formulaire de devis."
+          "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis."
         );
         return;
       }
@@ -69,7 +69,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 7. Question générale
       resolve(
         "Je suis l’assistant d’EVLE-Création. Des sites pour artisans, commerçants, formateurs et petites entreprises. " +
-        "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=15145187194798551573."
+        "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275."
       );
     }, 1200); // délai réaliste
   });

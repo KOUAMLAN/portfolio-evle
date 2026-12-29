@@ -26,6 +26,7 @@ export const PAGE_PRICES: PriceOffer[] = [
       "Boutique en ligne et paiement",
       "Maintenance mensuelle",
       "Photos professionnelles et publicité payante",
+      "Hébergement et nom de domaine, sauf s’ils figurent au devis",
     ],
   },
   {
@@ -44,6 +45,7 @@ export const PAGE_PRICES: PriceOffer[] = [
       "Paiement en ligne, sauf s’il est prévu au devis",
       "Photos produits et stock avancé",
       "Publicité payante",
+      "Hébergement et nom de domaine, sauf s’ils figurent au devis",
     ],
   },
   {

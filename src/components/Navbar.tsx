@@ -76,7 +76,7 @@ const Navbar: React.FC = () => {
           <a
             href="/"
             className="flex items-center gap-2 hover:opacity-90 transition-opacity"
-            aria-label="EC, retour à l'accueil"
+            aria-label="EVLE-Création, retour à l'accueil"
           >
             <span
               className="
@@ -99,6 +99,9 @@ const Navbar: React.FC = () => {
               "
             >
               EC
+            </span>
+            <span className="font-heading font-extrabold text-secondary text-sm sm:text-base whitespace-nowrap">
+              EVLE-Création
             </span>
           </a>
 

@@ -1,7 +1,7 @@
 import React, { useLayoutEffect, useRef, useState } from "react";
 
 const VIDEO_SRC = "/video/accueil.mp4?v=etHVyz4lomk";
-export const VIDEO_TITLE = "Un site web qui transforme tes visiteurs en clients";
+export const VIDEO_TITLE = "Un site web qui transforme vos visiteurs en clients";
 const POSTER_SRC = "/image/video-lcp-640.webp?v=etHVyz4lomk";
 const POSTER_SRCSET = "/image/video-lcp-480.webp?v=etHVyz4lomk 480w, /image/video-lcp-640.webp?v=etHVyz4lomk 640w";
 const POSTER_SIZES = "(min-width: 1024px) 32rem, (min-width: 640px) 28rem, min(22rem, 90vw)";

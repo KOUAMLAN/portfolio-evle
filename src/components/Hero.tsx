@@ -18,7 +18,7 @@ const Hero: React.FC = () => {
             </p>
 
             <h1 className="font-heading font-extrabold text-secondary leading-snug tracking-tight text-center lg:text-left break-words text-[1.25rem] sm:text-3xl lg:text-5xl">
-              Des sites web pensés pour faire passer tes visiteurs à l’action
+              Des sites web pensés pour faire passer vos visiteurs à l’action
             </h1>
 
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
@@ -76,14 +76,14 @@ const Hero: React.FC = () => {
                   Appels et devis
                 </span>
               </div>
-              <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-green-100 flex items-center gap-2">
+              <a href="/demos/index.html" className="bg-white px-3 py-2 rounded-xl shadow-md border border-green-100 flex items-center gap-2">
                 <div className="text-green-800 bg-green-50 p-2 rounded-lg">
                   <span className="font-bold">Aa</span>
                 </div>
                 <span className="font-bold text-secondary text-xs sm:text-sm">
                   Des sites
                 </span>
-              </div>
+              </a>
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-gray-100 flex items-center gap-2">
                 <div className="bg-primary/10 p-2 rounded-full text-primary">
                   <Atom size={18}/>

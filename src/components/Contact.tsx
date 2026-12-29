@@ -236,15 +236,6 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             target="_blank"
             rel="noopener noreferrer"
           >
-            Voir la fiche Google
-          </a>
-          {" · "}
-          <a
-            href={PERSONAL_INFO.googleMaps}
-            className="text-primary font-semibold"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
             Voir sur Google Maps
           </a>
         </p>
@@ -380,57 +371,6 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
 
 
 
-        {compact ? null : (
-        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 mb-4">
-        <motion.a
-          whileHover={{
-            scale:1.05
-          }}
-          whileTap={{
-            scale:0.95
-          }}
-          href={mailLink}
-
-
-
-          onClick={(event)=>{
-
-
-            if(!email){
-
-
-              event.preventDefault();
-
-
-              alert(
-                "Veuillez configurer votre adresse email dans constants.ts"
-              );
-
-
-            }
-
-
-          }}
-
-
-
-          className="btn-anim inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-bold rounded-full hover:bg-[#5b3ad6] transition-all shadow-lg hover:shadow-primary/50 text-lg focus:outline-none focus:ring-2 focus:ring-white"
-        >
-          Écrire pour un devis
-        </motion.a>
-        </div>
-        )}
-
-        <p className="mb-3">
-          <a
-            href={PERSONAL_INFO.googleReviews}
-            className="btn-anim avis-btn-secondary inline-flex items-center justify-center px-5 py-3 rounded-full font-semibold"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Laisser un avis sur Google
-          </a>
-        </p>
 
         <QuoteForm compact={compact} showDevis={showDevis} showDiagnostic={showDiagnostic} showCallback={showCallback} />
 
