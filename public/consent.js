@@ -6,6 +6,7 @@
   var ADS_ID = "AW-18078712899";
   var ADS_CONTACT_CONVERSION = "AW-18078712899/ELGwCNeAotQdEMOIzaxD";
   var CONVERSION_KEY = "evle-ads-contact-conversion";
+  var UET_ID = "343295639";
 
   window.dataLayer = window.dataLayer || [];
   function gtag() {
@@ -62,7 +63,9 @@
 
   // File UET Microsoft : l’identité visiteur n’est poussée qu’après accord cookies.
   // L’e-mail et le téléphone viennent du formulaire, jamais des coordonnées du site.
+  // bat.js ne se charge qu’après accord, pour ne rien envoyer avant le choix cookies.
   window.uetq = window.uetq || [];
+  window.uetq.push("consent", "default", { ad_storage: "denied" });
 
   function normalizeUetEmail(value) {
     var email = String(value || "").trim().toLowerCase();
@@ -101,6 +104,34 @@
     pushUetPid();
   };
 
+  function loadUet() {
+    if (window.__evleUetLoaded) return;
+    if (readConsent() !== "granted") return;
+    window.__evleUetLoaded = true;
+    window.uetq = window.uetq || [];
+    window.uetq.push("consent", "update", { ad_storage: "granted" });
+    (function (w, d, t, r, u) {
+      var f, n, i;
+      w[u] = w[u] || [];
+      f = function () {
+        var o = { ti: UET_ID, enableAutoSpaTracking: true };
+        o.q = w[u];
+        w[u] = new UET(o);
+        w[u].push("pageLoad");
+        pushUetPid();
+      };
+      n = d.createElement(t);
+      n.src = r;
+      n.async = 1;
+      n.onload = n.onreadystatechange = function () {
+        var s = this.readyState;
+        s && s !== "loaded" && s !== "complete" || (f(), n.onload = n.onreadystatechange = null);
+      };
+      i = d.getElementsByTagName(t)[0];
+      i.parentNode.insertBefore(n, i);
+    })(window, document, "script", "https://bat.bing.net/bat.js", "uetq");
+  }
+
   window.evleLoadGoogleTags = function () {
     if (window.__evleGoogleLoaded) return;
     window.__evleGoogleLoaded = true;
@@ -129,6 +160,7 @@
       window.evleTrackContactConversion(window.__evlePendingContactConversion);
     }
     pushUetPid();
+    loadUet();
   };
 
   window.evleTrackContactConversion = function (conversionId) {
@@ -169,6 +201,8 @@
       ad_personalization: "denied",
       analytics_storage: "denied",
     });
+    window.uetq = window.uetq || [];
+    window.uetq.push("consent", "update", { ad_storage: "denied" });
     clearAnalyticsCookies();
   };
 
