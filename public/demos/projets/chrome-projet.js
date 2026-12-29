@@ -47,8 +47,8 @@
     marque.href = "/";
     marque.textContent = "EVLE-Création";
     var projets = document.createElement("a");
-    projets.href = "/#projets";
-    projets.textContent = "Mes 12 projets";
+    projets.href = "/demos/index.html#projets";
+    projets.textContent = "Exercices de formation";
     var span = document.createElement("span");
     span.textContent = label;
     var call = document.createElement("a");
@@ -85,9 +85,9 @@
     var items = [
       ["Retour", "/"],
       ["Accueil", "/"],
-      ["Mes 12 projets", "/#projets"],
+      ["Exercices de formation", "/demos/index.html#projets"],
     ];
-    var seen = { "Retour|/": true, "Accueil|/": true, "Mes 12 projets|/#projets": true };
+    var seen = { "Retour|/": true, "Accueil|/": true, "Exercices de formation|/demos/index.html#projets": true };
     document.querySelectorAll("header a[href], .top-header a[href], nav a[href]").forEach(function (anchor) {
       if (anchor.closest(".projet-chrome, .projet-mobile-bar, .projet-menu-panel")) return;
       var href = anchor.getAttribute("href") || "";

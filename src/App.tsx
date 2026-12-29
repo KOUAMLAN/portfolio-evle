@@ -4,7 +4,6 @@ import Hero from './components/Hero';
 import Realisations from './components/Realisations';
 import AvisClients from './components/AvisClients';
 import About from './components/About';
-import ProjetsDouze from './components/ProjetsDouze';
 import CookieConsent from './components/CookieConsent';
 import { SERVICE_PAGES } from './servicePages';
 
@@ -345,7 +344,6 @@ const App: React.FC = () => {
             <Hero />
             <HomeServices />
             <Realisations />
-            <ProjetsDouze />
             <About />
             <HomePhoto />
             <AvisClients />
@@ -374,8 +372,6 @@ const App: React.FC = () => {
                       <a
                         href="https://maps.google.com/maps?cid=7825251210524493275"
                         className="text-primary font-semibold"
-                        target="_blank"
-                        rel="noopener noreferrer"
                       >
                         Voir sur Google Maps
                       </a>
@@ -409,8 +405,6 @@ const App: React.FC = () => {
                   <a
                     href="https://maps.google.com/maps?cid=7825251210524493275"
                     className="text-primary font-semibold"
-                    target="_blank"
-                    rel="noopener noreferrer"
                   >
                     Voir sur Google Maps
                   </a>

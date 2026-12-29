@@ -8,12 +8,18 @@ const About: React.FC = () => {
         <h2 id="qui-suis-je-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
           Qui suis-je ?
         </h2>
-        <div className="site-card">
+        <div className="site-card about-card">
           <p className="text-gray-700 leading-relaxed mb-2">
             Je suis {PERSONAL_INFO.name}. J’exerce sous le nom EVLE-Création.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
-            Je conçois, reprends et suis des sites pour les artisans, commerçants, TPE, PME et formateurs.
+            Le logo EC reprend les initiales d’EVLE-Création. Le carré violet et le nom écrit à côté forment la même identité sur toutes les pages.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Je conçois, reprends et suis des sites pour les artisans, commerçants, TPE, PME et formateurs. Ma spécialité : un site clair, lisible sur téléphone, qui mène à l’appel ou au devis.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Je commence par votre activité, vos clients et le moyen de vous joindre. Ensuite viennent les pages, les tarifs utiles et le formulaire. Le délai et le contenu exact sont fixés dans le devis.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
             Basé à La Charité-sur-Loire. Travail possible à distance, en France.

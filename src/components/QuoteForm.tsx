@@ -123,7 +123,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
         }}
       >
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">
-          {compact ? "Votre message" : "Demander un devis"}
+          {compact ? "Demander un devis" : "Demander un devis"}
         </h3>
         <p className="text-sm text-gray-700 mb-3">
           {`Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}

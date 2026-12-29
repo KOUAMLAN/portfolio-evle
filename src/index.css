@@ -355,7 +355,7 @@ main ol{
     padding-right:0;
   }
   .realisation-grid-proof .site-card-photo{
-    max-height:7.25rem;
+    max-height:none;
   }
 }
 
@@ -510,12 +510,17 @@ main ol{
   display:block;
   width:100%;
   aspect-ratio:16 / 9;
-  max-height:6.5rem;
+  max-height:none;
   overflow:hidden;
   background-color:#f3f4f6;
   background-position:center;
   background-size:cover;
   background-repeat:no-repeat;
+}
+
+.about-card{
+  width:100%;
+  max-width:42rem;
 }
 
 .site-card-photo img{
@@ -573,6 +578,9 @@ main ol{
   .site-card{
     width:100%;
     max-width:18.5rem;
+  }
+  .about-card{
+    max-width:42rem;
   }
   .card-grid .site-card,
   .realisation-grid .site-card{
@@ -649,13 +657,13 @@ main > section{
 }
 
 main > section:not(#hero){
-  content-visibility:auto;
-  contain-intrinsic-size:auto 28rem;
+  content-visibility:visible;
+  contain-intrinsic-size:none;
 }
 
 .site-footer{
-  content-visibility:auto;
-  contain-intrinsic-size:auto 16rem;
+  content-visibility:visible;
+  contain-intrinsic-size:none;
 }
 
 @media (max-width:767px){
@@ -714,7 +722,7 @@ main > section:not(#hero){
     padding:.5rem .6rem .65rem;
   }
   .site-card-photo{
-    max-height:4.75rem;
+    max-height:none;
   }
   .site-card:not(.quote-form) h2,
   .site-card:not(.quote-form) h3{

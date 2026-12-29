@@ -56,6 +56,7 @@ const Navbar: React.FC = () => {
     { name: "Accueil", href: "/" },
     { name: "Services", href: "/#services" },
     { name: "Réalisations", href: "/#realisations" },
+    { name: "Démonstrations", href: "/demos/index.html" },
     { name: "Tarifs", href: "/tarifs/" },
     { name: "Questions", href: "/questions/" },
     { name: "Contact", href: "/#contact" },
@@ -76,7 +77,7 @@ const Navbar: React.FC = () => {
           <a
             href="/"
             className="flex items-center gap-2 hover:opacity-90 transition-opacity"
-            aria-label="EC EVLE-Création"
+            aria-label="EVLE-Création, logo EC"
           >
             <span
               className="

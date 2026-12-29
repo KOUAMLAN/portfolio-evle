@@ -130,7 +130,7 @@ const Realisations: React.FC = () => {
           Démonstrations
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Démonstrations, pas des sites clients.
+          Quatre démonstrations de métier. Ce ne sont pas des sites clients livrés.
         </p>
 
         <CardGrid items={EXEMPLES} />

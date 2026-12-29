@@ -38,11 +38,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
               <a href="https://evle-dev.fr/">evle-dev.fr</a>
             </p>
             <p className="site-footer-maps">
-              <a
-                href={PERSONAL_INFO.googleMaps}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a href={PERSONAL_INFO.googleMaps}>
                 Voir sur Google Maps
               </a>
             </p>

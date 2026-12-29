@@ -233,8 +233,6 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
           <a
             href={PERSONAL_INFO.googleMaps}
             className="text-primary font-semibold"
-            target="_blank"
-            rel="noopener noreferrer"
           >
             Voir sur Google Maps
           </a>
