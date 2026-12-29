@@ -396,6 +396,32 @@ main ol{
 .avis-card{
   text-align:left;
 }
+.avis-actions{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:.65rem;
+  margin:.75rem 0 .5rem;
+}
+.avis-actions .btn-anim,
+#contact .avis-btn-secondary{
+  min-height:44px;
+}
+.avis-btn-secondary{
+  background:#fff;
+  color:#1A1A1A;
+  border:2px solid #1A1A1A;
+}
+@media (max-width:639px){
+  .avis-actions{
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .avis-actions .btn-anim,
+  #contact .avis-btn-secondary{
+    width:100%;
+  }
+}
 @media (min-width:768px){
   .avis-grid{
     grid-template-columns:repeat(3, minmax(0, 1fr));

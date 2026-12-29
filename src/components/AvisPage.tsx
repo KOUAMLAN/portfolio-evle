@@ -83,16 +83,24 @@ const AvisPage: React.FC = () => {
               <p className="text-gray-600 leading-relaxed mb-4">
                 Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google.
               </p>
-              <p>
+              <div className="avis-actions">
                 <a
                   href={PERSONAL_INFO.googleReviews}
                   className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
+                  Lire les avis sur Google
+                </a>
+                <a
+                  href={PERSONAL_INFO.googleReviews}
+                  className="btn-anim avis-btn-secondary inline-flex items-center justify-center px-5 py-3 rounded-full font-semibold"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   Laisser un avis sur Google
                 </a>
-              </p>
+              </div>
             </section>
           </div>
         </article>

@@ -421,6 +421,17 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
         </div>
         )}
 
+        <p className="mb-3">
+          <a
+            href={PERSONAL_INFO.googleReviews}
+            className="btn-anim avis-btn-secondary inline-flex items-center justify-center px-5 py-3 rounded-full font-semibold"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Laisser un avis sur Google
+          </a>
+        </p>
+
         <QuoteForm compact={compact} showDevis={showDevis} showDiagnostic={showDiagnostic} showCallback={showCallback} />
 
 
