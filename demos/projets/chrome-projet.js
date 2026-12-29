@@ -141,18 +141,18 @@
 
   function formNoteText(form) {
     if (form.querySelector('input[type="password"]') || form.getAttribute("name") === "loginform") {
-      return "Connexion fictive de la maquette. Elle n’envoie aucune demande à EVLE-Création.";
+      return "Connexion d’exemple de la maquette. Elle n’envoie aucune demande à EVLE-Création.";
     }
     if (form.id === "image-form") {
-      return "Formulaire fictif. Aucun fichier n’est envoyé à un client ni à EVLE-Création.";
+      return "Formulaire d’exemple. Aucun fichier n’est envoyé à un client ni à EVLE-Création.";
     }
     if (form.classList.contains("formulaire-recherche")) {
-      return "Recherche fictive. Elle n’envoie aucune demande.";
+      return "Recherche d’exemple. Elle n’envoie aucune demande.";
     }
     if (form.classList.contains("restaurant-page__form")) {
-      return "Choix fictif. Aucune commande n’est envoyée.";
+      return "Choix d’exemple. Aucune commande n’est envoyée.";
     }
-    return "Formulaire fictif. Il n’envoie aucune demande.";
+    return "Formulaire d’exemple. Il n’envoie aucune demande.";
   }
 
   function isDemoInteractionForm(form) {
