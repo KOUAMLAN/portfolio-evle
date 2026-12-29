@@ -6,59 +6,59 @@ export type PagePhoto = {
 const PHOTO = {
   hero: {
     src: "/image/hero-lcp.webp",
-    alt: "Artisan dans son atelier, au téléphone avec un client",
+    alt: "Électricien en intervention sur un tableau électrique",
   },
   siteInternet: {
     src: "/image/accueil-site-internet.webp",
-    alt: "Boulanger dans sa boutique, face à une cliente",
+    alt: "Vitrine d’une boulangerie avec des pains",
   },
   siteWeb: {
     src: "/image/accueil-site-web.webp",
-    alt: "Artisan consultant son téléphone à côté d’un ordinateur portable",
+    alt: "Mains utilisant un ordinateur portable",
   },
   vitrine: {
     src: "/image/accueil-site-vitrine.webp",
-    alt: "Cliente devant la vitrine d’un commerce",
+    alt: "Intérieur d’un commerce avec des vêtements en rayon",
   },
   ecommerce: {
     src: "/image/accueil-ecommerce.webp",
-    alt: "Commerçante préparant un colis de produits",
+    alt: "Étal de fruits et légumes dans un commerce",
   },
   maintenance: {
     src: "/image/accueil-maintenance.webp",
-    alt: "Artisan notant des informations près d’un ordinateur portable",
+    alt: "Réparation d’un appareil électronique",
   },
   parlons: {
     src: "/image/accueil-parlons.webp",
-    alt: "Artisan au téléphone, un carnet ouvert sur l’établi",
+    alt: "Deux personnes travaillant autour d’ordinateurs et d’un carnet",
   },
   tarifs: {
     src: "/image/accueil-tarifs.webp",
-    alt: "Commerçante remettant un document à un client au comptoir",
+    alt: "Paiement au comptoir d’un commerce",
   },
   artisan: {
     src: "/image/carte-artisan-reel.webp",
-    alt: "Plombier en intervention sous un évier",
+    alt: "Électricien en intervention sur un tableau électrique",
   },
   commercant: {
     src: "/image/carte-commercant-reel.webp",
-    alt: "Commerçante remettant un document à un client",
+    alt: "Personne feuilletant un livret imprimé",
   },
   formateur: {
     src: "/image/carte-formateur-reel.webp",
-    alt: "Formatrice devant un petit groupe en salle",
+    alt: "Formateur devant un groupe d’adultes en salle",
   },
   reprise: {
     src: "/image/carte-reprise-reel.webp",
-    alt: "Commerçante regardant son téléphone au comptoir",
+    alt: "Paiement au comptoir d’un commerce",
   },
   catalogue: {
     src: "/image/carte-catalogue-reel.webp",
-    alt: "Pièce de vie claire avec canapé et table en bois",
+    alt: "Chambre meublée présentée au catalogue",
   },
   photographe: {
     src: "/image/carte-photographe-reel.jpg",
-    alt: "Photographe regardant l’écran de son appareil",
+    alt: "Appareil photo et objectifs posés sur une table",
   },
   realisationEvle: {
     src: "/image/realisation-evle.webp",

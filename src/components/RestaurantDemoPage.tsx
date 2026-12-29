@@ -9,7 +9,7 @@ const EMAIL = PERSONAL_INFO.email;
 const EXAMPLE_PHOTOS = [
   {
     src: "/image/carte-restaurant-reel.jpg",
-    alt: "Photo d’exemple : poisson et lentilles",
+    alt: "Photo d’exemple : table de restaurant avec des plats servis",
   },
   {
     src: "/demos/ohmyfood/assets/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg",

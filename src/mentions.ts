@@ -1,7 +1,7 @@
 export const MENTIONS_PATH = "/mentions-legales";
 export const MENTIONS_TITLE = "Mentions légales | EVLE-Création";
 export const MENTIONS_DESCRIPTION =
-  "Mentions légales d’EVLE-Création : éditeur, contact, hébergeur et limites des informations publiées.";
+  "Mentions légales d’EVLE-Création : éditeur, contact, directeur de la publication, hébergeur et données personnelles.";
 export const MENTIONS_HEADING = "Mentions légales";
 export const MENTIONS_INTRO =
   "Cette page indique qui édite le site evle-dev.fr, comment le joindre, et qui l’héberge.";
@@ -21,11 +21,11 @@ export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Hébergement",
-    text: "Le site est hébergé par GitHub Pages. Site de l’hébergeur : https://pages.github.com/.",
+    text: "Le site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Site de l’hébergeur : https://pages.github.com/. Site de GitHub : https://github.com/.",
   },
   {
     heading: "Propriété",
-    text: "Les textes et éléments de ce site appartiennent à EVLE-Création, sauf mention contraire. Les démonstrations présentent un parcours possible. Elles ne sont pas des sites clients livrés.",
+    text: "Les textes et éléments de ce site appartiennent à EVLE-Création, sauf mention contraire. Les photographies d’illustration viennent de prises de vue réelles. Les démonstrations présentent un parcours possible. Elles ne sont pas des sites clients livrés.",
   },
   {
     heading: "Données personnelles",

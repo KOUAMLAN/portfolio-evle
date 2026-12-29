@@ -1345,7 +1345,8 @@ button:active,
   background:#111;
 }
 .home-video-play img,
-.home-video-poster{
+.home-video-poster,
+.home-video-frame .home-video-poster{
   display:block;
   width:100%;
   height:100%;

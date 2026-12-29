@@ -14,7 +14,7 @@ const HomePhoto: React.FC = () => {
           src="/image/hero-lcp-800.webp"
           srcSet="/image/hero-lcp-480.webp 480w, /image/hero-lcp-800.webp 800w, /image/hero-lcp-1024.webp 1024w"
           sizes="(min-width: 768px) 40rem, min(22rem, 90vw)"
-          alt="Artisan dans son atelier, au téléphone avec un client"
+          alt="Électricien en intervention sur un tableau électrique"
           width={800}
           height={450}
           loading="lazy"

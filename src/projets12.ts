@@ -119,7 +119,7 @@ export const PROJETS_12: Projet12[] = [
       "Exemple de site de nettoyage : indiquer le lieu et la surface, puis préparer un devis. Ce n’est pas le site client livré. Le code source client d’origine n’a pas été fourni dans les dossiers des 12 projets.",
     href: "/demos/metiers/nettoyage/index.html",
     image: "/image/carte-nettoyage-reel.jpg",
-    imageAlt: "Photo d’illustration d’un travail de nettoyage",
+    imageAlt: "Agente de nettoyage essuyant une fenêtre",
     fond: "#eef6f4",
     statut: "Exemple de site",
     source: "Source client d’origine non fournie",
