@@ -34,7 +34,11 @@ const QUESTIONS = [
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Source : fiche Google « Evle créations numériques », avec le site evle-dev.fr et le téléphone 07 46 19 64 09. Les avis, s’il y en a, se lisent sur cette fiche. Consultée le 29 décembre 2026, aucun avis n’y était visible.",
+      "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis se lisent sur cette fiche Google.",
+  },
+  {
+    question: "Quel est le délai ?",
+    reponse: "Le délai est indiqué dans le devis, après réception des textes, des photos et des accès.",
   },
   {
     question: "L’hébergement est-il inclus ?",

@@ -25,7 +25,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 3. Fiche Google
       if (lower.includes('avis') || lower.includes('google') || lower.includes('maps')) {
         resolve(
-          "Source : fiche Google Evle créations numériques, site evle-dev.fr, téléphone 07 46 19 64 09. Les avis, s’il y en a, se lisent sur https://maps.google.com/maps?cid=7825251210524493275. Consultée le 29 décembre 2026, aucun avis n’y était visible."
+          "Source : fiche Google Evle-Créations, liée au site evle-dev.fr. Note 5,0, 3 avis. Les avis se lisent sur Google, depuis les boutons de la page Avis clients."
         );
         return;
       }

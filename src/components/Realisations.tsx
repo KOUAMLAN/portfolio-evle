@@ -118,7 +118,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Voici un site professionnel livré pour une entreprise de nettoyage, ainsi que ce site EVLE-Création. Chaque carte présente le besoin de départ et le résultat obtenu.
+          Un site livré pour une entreprise de nettoyage, et ce site EVLE-Création.
         </p>
 
         <CardGrid items={REALISATIONS} proof />
@@ -130,7 +130,7 @@ const Realisations: React.FC = () => {
           Démonstrations
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Ces cartes sont des démonstrations. Ce ne sont pas des sites clients livrés.
+          Démonstrations, pas des sites clients.
         </p>
 
         <CardGrid items={EXEMPLES} />

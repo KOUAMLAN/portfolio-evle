@@ -308,7 +308,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/avis",
     title: "Avis clients et coordonnées | EVLE-Création",
     description:
-      "Avis Google d’EVLE-Création : fiche Evle créations numériques, téléphone 07 46 19 64 09 et e-mail williams@evle-dev.fr.",
+      "Avis Google d’EVLE-Création : fiche Evle-Créations, liée au site evle-dev.fr.",
     heading: "Avis clients et coordonnées",
     intro: "Coordonnées EVLE-Création et source des avis Google.",
     points: [
@@ -320,11 +320,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Source : fiche Google « Evle créations numériques ». Cette fiche affiche le site evle-dev.fr et le téléphone 07 46 19 64 09. Consultée le 29 décembre 2026. Aucun avis n’était visible sur cette fiche à cette date. Les avis, s’il y en a, se lisent uniquement sur Google.",
+        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Note 5,0, 3 avis, consultée le 29 décembre 2026. Les avis se lisent sur Google.",
       },
       {
         heading: "Laisser un avis",
-        text: "Vous avez travaillé avec EVLE-Création ? Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google : https://maps.google.com/maps?cid=7825251210524493275",
+        text: "Pour lire ou laisser un avis, ouvrez la fiche Google Evle-Créations.",
       },
     ],
   },
@@ -363,7 +363,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Source : fiche Google « Evle créations numériques », avec le site evle-dev.fr et le téléphone 07 46 19 64 09. Les avis, s’il y en a, se lisent sur cette fiche : https://maps.google.com/maps?cid=7825251210524493275",
+        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis se lisent sur cette fiche.",
       },
     ],
   },

@@ -46,8 +46,6 @@ const Hero: React.FC = () => {
               <a
                 href={PERSONAL_INFO.googleMaps}
                 className="text-primary font-semibold"
-                target="_blank"
-                rel="noopener noreferrer"
               >
                 Voir sur Google Maps
               </a>
@@ -67,7 +65,7 @@ const Hero: React.FC = () => {
           <div className="lg:w-1/2 w-full flex flex-col items-center relative py-4 sm:py-8 lg:py-0">
             <HomeVideo />
 
-            <div className="mt-4 hidden sm:flex flex-wrap justify-center gap-2 w-full max-w-[32rem]">
+            <div className="mt-4 flex flex-wrap justify-center gap-2 w-full max-w-[32rem]">
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-blue-100 flex items-center gap-2">
                 <div className="text-primary bg-[#f3f0ff] p-2 rounded-lg">
                   <Atom size={18}/>

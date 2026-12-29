@@ -3,26 +3,20 @@ import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 
 const CREATIONS = [
   {
-    titre: "création de site internet",
-    texte: "Métier, services et zone, puis le moyen d’être contacté.",
-    href: "/creation/",
-    lien: "Voir la création de site internet",
+    titre: "Site vitrine",
+    texte: "À partir de 500 € TTC. Présenter l’activité et faire appeler.",
+    href: "/tarifs/",
+    lien: "Voir les tarifs",
   },
   {
     titre: "Boutique en ligne",
-    texte: "Fiches, catalogue, puis commande ou devis.",
+    texte: "À partir de 1 200 € TTC. Catalogue, puis commande ou devis.",
     href: "/ecommerce/",
     lien: "Voir la boutique en ligne",
   },
   {
-    titre: "création de site vitrine",
-    texte: "À partir de 500 € TTC. Les tarifs séparent chaque offre.",
-    href: "/tarifs/",
-    lien: "Voir les tarifs du site vitrine",
-  },
-  {
     titre: "Reprise de site",
-    texte: "Débloquer les appels, le mobile et le formulaire.",
+    texte: "250 € TTC. Débloquer les appels, le mobile et le formulaire.",
     href: "/reprise/",
     lien: "Voir la reprise de site",
   },
@@ -62,7 +56,6 @@ const HomeServices: React.FC = () => {
           {CREATIONS.map((bloc) => (
             <article key={bloc.titre} className="site-card text-center">
               <h3
-                id={bloc.titre === "création de site internet" ? "creation-internet-title" : undefined}
                 className="text-lg font-heading font-bold text-secondary mb-1"
               >
                 {bloc.titre}

@@ -45,37 +45,21 @@ const AvisPage: React.FC = () => {
 
             <section className="mb-3">
               <h2 className="text-xl font-heading font-bold text-secondary mb-2">Avis Google</h2>
-              <p className="text-gray-700 leading-7 mb-2">
-                Source : fiche Google « {GOOGLE_REVIEWS_LISTING.name} », {GOOGLE_REVIEWS_LISTING.category}.
-                Cette fiche affiche le site {GOOGLE_REVIEWS_LISTING.website} et le téléphone {GOOGLE_REVIEWS_LISTING.phone}.
-              </p>
               <p className="text-gray-700 leading-7 mb-3">
-                Consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}. Aucun avis n’était visible sur cette fiche à cette date.
-                Les avis, s’il y en a, se lisent uniquement sur Google.
-              </p>
-            </section>
-
-            <section className="site-card mb-3 text-center">
-              <p className="text-secondary font-semibold mb-2">
-                Vous avez travaillé avec EVLE-Création ?
-              </p>
-              <p className="text-gray-600 leading-relaxed mb-4">
-                Votre avis peut aider d’autres artisans, commerçants et petites entreprises à choisir leur prestataire. Partagez votre expérience sur Google.
+                Source : fiche Google « {GOOGLE_REVIEWS_LISTING.name} », liée au site {GOOGLE_REVIEWS_LISTING.website}.
+                Note {GOOGLE_REVIEWS_LISTING.ratingLabel}, {GOOGLE_REVIEWS_LISTING.reviewCount}, consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}.
+                Les avis se lisent sur Google.
               </p>
               <div className="avis-actions">
                 <a
                   href={PERSONAL_INFO.googleReviews}
                   className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold"
-                  target="_blank"
-                  rel="noopener noreferrer"
                 >
                   Lire les avis sur Google
                 </a>
                 <a
-                  href={PERSONAL_INFO.googleReviews}
+                  href={PERSONAL_INFO.googleReviewWrite}
                   className="btn-anim avis-btn-secondary inline-flex items-center justify-center px-5 py-3 rounded-full font-semibold"
-                  target="_blank"
-                  rel="noopener noreferrer"
                 >
                   Laisser un avis sur Google
                 </a>
