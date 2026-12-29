@@ -62,3 +62,30 @@ body.evle-lightbox-open {
   outline: 3px solid #7451fc;
   outline-offset: 3px;
 }
+
+.galerie,
+[data-galerie] {
+  perspective: 920px;
+}
+.galerie img,
+[data-galerie] img {
+  transform: rotateX(1.6deg) rotateY(-2deg);
+  transform-origin: center center;
+  box-shadow: 6px 10px 18px rgba(26, 26, 26, 0.14);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .galerie img:hover,
+  [data-galerie] img:hover {
+    transform: rotateX(0) rotateY(0) translateZ(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .galerie img,
+  [data-galerie] img,
+  .galerie img:hover,
+  [data-galerie] img:hover {
+    transform: none;
+    transition: none;
+  }
+}

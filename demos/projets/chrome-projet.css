@@ -333,3 +333,22 @@ body > footer,
     border-radius: 10px;
   }
 }
+
+img:not(.logo):not([width="16"]):not([width="24"]):not([width="32"]) {
+  transform: rotateX(1.4deg) rotateY(-1.8deg);
+  transform-origin: center center;
+  box-shadow: 6px 10px 18px rgba(26, 26, 26, 0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  img:not(.logo):hover {
+    transform: rotateX(0) rotateY(0) translateZ(6px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  img:not(.logo),
+  img:not(.logo):hover {
+    transform: none;
+    transition: none;
+  }
+}
