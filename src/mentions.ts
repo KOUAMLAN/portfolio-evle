@@ -21,7 +21,7 @@ export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Hébergement",
-    text: "Le site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Site de l’hébergeur : https://pages.github.com/. Site de GitHub : https://github.com/.",
+    text: "Le site est hébergé par IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Téléphone : 0970 808 911. Site de l’hébergeur : https://www.ionos.fr/.",
   },
   {
     heading: "Propriété",

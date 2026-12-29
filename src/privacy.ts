@@ -25,7 +25,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Hébergement",
-    text: "Le site est hébergé par GitHub Pages. L’hébergeur peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site.",
+    text: "Le site est hébergé par IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site de l’hébergeur : https://www.ionos.fr/. L’hébergeur peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site.",
   },
   {
     heading: "Cookies et mesure d’audience",
