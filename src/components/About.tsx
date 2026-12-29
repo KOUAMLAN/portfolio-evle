@@ -13,9 +13,6 @@ const About: React.FC = () => {
             Je suis {PERSONAL_INFO.name}. J’exerce sous le nom EVLE-Création.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
-            Le logo EC reprend les initiales d’EVLE-Création. Le carré violet et le nom écrit à côté forment la même identité sur toutes les pages.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-2">
             Je conçois, reprends et suis des sites pour les artisans, commerçants, TPE, PME et formateurs. Ma spécialité : un site clair, lisible sur téléphone, qui mène à l’appel ou au devis.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
