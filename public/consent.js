@@ -60,6 +60,47 @@
 
   window.evleReadAnalyticsConsent = readConsent;
 
+  // File UET Microsoft : l’identité visiteur n’est poussée qu’après accord cookies.
+  // L’e-mail et le téléphone viennent du formulaire, jamais des coordonnées du site.
+  window.uetq = window.uetq || [];
+
+  function normalizeUetEmail(value) {
+    var email = String(value || "").trim().toLowerCase();
+    return email.indexOf("@") > 0 ? email : "";
+  }
+
+  function normalizeUetPhone(value) {
+    var raw = String(value || "").trim();
+    if (!raw) return "";
+    var digits = raw.replace(/[^\d+]/g, "");
+    if (!digits) return "";
+    if (digits.charAt(0) === "+") return digits;
+    if (digits.indexOf("00") === 0) return "+" + digits.slice(2);
+    if (digits.charAt(0) === "0" && digits.length === 10) return "+33" + digits.slice(1);
+    return digits;
+  }
+
+  function pushUetPid() {
+    var pending = window.__evlePendingUetPid;
+    if (!pending) return;
+    if (readConsent() !== "granted") return;
+    window.uetq = window.uetq || [];
+    window.uetq.push("set", {
+      pid: {
+        em: pending.em || "",
+        ph: pending.ph || "",
+      },
+    });
+  }
+
+  window.evleSetUetPid = function (email, phone) {
+    var em = normalizeUetEmail(email);
+    var ph = normalizeUetPhone(phone);
+    if (!em && !ph) return;
+    window.__evlePendingUetPid = { em: em, ph: ph };
+    pushUetPid();
+  };
+
   window.evleLoadGoogleTags = function () {
     if (window.__evleGoogleLoaded) return;
     window.__evleGoogleLoaded = true;
@@ -87,6 +128,7 @@
     if (window.__evlePendingContactConversion) {
       window.evleTrackContactConversion(window.__evlePendingContactConversion);
     }
+    pushUetPid();
   };
 
   window.evleTrackContactConversion = function (conversionId) {
@@ -118,6 +160,7 @@
   window.evleDenyAnalyticsConsent = function () {
     writeConsent("denied");
     window.__evlePendingContactConversion = "";
+    window.__evlePendingUetPid = null;
     window["ga-disable-" + GA_ID] = true;
     window["ga-disable-" + GTM_GA_ID] = true;
     gtag("consent", "update", {

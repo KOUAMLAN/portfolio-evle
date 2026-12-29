@@ -17,18 +17,18 @@ const MessageSentPage: React.FC = () => {
   useEffect(() => {
     if (!record) return;
     const conversionId = String(record.at);
-    const sendConversion = () => {
-      const track = (
-        window as Window & {
-          evleTrackContactConversion?: (conversionId?: string) => void;
-        }
-      ).evleTrackContactConversion;
-      if (!track) return false;
-      track(conversionId);
+    const sendTracking = () => {
+      const api = window as Window & {
+        evleTrackContactConversion?: (conversionId?: string) => void;
+        evleSetUetPid?: (email?: string, phone?: string) => void;
+      };
+      if (!api.evleTrackContactConversion || !api.evleSetUetPid) return false;
+      api.evleTrackContactConversion(conversionId);
+      api.evleSetUetPid(record.email || "", record.phone || "");
       return true;
     };
-    if (sendConversion()) return;
-    const retryId = window.setTimeout(sendConversion, 50);
+    if (sendTracking()) return;
+    const retryId = window.setTimeout(sendTracking, 50);
     return () => window.clearTimeout(retryId);
   }, [record]);
 
