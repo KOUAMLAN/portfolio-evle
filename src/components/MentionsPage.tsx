@@ -5,6 +5,7 @@ import {
   MENTIONS_SECTIONS,
 } from "../mentions";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const MentionsPage: React.FC = () => {
   useEffect(() => {
@@ -23,6 +24,7 @@ const MentionsPage: React.FC = () => {
               {MENTIONS_HEADING}
             </h1>
             <p className="text-base text-gray-600 leading-7 mb-4">{MENTIONS_INTRO}</p>
+            <PagePhoto path="/mentions-legales" />
 
             <div className="space-y-3">
               {MENTIONS_SECTIONS.map((section) => (

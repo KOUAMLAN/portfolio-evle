@@ -25,11 +25,11 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Hébergement",
-    text: "Le site est hébergé par IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site de l’hébergeur : https://www.ionos.fr/. L’hébergeur peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site.",
+    text: "Le site evle-dev.fr est servi par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Site : https://github.com/. GitHub peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site. Le nom de domaine, le DNS et la messagerie williams@evle-dev.fr sont chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site : https://www.ionos.fr/. Les messages de formulaire arrivent dans cette boîte e-mail.",
   },
   {
     heading: "Cookies et mesure d’audience",
-    text: "Le choix cookies est enregistré dans le navigateur, sous la clé evle-analytics-consent. Google Analytics (G-P6RRXNJ6B3), Google Tag Manager (GTM-PRRVWMCQ), la balise Google Ads (AW-18078712899) et la balise Microsoft Advertising (Bing, identifiant 343295639) ne se chargent qu’après acceptation. Ils servent à comprendre les visites et à mesurer les demandes envoyées depuis les annonces. Après acceptation, si une demande a été envoyée, l’e-mail ou le téléphone du formulaire peut être transmis à Microsoft Advertising pour mesurer cette conversion. Vous pouvez accepter ou refuser, puis modifier ce choix avec le bouton Cookies en pied de page. L’appel et le devis restent disponibles sans accepter. La vidéo de l’accueil reste une image locale tant que vous n’appuyez pas sur Lecture. Le fichier vidéo se charge ensuite depuis ce site.",
+    text: "Le choix concernant les cookies est enregistré dans le navigateur, sous la clé evle-analytics-consent. Google Analytics (G-P6RRXNJ6B3), Google Tag Manager (GTM-PRRVWMCQ), la balise Google Ads (AW-18078712899) et la balise Microsoft Advertising (Bing, identifiant 343295639) ne se chargent qu’après acceptation. Ils servent à comprendre les visites et à mesurer les demandes envoyées depuis les annonces. Après acceptation, si une demande a été envoyée, l’e-mail ou le téléphone du formulaire peut être transmis à Microsoft Advertising pour mesurer cette conversion. Vous pouvez accepter ou refuser, puis modifier ce choix avec le bouton Cookies en pied de page. L’appel et le devis restent disponibles sans accepter. La vidéo de l’accueil reste une image locale tant que vous n’appuyez pas sur Lecture. Le fichier vidéo se charge ensuite depuis ce site.",
   },
   {
     heading: "Assistant du site",
@@ -37,7 +37,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Durée de conservation",
-    text: "Les messages de formulaire sont conservés dans la boîte e-mail d’EVLE-Création tant que la demande est ouverte : réponse, devis ou diagnostic. Dès que l’échange est clos et qu’aucune prestation n’est en cours, ils sont supprimés. Vous pouvez demander leur effacement plus tôt à williams@evle-dev.fr. Le choix cookies reste dans le navigateur jusqu’à ce que vous le modifiez ou l’effaciez. L’e-mail ou le téléphone gardé après un envoi disparaît à la fermeture de l’onglet.",
+    text: "Les messages de formulaire sont conservés dans la boîte e-mail d’EVLE-Création tant que la demande est ouverte : réponse, devis ou diagnostic. Dès que l’échange est clos et qu’aucune prestation n’est en cours, ils sont supprimés. Vous pouvez demander leur effacement plus tôt à williams@evle-dev.fr. Le choix concernant les cookies reste dans le navigateur jusqu’à ce que vous le modifiez ou l’effaciez. L’e-mail ou le téléphone gardé après un envoi disparaît à la fermeture de l’onglet.",
   },
   {
     heading: "Vos droits",

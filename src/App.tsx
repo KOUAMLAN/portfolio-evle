@@ -368,6 +368,7 @@ const App: React.FC = () => {
                         evle-dev.fr
                       </a>
                     </p>
+                    <p className="mt-1">Horaires : ouvert 24h/24, tous les jours.</p>
                     <p className="mt-1">
                       <a
                         href="https://maps.google.com/maps?cid=7825251210524493275"
@@ -401,6 +402,7 @@ const App: React.FC = () => {
                     evle-dev.fr
                   </a>
                 </p>
+                <p className="mt-1">Horaires : ouvert 24h/24, tous les jours.</p>
                 <p className="mt-1">
                   <a
                     href="https://maps.google.com/maps?cid=7825251210524493275"

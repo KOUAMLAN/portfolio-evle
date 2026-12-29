@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { PERSONAL_INFO } from "../personal";
 import { readSuccessfulSend, type MessageSentRecord } from "../messageSent";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const MessageSentPage: React.FC = () => {
   const [record] = useState<MessageSentRecord | null>(() =>
@@ -42,6 +43,7 @@ const MessageSentPage: React.FC = () => {
         <article className="pt-24 pb-8 px-4 sm:px-6 lg:px-8">
           <div className="page-stack message-sent">
             <p className="text-sm font-semibold text-primary mb-3">EVLE-Création</p>
+            <PagePhoto path="/message-envoye" />
             {sent ? (
               <>
                 <div className="message-sent-check" aria-hidden="true">

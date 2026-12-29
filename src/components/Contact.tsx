@@ -229,6 +229,7 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             evle-dev.fr
           </a>
         </p>
+        <p className="text-gray-700 mb-1">Horaires : {PERSONAL_INFO.hours}</p>
         <p className="text-gray-700 mb-3">
           <a
             href={PERSONAL_INFO.googleMaps}

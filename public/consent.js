@@ -49,7 +49,7 @@
     var domains = ["", host, "." + host];
     cookies.forEach(function (entry) {
       var name = entry.split("=")[0].trim();
-      if (!/^(_ga|_gid|_gat|_gcl|_gac)/.test(name)) return;
+      if (!/^(_ga|_gid|_gat|_gcl|_gac|_uet)/.test(name)) return;
       domains.forEach(function (domain) {
         document.cookie =
           name +
@@ -203,6 +203,7 @@
     });
     window.uetq = window.uetq || [];
     window.uetq.push("consent", "update", { ad_storage: "denied" });
+    window.__evleUetLoaded = false;
     clearAnalyticsCookies();
   };
 

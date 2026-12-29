@@ -3,6 +3,7 @@ import { PERSONAL_INFO } from "../personal";
 import { GOOGLE_REVIEWS_LISTING } from "../googleReviews";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const AvisPage: React.FC = () => {
   useEffect(() => {
@@ -18,6 +19,7 @@ const AvisPage: React.FC = () => {
             <h1 className="text-3xl sm:text-5xl font-heading font-extrabold text-secondary mb-2 leading-tight">
               Avis clients et coordonnées
             </h1>
+            <PagePhoto path="/avis" />
 
             <section className="site-card mb-3">
               <h2 className="text-xl font-heading font-bold text-secondary mb-2">Coordonnées</h2>
@@ -41,6 +43,7 @@ const AvisPage: React.FC = () => {
                 </a>
               </p>
               <p className="text-gray-700 leading-7">Basé à La Charité-sur-Loire. Travail possible à distance, en France.</p>
+              <p className="text-gray-700 leading-7">Horaires : {PERSONAL_INFO.hours}</p>
             </section>
 
             <section className="mb-3">

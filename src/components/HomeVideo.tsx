@@ -52,7 +52,7 @@ const HomeVideo: React.FC = () => {
       <h2 id="video-title" className="hero-video-title">
         {VIDEO_TITLE}
       </h2>
-      <div className="hero-frame home-video-frame relative w-full max-w-[20rem] min-[360px]:max-w-[22rem] sm:max-w-[28rem] md:max-w-[32rem] aspect-[16/9] mx-auto">
+      <div className="hero-frame home-video-frame photo-3d relative w-full max-w-[20rem] min-[360px]:max-w-[22rem] sm:max-w-[28rem] md:max-w-[32rem] aspect-[16/9] mx-auto">
         {playing ? (
           <video
             ref={videoRef}

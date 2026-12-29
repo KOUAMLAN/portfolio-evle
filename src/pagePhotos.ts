@@ -70,7 +70,7 @@ export const HOME_PHOTOS: PagePhoto[] = [PHOTO.hero, PHOTO.realisationEvle];
 
 const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
   "/creation": [PHOTO.vitrine],
-  "/reprise": [PHOTO.reprise],
+  "/reprise": [PHOTO.parlons],
   "/maintenance": [PHOTO.maintenance],
   "/securite": [PHOTO.realisationEvle],
   "/ecommerce": [PHOTO.ecommerce],
@@ -83,6 +83,13 @@ const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
   "/site-internet-commercant": [PHOTO.commercant, PHOTO.ecommerce],
   "/creation-de-site-internet-pour-formateurs": [PHOTO.formateur],
   "/tarifs": [PHOTO.tarifs],
+  "/questions": [PHOTO.realisationEvle],
+  "/avis": [PHOTO.realisationEvle],
+  "/confidentialite": [PHOTO.realisationEvle],
+  "/mentions-legales": [PHOTO.realisationEvle],
+  "/message-envoye": [PHOTO.realisationEvle],
+  "/404": [PHOTO.realisationEvle],
+  "/demos/page-de-commande": [PHOTO.realisationEvle],
 };
 
 export function photosForPath(path: string): PagePhoto[] {

@@ -501,3 +501,54 @@ article.carte {
     transition: none;
   }
 }
+
+.hero-photo,
+.carte,
+.fiche,
+.formation-carte,
+.galerie {
+  perspective: 920px;
+}
+.hero-photo img,
+.carte img,
+.fiche img,
+.formation-carte img,
+.galerie img,
+.carte-photo img {
+  transform: rotateX(2deg) rotateY(-2.4deg);
+  transform-origin: center center;
+  box-shadow: 8px 12px 22px rgba(26, 26, 26, 0.14);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .hero-photo:hover img,
+  .carte:hover img,
+  .fiche:hover img,
+  .formation-carte:hover img,
+  .galerie img:hover,
+  .carte-photo:hover img {
+    transform: rotateX(0) rotateY(0) translateZ(8px);
+  }
+}
+.hero-photo:active img,
+.carte:active img,
+.fiche:active img,
+.formation-carte:active img {
+  transform: rotateX(1deg) rotateY(-1.2deg) translateZ(6px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo img,
+  .carte img,
+  .fiche img,
+  .formation-carte img,
+  .galerie img,
+  .carte-photo img,
+  .hero-photo:hover img,
+  .carte:hover img,
+  .fiche:hover img,
+  .formation-carte:hover img,
+  .galerie img:hover {
+    transform: none;
+    transition: none;
+  }
+}

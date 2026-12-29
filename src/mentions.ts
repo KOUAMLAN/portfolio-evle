@@ -13,7 +13,7 @@ export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Contact",
-    text: "E-mail : williams@evle-dev.fr. Téléphone : 07 46 19 64 09. Site : https://evle-dev.fr/.",
+    text: "E-mail : williams@evle-dev.fr. Téléphone : 07 46 19 64 09. Site : https://evle-dev.fr/. Horaires : ouvert 24h/24, tous les jours.",
   },
   {
     heading: "Directeur de la publication",
@@ -21,7 +21,7 @@ export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Hébergement",
-    text: "Le site est hébergé par IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Téléphone : 0970 808 911. Site de l’hébergeur : https://www.ionos.fr/.",
+    text: "Le site evle-dev.fr est servi par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Site : https://github.com/. Le nom de domaine, le DNS et la messagerie sont chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Téléphone IONOS : 0970 808 911. Site : https://www.ionos.fr/.",
   },
   {
     heading: "Propriété",

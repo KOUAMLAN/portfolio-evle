@@ -21,6 +21,9 @@ const About: React.FC = () => {
           <p className="text-gray-700 leading-relaxed mb-2">
             Basé à La Charité-sur-Loire. Travail possible à distance, en France.
           </p>
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Horaires : {PERSONAL_INFO.hours}
+          </p>
           <p className="text-gray-700 leading-relaxed">
             Téléphone{" "}
             <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">

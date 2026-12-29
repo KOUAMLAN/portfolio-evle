@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { QUOTE_EXAMPLES } from "../constants";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const TarifsPage: React.FC = () => {
   useEffect(() => {
@@ -20,6 +21,7 @@ const TarifsPage: React.FC = () => {
             <p className="text-base text-gray-600 leading-7 mb-4">
               Prix TTC. L’hébergement et le nom de domaine ne sont pas inclus, sauf s’ils figurent au devis. Aucun tarif d’hébergement ni coût annuel n’est publié ici. Le délai est fixé dans le devis.
             </p>
+            <PagePhoto path="/tarifs" />
 
             <div className="space-y-3">
               {QUOTE_EXAMPLES.map((example) => (

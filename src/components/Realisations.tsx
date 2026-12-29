@@ -78,7 +78,7 @@ const CardGrid: React.FC<{ items: Card[]; proof?: boolean }> = ({ items, proof =
         <ResponsivePhoto
           name={item.image}
           alt={item.imageAlt}
-          className="site-card-photo"
+          className="site-card-photo photo-3d"
           sizes={
             proof
               ? "(min-width: 768px) 28rem, calc(100vw - 2rem)"

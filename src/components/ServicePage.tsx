@@ -4,6 +4,7 @@ import { QuestionText } from "../keepQuestionMark";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const SHORT_OFFER_PATHS = new Set([
   "/creation",
@@ -45,6 +46,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <QuestionText text={page.intro} />
               </p>
             ) : null}
+            <PagePhoto path={page.path} />
             {page.offerPrice ? (
               <section className={`site-card ${shortOffer ? "mb-4" : "mb-5"}`}>
                 <h2 className="text-xl font-heading font-bold text-secondary mb-2">

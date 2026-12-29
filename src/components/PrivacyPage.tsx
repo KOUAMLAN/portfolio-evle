@@ -5,6 +5,7 @@ import {
   PRIVACY_SECTIONS,
 } from "../privacy";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const PrivacyPage: React.FC = () => {
   useEffect(() => {
@@ -23,6 +24,7 @@ const PrivacyPage: React.FC = () => {
               {PRIVACY_HEADING}
             </h1>
             <p className="text-base text-gray-600 leading-7 mb-4">{PRIVACY_INTRO}</p>
+            <PagePhoto path="/confidentialite" />
 
             <div className="space-y-3">
               {PRIVACY_SECTIONS.map((section) => (

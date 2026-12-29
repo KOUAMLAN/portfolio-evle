@@ -247,6 +247,28 @@ article.pa-card:active {
   z-index: 1;
 }
 
+.pa-banniere {
+  perspective: 920px;
+}
+.pa-banniere__slide img {
+  transform: rotateX(2deg) rotateY(-2.4deg);
+  transition: transform 0.35s ease;
+}
+.pa-galerie__item {
+  perspective: 920px;
+}
+.pa-galerie__item img {
+  transform: rotateX(1.6deg) rotateY(-2deg);
+  transition: transform 0.35s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pa-banniere__slide img,
+  .pa-galerie__item img {
+    transform: none;
+    transition: none;
+  }
+}
+
 .pa-banniere__slide img {
   display: block;
   width: 100%;

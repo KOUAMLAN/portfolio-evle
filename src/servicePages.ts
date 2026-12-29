@@ -316,6 +316,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       "E-mail williams@evle-dev.fr",
       "Site evle-dev.fr",
       "Basé à La Charité-sur-Loire. Travail possible à distance, en France.",
+      "Horaires : ouvert 24h/24, tous les jours.",
     ],
     sections: [
       {
@@ -343,7 +344,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Que propose EVLE-Création ?",
-        text: "Création de site, boutique, reprise, maintenance, diagnostic ciblé et référencement. Chaque prestation a sa page.",
+        text: "Sites vitrines, boutiques, reprise, maintenance, référencement, diagnostic et formation. Chaque prestation a sa page.",
       },
       {
         heading: "À qui s’adresse ce travail ?",
@@ -359,7 +360,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Comment vous contacter ?",
-        text: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, ou formulaire de devis.",
+        text: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, ou formulaire de devis.",
       },
       {
         heading: "Où lire les avis clients ?",

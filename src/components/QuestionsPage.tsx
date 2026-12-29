@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { QuestionText } from "../keepQuestionMark";
 import Contact from "./Contact";
 import Footer from "./Footer";
+import PagePhoto from "./PagePhoto";
 
 const QUESTIONS = [
   {
@@ -11,7 +12,7 @@ const QUESTIONS = [
   },
   {
     question: "Que propose EVLE-Création ?",
-    reponse: "Création de site, boutique, reprise, maintenance, diagnostic ciblé et référencement.",
+    reponse: "Sites vitrines, boutiques, reprise, maintenance, référencement, diagnostic et formation.",
   },
   {
     question: "À qui s’adresse ce travail ?",
@@ -29,7 +30,7 @@ const QUESTIONS = [
   },
   {
     question: "Comment vous contacter ?",
-    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis.",
+    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis.",
   },
   {
     question: "Où lire les avis clients ?",
@@ -72,6 +73,7 @@ const QuestionsPage: React.FC = () => {
             <p className="text-base text-gray-600 leading-7 mb-4">
               Avant d’appeler ou de demander un devis.
             </p>
+            <PagePhoto path="/questions" />
 
             <div className="space-y-3">
               {QUESTIONS.map((item) => (

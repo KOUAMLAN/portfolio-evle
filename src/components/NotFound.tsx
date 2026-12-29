@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import Footer from "./Footer";
 import PageLinks from "./PageLinks";
+import PagePhoto from "./PagePhoto";
 
 const NotFound: React.FC = () => {
   useEffect(() => {
@@ -22,6 +23,7 @@ const NotFound: React.FC = () => {
               L’adresse demandée est introuvable. Vous pouvez revenir à l’accueil, ouvrir une page de
               prestation, ou appeler.
             </p>
+            <PagePhoto path="/404" />
             <p className="mb-4">
               <a href="/" className="text-primary font-semibold underline">
                 Retour à l’accueil

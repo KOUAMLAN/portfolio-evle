@@ -10,6 +10,7 @@ const HomePhoto: React.FC = () => {
         <p className="text-gray-600 leading-relaxed mb-4">
           Vos clients doivent pouvoir vous joindre tout de suite, depuis le téléphone comme depuis l’ordinateur.
         </p>
+        <span className="photo-3d">
         <img
           src="/image/hero-lcp-800.webp"
           srcSet="/image/hero-lcp-480.webp 480w, /image/hero-lcp-800.webp 800w, /image/hero-lcp-1024.webp 1024w"
@@ -21,6 +22,7 @@ const HomePhoto: React.FC = () => {
           decoding="async"
           className="w-full max-w-[40rem] mx-auto h-auto rounded-3xl border-4 border-white shadow-2xl object-cover object-center bg-[#f7f7f8]"
         />
+        </span>
       </div>
     </section>
   );
