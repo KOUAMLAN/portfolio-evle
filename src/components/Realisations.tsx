@@ -20,7 +20,7 @@ const REALISATIONS = [
     texte:
       "Besoin : présenter les offres et recevoir des appels et des devis. Résultat : pages, tarifs, téléphone et formulaire, vérifiables sur ce site.",
     image: "realisation-evle",
-    imageAlt: "Capture de l’accueil du site EVLE-Création",
+    imageAlt: "Deux personnes travaillant autour d’ordinateurs et d’un carnet",
     href: "/tarifs/",
     lien: "Voir les tarifs de ce site",
   },

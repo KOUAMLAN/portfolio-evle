@@ -62,7 +62,7 @@ const PHOTO = {
   },
   realisationEvle: {
     src: "/image/realisation-evle.webp",
-    alt: "Capture de l’accueil du site EVLE-Création",
+    alt: "Deux personnes travaillant autour d’ordinateurs et d’un carnet",
   },
 } as const;
 
