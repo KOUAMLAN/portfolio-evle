@@ -22,8 +22,8 @@ export const PERSONAL_INFO = {
   phoneHref: "tel:+33746196409",
   hours: "Ouvert 24h/24, tous les jours.",
   googleMaps: "https://maps.google.com/maps?cid=7825251210524493275",
-  googleReviews: "https://maps.google.com/maps?cid=15805622555747003542",
-  googleReviewWrite: "https://maps.google.com/maps?cid=15805622555747003542",
+  googleReviews: "https://maps.google.com/maps?cid=15145187194798551573",
+  googleReviewWrite: "https://maps.google.com/maps?cid=15145187194798551573",
   socials: [
     {
       name: "GitHub",

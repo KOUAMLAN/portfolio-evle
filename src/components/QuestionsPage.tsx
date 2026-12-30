@@ -35,7 +35,7 @@ const QUESTIONS = [
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Source : fiche Google « EVLE création », liée au site evle-dev.fr. Les avis se lisent sur cette fiche Google.",
+      "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis se lisent sur cette fiche Google.",
   },
   {
     question: "Quel est le délai ?",
