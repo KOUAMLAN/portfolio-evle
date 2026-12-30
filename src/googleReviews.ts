@@ -1,11 +1,9 @@
 export const GOOGLE_REVIEWS_LISTING = {
-  name: "Evle-Créations",
-  category: "Concepteur de sites Web",
-  mapsUrl: "https://maps.google.com/maps?cid=15145187194798551573",
-  consultedOn: "29 décembre 2026",
+  name: "EVLE création",
+  category: "Assistance et services informatiques",
+  mapsUrl: "https://maps.google.com/maps?cid=15805622555747003542",
+  consultedOn: "30 décembre 2026",
   website: "evle-dev.fr",
-  ratingLabel: "5,0",
-  reviewCount: "3 avis",
 };
 
 export type GoogleReview = {

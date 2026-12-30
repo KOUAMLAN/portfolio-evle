@@ -10,9 +10,8 @@ const AvisClients: React.FC = () => {
           Avis clients
         </h2>
         <p className="text-gray-700 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-          Source : fiche Google « {GOOGLE_REVIEWS_LISTING.name} », liée au site {GOOGLE_REVIEWS_LISTING.website}.
-          Note {GOOGLE_REVIEWS_LISTING.ratingLabel}, {GOOGLE_REVIEWS_LISTING.reviewCount}, consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}.
-          Les avis se lisent sur Google. Un clic ouvre la fiche où ces avis sont visibles.
+          Source : fiche Google « {GOOGLE_REVIEWS_LISTING.name} », liée au site {GOOGLE_REVIEWS_LISTING.website}, consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}.
+          Les avis se lisent sur Google. Un clic ouvre la fiche.
         </p>
         <div className="avis-actions justify-center">
           <a

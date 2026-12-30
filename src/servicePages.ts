@@ -308,7 +308,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/avis",
     title: "Avis clients et coordonnées | EVLE-Création",
     description:
-      "Avis Google d’EVLE-Création : fiche Evle-Créations, liée au site evle-dev.fr.",
+      "Avis Google d’EVLE-Création : fiche EVLE création, liée au site evle-dev.fr.",
     heading: "Avis clients et coordonnées",
     intro: "Coordonnées EVLE-Création et source des avis Google.",
     points: [
@@ -321,11 +321,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Note 5,0, 3 avis, consultée le 29 décembre 2026. Les avis se lisent sur Google.",
+        text: "Source : fiche Google « EVLE création », liée au site evle-dev.fr, consultée le 30 décembre 2026. Les avis se lisent sur Google.",
       },
       {
         heading: "Laisser un avis",
-        text: "Pour lire ou laisser un avis, ouvrez la fiche Google Evle-Créations.",
+        text: "Pour lire ou laisser un avis, ouvrez la fiche Google EVLE création.",
       },
     ],
   },
@@ -364,7 +364,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis se lisent sur cette fiche.",
+        text: "Source : fiche Google « EVLE création », liée au site evle-dev.fr. Les avis se lisent sur cette fiche.",
       },
     ],
   },
