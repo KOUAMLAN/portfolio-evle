@@ -12,8 +12,8 @@ const slides = [
         tagLine: "Grand choix de couleurs <span>de CMJN aux pantones</span>"
     },
     {
-        image: "./assets/images/slideshow/slide4.png",
-        tagLine: "Autocollants <span>avec découpe laser sur mesure</span>"
+        image: "./assets/images/yellow-book.jpg",
+        tagLine: "Brochures <span>pour présenter votre activité</span>"
     }
 ];
 
