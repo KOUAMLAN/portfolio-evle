@@ -9,7 +9,7 @@ export const PRIVACY_INTRO =
 export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   {
     heading: "Responsable du traitement",
-    text: "Le responsable est Kouamlan Evle, pour l’activité EVLE-Création, basée à La Charité-sur-Loire. Contact : williams@evle-dev.fr, téléphone 07 46 19 64 09, site https://evle-dev.fr/.",
+    text: "Le responsable est Kouamlan Williams Evle, entrepreneur individuel, SIRET 103 097 309 00019, pour l’activité EVLE-Création. L’adresse de l’entreprise figure sur la page Mentions légales : https://evle-dev.fr/mentions-legales/. Contact : williams@evle-dev.fr, téléphone 07 46 19 64 09, site https://evle-dev.fr/.",
   },
   {
     heading: "Données collectées",

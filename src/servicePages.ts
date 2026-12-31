@@ -382,7 +382,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/mentions-legales",
     title: "Mentions légales | EVLE-Création",
     description:
-      "Mentions légales d’EVLE-Création : éditeur, contact, directeur de la publication, hébergeur et données personnelles.",
+      "Mentions légales d’EVLE-Création : éditeur, SIRET, adresse de l’entreprise, contact, directeur de la publication, hébergeur et données personnelles.",
     heading: "Mentions légales",
     intro:
       "Cette page indique qui édite le site evle-dev.fr, comment le joindre, et qui l’héberge.",

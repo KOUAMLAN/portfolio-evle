@@ -1,7 +1,7 @@
 export const MENTIONS_PATH = "/mentions-legales";
 export const MENTIONS_TITLE = "Mentions légales | EVLE-Création";
 export const MENTIONS_DESCRIPTION =
-  "Mentions légales d’EVLE-Création : éditeur, contact, directeur de la publication, hébergeur et données personnelles.";
+  "Mentions légales d’EVLE-Création : éditeur, SIRET, adresse de l’entreprise, contact, directeur de la publication, hébergeur et données personnelles.";
 export const MENTIONS_HEADING = "Mentions légales";
 export const MENTIONS_INTRO =
   "Cette page indique qui édite le site evle-dev.fr, comment le joindre, et qui l’héberge.";
@@ -9,7 +9,7 @@ export const MENTIONS_INTRO =
 export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   {
     heading: "Éditeur du site",
-    text: "Le site evle-dev.fr est édité par Kouamlan Evle, pour l’activité EVLE-Création, basée à La Charité-sur-Loire. Aucun numéro SIRET n’est publié sur ce site. Aucune adresse de rue n’est publiée sur ce site.",
+    text: "Le site evle-dev.fr est édité par Kouamlan Williams Evle, entrepreneur individuel, nom commercial Evle Créations Numériques. L’activité est présentée sous le nom EVLE-Création. SIREN 103 097 309. SIRET 103 097 309 00019. Code APE 6201Z, programmation informatique. Activité libérale non réglementée : développement de sites internet et d’applications web. Adresse de l’entreprise : 10 rue de Verdun, 58400 La Charité-sur-Loire, France.",
   },
   {
     heading: "Contact",
@@ -17,7 +17,7 @@ export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Directeur de la publication",
-    text: "Kouamlan Evle.",
+    text: "Kouamlan Williams Evle.",
   },
   {
     heading: "Hébergement",
