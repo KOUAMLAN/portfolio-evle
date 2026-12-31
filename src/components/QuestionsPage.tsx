@@ -22,21 +22,20 @@ const QUESTIONS = [
   {
     question: "Combien coûte un site ?",
     reponse:
-      "Prix TTC. Vitrine, y compris site formateur : à partir de 500 € TTC. Boutique : à partir de 1 200 € TTC. Plateforme de formation : à partir de 1 290 € TTC. Reprise : 250 € TTC. Diagnostic : 150 € TTC. Maintenance : à partir de 49 € TTC / mois.",
+      "Vitrine dès 500 € TTC. Boutique dès 1 200 € TTC. Reprise 250 € TTC. Détail sur la page Tarifs.",
   },
   {
     question: "Quelle est la différence entre un site livré et une démonstration ?",
     reponse:
-      "Un site livré est une réalisation pour une entreprise. Une démonstration montre un parcours possible. Le site EVLE-Création est le site public de cette activité.",
+      "Un site livré est une réalisation. Une démonstration montre un parcours possible.",
   },
   {
     question: "Comment vous contacter ?",
-    reponse: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis.",
+    reponse: "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, ou formulaire de devis.",
   },
   {
     question: "Où lire les avis clients ?",
-    reponse:
-      "Les 3 avis Google, note 5,0, se lisent sur la page Avis clients et sur la fiche Google Evle-Créations.",
+    reponse: "",
   },
   {
     question: "Quel est le délai ?",
@@ -45,7 +44,7 @@ const QUESTIONS = [
   {
     question: "L’hébergement est-il inclus ?",
     reponse:
-      "L’hébergement et le nom de domaine ne sont pas inclus dans les prix affichés, sauf s’ils figurent au devis. Aucun tarif d’hébergement n’est publié sur ce site.",
+      "Non, sauf s’il figure au devis.",
   },
   {
     question: "Le site fonctionne-t-il sur téléphone ?",
@@ -53,7 +52,7 @@ const QUESTIONS = [
   },
   {
     question: "Travaillez-vous seulement à La Charité-sur-Loire ?",
-    reponse: "Basé à La Charité-sur-Loire. J’interviens aussi à Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et dans le reste de la Nièvre. Le travail peut aussi se faire à distance.",
+    reponse: "Basé à La Charité-sur-Loire. Nièvre et travail à distance.",
   },
 ];
 

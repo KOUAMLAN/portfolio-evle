@@ -25,17 +25,17 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Création d’un site vitrine pour une TPE ou une PME : pages de l’activité, téléphone et formulaire. À partir de 500 € TTC.",
     heading: "Création de site internet",
-    intro: "Pour une petite entreprise : présenter l’activité, puis appeler ou demander un devis.",
+    intro: "Présenter l’activité, puis appeler ou demander un devis.",
     offerTitle: "Site vitrine",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
-    delivered: "Remis : le site en ligne, les pages convenues, le téléphone et le formulaire.",
+    delivered: "Pages, téléphone et formulaire.",
     extra: "Supplément : pages en plus, textes, photos, boutique, ou contenus non fournis. Hébergement et nom de domaine non inclus, sauf s’ils figurent au devis.",
     stepsHeading: "Étapes",
     steps: [
-      "Devis, puis réception des textes, photos et accès",
-      "Pages convenues, avec téléphone et formulaire",
-      "Mise en ligne après votre validation",
+      "Devis, puis textes, photos et accès",
+      "Pages, téléphone et formulaire",
+      "Mise en ligne après validation",
     ],
     points: [],
   },
@@ -45,15 +45,15 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Reprise de site à 250 € TTC pour une TPE : appels, mobile, formulaire, HTTPS, accès, pages altérées. WordPress, Wix ou Shopify, selon les accès.",
     heading: "Reprise de sites existants",
-    intro: "Pour une entreprise qui a déjà un site : corriger les appels, le mobile et le formulaire, sous réserve d’accès.",
+    intro: "Corriger les appels, le mobile et le formulaire.",
     offerTitle: "Reprise",
     offerPrice: "250 € TTC",
     delay: "Délai : dans le devis, après lecture du site et des accès.",
-    delivered: "Remis : le site corrigé sur le périmètre convenu.",
+    delivered: "Site corrigé sur le périmètre convenu.",
     extra: "Supplément : refonte complète, fonctions hors périmètre, ou accès impossibles.",
     points: [
-      "Téléphone, mobile, formulaire, HTTPS et pages altérées",
-      "WordPress, Wix, Shopify ou outil d’IA, si la plateforme le permet",
+      "Appels, mobile et formulaire",
+      "WordPress, Wix ou Shopify, selon les accès",
     ],
     closingSections: [
       {
@@ -68,11 +68,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Maintenance site internet entreprise : corrections, mises à jour et suivi pour TPE et PME. À partir de 49 € TTC par mois.",
     heading: "Maintenance site internet entreprise",
-    intro: "Pour une TPE ou une PME : suivi après la mise en ligne, pages, formulaire, mises à jour et petites modifications.",
+    intro: "Suivi du site après la mise en ligne.",
     offerTitle: "Maintenance",
     offerPrice: "À partir de 49 € TTC / mois",
     delay: "Délai : selon la formule du devis.",
-    delivered: "Remis : le suivi des pages, les corrections signalées et les petites mises à jour.",
+    delivered: "Pages, corrections et petites mises à jour.",
     extra: "Supplément : nouvelles pages hors formule, ou intervention hors suivi.",
     points: [
       "Suivi essentiel, régulier ou prioritaire, chiffré sur devis",
@@ -85,16 +85,16 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Diagnostic ciblé à 150 € TTC : voir pourquoi le site n’attire pas d’appels, avec la liste de ce qui est inclus et exclu.",
     heading: "Diagnostic ciblé",
-    intro: "Pour une TPE ou une PME : voir ce qui bloque les appels et les devis, puis lister les corrections.",
+    intro: "Voir ce qui bloque les appels, puis lister les corrections.",
     offerTitle: "Diagnostic ciblé",
     offerPrice: "150 € TTC",
     delay: "Délai : après l’adresse du site et les accès utiles.",
-    delivered: "Remis : la liste des corrections, puis un échange.",
+    delivered: "Liste des corrections, puis un échange.",
     extra: "Les corrections sont chiffrées ensuite, dans un devis séparé.",
     points: [
-      "Lecture du parcours appel, devis, réservation ou vente",
-      "Contrôle des accès, des formulaires et du HTTPS",
-      "Non inclus : corrections, refonte, promesse de sécurité absolue",
+      "Parcours appel et devis",
+      "Accès, formulaires et HTTPS",
+      "Corrections chiffrées ensuite",
     ],
   },
   {
@@ -103,13 +103,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Boutique en ligne pour une TPE à partir de 1 200 € TTC : catalogue, fiches, et parcours de commande ou de devis. Paiement en ligne seulement s’il figure au devis.",
     heading: "création de site e-commerce",
-    intro: "Pour un commerçant ou une petite entreprise : catalogue, puis commande ou devis.",
+    intro: "Catalogue, puis commande ou devis.",
     image: "/image/accueil-ecommerce.webp",
     imageAlt: "Étal de fruits et légumes dans un commerce",
     offerTitle: "Boutique",
     offerPrice: "À partir de 1 200 € TTC",
     delay: "Délai : dans le devis, après les fiches, les photos et les accès.",
-    delivered: "Remis : le catalogue en ligne, les fiches convenues, et la demande de commande ou de devis.",
+    delivered: "Catalogue, fiches, commande ou devis.",
     extra: "Paiement en ligne seulement s’il figure au devis. Supplément : fiches, photos ou stock.",
     points: [],
     closingSections: [
@@ -125,13 +125,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "site internet artisan : présenter le métier, la zone et le téléphone, pour être appelé depuis le mobile. Site vitrine à partir de 500 € TTC.",
     heading: "site internet artisan",
-    intro: "Pour un artisan : le visiteur voit le métier, la ville et la zone, puis appelle ou demande un devis.",
+    intro: "Métier, zone, puis appel ou devis.",
     image: "/image/carte-artisan-reel.webp",
     imageAlt: "Électricien en intervention sur un tableau électrique",
     offerTitle: "Site vitrine artisan",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
-    delivered: "Remis : les pages du métier, le téléphone cliquable et le formulaire.",
+    delivered: "Pages du métier, téléphone et formulaire.",
     extra: "Supplément : pages en plus, photos, ou contenus non fournis.",
     points: [
       "Métier, ville et zone d’intervention",
@@ -145,13 +145,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "refonte de site internet : reprendre un site existant pour remettre l’activité, le téléphone et le formulaire en évidence. Reprise à 250 € TTC si le périmètre le permet.",
     heading: "refonte de site internet",
-    intro: "Pour une entreprise dont le site n’est plus clair. Reprise à 250 € TTC si le périmètre le permet. Refonte plus large : sur devis.",
+    intro: "Reprise à 250 € TTC si le périmètre le permet. Sinon, refonte sur devis.",
     image: "/image/reprise-avant-apres.webp",
     imageAlt: "Écran de téléphone avant et après la reprise d’un site",
     offerTitle: "Reprise ou refonte",
     offerPrice: "Reprise 250 € TTC · refonte sur devis",
     delay: "Délai : dans le devis, après lecture du site et des accès.",
-    delivered: "Remis : le site repris ou refondu selon le devis.",
+    delivered: "Site repris ou refondu selon le devis.",
     extra: "Supplément : nouvelles pages, boutique, ou contenus à créer.",
     points: [
       "Téléphone et formulaire remis en évidence",
@@ -164,12 +164,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Plateforme de formation en ligne pour formateurs et organismes : programmes, dates, public et inscription. À partir de 1 290 € TTC. Distincte du site formateur à partir de 500 € TTC.",
     heading: "Plateforme de formation en ligne",
-    intro:
-      "Pour un formateur ou un organisme : programmes, public, dates, puis inscription ou devis. Distincte du site formateur de présentation.",
+    intro: "Programmes, dates, puis inscription ou devis.",
     offerTitle: "Plateforme de formation",
     offerPrice: "À partir de 1 290 € TTC",
     delay: "Délai : dans le devis, après les programmes et les dates.",
-    delivered: "Remis : les pages de formation, le public, les dates et l’inscription ou le devis.",
+    delivered: "Programmes, dates et inscription.",
     extra: "Espace apprenant, paiement ou replay : seulement s’ils figurent au devis.",
     points: [
       "Une page par formation : programme, public et modalité",
@@ -184,26 +183,26 @@ export const SERVICE_PAGES: ServicePage[] = [
       "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58) : Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58)",
     intro:
-      "EVLE-Création est basé à La Charité-sur-Loire. Je crée des sites internet pour les entreprises de La Charité-sur-Loire, Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et des communes de la Nièvre. Le travail peut aussi se faire à distance, en France.",
+      "Basé à La Charité-sur-Loire. Sites pour Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et la Nièvre.",
     offerTitle: "Site vitrine",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
-    delivered: "Remis : le site en ligne, les pages convenues, le téléphone et le formulaire.",
+    delivered: "Pages, téléphone et formulaire.",
     extra: "Supplément : pages en plus, textes, photos, boutique, ou contenus non fournis. Hébergement et nom de domaine non inclus, sauf s’ils figurent au devis.",
     stepsHeading: "Étapes",
     steps: [
-      "Appel ou devis, puis réception des textes, photos et accès",
-      "Pages convenues, avec téléphone et formulaire",
-      "Mise en ligne après votre validation",
+      "Appel ou devis, puis textes, photos et accès",
+      "Pages, téléphone et formulaire",
+      "Mise en ligne après validation",
     ],
     sections: [
       {
         heading: "Villes et secteur",
-        text: "Je crée des sites pour les artisans, commerçants, TPE et formateurs de La Charité-sur-Loire, de Nevers, de Cosne-Cours-sur-Loire, de Pouilly-sur-Loire et du reste de la Nièvre (58). L’entreprise est basée à La Charité-sur-Loire.",
+        text: "La Charité-sur-Loire, Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et la Nièvre (58).",
       },
       {
         heading: "Ce que le site doit permettre",
-        text: "Un visiteur doit comprendre l’activité, voir le téléphone, et pouvoir appeler ou demander un devis, sur ordinateur comme sur téléphone. Site vitrine à partir de 500 € TTC. Boutique en ligne à partir de 1 200 € TTC. Reprise de site : 250 € TTC.",
+        text: "Comprendre l’activité, puis appeler ou demander un devis. Vitrine dès 500 € TTC.",
       },
     ],
     points: [
@@ -219,17 +218,16 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Référencement pour TPE : pages claires, titres compréhensibles et parcours jusqu’à l’appel ou au devis. Tarif et délai indiqués dans le devis. Pas de publicité payante ni de position Google garantie.",
     heading: "Référencement",
-    intro: "Pour une TPE : pages claires jusqu’à l’appel, le devis ou la vente. Tarif et délai : dans le devis.",
+    intro: "Pages claires jusqu’à l’appel ou au devis. Tarif dans le devis.",
     offerTitle: "Référencement",
     offerPrice: "Sur devis",
     delay: "Délai : dans le devis, après lecture du site.",
-    delivered: "Remis : les pages convenues, avec un titre clair et un parcours jusqu’à l’appel ou au devis.",
+    delivered: "Pages claires jusqu’à l’appel ou au devis.",
     extra: "Supplément : pages en plus, textes, ou suivi, seulement s’ils figurent au devis.",
     points: [
-      "Un sujet par page, titre compréhensible",
+      "Un sujet par page",
       "Site lisible sur téléphone",
-      "Référencement local si l’activité dépend d’une ville ou d’une zone",
-      "Non inclus : publicité payante, position Google garantie, boutique, maintenance",
+      "Référencement local si besoin",
     ],
   },
   {
@@ -238,13 +236,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "EVLE-Création, webdesigner à La Charité-sur-Loire : création de site internet et développement de site internet pour commerçants.",
     heading: "Webdesigner pour commerçants",
-    intro: "Pour un commerçant : présenter le commerce, puis appeler ou demander un devis. Depuis La Charité-sur-Loire.",
+    intro: "Présenter le commerce, puis appeler ou demander un devis.",
     image: "/image/accueil-site-web.webp",
     imageAlt: "Mains utilisant un ordinateur portable",
     offerTitle: "Site vitrine",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
-    delivered: "Remis : le site en ligne, le téléphone et le formulaire.",
+    delivered: "Site, téléphone et formulaire.",
     extra: "Supplément : pages en plus, photos, ou contenus non fournis.",
     points: [],
   },
@@ -254,11 +252,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Site pour artisan : métier, ville, zone d’intervention, téléphone visible pendant le chantier, et demande de devis. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet pour artisans",
-    intro: "Pour un artisan : le visiteur lit le métier et la zone, puis appelle, y compris pendant un chantier.",
+    intro: "Métier, zone, puis appel, même pendant un chantier.",
     offerTitle: "Site vitrine artisan",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
-    delivered: "Remis : les pages du métier et de la zone, le téléphone et le formulaire.",
+    delivered: "Pages du métier, téléphone et formulaire.",
     extra: "Supplément : pages en plus, photos de chantier, ou contenus non fournis.",
     points: [
       "Métier, ville et zone d’intervention",
@@ -272,11 +270,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Création de site internet pour commerçants : site vitrine adapté au mobile. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet pour commerçants",
-    intro: "Pour un commerçant : présenter le commerce, les horaires, puis appeler ou demander un devis.",
+    intro: "Commerce, horaires, puis appel ou devis.",
     offerTitle: "Site vitrine commerçant",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
-    delivered: "Remis : les pages du commerce, le téléphone cliquable et le formulaire.",
+    delivered: "Pages du commerce, téléphone et formulaire.",
     extra: "Supplément : catalogue, pages en plus, photos, ou contenus non fournis.",
     image: "/image/accueil-site-vitrine.webp",
     imageAlt: "Intérieur d’un commerce avec des vêtements en rayon",
@@ -292,8 +290,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Démonstration d’une page de commande de plats dans la Nièvre. Cette page n’est pas l’offre de création de site internet pour commerçants.",
     heading: "Démonstration d’une page de commande",
-    intro:
-      "Parcours de commande de plats dans la Nièvre. Ce n’est pas l’offre commerçants. Aucun nom de restaurant, aucune adresse de rue, aucun plat nommé et aucun prix.",
+    intro: "Démonstration de commande. Ce n’est pas l’offre commerçants.",
     points: [
       "Démonstration, distincte de l’offre commerçants",
       "Retrait ou livraison dans la Nièvre",
@@ -305,12 +302,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Site formateur de présentation à partir de 500 € TTC. Plateforme de formation en ligne à partir de 1 290 € TTC. Espace apprenant, paiement et replay seulement s’ils figurent au devis.",
     heading: "Création de site internet pour formateurs",
-    intro:
-      "Pour un formateur : site de présentation à partir de 500 € TTC. Plateforme avec programmes, dates et inscription : à partir de 1 290 € TTC.",
+    intro: "Site de présentation dès 500 € TTC. Plateforme dès 1 290 € TTC.",
     offerTitle: "Site formateur",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les programmes et les dates.",
-    delivered: "Remis : les pages de formation, le public, les dates et le contact.",
+    delivered: "Formations, dates et contact.",
     extra: "Plateforme de formation : autre prestation, à partir de 1 290 € TTC. Espace apprenant, paiement ou replay : seulement s’ils figurent au devis.",
     points: [
       "Formations, public et dates lisibles",
@@ -319,7 +315,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Site formateur ou plateforme de formation",
-        text: "Le site formateur présente l’activité et le contact. La plateforme ajoute programmes, dates et inscription.",
+        text: "Le site présente l’activité. La plateforme ajoute programmes, dates et inscription.",
       },
     ],
   },
@@ -329,8 +325,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Tarifs EVLE-Création TTC : site vitrine à partir de 500 € TTC, boutique à partir de 1 200 € TTC, reprise 250 € TTC, diagnostic 150 € TTC.",
     heading: "Tarifs",
-    intro:
-      "Prix TTC, points de départ. Délai, remise et suppléments : dans le devis.",
+    intro: "Prix TTC. Délai et suppléments dans le devis.",
     points: [
       "Site vitrine, y compris site formateur : à partir de 500 € TTC",
       "Boutique : à partir de 1 200 € TTC",
@@ -346,7 +341,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     description:
       "Avis Google d’EVLE-Création : note 5,0 sur 5, 3 avis sur la fiche Evle-Créations, liée au site evle-dev.fr.",
     heading: "Avis clients et coordonnées",
-    intro: "Coordonnées EVLE-Création et source des avis Google.",
+    intro: "Coordonnées et avis Google.",
     points: [
       "Téléphone 07 46 19 64 09",
       "E-mail williams@evle-dev.fr",
@@ -357,11 +352,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr, consultée le 31 décembre 2026. Note 5,0 sur 5, 3 avis.\n\nDylan, 5 étoiles : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu, 5 étoiles : Création des meubles maison\n\nLuc Antoine, 5 étoiles : Top\n\nLes avis se lisent aussi sur cette fiche : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>. Le contact et le téléphone 07 46 19 64 09 sont sur la <a href=\"https://maps.google.com/maps?cid=7825251210524493275\">fiche Google de contact</a>.",
+        text: "Note 5,0 sur 5, 3 avis Google.\n\nDylan : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu : Création des meubles maison\n\nLuc Antoine : Top",
       },
       {
         heading: "Lire ou laisser un avis",
-        text: "Ouvrez la fiche Google Evle-Créations, où les avis sont visibles : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
+        text: "<a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
       },
     ],
   },
@@ -388,23 +383,23 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Combien coûte un site ?",
-        text: "Prix TTC. Vitrine, y compris site formateur : à partir de 500 € TTC. Boutique : à partir de 1 200 € TTC. Plateforme de formation : à partir de 1 290 € TTC. Reprise : 250 € TTC. Diagnostic : 150 € TTC. Maintenance : à partir de 49 € TTC / mois. L’hébergement et le nom de domaine ne sont pas inclus, sauf s’ils figurent au devis. Aucun tarif d’hébergement n’est publié.",
+        text: "Vitrine dès 500 € TTC. Boutique dès 1 200 € TTC. Reprise 250 € TTC. Détail sur la page Tarifs.",
       },
       {
         heading: "Quelle est la différence entre un site livré et une démonstration ?",
-        text: "Un site livré est une réalisation pour une entreprise. Une démonstration montre un parcours possible. Le site EVLE-Création est le site public de cette activité.",
+        text: "Un site livré est une réalisation. Une démonstration montre un parcours possible.",
       },
       {
         heading: "Comment vous contacter ?",
-        text: "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, ou formulaire de devis.",
+        text: "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, ou formulaire de devis.",
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Les 3 avis Google, note 5,0, se lisent sur la page <a href=\"/avis/\">Avis clients</a> et sur la fiche Google : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
+        text: "Sur la page <a href=\"/avis/\">Avis clients</a>.",
       },
       {
         heading: "Travaillez-vous seulement à La Charité-sur-Loire ?",
-        text: "Basé à La Charité-sur-Loire. J’interviens aussi à Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et dans le reste de la Nièvre. Le travail peut aussi se faire à distance. Page locale : <a href=\"/creation-de-site-internet-la-charite-sur-loire/\">Création de site internet à La Charité-sur-Loire et dans la Nièvre</a>.",
+        text: "Basé à La Charité-sur-Loire. Nièvre et travail à distance. <a href=\"/creation-de-site-internet-la-charite-sur-loire/\">Page locale</a>.",
       },
     ],
   },

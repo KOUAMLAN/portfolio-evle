@@ -54,9 +54,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                   {page.offerTitle || "Cette offre"}
                 </h2>
                 <p className="text-primary font-bold text-lg mb-3">{page.offerPrice}</p>
-                {page.delay ? <p className="text-gray-700 leading-relaxed mb-2">{page.delay}</p> : null}
-                {page.delivered ? <p className="text-gray-700 leading-relaxed mb-2">{page.delivered}</p> : null}
-                {page.extra ? <p className="text-gray-700 leading-relaxed">{page.extra}</p> : null}
+                {page.delivered ? <p className="text-gray-700 leading-relaxed">{page.delivered}</p> : null}
                 <p className="mt-4">
                   <a href="/tarifs/" className="text-primary font-semibold underline">
                     Voir le détail des tarifs

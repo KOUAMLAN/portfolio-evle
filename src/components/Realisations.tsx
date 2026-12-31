@@ -6,8 +6,7 @@ const REALISATIONS = [
     id: "nettoyage",
     label: "Site livré",
     titre: "Entreprise de nettoyage",
-    texte:
-      "Besoin : l’entreprise n’avait pas encore de site. Résultat livré : activité, services, zone, téléphone cliquable et formulaire de devis, sur ordinateur, tablette et mobile.",
+    texte: "Site livré : activité, téléphone et formulaire de devis.",
     image: "carte-nettoyage-reel",
     imageAlt: "Agente de nettoyage essuyant une fenêtre",
     href: "#devis",
@@ -17,8 +16,7 @@ const REALISATIONS = [
     id: "evle",
     label: "Site public",
     titre: "Site EVLE-Création",
-    texte:
-      "Besoin : présenter les offres et recevoir des appels et des devis. Résultat : pages, tarifs, téléphone et formulaire, vérifiables sur ce site.",
+    texte: "Site public : offres, tarifs, téléphone et formulaire.",
     image: "realisation-evle",
     imageAlt: "Deux personnes travaillant autour d’ordinateurs et d’un carnet",
     href: "/tarifs/",
@@ -31,7 +29,7 @@ const EXEMPLES = [
     id: "artisan-rive",
     label: "Démonstration · Artisan",
     titre: "Artisan Rive",
-    texte: "Démonstration : besoin, travail, puis appel ou devis.",
+    texte: "Besoin, travail, puis appel.",
     image: "carte-artisan-reel",
     imageAlt: "Électricien en intervention sur un tableau électrique",
     href: "/demos/metiers/artisan/index.html",
@@ -41,7 +39,7 @@ const EXEMPLES = [
     id: "imprimerie-ligne",
     label: "Démonstration · Commerçant",
     titre: "Imprimerie Ligne",
-    texte: "Démonstration : configurer l’impression, puis appeler.",
+    texte: "Configurer, puis appeler.",
     image: "carte-commercant-reel",
     imageAlt: "Personne feuilletant un livret imprimé",
     href: "/demos/metiers/commercant/index.html",
@@ -51,7 +49,7 @@ const EXEMPLES = [
     id: "catalogue-habitat",
     label: "Démonstration · Catalogue",
     titre: "Catalogue Habitat",
-    texte: "Démonstration : filtrer les fiches, comparer, puis appeler.",
+    texte: "Filtrer, comparer, puis appeler.",
     image: "carte-catalogue-reel",
     imageAlt: "Chambre meublée présentée au catalogue",
     href: "/demos/metiers/catalogue/index.html",
@@ -61,7 +59,7 @@ const EXEMPLES = [
     id: "restaurant-exemple",
     label: "Démonstration · Restaurant",
     titre: "Le Bistrot Rive",
-    texte: "Démonstration : carte avec prix d’exemple, horaires, puis appel.",
+    texte: "Carte, horaires, puis appel.",
     image: "carte-restaurant-reel",
     imageAlt: "Table de restaurant avec des plats servis",
     href: "/demos/metiers/restaurant/index.html",
@@ -118,7 +116,7 @@ const Realisations: React.FC = () => {
           Réalisations
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Un site livré pour une entreprise de nettoyage, et ce site EVLE-Création.
+          Un site livré, et ce site.
         </p>
 
         <CardGrid items={REALISATIONS} proof />
@@ -130,7 +128,7 @@ const Realisations: React.FC = () => {
           Démonstrations
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Sélection de démonstrations de métier. Ce ne sont pas des sites clients livrés. La liste complète est sur la page Démonstrations.
+          Exemples de parcours. Ce ne sont pas des sites clients.
         </p>
 
         <CardGrid items={EXEMPLES} />

@@ -20,32 +20,17 @@ const About: React.FC = () => {
           />
           <div className="about-copy">
           <p className="text-gray-700 leading-relaxed mb-2">
-            Je suis {PERSONAL_INFO.name}. J’exerce sous le nom EVLE-Création.
+            Je suis {PERSONAL_INFO.name}, EVLE-Création. Sites clairs pour artisans, commerçants et petites entreprises.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
-            Je conçois, reprends et suis des sites pour les artisans, commerçants, TPE, PME et formateurs. Ma spécialité : un site clair, lisible sur téléphone, qui mène à l’appel ou au devis.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-2">
-            Je commence par votre activité, vos clients et le moyen de vous joindre. Ensuite viennent les pages, les tarifs utiles et le formulaire. Le délai et le contenu exact sont fixés dans le devis.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-2">
-            Basé à La Charité-sur-Loire. Travail possible à distance, en France.{" "}
+            Basé à La Charité-sur-Loire. Travail possible à distance.{" "}
             <a href="/creation-de-site-internet-la-charite-sur-loire/" className="text-primary font-semibold underline">
-              Création de site internet dans la Nièvre
+              Site dans la Nièvre
             </a>
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-2">
-            Horaires : {PERSONAL_INFO.hours}
           </p>
           <p className="text-gray-700 leading-relaxed">
-            e-mail{" "}
             <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
               {PERSONAL_INFO.email}
-            </a>
-            {" · "}
-            site{" "}
-            <a href="https://evle-dev.fr/" className="text-primary font-semibold">
-              evle-dev.fr
             </a>
           </p>
           </div>

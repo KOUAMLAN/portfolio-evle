@@ -13,7 +13,7 @@ export const PAGE_PRICES: PriceOffer[] = [
   {
     title: "Site vitrine",
     price: "À partir de 500 € TTC",
-    detail: "Présenter l’activité et faire appeler. Le site formateur de présentation suit ce prix.",
+    detail: "Présenter l’activité et faire appeler.",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
     delivered: "Remis : le site en ligne, les pages convenues, le téléphone et le formulaire.",
     extra: "Supplément : pages en plus, textes, boutique, ou contenus non fournis.",
@@ -69,7 +69,7 @@ export const PAGE_PRICES: PriceOffer[] = [
   {
     title: "Diagnostic ciblé",
     price: "150 € TTC",
-    detail: "Voir ce qui empêche le site de convertir, puis en parler.",
+    detail: "Voir ce qui bloque les appels.",
     delay: "Délai : après l’adresse du site et les accès utiles.",
     delivered: "Remis : la liste des corrections, puis un échange.",
     extra: "Les corrections sont chiffrées ensuite.",
@@ -109,7 +109,7 @@ export const QUOTE_EXAMPLES: PriceOffer[] = [
   {
     title: "Plateforme de formation en ligne",
     price: "À partir de 1 290 € TTC",
-    detail: "Distincte du site formateur à 500 € TTC. Programmes, dates, puis inscription.",
+    detail: "Programmes, dates, puis inscription.",
     delay: "Délai : dans le devis, après les programmes et les dates.",
     delivered: "Remis : pages de formation, public, dates, inscription ou devis.",
     extra: "Espace apprenant, paiement ou replay : seulement s’ils figurent au devis.",

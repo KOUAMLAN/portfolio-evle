@@ -23,17 +23,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Des sites pour artisans, commerçants, formateurs et petites entreprises : présentation, boutique en ligne, formation ou reprise. À partir de 500 € TTC.
-            </p>
-            <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              e-mail{" "}
-              <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
-                {PERSONAL_INFO.email}
-              </a>
-              {" · "}
-              <a href="https://evle-dev.fr/" className="text-primary font-semibold">
-                evle-dev.fr
-              </a>
+              Sites pour artisans, commerçants et petites entreprises. À partir de 500 € TTC.
             </p>
 
             <p className="text-sm sm:text-base text-gray-700">

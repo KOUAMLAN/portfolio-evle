@@ -61,7 +61,7 @@ const HomeServices: React.FC = () => {
           Ce que je propose
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-4">
-          Prix TTC. Hébergement et nom de domaine hors prix, sauf devis. Délai fixé dans le devis. Le détail est sur la page Tarifs.
+          Prix TTC. Détail sur la page Tarifs.
         </p>
         <div className="offer-grid">
           {OFFRES.map((offre) => (

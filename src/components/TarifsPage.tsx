@@ -19,7 +19,7 @@ const TarifsPage: React.FC = () => {
               Tarifs
             </h1>
             <p className="text-base text-gray-600 leading-7 mb-4">
-              Prix TTC. L’hébergement et le nom de domaine ne sont pas inclus, sauf s’ils figurent au devis. Aucun tarif d’hébergement ni coût annuel n’est publié ici. Le délai est fixé dans le devis.
+              Prix TTC. Hébergement et nom de domaine hors prix, sauf devis.
             </p>
             <PagePhoto path="/tarifs" />
 
@@ -29,7 +29,6 @@ const TarifsPage: React.FC = () => {
                   <h2 className="text-xl font-heading font-bold text-secondary mb-1">{example.title}</h2>
                   <p className="text-primary font-bold text-lg mb-2">{example.price}</p>
                   <p className="text-gray-700 leading-relaxed mb-2">{example.detail}</p>
-                  <p className="text-gray-700 leading-relaxed mb-2">{example.delay}</p>
                   <h3 className="font-heading font-bold text-secondary mb-1">Inclus</h3>
                   <ul className="space-y-0.5 mb-2">
                     {example.included.map((item) => (

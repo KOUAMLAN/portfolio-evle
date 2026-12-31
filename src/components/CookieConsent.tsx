@@ -81,11 +81,9 @@ const CookieConsent: React.FC = () => {
         Mesure d’audience
       </p>
       <p id="cookie-banner-text" className="cookie-banner-text">
-        Google Analytics, Tag Manager, la balise Google Ads et la balise
-        Microsoft Advertising ne se chargent qu’avec votre accord. Ils aident à
-        comprendre les visites et à mesurer les demandes envoyées depuis les
-        annonces. L’appel et le devis restent disponibles sans accepter.{" "}
-        <a href="/confidentialite/">Politique de confidentialité</a>
+        Les cookies de mesure se chargent seulement avec votre accord.
+        L’appel et le devis restent disponibles.{" "}
+        <a href="/confidentialite/">Confidentialité</a>
       </p>
       <div className="cookie-banner-actions">
         <button type="button" className="cookie-banner-accept" onClick={accept}>

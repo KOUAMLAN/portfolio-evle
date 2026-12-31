@@ -8,7 +8,7 @@ const HomePhoto: React.FC = () => {
           Un artisan, un appel, un site qui répond
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Vos clients doivent pouvoir vous joindre tout de suite, depuis le téléphone comme depuis l’ordinateur.
+          Le téléphone doit rester visible, sur mobile comme sur ordinateur.
         </p>
         <span className="photo-3d">
         <img
