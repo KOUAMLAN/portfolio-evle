@@ -1,4 +1,5 @@
 export type PriceOffer = {
+  id: string;
   title: string;
   price: string;
   detail: string;
@@ -9,8 +10,30 @@ export type PriceOffer = {
   excluded: string[];
 };
 
+const TARIF_ID_BY_PATH: Record<string, string> = {
+  "/creation": "site-vitrine",
+  "/site-internet-artisan": "site-vitrine",
+  "/creation-de-site-internet-pour-artisans": "site-vitrine",
+  "/site-internet-commercant": "site-vitrine",
+  "/creation-de-site-internet-pour-formateurs": "site-vitrine",
+  "/webdesigner": "site-vitrine",
+  "/creation-de-site-internet-la-charite-sur-loire": "site-vitrine",
+  "/ecommerce": "boutique",
+  "/reprise": "reprise",
+  "/refonte-de-site-internet": "reprise",
+  "/maintenance": "maintenance",
+  "/securite": "diagnostic",
+  "/formation": "formation",
+};
+
+export function tarifsHrefForPath(path: string) {
+  const id = TARIF_ID_BY_PATH[path];
+  return id ? `/tarifs/#${id}` : "/tarifs/";
+}
+
 export const PAGE_PRICES: PriceOffer[] = [
   {
+    id: "site-vitrine",
     title: "Site vitrine",
     price: "À partir de 500 € TTC",
     detail: "Présenter l’activité et faire appeler.",
@@ -30,6 +53,7 @@ export const PAGE_PRICES: PriceOffer[] = [
     ],
   },
   {
+    id: "boutique",
     title: "Boutique",
     price: "À partir de 1 200 € TTC",
     detail: "Catalogue jusqu’à la commande ou au devis.",
@@ -49,6 +73,7 @@ export const PAGE_PRICES: PriceOffer[] = [
     ],
   },
   {
+    id: "reprise",
     title: "Reprise",
     price: "250 € TTC",
     detail: "Débloquer les contacts sur un site déjà en ligne.",
@@ -67,6 +92,7 @@ export const PAGE_PRICES: PriceOffer[] = [
     ],
   },
   {
+    id: "diagnostic",
     title: "Diagnostic ciblé",
     price: "150 € TTC",
     detail: "Voir ce qui bloque les appels.",
@@ -89,6 +115,7 @@ export const PAGE_PRICES: PriceOffer[] = [
 export const QUOTE_EXAMPLES: PriceOffer[] = [
   ...PAGE_PRICES,
   {
+    id: "maintenance",
     title: "Maintenance",
     price: "À partir de 49 € TTC / mois",
     detail: "Le site reste suivi après la mise en ligne.",
@@ -107,6 +134,7 @@ export const QUOTE_EXAMPLES: PriceOffer[] = [
     ],
   },
   {
+    id: "formation",
     title: "Plateforme de formation en ligne",
     price: "À partir de 1 290 € TTC",
     detail: "Programmes, dates, puis inscription.",

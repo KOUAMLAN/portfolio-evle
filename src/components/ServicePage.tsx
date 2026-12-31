@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { ServicePage as ServicePageData } from "../servicePages";
+import { tarifsHrefForPath } from "../prices";
 import { QuestionText } from "../keepQuestionMark";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Contact from "./Contact";
@@ -56,7 +57,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 <p className="text-primary font-bold text-lg mb-3">{page.offerPrice}</p>
                 {page.delivered ? <p className="text-gray-700 leading-relaxed">{page.delivered}</p> : null}
                 <p className="mt-4">
-                  <a href="/tarifs/" className="text-primary font-semibold underline">
+                  <a href={tarifsHrefForPath(page.path)} className="text-primary font-semibold underline">
                     Voir le détail des tarifs
                   </a>
                 </p>

@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { SERVICE_PAGES } from "./src/servicePages";
+import { tarifsHrefForPath } from "./src/prices";
 import { photosForPath } from "./src/pagePhotos";
 import { PRIVACY_SECTIONS } from "./src/privacy";
 import { MENTIONS_SECTIONS } from "./src/mentions";
@@ -224,7 +225,7 @@ function servicePages(): Plugin {
                 )
                 .join("")
             }${
-              page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""}</p>` : ""
+              page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""} <a href="${tarifsHrefForPath(page.path)}">Voir le détail des tarifs</a></p>` : ""
             }<p>Contact EVLE-Création : téléphone 07 46 19 64 09, e-mail <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a>, site <a href="https://evle-dev.fr/">evle-dev.fr</a>.</p></main></div>`
           );
         const slug = page.path.slice(1);

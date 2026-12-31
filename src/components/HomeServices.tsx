@@ -6,7 +6,7 @@ const OFFRES = [
     titre: "Site vitrine",
     prix: "À partir de 500 € TTC",
     texte: "Pages, téléphone et formulaire.",
-    href: "/tarifs/",
+    href: "/tarifs/#site-vitrine",
     lien: "Voir les tarifs",
   },
   {

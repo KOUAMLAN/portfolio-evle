@@ -202,6 +202,7 @@ const App: React.FC = () => {
           : url.pathname;
       window.history.pushState({}, "", `${nextPath}${url.search}${url.hash}`);
       setPath(readPath());
+      window.dispatchEvent(new Event("evle-navigate"));
       if (url.hash === "#pour-qui") {
         window.history.replaceState({}, "", `${nextPath}${url.search}`);
         window.scrollTo(0, 0);
