@@ -36,7 +36,7 @@ const QUESTIONS = [
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis visibles se lisent sur cette fiche Google.",
+      "Les 3 avis Google, note 5,0, se lisent sur la page Avis clients et sur la fiche Google Evle-Créations.",
   },
   {
     question: "Quel est le délai ?",
@@ -95,6 +95,10 @@ const QuestionsPage: React.FC = () => {
                     {item.question === "Où lire les avis clients ?" ? (
                       <>
                         {" "}
+                        <a href="/avis/" className="text-primary font-semibold underline">
+                          Avis clients
+                        </a>
+                        {" · "}
                         <a href={PERSONAL_INFO.googleReviews} className="text-primary font-semibold underline">
                           Lire les avis sur Google
                         </a>

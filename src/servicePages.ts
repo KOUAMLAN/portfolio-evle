@@ -344,7 +344,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/avis",
     title: "Avis clients et coordonnées | EVLE-Création",
     description:
-      "Avis Google d’EVLE-Création : fiche Evle-Créations, liée au site evle-dev.fr.",
+      "Avis Google d’EVLE-Création : note 5,0 sur 5, 3 avis sur la fiche Evle-Créations, liée au site evle-dev.fr.",
     heading: "Avis clients et coordonnées",
     intro: "Coordonnées EVLE-Création et source des avis Google.",
     points: [
@@ -357,7 +357,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr, consultée le 31 décembre 2026. Les avis visibles se lisent sur cette fiche : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>. Le contact et le téléphone 07 46 19 64 09 sont sur la <a href=\"https://maps.google.com/maps?cid=7825251210524493275\">fiche Google de contact</a>.",
+        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr, consultée le 31 décembre 2026. Note 5,0 sur 5, 3 avis.\n\nDylan, 5 étoiles : Une personne qui maîtrise parfaitement son domaine, et cela se ressent clairement dans la qualité des sites qu’elle réalise. Un vrai professionnalisme, un travail soigné et un résultat à la hauteur des attentes. Je recommande vivement ! Cela fait plaisir d’être en relation avec une personne humaine et passionné\n\nYan Fabrice Nyimgnia nyaheu, 5 étoiles : Création des meubles maison\n\nLuc Antoine, 5 étoiles : Top\n\nLes avis se lisent aussi sur cette fiche : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>. Le contact et le téléphone 07 46 19 64 09 sont sur la <a href=\"https://maps.google.com/maps?cid=7825251210524493275\">fiche Google de contact</a>.",
       },
       {
         heading: "Lire ou laisser un avis",
@@ -400,7 +400,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis visibles se lisent ici : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
+        text: "Les 3 avis Google, note 5,0, se lisent sur la page <a href=\"/avis/\">Avis clients</a> et sur la fiche Google : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
       },
       {
         heading: "Travaillez-vous seulement à La Charité-sur-Loire ?",

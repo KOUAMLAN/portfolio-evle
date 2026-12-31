@@ -2,6 +2,7 @@ import React from "react";
 import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 import Atom from "lucide-react/dist/esm/icons/atom";
 import { PERSONAL_INFO } from "../personal";
+import { GOOGLE_REVIEWS_LISTING } from "../googleReviews";
 import HomeVideo from "./HomeVideo";
 
 const Hero: React.FC = () => {
@@ -35,10 +36,18 @@ const Hero: React.FC = () => {
               </a>
             </p>
 
+            <p className="text-sm sm:text-base text-gray-700">
+              <a href="#avis" className="text-primary font-semibold">
+                {GOOGLE_REVIEWS_LISTING.ratingLabel} · {GOOGLE_REVIEWS_LISTING.reviewCount} avis Google
+              </a>
+            </p>
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
               <a href="#devis" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold whitespace-nowrap">
                 Demander un devis
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true"/>
+              </a>
+              <a href={PERSONAL_INFO.phoneHref} className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full font-semibold whitespace-nowrap border-2 border-secondary text-secondary">
+                Appeler {PERSONAL_INFO.phone}
               </a>
             </div>
           </div>

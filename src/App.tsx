@@ -342,11 +342,11 @@ const App: React.FC = () => {
         <div className="min-h-screen flex flex-col bg-white text-secondary font-sans selection:bg-primary selection:text-white overflow-x-hidden w-full max-w-[100vw]">
           <main id="contenu" className="flex-1">
             <Hero />
+            <AvisClients />
             <HomeServices />
             <Realisations />
             <About />
             <HomePhoto />
-            <AvisClients />
             {contactReady ? (
               <Suspense
                 fallback={

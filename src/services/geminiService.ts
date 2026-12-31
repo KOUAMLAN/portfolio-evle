@@ -25,7 +25,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 3. Fiche Google
       if (lower.includes('avis') || lower.includes('google') || lower.includes('maps')) {
         resolve(
-          "Source : fiche Google Evle-Créations, liée au site evle-dev.fr. Les avis se lisent sur Google, depuis les boutons de la page Avis clients."
+          "Les 3 avis Google, note 5,0, se lisent sur la page Avis clients et sur la fiche Google Evle-Créations, liée au site evle-dev.fr."
         );
         return;
       }
