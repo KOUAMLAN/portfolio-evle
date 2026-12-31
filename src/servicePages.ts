@@ -321,11 +321,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Avis Google",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr, consultée le 30 décembre 2026. Les avis se lisent sur Google.",
+        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr, consultée le 31 décembre 2026. Les avis visibles se lisent sur cette fiche : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>. Le contact et le téléphone 07 46 19 64 09 sont sur la <a href=\"https://maps.google.com/maps?cid=7825251210524493275\">fiche Google de contact</a>.",
       },
       {
-        heading: "Laisser un avis",
-        text: "Pour lire ou laisser un avis, ouvrez la fiche Google Evle-Créations.",
+        heading: "Lire ou laisser un avis",
+        text: "Ouvrez la fiche Google Evle-Créations, où les avis sont visibles : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
       },
     ],
   },
@@ -364,7 +364,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Où lire les avis clients ?",
-        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis se lisent sur cette fiche.",
+        text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis visibles se lisent ici : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
       },
     ],
   },

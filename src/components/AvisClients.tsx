@@ -11,7 +11,11 @@ const AvisClients: React.FC = () => {
         </h2>
         <p className="text-gray-700 text-center max-w-2xl mx-auto leading-relaxed mb-4">
           Source : fiche Google « {GOOGLE_REVIEWS_LISTING.name} », liée au site {GOOGLE_REVIEWS_LISTING.website}, consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}.
-          Les avis se lisent sur Google. Un clic ouvre la fiche.
+          Les avis visibles se lisent sur cette fiche. Le contact et le téléphone 07 46 19 64 09 sont sur la{" "}
+          <a href={PERSONAL_INFO.googleMaps} className="text-primary font-semibold">
+            fiche Google de contact
+          </a>
+          .
         </p>
         <div className="avis-actions justify-center">
           <a

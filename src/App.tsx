@@ -353,11 +353,6 @@ const App: React.FC = () => {
                   <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
                     <p className="text-secondary font-semibold">Contact</p>
                     <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
-                    <p className="mt-2">
-                      <a href="tel:+33746196409" className="text-primary font-semibold">
-                        07 46 19 64 09
-                      </a>
-                    </p>
                     <p className="mt-1">
                       <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold">
                         williams@evle-dev.fr
@@ -374,24 +369,19 @@ const App: React.FC = () => {
                         href="https://maps.google.com/maps?cid=7825251210524493275"
                         className="text-primary font-semibold"
                       >
-                        Voir sur Google Maps
+                        Fiche Google de contact
                       </a>
                     </p>
                     <div id="devis" className="scroll-mt-28 min-h-[12rem]" />
                   </section>
                 }
               >
-                <Contact showDiagnostic={false} showCallback={false} />
+                <Contact showDiagnostic={false} showCallback={false} showDetails={false} />
               </Suspense>
             ) : (
               <section id="contact" className="scroll-mt-28 py-8 bg-[#f7f7f8] text-center">
                 <p className="text-secondary font-semibold">Contact</p>
                 <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
-                <p className="mt-3">
-                  <a href="tel:+33746196409" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary font-semibold">
-                    07 46 19 64 09
-                  </a>
-                </p>
                 <p className="mt-2">
                   <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold">
                     williams@evle-dev.fr
@@ -408,7 +398,7 @@ const App: React.FC = () => {
                     href="https://maps.google.com/maps?cid=7825251210524493275"
                     className="text-primary font-semibold"
                   >
-                    Voir sur Google Maps
+                    Fiche Google de contact
                   </a>
                 </p>
                 <div id="devis" className="scroll-mt-28 min-h-[8rem]" />

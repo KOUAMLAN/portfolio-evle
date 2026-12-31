@@ -50,7 +50,12 @@ const AvisPage: React.FC = () => {
               <h2 className="text-xl font-heading font-bold text-secondary mb-2">Avis Google</h2>
               <p className="text-gray-700 leading-7 mb-3">
                 Source : fiche Google « {GOOGLE_REVIEWS_LISTING.name} », liée au site {GOOGLE_REVIEWS_LISTING.website}, consultée le {GOOGLE_REVIEWS_LISTING.consultedOn}.
-                Les avis se lisent sur Google. Un clic ouvre la fiche.
+                Les avis visibles se lisent sur cette fiche. Un clic ouvre la fiche où les avis sont visibles.
+                Le contact et le téléphone 07 46 19 64 09 sont sur la{" "}
+                <a href={PERSONAL_INFO.googleMaps} className="text-primary font-semibold">
+                  fiche Google de contact
+                </a>
+                .
               </p>
               <div className="avis-actions">
                 <a

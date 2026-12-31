@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { QuestionText } from "../keepQuestionMark";
+import { PERSONAL_INFO } from "../personal";
 import Contact from "./Contact";
 import Footer from "./Footer";
 import PagePhoto from "./PagePhoto";
@@ -35,7 +36,7 @@ const QUESTIONS = [
   {
     question: "Où lire les avis clients ?",
     reponse:
-      "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis se lisent sur cette fiche Google.",
+      "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis visibles se lisent sur cette fiche Google.",
   },
   {
     question: "Quel est le délai ?",
@@ -83,6 +84,14 @@ const QuestionsPage: React.FC = () => {
                   </h2>
                   <p className="text-gray-600 leading-7">
                     <QuestionText text={item.reponse} />
+                    {item.question === "Où lire les avis clients ?" ? (
+                      <>
+                        {" "}
+                        <a href={PERSONAL_INFO.googleReviews} className="text-primary font-semibold underline">
+                          Lire les avis sur Google
+                        </a>
+                      </>
+                    ) : null}
                   </p>
                 </section>
               ))}
@@ -99,7 +108,7 @@ const QuestionsPage: React.FC = () => {
             </p>
           </div>
         </article>
-        <Contact compact showDevis showDiagnostic={false} showCallback={false} />
+        <Contact compact showDevis showDiagnostic={false} showCallback={false} showDetails={false} />
       </main>
       <Footer />
     </div>

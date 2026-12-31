@@ -148,6 +148,7 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
           showDevis={!diagnosticPage}
           showDiagnostic={diagnosticPage}
           showCallback={false}
+          showDetails={false}
         />
       </main>
       <Footer />

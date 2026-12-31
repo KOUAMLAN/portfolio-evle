@@ -4,19 +4,19 @@ import ArrowRight from "lucide-react/dist/esm/icons/arrow-right";
 const CREATIONS = [
   {
     titre: "Site vitrine",
-    texte: "À partir de 500 € TTC. Pages de l’activité, téléphone cliquable et formulaire. Hébergement et nom de domaine hors prix, sauf devis. Délai fixé dans le devis.",
+    texte: "À partir de 500 € TTC. Pages, téléphone et formulaire.",
     href: "/tarifs/",
     lien: "Voir les tarifs",
   },
   {
     titre: "Boutique en ligne",
-    texte: "À partir de 1 200 € TTC. Catalogue, fiches, puis commande ou devis. Paiement en ligne seulement s’il figure au devis. Hébergement hors prix, sauf devis.",
+    texte: "À partir de 1 200 € TTC. Catalogue, fiches, puis commande ou devis.",
     href: "/ecommerce/",
     lien: "Voir la boutique en ligne",
   },
   {
     titre: "Reprise de site",
-    texte: "250 € TTC. Corrections qui bloquent les appels, le mobile et le formulaire. Refonte complète hors de ce prix. Délai fixé dans le devis.",
+    texte: "250 € TTC. Corrections qui bloquent les appels, le mobile et le formulaire.",
     href: "/reprise/",
     lien: "Voir la reprise de site",
   },
@@ -53,7 +53,7 @@ const HomeServices: React.FC = () => {
           Ce que je propose
         </h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Prix TTC. Aucun coût annuel ni tarif d’hébergement n’est publié ici. Le détail de chaque offre est sur la page Tarifs.
+          Prix TTC. Hébergement et nom de domaine hors prix, sauf devis. Délai fixé dans le devis. Le détail est sur la page Tarifs.
         </p>
         <div className="card-grid mb-4">
           {CREATIONS.map((bloc) => (

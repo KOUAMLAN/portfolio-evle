@@ -51,7 +51,7 @@ const TarifsPage: React.FC = () => {
             </div>
           </div>
         </article>
-        <Contact compact showDevis showDiagnostic={false} showCallback={false} />
+        <Contact compact showDevis showDiagnostic={false} showCallback={false} showDetails={false} />
       </main>
       <Footer />
     </div>

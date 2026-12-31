@@ -29,9 +29,6 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
 
           <div className="site-footer-contact">
             <p>
-              <a href={PERSONAL_INFO.phoneHref}>{PERSONAL_INFO.phone}</a>
-            </p>
-            <p>
               <a href={`mailto:${PERSONAL_INFO.email}`}>{PERSONAL_INFO.email}</a>
             </p>
             <p>
@@ -40,7 +37,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
             <p>{PERSONAL_INFO.hours}</p>
             <p className="site-footer-maps">
               <a href={PERSONAL_INFO.googleMaps}>
-                Voir sur Google Maps
+                Fiche Google de contact
               </a>
             </p>
           </div>

@@ -212,12 +212,6 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
         <>
         <p className="text-secondary font-semibold mb-1">EVLE-Création</p>
         <p className="text-gray-700 mb-1">
-          Téléphone{" "}
-          <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
-            {PERSONAL_INFO.phone}
-          </a>
-        </p>
-        <p className="text-gray-700 mb-1">
           E-mail{" "}
           <a href={mailLink} className="text-primary font-semibold">
             {email}
@@ -235,7 +229,7 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
             href={PERSONAL_INFO.googleMaps}
             className="text-primary font-semibold"
           >
-            Voir sur Google Maps
+            Fiche Google de contact
           </a>
         </p>
         </>

@@ -60,12 +60,12 @@ const EXEMPLES = [
   {
     id: "restaurant-exemple",
     label: "Démonstration · Restaurant",
-    titre: "Démonstration restaurant",
-    texte: "Démonstration : carte, horaires, puis appel ou réservation.",
+    titre: "Le Bistrot Rive",
+    texte: "Démonstration : carte avec prix d’exemple, horaires, puis appel.",
     image: "carte-restaurant-reel",
     imageAlt: "Table de restaurant avec des plats servis",
     href: "/demos/metiers/restaurant/index.html",
-    lien: "Ouvrir la démonstration restaurant",
+    lien: "Ouvrir la démonstration Le Bistrot Rive",
   },
 ];
 
@@ -130,7 +130,7 @@ const Realisations: React.FC = () => {
           Démonstrations
         </h3>
         <p className="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed mb-3">
-          Quatre démonstrations de métier. Ce ne sont pas des sites clients livrés.
+          Sélection de démonstrations de métier. Ce ne sont pas des sites clients livrés. La liste complète est sur la page Démonstrations.
         </p>
 
         <CardGrid items={EXEMPLES} />

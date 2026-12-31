@@ -22,18 +22,9 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-sm sm:text-base text-gray-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Des sites pour artisans, commerçants, formateurs et petites entreprises : présentation, boutique en ligne, formation ou reprise. À partir de 500 € TTC.{" "}
-              <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
-                Appelez le {PERSONAL_INFO.phone}
-              </a>
-              {" "}pour en parler.
+              Des sites pour artisans, commerçants, formateurs et petites entreprises : présentation, boutique en ligne, formation ou reprise. À partir de 500 € TTC.
             </p>
             <p className="text-sm sm:text-base text-gray-700 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Téléphone{" "}
-              <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
-                {PERSONAL_INFO.phone}
-              </a>
-              {" · "}
               e-mail{" "}
               <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
                 {PERSONAL_INFO.email}
@@ -42,22 +33,12 @@ const Hero: React.FC = () => {
               <a href="https://evle-dev.fr/" className="text-primary font-semibold">
                 evle-dev.fr
               </a>
-              {" · "}
-              <a
-                href={PERSONAL_INFO.googleMaps}
-                className="text-primary font-semibold"
-              >
-                Voir sur Google Maps
-              </a>
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start">
               <a href="#devis" className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary hover:bg-[#5b3ad6] font-semibold whitespace-nowrap">
                 Demander un devis
                 <ArrowRight className="btn-arrow ml-1.5" size={14} aria-hidden="true"/>
-              </a>
-              <a href={PERSONAL_INFO.phoneHref} className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-secondary hover:bg-black font-semibold whitespace-nowrap">
-                Appeler le {PERSONAL_INFO.phone}
               </a>
             </div>
           </div>
@@ -74,11 +55,6 @@ const Hero: React.FC = () => {
                   Appels et devis
                 </span>
               </div>
-              <a href="/demos/index.html" className="bg-white px-3 py-2 rounded-xl shadow-md border border-green-100 flex items-center gap-2">
-                <span className="font-bold text-secondary text-xs sm:text-sm">
-                  Voir les démonstrations
-                </span>
-              </a>
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-gray-100 flex items-center gap-2">
                 <div className="bg-primary/10 p-2 rounded-full text-primary">
                   <Atom size={18}/>

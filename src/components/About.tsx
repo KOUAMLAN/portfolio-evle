@@ -25,11 +25,6 @@ const About: React.FC = () => {
             Horaires : {PERSONAL_INFO.hours}
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Téléphone{" "}
-            <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold">
-              {PERSONAL_INFO.phone}
-            </a>
-            {" · "}
             e-mail{" "}
             <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
               {PERSONAL_INFO.email}
