@@ -149,12 +149,15 @@
       "gtm.start": new Date().getTime(),
       event: "gtm.js",
     });
-    loadScript("https://www.googletagmanager.com/gtm.js?id=" + ADS_ID);
+    if (!document.querySelector('script[src*="gtm.js?id=' + ADS_ID + '"],script[src*="gtag/js?id=' + ADS_ID + '"]')) {
+      loadScript("https://www.googletagmanager.com/gtm.js?id=" + ADS_ID);
+    }
     loadScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
     gtag("set", "allow_ad_personalization_signals", false);
     gtag("set", "restricted_data_processing", true);
     gtag("js", new Date());
+    gtag("config", ADS_ID);
     gtag("config", GA_ID, { anonymize_ip: true });
     if (window.__evlePendingContactConversion) {
       window.evleTrackContactConversion(window.__evlePendingContactConversion);
@@ -208,14 +211,6 @@
   };
 
   if (readConsent() === "granted") {
-    var loaded = false;
-    var startTags = function () {
-      if (loaded) return;
-      loaded = true;
-      window.evleLoadGoogleTags();
-    };
-    ["pointerdown", "keydown"].forEach(function (eventName) {
-      window.addEventListener(eventName, startTags, { once: true, passive: true });
-    });
+    window.evleLoadGoogleTags();
   }
 })();
