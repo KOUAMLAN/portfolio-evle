@@ -47,14 +47,6 @@ const Hero: React.FC = () => {
             <HomeVideo />
 
             <div className="mt-4 flex flex-wrap justify-center gap-2 w-full max-w-[32rem]">
-              <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-blue-100 flex items-center gap-2">
-                <div className="text-primary bg-[#f3f0ff] p-2 rounded-lg">
-                  <Atom size={18}/>
-                </div>
-                <span className="font-bold text-secondary text-xs sm:text-sm">
-                  Appels et devis
-                </span>
-              </div>
               <div className="bg-white px-3 py-2 rounded-xl shadow-md border border-gray-100 flex items-center gap-2">
                 <div className="bg-primary/10 p-2 rounded-full text-primary">
                   <Atom size={18}/>

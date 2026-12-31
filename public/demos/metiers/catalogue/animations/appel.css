@@ -79,8 +79,6 @@ footer[hidden] {
   text-decoration: none !important;
   font: 800 16px/1.2 Arial, sans-serif;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
-  animation: appel-pulse 1.6s ease-in-out infinite;
-  will-change: transform;
 }
 
 .appel-sticky:hover,
@@ -101,8 +99,6 @@ footer[hidden] {
   text-decoration: none !important;
   font: 800 16px/1.2 Arial, sans-serif;
   white-space: nowrap;
-  animation: appel-pulse 1.6s ease-in-out infinite;
-  will-change: transform;
 }
 
 .appel-bandeau {
@@ -288,11 +284,6 @@ body {
 #banner .reveal-item {
   opacity: 1;
   transform: none;
-}
-
-@keyframes appel-pulse {
-  0%, 100% { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25), 0 0 0 0 rgba(116, 81, 252, 0.55); }
-  50% { box-shadow: 0 10px 34px rgba(116, 81, 252, 0.45), 0 0 0 14px rgba(116, 81, 252, 0); }
 }
 
 @keyframes appel-defile {
@@ -494,9 +485,6 @@ article.carte {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .appel-sticky,
-  .appel-hero,
-  .appel-bandeau a,
   .appel-marquee-piste,
   .reveal-ready .reveal-item,
   .carte,

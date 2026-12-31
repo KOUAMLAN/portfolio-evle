@@ -1366,6 +1366,7 @@ button:active,
   color:#1A1A1A;
   line-height:1.25;
   font-size:1.15rem;
+  text-wrap:balance;
 }
 @media (min-width:640px){
   .hero-video-title{
