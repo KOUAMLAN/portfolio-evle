@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { SERVICE_PAGES } from "./src/servicePages";
+import { photosForPath } from "./src/pagePhotos";
 import { PRIVACY_SECTIONS } from "./src/privacy";
 import { MENTIONS_SECTIONS } from "./src/mentions";
 
@@ -129,6 +130,10 @@ function servicePages(): Plugin {
                 : `<p><a href="/">Retour à l’accueil</a></p>`
             }<h1>${keepQuestionHtml(page.heading)}</h1>${
               page.intro ? `<p>${keepQuestionHtml(page.intro)}</p>` : ""
+            }${
+              photosForPath(page.path)[0]
+                ? `<p><img src="${photosForPath(page.path)[0].src}" alt="${photosForPath(page.path)[0].alt.replace(/"/g, "&quot;")}" width="800" height="450"></p>`
+                : ""
             }${
               page.steps?.length
                 ? `<h2>${keepQuestionHtml(page.stepsHeading || "Étapes jusqu’à la mise en ligne")}</h2><ol>${page.steps

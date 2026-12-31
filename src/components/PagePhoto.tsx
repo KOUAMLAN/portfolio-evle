@@ -12,7 +12,7 @@ const PagePhoto: React.FC<{ path?: string; photo?: PagePhotoData }> = ({ path, p
         alt={current.alt}
         width={800}
         height={450}
-        loading="lazy"
+        loading="eager"
         decoding="async"
       />
     </figure>

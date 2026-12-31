@@ -41,16 +41,16 @@ const PHOTO = {
     alt: "Électricien en intervention sur un tableau électrique",
   },
   commercant: {
-    src: "/image/carte-commercant-reel.webp",
-    alt: "Personne feuilletant un livret imprimé",
+    src: "/image/accueil-site-vitrine.webp",
+    alt: "Intérieur d’un commerce avec des vêtements en rayon",
   },
   formateur: {
     src: "/image/carte-formateur-reel.webp",
     alt: "Formateur devant un groupe d’adultes en salle",
   },
   reprise: {
-    src: "/image/carte-reprise-reel.webp",
-    alt: "Paiement au comptoir d’un commerce",
+    src: "/image/reprise-avant-apres.webp",
+    alt: "Écran de téléphone avant et après la reprise d’un site",
   },
   catalogue: {
     src: "/image/carte-catalogue-reel.webp",
@@ -70,12 +70,12 @@ export const HOME_PHOTOS: PagePhoto[] = [PHOTO.hero, PHOTO.realisationEvle];
 
 const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
   "/creation": [PHOTO.vitrine],
-  "/reprise": [PHOTO.parlons],
+  "/reprise": [PHOTO.reprise],
   "/maintenance": [PHOTO.maintenance],
   "/securite": [PHOTO.realisationEvle],
   "/ecommerce": [PHOTO.ecommerce],
   "/site-internet-artisan": [PHOTO.artisan],
-  "/refonte-de-site-internet": [PHOTO.parlons],
+  "/refonte-de-site-internet": [PHOTO.reprise],
   "/formation": [PHOTO.formateur],
   "/referencement": [PHOTO.vitrine],
   "/webdesigner": [PHOTO.siteWeb],

@@ -8,7 +8,17 @@ const About: React.FC = () => {
         <h2 id="qui-suis-je-title" className="text-3xl sm:text-4xl font-heading font-extrabold text-secondary text-center mb-3">
           Qui suis-je ?
         </h2>
-        <div className="site-card about-card">
+        <div className="site-card about-card about-card-with-photo">
+          <img
+            className="about-portrait"
+            src="/image/williams-evle.webp"
+            alt="Portrait de Kouamlan Evle, EVLE-Création"
+            width={363}
+            height={363}
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="about-copy">
           <p className="text-gray-700 leading-relaxed mb-2">
             Je suis {PERSONAL_INFO.name}. J’exerce sous le nom EVLE-Création.
           </p>
@@ -35,6 +45,7 @@ const About: React.FC = () => {
               evle-dev.fr
             </a>
           </p>
+          </div>
         </div>
       </div>
     </section>
