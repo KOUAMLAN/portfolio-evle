@@ -12,6 +12,71 @@ function keepQuestionHtml(value: string) {
   return value.replace(/(\S+) \?/g, '<span class="keep-question-mark">$1&nbsp;?</span>');
 }
 
+const GOOGLE_ADS_ID = "AW-18078712899";
+const GOOGLE_TAG_SNIPPET = `    <!-- Google tag (gtag.js) ${GOOGLE_ADS_ID}. Une seule balise Google Ads par page. Le fichier gtm.js part après accord cookies. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: "denied",
+        wait_for_update: 500
+      });
+      gtag("js", new Date());
+      gtag("config", "${GOOGLE_ADS_ID}");
+    </script>
+    <script src="/consent.js" defer></script>
+`;
+
+function htmlFiles(dir: string): string[] {
+  if (!fs.existsSync(dir)) return [];
+  const entries = fs.readdirSync(dir, { withFileTypes: true });
+  const files: string[] = [];
+  for (const entry of entries) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) files.push(...htmlFiles(full));
+    else if (entry.isFile() && entry.name.endsWith(".html")) files.push(full);
+  }
+  return files;
+}
+
+function injectGoogleTag(html: string) {
+  if (!/<head[\s>]/i.test(html) || !/<html[\s>]/i.test(html)) return html;
+  if (/http-equiv=["']refresh["']/i.test(html) || /location\.replace\(/.test(html)) return html;
+  const adsScripts = html.match(/googletagmanager\.com\/(?:gtm|gtag\/js)\?id=AW-18078712899/g) || [];
+  if (adsScripts.length > 1) {
+    let kept = false;
+    html = html.replace(
+      /\s*<script async src="https:\/\/www\.googletagmanager\.com\/(?:gtm|gtag\/js)\?id=AW-18078712899"><\/script>/g,
+      (match) => {
+        if (kept) return "";
+        kept = true;
+        return match;
+      }
+    );
+  }
+  if (html.includes(`gtag("config", "${GOOGLE_ADS_ID}")`) || html.includes(`gtag('config', '${GOOGLE_ADS_ID}')`)) {
+    return html;
+  }
+  return html.replace(/<head([^>]*)>/i, `<head$1>\n${GOOGLE_TAG_SNIPPET}`);
+}
+
+function googleTagPages(): Plugin {
+  return {
+    name: "google-tag-pages",
+    closeBundle() {
+      const distDir = path.resolve(rootDir, "dist");
+      for (const file of htmlFiles(distDir)) {
+        const current = fs.readFileSync(file, "utf8");
+        const next = injectGoogleTag(current);
+        if (next !== current) fs.writeFileSync(file, next);
+      }
+    },
+  };
+}
+
 function servicePages(): Plugin {
   return {
     name: "service-pages",
@@ -237,7 +302,7 @@ function servicePages(): Plugin {
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
-  plugins: [react(), servicePages()],
+  plugins: [react(), servicePages(), googleTagPages()],
   base: "/", // ← RETOUR À "/" pour evle-dev.fr (custom domain)
   resolve: {
     alias: [
