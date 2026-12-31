@@ -180,10 +180,10 @@ export const SERVICE_PAGES: ServicePage[] = [
     path: "/creation-de-site-internet-la-charite-sur-loire",
     title: "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58) | EVLE-Création",
     description:
-      "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58) : Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire. Site vitrine à partir de 500 € TTC.",
+      "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58), et à distance partout en France. Site vitrine à partir de 500 € TTC.",
     heading: "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58)",
     intro:
-      "Basé à La Charité-sur-Loire. Sites pour Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et la Nièvre.",
+      "Je suis basé à La Charité-sur-Loire. Je crée des sites pour la Nièvre et pour toute la France, à distance.",
     offerTitle: "Site vitrine",
     offerPrice: "À partir de 500 € TTC",
     delay: "Délai : dans le devis, après les textes, les photos et les accès.",
@@ -198,7 +198,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     sections: [
       {
         heading: "Villes et secteur",
-        text: "La Charité-sur-Loire, Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et la Nièvre (58).",
+        text: "J’interviens à La Charité-sur-Loire, à Nevers, à Cosne-Cours-sur-Loire, à Pouilly-sur-Loire et dans la Nièvre. Je travaille aussi à distance, partout en France.",
       },
       {
         heading: "Ce que le site doit permettre",
@@ -207,9 +207,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     points: [
       "Création de site internet à La Charité-sur-Loire",
-      "Intervention dans la Nièvre : Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire",
+      "Nièvre : Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire",
+      "Clients partout en France, à distance",
       "Téléphone cliquable et formulaire de devis",
-      "Travail possible à distance, en France",
     ],
   },
   {
@@ -399,7 +399,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Travaillez-vous seulement à La Charité-sur-Loire ?",
-        text: "Basé à La Charité-sur-Loire. Nièvre et travail à distance. <a href=\"/creation-de-site-internet-la-charite-sur-loire/\">Page locale</a>.",
+        text: "Je suis basé à La Charité-sur-Loire. J’accompagne des clients dans la Nièvre et partout en France. <a href=\"/creation-de-site-internet-la-charite-sur-loire/\">Page locale</a>.",
       },
     ],
   },

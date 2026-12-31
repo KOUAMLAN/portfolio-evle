@@ -52,7 +52,7 @@ const QUESTIONS = [
   },
   {
     question: "Travaillez-vous seulement à La Charité-sur-Loire ?",
-    reponse: "Basé à La Charité-sur-Loire. Nièvre et travail à distance.",
+    reponse: "Je suis basé à La Charité-sur-Loire. J’accompagne des clients dans la Nièvre et partout en France.",
   },
 ];
 

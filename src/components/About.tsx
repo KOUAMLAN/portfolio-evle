@@ -20,10 +20,13 @@ const About: React.FC = () => {
           />
           <div className="about-copy">
           <p className="text-gray-700 leading-relaxed mb-2">
-            Je suis {PERSONAL_INFO.name}, EVLE-Création. Sites clairs pour artisans, commerçants et petites entreprises.
+            Je suis {PERSONAL_INFO.name} et j’exerce sous le nom EVLE-Création.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
-            Basé à La Charité-sur-Loire. Travail possible à distance.{" "}
+            Je conçois des sites clairs pour les artisans, les commerçants et les petites entreprises.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-2">
+            Je suis basé à La Charité-sur-Loire et j’interviens dans la Nièvre comme dans toute la France.{" "}
             <a href="/creation-de-site-internet-la-charite-sur-loire/" className="text-primary font-semibold underline">
               Site dans la Nièvre
             </a>
