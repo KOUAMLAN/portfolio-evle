@@ -53,7 +53,7 @@ const QUESTIONS = [
   },
   {
     question: "Travaillez-vous seulement à La Charité-sur-Loire ?",
-    reponse: "Basé à La Charité-sur-Loire. Le travail peut aussi se faire à distance.",
+    reponse: "Basé à La Charité-sur-Loire. J’interviens aussi à Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et dans le reste de la Nièvre. Le travail peut aussi se faire à distance.",
   },
 ];
 
@@ -84,6 +84,14 @@ const QuestionsPage: React.FC = () => {
                   </h2>
                   <p className="text-gray-600 leading-7">
                     <QuestionText text={item.reponse} />
+                    {item.question === "Travaillez-vous seulement à La Charité-sur-Loire ?" ? (
+                      <>
+                        {" "}
+                        <a href="/creation-de-site-internet-la-charite-sur-loire/" className="text-primary font-semibold underline">
+                          Création de site internet dans la Nièvre
+                        </a>
+                      </>
+                    ) : null}
                     {item.question === "Où lire les avis clients ?" ? (
                       <>
                         {" "}

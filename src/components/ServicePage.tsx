@@ -18,6 +18,7 @@ const SHORT_OFFER_PATHS = new Set([
   "/securite",
   "/formation",
   "/referencement",
+  "/creation-de-site-internet-la-charite-sur-loire",
   "/refonte-de-site-internet",
   "/webdesigner",
 ]);

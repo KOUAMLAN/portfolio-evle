@@ -11,6 +11,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
             <nav className="site-footer-nav" aria-label="Liens du pied de page">
               {compact ? null : (
                 <>
+                  <a href="/creation-de-site-internet-la-charite-sur-loire/">Site dans la Nièvre</a>
                   <a href="/tarifs/">Voir le détail des tarifs</a>
                   <a href="/avis/">Avis clients et coordonnées</a>
                   <a href="/questions/">Questions fréquentes</a>

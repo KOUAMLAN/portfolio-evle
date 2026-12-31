@@ -2,6 +2,7 @@ import React from "react";
 
 const LINKS = [
   { href: "/creation/", label: "Création de site internet" },
+  { href: "/creation-de-site-internet-la-charite-sur-loire/", label: "Site dans la Nièvre" },
   { href: "/ecommerce/", label: "Boutique en ligne" },
   { href: "/reprise/", label: "Reprise de site" },
   { href: "/maintenance/", label: "Maintenance" },

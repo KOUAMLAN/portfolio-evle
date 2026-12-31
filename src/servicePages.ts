@@ -178,6 +178,42 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
+    path: "/creation-de-site-internet-la-charite-sur-loire",
+    title: "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58) | EVLE-Création",
+    description:
+      "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58) : Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire. Site vitrine à partir de 500 € TTC.",
+    heading: "Création de site internet à La Charité-sur-Loire et dans la Nièvre (58)",
+    intro:
+      "EVLE-Création est basé à La Charité-sur-Loire. Je crée des sites internet pour les entreprises de La Charité-sur-Loire, Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et des communes de la Nièvre. Le travail peut aussi se faire à distance, en France.",
+    offerTitle: "Site vitrine",
+    offerPrice: "À partir de 500 € TTC",
+    delay: "Délai : dans le devis, après les textes, les photos et les accès.",
+    delivered: "Remis : le site en ligne, les pages convenues, le téléphone et le formulaire.",
+    extra: "Supplément : pages en plus, textes, photos, boutique, ou contenus non fournis. Hébergement et nom de domaine non inclus, sauf s’ils figurent au devis.",
+    stepsHeading: "Étapes",
+    steps: [
+      "Appel ou devis, puis réception des textes, photos et accès",
+      "Pages convenues, avec téléphone et formulaire",
+      "Mise en ligne après votre validation",
+    ],
+    sections: [
+      {
+        heading: "Villes et secteur",
+        text: "Je crée des sites pour les artisans, commerçants, TPE et formateurs de La Charité-sur-Loire, de Nevers, de Cosne-Cours-sur-Loire, de Pouilly-sur-Loire et du reste de la Nièvre (58). L’entreprise est basée à La Charité-sur-Loire.",
+      },
+      {
+        heading: "Ce que le site doit permettre",
+        text: "Un visiteur doit comprendre l’activité, voir le téléphone, et pouvoir appeler ou demander un devis, sur ordinateur comme sur téléphone. Site vitrine à partir de 500 € TTC. Boutique en ligne à partir de 1 200 € TTC. Reprise de site : 250 € TTC.",
+      },
+    ],
+    points: [
+      "Création de site internet à La Charité-sur-Loire",
+      "Intervention dans la Nièvre : Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire",
+      "Téléphone cliquable et formulaire de devis",
+      "Travail possible à distance, en France",
+    ],
+  },
+  {
     path: "/referencement",
     title: "Référencement site TPE | EVLE-Création",
     description:
@@ -365,6 +401,10 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         heading: "Où lire les avis clients ?",
         text: "Source : fiche Google « Evle-Créations », liée au site evle-dev.fr. Les avis visibles se lisent ici : <a href=\"https://maps.google.com/maps?cid=15145187194798551573\">Lire les avis sur Google</a>.",
+      },
+      {
+        heading: "Travaillez-vous seulement à La Charité-sur-Loire ?",
+        text: "Basé à La Charité-sur-Loire. J’interviens aussi à Nevers, Cosne-Cours-sur-Loire, Pouilly-sur-Loire et dans le reste de la Nièvre. Le travail peut aussi se faire à distance. Page locale : <a href=\"/creation-de-site-internet-la-charite-sur-loire/\">Création de site internet à La Charité-sur-Loire et dans la Nièvre</a>.",
       },
     ],
   },

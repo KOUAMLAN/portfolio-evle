@@ -77,6 +77,7 @@ const PAGE_PHOTOS: Record<string, PagePhoto[]> = {
   "/site-internet-artisan": [PHOTO.artisan],
   "/refonte-de-site-internet": [PHOTO.reprise],
   "/formation": [PHOTO.formateur],
+  "/creation-de-site-internet-la-charite-sur-loire": [PHOTO.realisationEvle],
   "/referencement": [PHOTO.vitrine],
   "/webdesigner": [PHOTO.siteWeb],
   "/creation-de-site-internet-pour-artisans": [PHOTO.artisan],

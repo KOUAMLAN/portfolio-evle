@@ -29,7 +29,10 @@ const About: React.FC = () => {
             Je commence par votre activité, vos clients et le moyen de vous joindre. Ensuite viennent les pages, les tarifs utiles et le formulaire. Le délai et le contenu exact sont fixés dans le devis.
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
-            Basé à La Charité-sur-Loire. Travail possible à distance, en France.
+            Basé à La Charité-sur-Loire. Travail possible à distance, en France.{" "}
+            <a href="/creation-de-site-internet-la-charite-sur-loire/" className="text-primary font-semibold underline">
+              Création de site internet dans la Nièvre
+            </a>
           </p>
           <p className="text-gray-700 leading-relaxed mb-2">
             Horaires : {PERSONAL_INFO.hours}

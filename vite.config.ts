@@ -13,7 +13,7 @@ function keepQuestionHtml(value: string) {
 }
 
 const GOOGLE_ADS_ID = "AW-18078712899";
-const GOOGLE_TAG_SNIPPET = `    <!-- Google tag (gtag.js) ${GOOGLE_ADS_ID}. Une seule balise Google Ads par page. Le fichier gtm.js part après accord cookies. -->
+const GOOGLE_TAG_SNIPPET = `    <!-- Google tag (gtag.js) ${GOOGLE_ADS_ID}. Une seule balise Google Ads par page. Le fichier gtag/js part après accord cookies. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
