@@ -27,7 +27,7 @@ const GOOGLE_TAG_SNIPPET = `    <!-- Google tag (gtag.js) ${GOOGLE_ADS_ID}. Une 
       gtag("js", new Date());
       gtag("config", "${GOOGLE_ADS_ID}");
     </script>
-    <script src="/consent.js" defer></script>
+    <script src="/consent.js?v=ads-gtag-20261231" defer></script>
 `;
 
 function htmlFiles(dir: string): string[] {
