@@ -13,19 +13,19 @@ function confirmationCopy(record: MessageSentRecord | null) {
   }
   if (record.kind === "diagnostic") {
     return {
-      title: "Votre demande de diagnostic est bien arrivée",
-      lead: "EVLE-Création a reçu votre demande. Vous pouvez rester serein : le message est enregistré, et une réponse vous sera envoyée.",
+      title: "Votre demande de diagnostic a bien été envoyée",
+      lead: "EVLE-Création a bien reçu votre demande. Votre message est enregistré et je vous répondrai dans les plus brefs délais.",
     };
   }
   if (record.kind === "appel") {
     return {
-      title: "Votre demande d’appel est bien arrivée",
-      lead: "EVLE-Création a reçu votre demande. Vous pouvez rester serein : le message est enregistré, et vous serez recontacté.",
+      title: "Votre demande d’appel a bien été envoyée",
+      lead: "EVLE-Création a bien reçu votre demande. Votre message est enregistré et je vous répondrai dans les plus brefs délais.",
     };
   }
   return {
-    title: "Votre demande de devis est bien arrivée",
-    lead: "EVLE-Création a reçu votre demande. Vous pouvez rester serein : le message est enregistré, et une réponse vous sera envoyée.",
+    title: "Votre demande de devis a bien été envoyée",
+    lead: "EVLE-Création a bien reçu votre demande. Votre message est enregistré et je vous répondrai dans les plus brefs délais.",
   };
 }
 
@@ -58,8 +58,6 @@ const MessageSentPage: React.FC = () => {
     return () => window.clearTimeout(retryId);
   }, [record]);
 
-  const email = record?.email?.trim() || "";
-  const phone = record?.phone?.trim() || "";
   const sent = Boolean(record);
   const copy = confirmationCopy(record);
 
@@ -82,37 +80,17 @@ const MessageSentPage: React.FC = () => {
                   {copy.title}
                 </h1>
                 <p className="text-lg leading-8 mb-4 text-gray-700">{copy.lead}</p>
-                <div className="message-sent-card">
-                  {email ? (
-                    <p className="text-base leading-7 mb-3 text-gray-700">
-                      La réponse partira à l’adresse e-mail que vous avez indiquée&nbsp;:{" "}
-                      <strong className="text-secondary" style={{ overflowWrap: "anywhere" }}>{email}</strong>
-                    </p>
-                  ) : phone ? (
-                    <p className="text-base leading-7 mb-3 text-gray-700">
-                      EVLE-Création vous répondra au numéro que vous avez indiqué&nbsp;:{" "}
-                      <strong className="text-secondary">{phone}</strong>
-                    </p>
-                  ) : (
-                    <p className="text-base leading-7 mb-3 text-gray-700">
-                      EVLE-Création vous répondra à partir des coordonnées indiquées dans le formulaire.
-                    </p>
-                  )}
-                  <p className="text-base leading-7 mb-3 text-gray-700">
-                    Vous n’avez rien d’autre à renvoyer. Conservez cette page si vous le souhaitez.
-                  </p>
-                  <p className="text-base leading-7 text-gray-700">
-                    Pour un échange plus rapide, appelez le{" "}
-                    <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold underline whitespace-nowrap">
-                      {PERSONAL_INFO.phone}
-                    </a>
-                    , ou écrivez à{" "}
-                    <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold underline">
-                      {PERSONAL_INFO.email}
-                    </a>
-                    .
-                  </p>
-                </div>
+                <p className="text-base leading-7 mb-6 text-gray-700">
+                  Pour un échange plus rapide, appelez directement le{" "}
+                  <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold underline whitespace-nowrap">
+                    {PERSONAL_INFO.phone}
+                  </a>{" "}
+                  ou écrivez à{" "}
+                  <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold underline">
+                    {PERSONAL_INFO.email}
+                  </a>
+                  .
+                </p>
               </>
             ) : (
               <>
@@ -122,7 +100,7 @@ const MessageSentPage: React.FC = () => {
                 <p className="text-lg leading-8 mb-4 text-gray-700">{copy.lead}</p>
               </>
             )}
-            <p className="flex flex-col sm:flex-row gap-3 mt-6">
+            <p className="flex flex-col sm:flex-row gap-3">
               <a
                 href={PERSONAL_INFO.phoneHref}
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"

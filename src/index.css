@@ -1282,13 +1282,6 @@ button:active,
   height:1px;
   overflow:hidden;
 }
-.message-sent-card{
-  margin:0 0 1.25rem;
-  padding:1rem 1.1rem;
-  border:1px solid #e5e7eb;
-  border-radius:1rem;
-  background:#f7f7f8;
-}
 .message-sent-check{
   width:64px;
   height:64px;
