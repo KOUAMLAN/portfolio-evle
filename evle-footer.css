@@ -1,0 +1,232 @@
+footer.evle-site-footer,
+.evle-site-footer {
+  background: #1a1a1a !important;
+  color: #fff !important;
+  border-top: 1px solid #000;
+  padding: 1.75rem 0 5.5rem !important;
+  margin: 0 !important;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  font: 400 15px/1.55 Arial, Helvetica, sans-serif;
+}
+
+.evle-site-footer-inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+.evle-site-footer-grid {
+  display: grid;
+  gap: 1.5rem 2.5rem;
+  align-items: start;
+}
+
+.evle-site-footer-name {
+  margin: 0;
+  font-weight: 700;
+  color: #fff;
+}
+
+.evle-site-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.evle-site-footer p {
+  margin: 0;
+  color: #e2e8f0;
+}
+
+.evle-site-footer-nav a,
+.evle-site-footer-nav button,
+.evle-site-footer-contact a,
+.evle-site-footer-copy a,
+.evle-site-footer-maps a {
+  color: #e2e8f0 !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-weight: 400 !important;
+  cursor: pointer;
+}
+
+.evle-site-footer-contact a,
+.evle-site-footer-copy a,
+.evle-site-footer-maps a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.evle-site-footer-nav a,
+.evle-site-footer-nav button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.evle-site-footer-nav a:hover,
+.evle-site-footer-nav button:hover,
+.evle-site-footer-contact a:hover,
+.evle-site-footer-copy a:hover,
+.evle-site-footer-maps a:hover {
+  color: #fff;
+}
+
+.evle-site-footer-contact {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.evle-site-footer-contact p {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.evle-site-footer-maps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+.evle-site-footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  padding-right: 4.25rem;
+  border-top: 1px solid #334155;
+}
+
+.evle-site-footer-copy {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.evle-site-footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+}
+
+.evle-site-footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: #e2e8f0 !important;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+
+.evle-site-footer-socials svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.evle-site-footer-socials a:hover {
+  color: #fff;
+}
+
+.evle-cookie-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  top: 76px;
+  z-index: 10060;
+  max-width: 26rem;
+  padding: 14px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #fff;
+  color: #1a1a1a;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+  font: 400 13px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.evle-cookie-banner[hidden] {
+  display: none !important;
+}
+
+.evle-cookie-banner p {
+  margin: 0 0 12px;
+}
+
+.evle-cookie-banner strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.evle-cookie-banner a {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.evle-cookie-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.evle-cookie-banner button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #1a1a1a;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .evle-site-footer-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .evle-site-footer-contact {
+    justify-items: end;
+    text-align: right;
+  }
+  .evle-site-footer-maps {
+    justify-content: flex-end;
+  }
+  .evle-site-footer-inner {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .evle-site-footer {
+    padding-top: 1.15rem;
+    padding-bottom: 5.25rem;
+  }
+  .evle-site-footer-inner {
+    padding-left: 1.25rem;
+    padding-right: 3.5rem;
+  }
+  .evle-site-footer-bottom {
+    padding-right: 0;
+  }
+  .evle-cookie-banner {
+    top: 68px;
+  }
+}

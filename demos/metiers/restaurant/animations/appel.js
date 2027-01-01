@@ -191,13 +191,17 @@
 
   function addEvleFooter() {
     hideExistingDemoFooters();
-    if (document.querySelector(".evle-pied")) return;
-    var footer = document.createElement("footer");
-    footer.className = "evle-pied";
-    footer.innerHTML =
-      "<p>EVLE-Création — plus d’appels, de devis et de ventes grâce à un site adapté au mobile et à tous les écrans</p>" +
-      "<p><a href=\"/tarifs\">Voir le détail des tarifs</a> · <a href=\"mailto:williams@evle-dev.fr\">williams@evle-dev.fr</a></p>";
-    document.body.appendChild(footer);
+    if (window.evleMountSiteFooter) {
+      window.evleMountSiteFooter();
+      return;
+    }
+    if (document.querySelector('script[src="/evle-footer.js"]')) return;
+    var script = document.createElement("script");
+    script.src = "/evle-footer.js";
+    script.onload = function () {
+      if (window.evleMountSiteFooter) window.evleMountSiteFooter();
+    };
+    document.head.appendChild(script);
   }
 
 
