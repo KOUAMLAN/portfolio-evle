@@ -21,11 +21,11 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Envoi des formulaires",
-    text: "Les formulaires sont transmis par le service GForms vers l’adresse williams@evle-dev.fr. GForms traite le contenu du message pour cet envoi. Politique de GForms : https://gforms.org/privacy.",
+    text: "Les formulaires sont transmis par le service GForms vers l’adresse de réception des demandes, evlekouamlanwilliams@yahoo.fr. GForms traite le contenu du message pour cet envoi. Politique de GForms : https://gforms.org/privacy.",
   },
   {
     heading: "Hébergement",
-    text: "Le site evle-dev.fr est servi par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Site : https://github.com/. GitHub peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site. Le nom de domaine, le DNS et la messagerie williams@evle-dev.fr sont chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site : https://www.ionos.fr/. Les messages de formulaire arrivent dans cette boîte e-mail.",
+    text: "Le site evle-dev.fr est servi par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Site : https://github.com/. GitHub peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site. Le nom de domaine, le DNS et la messagerie williams@evle-dev.fr sont chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site : https://www.ionos.fr/. Les messages de formulaire arrivent dans la boîte e-mail de réception des demandes, evlekouamlanwilliams@yahoo.fr.",
   },
   {
     heading: "Cookies et mesure d’audience",

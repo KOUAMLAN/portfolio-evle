@@ -2,9 +2,9 @@ import React, { useEffect, useState } from "react";
 import { PERSONAL_INFO } from "../personal";
 import { goToConfirmation, rememberSuccessfulSend } from "../messageSent";
 
-const FORM_ENDPOINT = `https://gforms.org/ajax/${PERSONAL_INFO.email}`;
+const FORM_ENDPOINT = `https://gforms.org/ajax/${PERSONAL_INFO.formInbox}`;
 const SEND_FAILED =
-  "Le message n’a pas pu partir. Réessayez, ou écrivez à " + PERSONAL_INFO.email + ".";
+  "Le message n’a pas pu partir. Réessayez, ou appelez le " + PERSONAL_INFO.phone + ".";
 
 async function sendMail(subject: string, fields: Record<string, string>) {
   const controller = new AbortController();
@@ -142,7 +142,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           {compact ? "Demander un devis" : "Demander un devis"}
         </h3>
         <p className="text-sm text-gray-700 mb-3">
-          {`Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}
+          Décrivez le projet. Le message est envoyé à EVLE-Création.
         </p>
         <div className="grid gap-3">
           <Honeypot id="devis-gotcha" />
@@ -219,8 +219,8 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
         </h3>
         <p className="text-sm text-gray-700 mb-6">
           {compact
-            ? `Indiquez le site. Le message part vers ${PERSONAL_INFO.email}.`
-            : `Le diagnostic ciblé à 150 € TTC sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections et un échange pour présenter les conclusions. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
+            ? "Indiquez le site. Le message est envoyé à EVLE-Création."
+            : "Le diagnostic ciblé à 150 € TTC sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections et un échange pour présenter les conclusions. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message est envoyé à EVLE-Création."}
         </p>
         <div className="grid gap-4">
           <Honeypot id="audit-gotcha" />

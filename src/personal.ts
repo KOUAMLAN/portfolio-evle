@@ -18,6 +18,7 @@ export const PERSONAL_INFO = {
   title: POSITIONING.title,
   tagline: POSITIONING.promise,
   email: "williams@evle-dev.fr",
+  formInbox: "evlekouamlanwilliams@yahoo.fr",
   phone: "07 46 19 64 09",
   phoneHref: "tel:+33746196409",
   hours: "Ouvert 24h/24, tous les jours.",
