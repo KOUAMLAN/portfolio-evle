@@ -149,8 +149,11 @@
       "gtm.start": new Date().getTime(),
       event: "gtm.js",
     });
-    if (!document.querySelector('script[src*="gtag/js?id=' + ADS_ID + '"]')) {
-      loadScript("https://www.googletagmanager.com/gtag/js?id=" + ADS_ID);
+    if (
+      !document.querySelector('script[src*="gtm.js?id=' + ADS_ID + '"]') &&
+      !document.querySelector('script[src*="gtag/js?id=' + ADS_ID + '"]')
+    ) {
+      loadScript("https://www.googletagmanager.com/gtm.js?id=" + ADS_ID);
     }
     loadScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
     loadScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
