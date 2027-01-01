@@ -18,7 +18,7 @@ const REALISATIONS = [
     titre: "Site EVLE-Création",
     texte: "Site public : offres, tarifs, téléphone et formulaire.",
     image: "realisation-evle",
-    imageAlt: "Deux personnes travaillant autour d’ordinateurs et d’un carnet",
+    imageAlt: "Le site EVLE-Création affiché sur un ordinateur portable et un téléphone",
     href: "/tarifs/",
     lien: "Voir les tarifs de ce site",
   },

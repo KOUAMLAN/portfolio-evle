@@ -13,7 +13,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Données collectées",
-    text: "Le formulaire de devis, affiché sur l’accueil et les pages de contact, demande le nom, l’e-mail, l’activité et la description du projet. Le formulaire de diagnostic, affiché sur la page Diagnostic ciblé, demande le nom, l’e-mail, l’adresse du site et ce qu’il faut vérifier. Aucun formulaire d’appel n’est affiché : un rappel se demande par téléphone ou par e-mail. Si vous écrivez ou appelez directement, les données que vous communiquez sont celles de votre message ou de votre appel. Après un envoi réussi, l’e-mail ou le téléphone saisi reste dans l’onglet, le temps d’afficher la page de confirmation.",
+    text: "Le formulaire de devis, affiché sur l’accueil et les pages de contact, demande le nom, l’e-mail, l’activité et la description du projet. Le téléphone est facultatif, pour un rappel. Le formulaire de diagnostic, affiché sur la page Diagnostic ciblé, demande le nom, l’e-mail, l’adresse du site et ce qu’il faut vérifier. Aucun formulaire d’appel n’est affiché : un rappel se demande par téléphone ou par e-mail. Si vous écrivez ou appelez directement, les données que vous communiquez sont celles de votre message ou de votre appel. Après un envoi réussi, l’e-mail ou le téléphone saisi reste dans l’onglet, le temps d’afficher la page de confirmation.",
   },
   {
     heading: "Finalités",

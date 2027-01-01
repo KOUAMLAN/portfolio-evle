@@ -62,6 +62,16 @@ function emailMessage(value: string) {
   return "";
 }
 
+function optionalPhoneMessage(value: string) {
+  const trimmed = value.trim();
+  if (!trimmed) return "";
+  const digits = trimmed.replace(/\D/g, "");
+  if (!/^[+\d\s().-]+$/.test(trimmed) || digits.length < 8 || digits.length > 15) {
+    return "Indiquez un numéro de téléphone valide, ou laissez le champ vide.";
+  }
+  return "";
+}
+
 function Honeypot({ id }: { id: string }) {
   return (
     <div className="quote-honeypot" aria-hidden="true">
@@ -108,9 +118,11 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           const form = event.currentTarget;
           const data = new FormData(form);
           const email = String(data.get("email") || "").trim();
+          const telephone = String(data.get("telephone") || "").trim();
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
             email: emailMessage(email),
+            telephone: optionalPhoneMessage(telephone),
             activite: requiredMessage(String(data.get("activite") || ""), "L’activité"),
             message: requiredMessage(String(data.get("message") || ""), "Le projet"),
           };
@@ -123,6 +135,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
               Demande: "devis",
               Nom: String(data.get("nom") || ""),
               Email: email,
+              Téléphone: telephone || "Non indiqué",
               Activité: String(data.get("activite") || ""),
               Projet: String(data.get("message") || ""),
               email,
@@ -130,7 +143,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
               _honey: String(data.get("_honey") || ""),
             });
             form.reset();
-            rememberSuccessfulSend({ email, kind: "devis" });
+            rememberSuccessfulSend({ email, phone: telephone || undefined, kind: "devis" });
             goToConfirmation();
           } catch (error) {
             setDevisSendError(error instanceof Error ? error.message : "Le message n’a pas pu partir.");
@@ -142,7 +155,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           {compact ? "Demander un devis" : "Demander un devis"}
         </h3>
         <p className="text-sm text-gray-700 mb-3">
-          Décrivez le projet. Le message est envoyé à EVLE-Création.
+          Le message est envoyé à EVLE-Création.
         </p>
         <div className="grid gap-3">
           <Honeypot id="devis-gotcha" />
@@ -155,6 +168,11 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
             <label htmlFor="devis-email">E-mail</label>
             <input id="devis-email" name="email" type="email" required autoComplete="email" aria-invalid={Boolean(devisErrors.email)} aria-describedby={devisErrors.email ? "devis-email-erreur" : undefined} className={fieldClass} />
             {devisErrors.email && <p id="devis-email-erreur" className="font-normal text-red-700">{devisErrors.email}</p>}
+          </div>
+          <div className="grid gap-1 text-sm font-semibold text-secondary">
+            <label htmlFor="devis-telephone">Téléphone (facultatif)</label>
+            <input id="devis-telephone" name="telephone" type="tel" autoComplete="tel" inputMode="tel" aria-invalid={Boolean(devisErrors.telephone)} aria-describedby={devisErrors.telephone ? "devis-telephone-erreur" : undefined} className={fieldClass} />
+            {devisErrors.telephone && <p id="devis-telephone-erreur" className="font-normal text-red-700">{devisErrors.telephone}</p>}
           </div>
           <div className="grid gap-1 text-sm font-semibold text-secondary">
             <label htmlFor="devis-activite">Activité</label>
@@ -215,11 +233,11 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
         }}
       >
         <h3 className="text-xl font-heading font-bold text-secondary mb-2">
-          {compact ? "Demander un diagnostic ciblé" : "Demander un diagnostic ciblé — 150 € TTC"}
+          {compact ? "Votre demande" : "Demander un diagnostic ciblé — 150 € TTC"}
         </h3>
         <p className="text-sm text-gray-700 mb-6">
           {compact
-            ? "Indiquez le site. Le message est envoyé à EVLE-Création."
+            ? "Le message est envoyé à EVLE-Création."
             : "Le diagnostic ciblé à 150 € TTC sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections et un échange pour présenter les conclusions. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message est envoyé à EVLE-Création."}
         </p>
         <div className="grid gap-4">

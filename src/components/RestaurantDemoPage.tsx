@@ -188,7 +188,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
               </div>
             </div>
             <p className="pa-banniere__status">
-              Photos d’exemple {bannerIndex + 1} / {EXAMPLE_PHOTOS.length}. Elles ne sont pas les plats préparés ici.
+              Photos d’exemple {bannerIndex + 1} / {EXAMPLE_PHOTOS.length}.
             </p>
           </section>
 
