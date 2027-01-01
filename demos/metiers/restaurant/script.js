@@ -14,7 +14,7 @@
       }
       sortie.textContent = choisis.length
         ? "Sélection : " + choisis.join(", ") + ". Appelez pour réserver."
-        : "Choisissez des plats. La sélection prépare l’appel de réservation.";
+        : "Choisissez des plats.";
     });
   });
 
