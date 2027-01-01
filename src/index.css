@@ -921,6 +921,13 @@ footer,
   cursor:pointer;
 }
 
+.site-footer-nav a,
+.site-footer-nav button{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+}
+
 .site-footer-nav a:hover,
 .site-footer-nav button:hover,
 .site-footer-contact a:hover,
@@ -971,12 +978,20 @@ footer,
   gap:.25rem;
 }
 
+.site-footer-contact a,
+.site-footer-copy a,
+.site-footer-maps a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+}
+
 .site-footer-socials a{
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  width:40px;
-  height:40px;
+  width:44px;
+  height:44px;
   color:#e2e8f0;
   border-radius:.5rem;
 }
