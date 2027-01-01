@@ -23,7 +23,7 @@
   function ensureConsentScript() {
     if (document.querySelector('script[src*="consent.js"]')) return;
     var script = document.createElement("script");
-    script.src = "/consent.js?v=ads-gtag-20261231";
+    script.src = "/consent.js?v=ads-gtm-aw-20270101";
     script.defer = true;
     document.head.appendChild(script);
   }

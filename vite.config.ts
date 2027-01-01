@@ -14,7 +14,7 @@ function keepQuestionHtml(value: string) {
 }
 
 const GOOGLE_ADS_ID = "AW-18078712899";
-const GOOGLE_TAG_SNIPPET = `    <!-- Google tag (gtag.js) ${GOOGLE_ADS_ID}. Une seule balise Google Ads par page. Le fichier gtag/js part après accord cookies. -->
+const GOOGLE_TAG_SNIPPET = `    <!-- Google tag ${GOOGLE_ADS_ID}. Une seule balise Google Ads par page. Le fichier gtm.js?id=${GOOGLE_ADS_ID} part après accord cookies. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -28,7 +28,7 @@ const GOOGLE_TAG_SNIPPET = `    <!-- Google tag (gtag.js) ${GOOGLE_ADS_ID}. Une 
       gtag("js", new Date());
       gtag("config", "${GOOGLE_ADS_ID}");
     </script>
-    <script src="/consent.js?v=ads-gtag-20261231" defer></script>
+    <script src="/consent.js?v=ads-gtm-aw-20270101" defer></script>
 `;
 
 function htmlFiles(dir: string): string[] {
