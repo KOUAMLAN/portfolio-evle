@@ -9,7 +9,7 @@ export const PRIVACY_INTRO =
 export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   {
     heading: "Responsable du traitement",
-    text: "Le responsable est Kouamlan Williams Evle, entrepreneur individuel, SIRET 103 097 309 00019, pour l’activité EVLE-Création. L’adresse de l’entreprise figure sur la page Mentions légales : https://evle-dev.fr/mentions-legales/. Contact : williams@evle-dev.fr, téléphone 07 46 19 64 09, site https://evle-dev.fr/.",
+    text: "Le responsable est Kouamlan Williams Evle, entrepreneur individuel, SIRET 103 097 309 00019, pour l’activité EVLE-Création. L’adresse de l’entreprise figure sur la page Mentions légales : https://evle-dev.fr/mentions-legales/. Contact : téléphone 07 46 19 64 09, site https://evle-dev.fr/, formulaire de devis.",
   },
   {
     heading: "Données collectées",
@@ -25,7 +25,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Hébergement",
-    text: "Le site evle-dev.fr est servi par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Site : https://github.com/. GitHub peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site. Le nom de domaine, le DNS et la messagerie williams@evle-dev.fr sont chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site : https://www.ionos.fr/. Les messages de formulaire arrivent dans la boîte e-mail de réception des demandes, evlekouamlanwilliams@yahoo.fr.",
+    text: "Le site evle-dev.fr est servi par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Site : https://github.com/. GitHub peut traiter des données techniques de connexion, comme l’adresse IP, pour fournir le site. Le nom de domaine, le DNS et la messagerie du domaine sont chez IONOS SARL, 7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France. Site : https://www.ionos.fr/. Les messages de formulaire arrivent dans la boîte e-mail de réception des demandes, evlekouamlanwilliams@yahoo.fr.",
   },
   {
     heading: "Cookies et mesure d’audience",
@@ -37,11 +37,11 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Durée de conservation",
-    text: "Les messages de formulaire sont conservés dans la boîte e-mail d’EVLE-Création tant que la demande est ouverte : réponse, devis ou diagnostic. Dès que l’échange est clos et qu’aucune prestation n’est en cours, ils sont supprimés. Vous pouvez demander leur effacement plus tôt à williams@evle-dev.fr. GForms indique supprimer chaque envoi 30 jours après sa réception. Le choix concernant les cookies reste dans le navigateur jusqu’à ce que vous le modifiez ou l’effaciez. L’e-mail ou le téléphone gardé après un envoi disparaît à la fermeture de l’onglet.",
+    text: "Les messages de formulaire sont conservés dans la boîte e-mail d’EVLE-Création tant que la demande est ouverte : réponse, devis ou diagnostic. Dès que l’échange est clos et qu’aucune prestation n’est en cours, ils sont supprimés. Vous pouvez demander leur effacement plus tôt par le formulaire de devis, ou en appelant le 07 46 19 64 09. GForms indique supprimer chaque envoi 30 jours après sa réception. Le choix concernant les cookies reste dans le navigateur jusqu’à ce que vous le modifiez ou l’effaciez. L’e-mail ou le téléphone gardé après un envoi disparaît à la fermeture de l’onglet.",
   },
   {
     heading: "Vos droits",
-    text: "Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou l’opposition au traitement de vos données, ainsi que leur portabilité lorsque ce droit s’applique. Écrivez à williams@evle-dev.fr. Vous pouvez aussi introduire une réclamation auprès de la CNIL, www.cnil.fr.",
+    text: "Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou l’opposition au traitement de vos données, ainsi que leur portabilité lorsque ce droit s’applique. Utilisez le formulaire de devis, ou appelez le 07 46 19 64 09. Vous pouvez aussi introduire une réclamation auprès de la CNIL, www.cnil.fr.",
   },
   {
     heading: "Mise à jour",

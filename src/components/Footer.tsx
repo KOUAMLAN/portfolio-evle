@@ -30,7 +30,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
 
           <div className="site-footer-contact">
             <p>
-              <a href={`mailto:${PERSONAL_INFO.email}`}>{PERSONAL_INFO.email}</a>
+              <a href={PERSONAL_INFO.phoneHref}>{PERSONAL_INFO.phone}</a>
             </p>
             <p>
               <a href="https://evle-dev.fr/">evle-dev.fr</a>

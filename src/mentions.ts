@@ -13,7 +13,7 @@ export const MENTIONS_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Contact",
-    text: "E-mail : williams@evle-dev.fr. Téléphone : 07 46 19 64 09. Site : https://evle-dev.fr/. Horaires : ouvert 24h/24, tous les jours.",
+    text: "Téléphone : 07 46 19 64 09. Site : https://evle-dev.fr/. Formulaire de devis sur le site. Horaires : ouvert 24h/24, tous les jours.",
   },
   {
     heading: "Directeur de la publication",

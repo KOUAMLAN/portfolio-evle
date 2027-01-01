@@ -118,8 +118,8 @@ const ServicePage: React.FC<{ page: ServicePageData }> = ({ page }) => {
                 {section.heading === "Parlons de votre projet" ? (
                   <p className="text-gray-600 leading-8">
                     <QuestionText text={section.text} />{" "}
-                    <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold underline">
-                      williams@evle-dev.fr
+                    <a href="tel:+33746196409" className="text-primary font-semibold underline">
+                      07 46 19 64 09
                     </a>
                     .
                   </p>

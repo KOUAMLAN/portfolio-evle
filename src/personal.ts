@@ -1,6 +1,5 @@
 import Github from "lucide-react/dist/esm/icons/github";
 import Linkedin from "lucide-react/dist/esm/icons/linkedin";
-import Mail from "lucide-react/dist/esm/icons/mail";
 import { Social } from "./types";
 
 export const POSITIONING = {
@@ -17,7 +16,6 @@ export const PERSONAL_INFO = {
   name: "Kouamlan Evle",
   title: POSITIONING.title,
   tagline: POSITIONING.promise,
-  email: "williams@evle-dev.fr",
   formInbox: "evlekouamlanwilliams@yahoo.fr",
   phone: "07 46 19 64 09",
   phoneHref: "tel:+33746196409",
@@ -35,11 +33,6 @@ export const PERSONAL_INFO = {
       name: "LinkedIn",
       url: "https://www.linkedin.com/in/kouamlan-williams-evle-a107ab180",
       icon: Linkedin
-    },
-    {
-      name: "Email",
-      url: "mailto:williams@evle-dev.fr",
-      icon: Mail
     }
   ] as Social[]
 };

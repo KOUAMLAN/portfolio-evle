@@ -84,10 +84,6 @@ const MessageSentPage: React.FC = () => {
                   Pour un échange plus rapide, appelez directement le{" "}
                   <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold underline whitespace-nowrap">
                     {PERSONAL_INFO.phone}
-                  </a>{" "}
-                  ou écrivez à{" "}
-                  <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold underline">
-                    {PERSONAL_INFO.email}
                   </a>
                   .
                 </p>

@@ -53,7 +53,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
         resolve(
           "Tous les prix sont TTC. Site vitrine à partir de 500 € TTC, boutique à partir de 1 200 € TTC, reprise 250 € TTC, diagnostic ciblé 150 € TTC, plateforme de formation à partir de 1 290 € TTC. " +
           "Chaque tarif indique ce qui est inclus et ce qui ne l’est pas. " +
-          "Appelez le 07 46 19 64 09, ou écrivez à williams@evle-dev.fr."
+          "Appelez le 07 46 19 64 09, ou utilisez le formulaire de devis."
         );
         return;
       }
@@ -61,7 +61,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 6. Contact
       if (lower.includes('contact') || lower.includes('email') || lower.includes('mail') || lower.includes('joindre')) {
         resolve(
-          "EVLE-Création, téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis."
+          "EVLE-Création, téléphone 07 46 19 64 09, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, fiche Google https://maps.google.com/maps?cid=7825251210524493275, ou formulaire de devis."
         );
         return;
       }
@@ -69,7 +69,7 @@ export const sendMessageToGemini = async (userMessage: string): Promise<string> 
       // 7. Question générale
       resolve(
         "Je suis l’assistant d’EVLE-Création. Des sites pour artisans, commerçants, formateurs et petites entreprises. " +
-        "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, fiche Google https://maps.google.com/maps?cid=7825251210524493275."
+        "Téléphone 07 46 19 64 09, site evle-dev.fr, horaires : ouvert 24h/24 tous les jours, fiche Google https://maps.google.com/maps?cid=7825251210524493275."
       );
     }, 1200); // délai réaliste
   });

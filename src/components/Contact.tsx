@@ -13,10 +13,10 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
 }) => {
 
 
-  const email = PERSONAL_INFO.email?.trim() || '';
+  const phone = PERSONAL_INFO.phone?.trim() || '';
 
-  const mailLink = email
-    ? `mailto:${email}`
+  const phoneLink = phone
+    ? PERSONAL_INFO.phoneHref
     : '#';
 
 
@@ -212,9 +212,9 @@ const Contact: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic
         <>
         <p className="text-secondary font-semibold mb-1">EVLE-Création</p>
         <p className="text-gray-700 mb-1">
-          E-mail{" "}
-          <a href={mailLink} className="text-primary font-semibold">
-            {email}
+          Téléphone{" "}
+          <a href={phoneLink} className="text-primary font-semibold">
+            {phone}
           </a>
         </p>
         <p className="text-gray-700 mb-1">

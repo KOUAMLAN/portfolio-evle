@@ -4,7 +4,6 @@
 
   var phone = "07 46 19 64 09";
   var tel = "tel:+33746196409";
-  var email = "williams@evle-dev.fr";
 
   function injectStyles() {
     if (document.getElementById("evle-demo-chrome-css")) return;

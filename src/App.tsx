@@ -355,8 +355,8 @@ const App: React.FC = () => {
                     <p className="text-secondary font-semibold">Contact</p>
                     <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
                     <p className="mt-1">
-                      <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold">
-                        williams@evle-dev.fr
+                      <a href="tel:+33746196409" className="text-primary font-semibold">
+                        07 46 19 64 09
                       </a>
                     </p>
                     <p className="mt-1">
@@ -384,8 +384,8 @@ const App: React.FC = () => {
                 <p className="text-secondary font-semibold">Contact</p>
                 <p className="mt-2 text-secondary font-semibold">EVLE-Création</p>
                 <p className="mt-2">
-                  <a href="mailto:williams@evle-dev.fr" className="text-primary font-semibold">
-                    williams@evle-dev.fr
+                  <a href="tel:+33746196409" className="text-primary font-semibold">
+                    07 46 19 64 09
                   </a>
                 </p>
                 <p className="mt-1">

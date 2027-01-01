@@ -344,7 +344,6 @@ export const SERVICE_PAGES: ServicePage[] = [
     intro: "Coordonnées et avis Google.",
     points: [
       "Téléphone 07 46 19 64 09",
-      "E-mail williams@evle-dev.fr",
       "Site evle-dev.fr",
       "Basé à La Charité-sur-Loire. Travail possible à distance, en France.",
       "Horaires : ouvert 24h/24, tous les jours.",
@@ -391,7 +390,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         heading: "Comment vous contacter ?",
-        text: "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, ou formulaire de devis.",
+        text: "Téléphone 07 46 19 64 09, ou formulaire de devis.",
       },
       {
         heading: "Où lire les avis clients ?",

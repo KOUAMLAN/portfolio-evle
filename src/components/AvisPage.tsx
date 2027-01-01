@@ -32,12 +32,6 @@ const AvisPage: React.FC = () => {
                 </a>
               </p>
               <p className="text-gray-700 leading-7">
-                E-mail{" "}
-                <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
-                  {PERSONAL_INFO.email}
-                </a>
-              </p>
-              <p className="text-gray-700 leading-7">
                 Site{" "}
                 <a href="https://evle-dev.fr/" className="text-primary font-semibold">
                   evle-dev.fr

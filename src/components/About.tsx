@@ -25,15 +25,10 @@ const About: React.FC = () => {
           <p className="text-gray-700 leading-relaxed mb-2">
             Je conçois des sites clairs pour les artisans, les commerçants et les petites entreprises.
           </p>
-          <p className="text-gray-700 leading-relaxed mb-2">
+          <p className="text-gray-700 leading-relaxed">
             Je suis basé à La Charité-sur-Loire et j’interviens dans la Nièvre comme dans toute la France.{" "}
             <a href="/creation-de-site-internet-la-charite-sur-loire/" className="text-primary font-semibold underline">
               Site dans la Nièvre
-            </a>
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold">
-              {PERSONAL_INFO.email}
             </a>
           </p>
           </div>

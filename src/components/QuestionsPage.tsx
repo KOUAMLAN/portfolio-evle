@@ -31,7 +31,7 @@ const QUESTIONS = [
   },
   {
     question: "Comment vous contacter ?",
-    reponse: "Téléphone 07 46 19 64 09, e-mail williams@evle-dev.fr, ou formulaire de devis.",
+    reponse: "Téléphone 07 46 19 64 09, ou formulaire de devis.",
   },
   {
     question: "Où lire les avis clients ?",

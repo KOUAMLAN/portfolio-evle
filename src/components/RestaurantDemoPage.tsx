@@ -4,7 +4,8 @@ import { PERSONAL_INFO } from "../personal";
 import Footer from "./Footer";
 import "../platsAfricains.css";
 
-const EMAIL = PERSONAL_INFO.email;
+const PHONE = PERSONAL_INFO.phone;
+const PHONE_HREF = PERSONAL_INFO.phoneHref;
 
 const EXAMPLE_PHOTOS = [
   {
@@ -432,9 +433,9 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
 
             <section className="pa-section pa-reveal" id="contact-commande" aria-labelledby="contact-titre">
               <h2 id="contact-titre">Commander ou appeler</h2>
-              <p>Pour commander, utilisez le formulaire, le téléphone ou l’e-mail.</p>
+              <p>Pour commander, utilisez le formulaire ou le téléphone.</p>
               <p className="pa-contact-line">
-                <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+                <a href={PHONE_HREF}>{PHONE}</a>
               </p>
               <div className="pa-actions" style={{ justifyContent: "flex-start", margin: "18px 0 8px" }}>
                 <a className="pa-btn" href="#commander">
@@ -446,7 +447,7 @@ const RestaurantDemoPage: React.FC<{ page: ServicePageData }> = ({ page }) => {
 
           <div className="pa-footer-local">
             <p>
-              <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+              <a href={PHONE_HREF}>{PHONE}</a>
             </p>
             <p>Démonstration d’une page de commande dans la Nièvre</p>
           </div>

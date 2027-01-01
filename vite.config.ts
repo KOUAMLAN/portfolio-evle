@@ -220,13 +220,13 @@ function servicePages(): Plugin {
               (page.closingSections || [])
                 .map((section) =>
                   section.heading === "Parlons de votre projet"
-                    ? `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)} <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a>.</p>`
+                    ? `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)} <a href="tel:+33746196409">07 46 19 64 09</a>.</p>`
                     : `<h2>${keepQuestionHtml(section.heading)}</h2><p>${keepQuestionHtml(section.text)}</p>`
                 )
                 .join("")
             }${
               page.offerPrice ? `<p>${page.offerTitle || "Offre"} : ${page.offerPrice}. ${page.delay || ""} ${page.delivered || ""} ${page.extra || ""} <a href="${tarifsHrefForPath(page.path)}">Voir le détail des tarifs</a></p>` : ""
-            }<p>Contact EVLE-Création : téléphone 07 46 19 64 09, e-mail <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a>, site <a href="https://evle-dev.fr/">evle-dev.fr</a>.</p></main></div>`
+            }<p>Contact EVLE-Création : téléphone 07 46 19 64 09, site <a href="https://evle-dev.fr/">evle-dev.fr</a>.</p></main></div>`
           );
         const slug = page.path.slice(1);
         const folder = path.resolve(rootDir, "dist", slug);
@@ -269,7 +269,7 @@ function servicePages(): Plugin {
         .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
         .replace(
           /<div id="root"><\/div>/,
-          `<div id="root"><main><p>EVLE-Création</p><h1>Votre demande de devis a bien été envoyée</h1><p>EVLE-Création a bien reçu votre demande. Votre message est enregistré et je vous répondrai dans les plus brefs délais. Pour un échange plus rapide, appelez directement le <a href="tel:+33746196409">07 46 19 64 09</a> ou écrivez à <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a>.</p></main></div>`
+          `<div id="root"><main><p>EVLE-Création</p><h1>Votre demande de devis a bien été envoyée</h1><p>EVLE-Création a bien reçu votre demande. Votre message est enregistré et je vous répondrai dans les plus brefs délais. Pour un échange plus rapide, appelez directement le <a href="tel:+33746196409">07 46 19 64 09</a>.</p></main></div>`
         )
         .replace("</title>", `</title>\n    <meta name="robots" content="noindex, follow" />`);
       const confirmationFolder = path.resolve(rootDir, "dist", "message-envoye");
