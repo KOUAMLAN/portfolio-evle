@@ -2,12 +2,16 @@ import React, { useEffect, useState } from "react";
 import { PERSONAL_INFO } from "../personal";
 import { goToConfirmation, rememberSuccessfulSend } from "../messageSent";
 
+const FORM_ENDPOINT = `https://gforms.org/ajax/${PERSONAL_INFO.email}`;
+const SEND_FAILED =
+  "Le message n’a pas pu partir. Réessayez, ou écrivez à " + PERSONAL_INFO.email + ".";
+
 async function sendMail(subject: string, fields: Record<string, string>) {
   const controller = new AbortController();
-  const timeoutId = window.setTimeout(() => controller.abort(), 8000);
+  const timeoutId = window.setTimeout(() => controller.abort(), 15000);
   let response: Response;
   try {
-    response = await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {
+    response = await fetch(FORM_ENDPOINT, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -15,35 +19,33 @@ async function sendMail(subject: string, fields: Record<string, string>) {
       },
       body: JSON.stringify({
         _subject: subject,
-        _template: "table",
-        _captcha: "false",
+        _url: window.location.href,
+        email: fields.email || fields.Email || fields._replyto || "",
         ...fields,
       }),
       signal: controller.signal,
     });
   } catch (error) {
     if (error instanceof DOMException && error.name === "AbortError") {
-      throw new Error("Le message n’a pas pu partir. Réessayez, ou écrivez à " + PERSONAL_INFO.email + ".");
+      throw new Error(SEND_FAILED);
     }
-    throw new Error("Le message n’a pas pu partir.");
+    throw new Error(SEND_FAILED);
   } finally {
     window.clearTimeout(timeoutId);
   }
-  let data: { success?: string | boolean; message?: string } = {};
+  let data: { success?: boolean | string; activation?: boolean; message?: string } = {};
   try {
-    data = (await response.json()) as { success?: string | boolean; message?: string };
+    data = (await response.json()) as { success?: boolean | string; activation?: boolean; message?: string };
   } catch {
-    throw new Error("Le message n’a pas pu partir.");
+    throw new Error(SEND_FAILED);
   }
-  const ok = data.success === true || data.success === "true";
-  if (!response.ok || !ok) {
-    const raw = data.message || "";
-    if (/activat/i.test(raw)) {
-      throw new Error(`Le formulaire doit d’abord être activé. Un e-mail a été envoyé à ${PERSONAL_INFO.email}. Ouvrez-le, cliquez sur Activer, puis renvoyez le formulaire.`);
+  const accepted = data.success === true || data.success === "true" || data.activation === true;
+  if (!accepted) {
+    if (response.status === 429) {
+      throw new Error("Trop de demandes ont été envoyées. Réessayez dans quelques minutes, ou appelez le " + PERSONAL_INFO.phone + ".");
     }
-    throw new Error(raw || "Le message n’a pas pu partir.");
+    throw new Error(SEND_FAILED);
   }
-  return data.message || "";
 }
 
 const fieldClass = "font-normal border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base";
@@ -52,6 +54,21 @@ type FieldErrors = Record<string, string>;
 
 function requiredMessage(value: string, label: string) {
   return value.trim() ? "" : `${label} est obligatoire.`;
+}
+
+function emailMessage(value: string) {
+  if (!value.trim()) return "L’e-mail est obligatoire.";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())) return "Indiquez une adresse e-mail valide.";
+  return "";
+}
+
+function Honeypot({ id }: { id: string }) {
+  return (
+    <div className="quote-honeypot" aria-hidden="true">
+      <label htmlFor={id}>Ne pas remplir</label>
+      <input id={id} name="_honey" type="text" tabIndex={-1} autoComplete="off" />
+    </div>
+  );
 }
 
 const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnostic?: boolean; showCallback?: boolean }> = ({
@@ -93,13 +110,10 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           const email = String(data.get("email") || "").trim();
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
-            email: requiredMessage(email, "L’e-mail"),
+            email: emailMessage(email),
             activite: requiredMessage(String(data.get("activite") || ""), "L’activité"),
             message: requiredMessage(String(data.get("message") || ""), "Le projet"),
           };
-          if (errors.email === "" && !email.includes("@")) {
-            errors.email = "Indiquez une adresse e-mail valide.";
-          }
           setDevisErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
           setDevisSendError("");
@@ -111,7 +125,9 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
               Email: email,
               Activité: String(data.get("activite") || ""),
               Projet: String(data.get("message") || ""),
+              email,
               _replyto: email,
+              _honey: String(data.get("_honey") || ""),
             });
             form.reset();
             rememberSuccessfulSend({ email, kind: "devis" });
@@ -129,6 +145,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           {`Décrivez le projet. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-3">
+          <Honeypot id="devis-gotcha" />
           <div className="grid gap-1 text-sm font-semibold text-secondary">
             <label htmlFor="devis-nom">Nom</label>
             <input id="devis-nom" name="nom" required autoComplete="name" aria-invalid={Boolean(devisErrors.nom)} aria-describedby={devisErrors.nom ? "devis-nom-erreur" : undefined} className={fieldClass} />
@@ -169,13 +186,10 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           const email = String(data.get("email") || "").trim();
           const errors: FieldErrors = {
             nom: requiredMessage(String(data.get("nom") || ""), "Le nom"),
-            email: requiredMessage(email, "L’e-mail"),
+            email: emailMessage(email),
             site: requiredMessage(String(data.get("site") || ""), "L’adresse du site"),
             probleme: requiredMessage(String(data.get("probleme") || ""), "Ce qu’il faut vérifier"),
           };
-          if (errors.email === "" && !email.includes("@")) {
-            errors.email = "Indiquez une adresse e-mail valide.";
-          }
           setAuditErrors(errors);
           if (Object.values(errors).some(Boolean)) return;
           setAuditSendError("");
@@ -187,7 +201,9 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
               Email: email,
               Site: String(data.get("site") || ""),
               Problème: String(data.get("probleme") || ""),
+              email,
               _replyto: email,
+              _honey: String(data.get("_honey") || ""),
             });
             form.reset();
             rememberSuccessfulSend({ email, kind: "diagnostic" });
@@ -207,6 +223,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
             : `Le diagnostic ciblé à 150 € TTC sert à voir pourquoi le site n’attire pas d’appels. Inclus : lecture du parcours, contrôle des accès, des formulaires et du HTTPS, puis liste des corrections et un échange pour présenter les conclusions. Non inclus : les corrections elles-mêmes, la refonte et toute promesse de sécurité absolue. Indiquez le site ci-dessous. Le message part vers ${PERSONAL_INFO.email}.`}
         </p>
         <div className="grid gap-4">
+          <Honeypot id="audit-gotcha" />
           <div className="grid gap-1 text-sm font-semibold text-secondary">
             <label htmlFor="audit-nom">Nom</label>
             <input id="audit-nom" name="nom" required autoComplete="name" aria-invalid={Boolean(auditErrors.nom)} aria-describedby={auditErrors.nom ? "audit-nom-erreur" : undefined} className={fieldClass} />
@@ -260,6 +277,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
               Nom: String(data.get("nom") || ""),
               Téléphone: telephone,
               Moment: String(data.get("moment") || ""),
+              _honey: String(data.get("_honey") || ""),
             });
             form.reset();
             rememberSuccessfulSend({ phone: telephone, kind: "appel" });
@@ -276,6 +294,7 @@ const QuoteForm: React.FC<{ compact?: boolean; showDevis?: boolean; showDiagnost
           Ou laissez le numéro sur lequel vous voulez être rappelé.
         </p>
         <div className="grid gap-4">
+          <Honeypot id="appel-gotcha" />
           <div className="grid gap-1 text-sm font-semibold">
             <label htmlFor="appel-nom">Nom</label>
             <input id="appel-nom" name="nom" required autoComplete="name" aria-invalid={Boolean(callErrors.nom)} aria-describedby={callErrors.nom ? "appel-nom-erreur" : undefined} className="font-normal text-secondary border border-gray-300 rounded-lg px-3 py-2 w-full max-w-full box-border text-base" />

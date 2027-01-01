@@ -269,7 +269,7 @@ function servicePages(): Plugin {
         .replace(/<div id="lcp-copy"[\s\S]*?<\/div>\s*/, "")
         .replace(
           /<div id="root"><\/div>/,
-          `<div id="root"><main><p>EVLE-Création</p><h1>Confirmation d’envoi</h1><p>Cette page s’affiche après l’envoi d’une demande. EVLE-Création vous répondra. Vous pouvez aussi appeler le <a href="tel:+33746196409">07 46 19 64 09</a>.</p></main></div>`
+          `<div id="root"><main><p>EVLE-Création</p><h1>Votre demande est bien arrivée</h1><p>EVLE-Création a reçu votre message et vous répondra. Vous pouvez aussi appeler le <a href="tel:+33746196409">07 46 19 64 09</a>.</p></main></div>`
         )
         .replace("</title>", `</title>\n    <meta name="robots" content="noindex, follow" />`);
       const confirmationFolder = path.resolve(rootDir, "dist", "message-envoye");

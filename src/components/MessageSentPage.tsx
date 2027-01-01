@@ -4,6 +4,31 @@ import { readSuccessfulSend, type MessageSentRecord } from "../messageSent";
 import Footer from "./Footer";
 import PagePhoto from "./PagePhoto";
 
+function confirmationCopy(record: MessageSentRecord | null) {
+  if (!record) {
+    return {
+      title: "Confirmation d’envoi",
+      lead: "Cette page s’affiche après l’envoi d’une demande. Si vous n’avez pas encore écrit, utilisez le formulaire de devis.",
+    };
+  }
+  if (record.kind === "diagnostic") {
+    return {
+      title: "Votre demande de diagnostic est bien arrivée",
+      lead: "EVLE-Création a reçu votre demande. Vous pouvez rester serein : le message est enregistré, et une réponse vous sera envoyée.",
+    };
+  }
+  if (record.kind === "appel") {
+    return {
+      title: "Votre demande d’appel est bien arrivée",
+      lead: "EVLE-Création a reçu votre demande. Vous pouvez rester serein : le message est enregistré, et vous serez recontacté.",
+    };
+  }
+  return {
+    title: "Votre demande de devis est bien arrivée",
+    lead: "EVLE-Création a reçu votre demande. Vous pouvez rester serein : le message est enregistré, et une réponse vous sera envoyée.",
+  };
+}
+
 const MessageSentPage: React.FC = () => {
   const [record] = useState<MessageSentRecord | null>(() =>
     typeof window === "undefined" ? null : readSuccessfulSend()
@@ -36,6 +61,7 @@ const MessageSentPage: React.FC = () => {
   const email = record?.email?.trim() || "";
   const phone = record?.phone?.trim() || "";
   const sent = Boolean(record);
+  const copy = confirmationCopy(record);
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-secondary font-sans overflow-x-hidden">
@@ -53,51 +79,55 @@ const MessageSentPage: React.FC = () => {
                   </svg>
                 </div>
                 <h1 className="text-2xl sm:text-4xl font-heading font-extrabold text-secondary mb-3 leading-tight">
-                  Message envoyé
+                  {copy.title}
                 </h1>
-                <p className="text-lg leading-8 mb-4 text-gray-700">
-                  Votre message a bien été envoyé. EVLE-Création a reçu votre demande.
-                </p>
-                {email ? (
-                  <p className="text-base leading-7 mb-4 text-gray-700">
-                    Une réponse sera envoyée à l’adresse e-mail que vous avez indiquée&nbsp;:{" "}
-                    <strong className="text-secondary" style={{ overflowWrap: "anywhere" }}>{email}</strong>
+                <p className="text-lg leading-8 mb-4 text-gray-700">{copy.lead}</p>
+                <div className="message-sent-card">
+                  {email ? (
+                    <p className="text-base leading-7 mb-3 text-gray-700">
+                      La réponse partira à l’adresse e-mail que vous avez indiquée&nbsp;:{" "}
+                      <strong className="text-secondary" style={{ overflowWrap: "anywhere" }}>{email}</strong>
+                    </p>
+                  ) : phone ? (
+                    <p className="text-base leading-7 mb-3 text-gray-700">
+                      EVLE-Création vous répondra au numéro que vous avez indiqué&nbsp;:{" "}
+                      <strong className="text-secondary">{phone}</strong>
+                    </p>
+                  ) : (
+                    <p className="text-base leading-7 mb-3 text-gray-700">
+                      EVLE-Création vous répondra à partir des coordonnées indiquées dans le formulaire.
+                    </p>
+                  )}
+                  <p className="text-base leading-7 mb-3 text-gray-700">
+                    Vous n’avez rien d’autre à renvoyer. Conservez cette page si vous le souhaitez.
                   </p>
-                ) : phone ? (
-                  <p className="text-base leading-7 mb-4 text-gray-700">
-                    EVLE-Création vous répondra au numéro que vous avez indiqué&nbsp;:{" "}
-                    <strong className="text-secondary">{phone}</strong>
+                  <p className="text-base leading-7 text-gray-700">
+                    Pour un échange plus rapide, appelez le{" "}
+                    <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold underline whitespace-nowrap">
+                      {PERSONAL_INFO.phone}
+                    </a>
+                    , ou écrivez à{" "}
+                    <a href={`mailto:${PERSONAL_INFO.email}`} className="text-primary font-semibold underline">
+                      {PERSONAL_INFO.email}
+                    </a>
+                    .
                   </p>
-                ) : (
-                  <p className="text-base leading-7 mb-4 text-gray-700">
-                    EVLE-Création vous répondra à partir des coordonnées indiquées dans le formulaire.
-                  </p>
-                )}
-                <p className="text-base leading-7 mb-6 text-gray-700">
-                  Vous pouvez aussi appeler le{" "}
-                  <a href={PERSONAL_INFO.phoneHref} className="text-primary font-semibold underline">
-                    {PERSONAL_INFO.phone}
-                  </a>
-                  .
-                </p>
+                </div>
               </>
             ) : (
               <>
                 <h1 className="text-2xl sm:text-4xl font-heading font-extrabold text-secondary mb-3 leading-tight">
-                  Confirmation d’envoi
+                  {copy.title}
                 </h1>
-                <p className="text-lg leading-8 mb-4 text-gray-700">
-                  Cette page s’affiche après l’envoi d’une demande. Si vous n’avez pas encore écrit,
-                  utilisez le formulaire de devis.
-                </p>
+                <p className="text-lg leading-8 mb-4 text-gray-700">{copy.lead}</p>
               </>
             )}
-            <p className="flex flex-col sm:flex-row gap-3">
+            <p className="flex flex-col sm:flex-row gap-3 mt-6">
               <a
-                href="/#devis"
+                href={PERSONAL_INFO.phoneHref}
                 className="btn-anim inline-flex items-center justify-center px-5 py-3 rounded-full text-white bg-primary font-semibold"
               >
-                Demander un devis
+                Appeler {PERSONAL_INFO.phone}
               </a>
               <a
                 href="/"

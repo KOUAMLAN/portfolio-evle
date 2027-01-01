@@ -21,7 +21,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Envoi des formulaires",
-    text: "Les formulaires sont transmis par le service FormSubmit vers l’adresse williams@evle-dev.fr. FormSubmit traite le contenu du message pour cet envoi. FormSubmit indique conserver les envois pendant 30 jours dans son archive.",
+    text: "Les formulaires sont transmis par le service GForms vers l’adresse williams@evle-dev.fr. GForms traite le contenu du message pour cet envoi. Politique de GForms : https://gforms.org/privacy.",
   },
   {
     heading: "Hébergement",
@@ -37,7 +37,7 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Durée de conservation",
-    text: "Les messages de formulaire sont conservés dans la boîte e-mail d’EVLE-Création tant que la demande est ouverte : réponse, devis ou diagnostic. Dès que l’échange est clos et qu’aucune prestation n’est en cours, ils sont supprimés. Vous pouvez demander leur effacement plus tôt à williams@evle-dev.fr. FormSubmit indique conserver les envois pendant 30 jours dans son archive. Le choix concernant les cookies reste dans le navigateur jusqu’à ce que vous le modifiez ou l’effaciez. L’e-mail ou le téléphone gardé après un envoi disparaît à la fermeture de l’onglet.",
+    text: "Les messages de formulaire sont conservés dans la boîte e-mail d’EVLE-Création tant que la demande est ouverte : réponse, devis ou diagnostic. Dès que l’échange est clos et qu’aucune prestation n’est en cours, ils sont supprimés. Vous pouvez demander leur effacement plus tôt à williams@evle-dev.fr. GForms indique supprimer chaque envoi 30 jours après sa réception. Le choix concernant les cookies reste dans le navigateur jusqu’à ce que vous le modifiez ou l’effaciez. L’e-mail ou le téléphone gardé après un envoi disparaît à la fermeture de l’onglet.",
   },
   {
     heading: "Vos droits",
@@ -45,6 +45,6 @@ export const PRIVACY_SECTIONS: { heading: string; text: string }[] = [
   },
   {
     heading: "Mise à jour",
-    text: "Cette page peut être mise à jour si le site, les formulaires ou les outils de mesure changent. Date de mise à jour : 30 décembre 2026.",
+    text: "Cette page peut être mise à jour si le site, les formulaires ou les outils de mesure changent. Date de mise à jour : 1er janvier 2027.",
   },
 ];
